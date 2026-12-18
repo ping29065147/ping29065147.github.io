@@ -9,16 +9,16 @@
         <lastBuildDate>Thu, 28 Apr 2022 00:23:56 +0800</lastBuildDate>
         <category>C++</category>
         <category>UVa</category>
-        <category>DP</category>
         <category>vector</category>
+        <category>DP</category>
         <category>Floyd-Warshall</category>
         <category>stack</category>
         <category>queue</category>
-        <category>string</category>
         <category>map</category>
-        <category>dfs</category>
         <category>Closest Pair</category>
         <category>DNC</category>
+        <category>string</category>
+        <category>dfs</category>
         <category>topological sort</category>
         <category>Coin Change</category>
         <category>Maximum flow</category>
@@ -36,30 +36,30 @@
         <category>articulation point</category>
         <category>bridge</category>
         <category>priority queue</category>
-        <category>dijkstra</category>
-        <category>Convex Hull</category>
-        <category>Andrew&#39;s Monotone Chain</category>
         <category>bcc</category>
+        <category>dijkstra</category>
         <category>set</category>
         <category>union find</category>
         <category>kruskcal</category>
-        <category>scc</category>
+        <category>Convex Hull</category>
+        <category>Andrew&#39;s Monotone Chain</category>
         <category>merge sort</category>
+        <category>scc</category>
         <category>bitwise</category>
         <category>unordered_map</category>
         <category>list</category>
         <category>deque</category>
-        <category>LeetCode</category>
-        <category>tree</category>
         <category>Java</category>
         <category>Gobang</category>
-        <category>A=B</category>
-        <category>steam</category>
-        <category>LARP</category>
         <category>Paper Reading</category>
         <category>VR</category>
         <category>Information Security</category>
         <category>Big Data</category>
+        <category>A=B</category>
+        <category>steam</category>
+        <category>LeetCode</category>
+        <category>tree</category>
+        <category>LARP</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/leetcode/LeetCode-20-Valid-Parentheses/</guid>
             <title>LeetCode 20. Valid Parentheses</title>
@@ -107,9 +107,63 @@
             <category>unordered_map</category>
             <category>LeetCode</category>
             <pubDate>Thu, 28 Apr 2022 00:23:35 +0800</pubDate>
-            <description><![CDATA[ &lt;h1 id=&#34;思路&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#思路&#34;&gt;#&lt;/a&gt; 思路&lt;/h1&gt;
-&lt;p&gt;使用&lt;code&gt;map&lt;/code&gt;儲存各符號的值&lt;br /&gt;
-將符號的值加總，若當前符號大於前一個符號，則代表相減&lt;/p&gt;
+            <description><![CDATA[ &lt;h1 id=&#34;題意&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題意&#34;&gt;#&lt;/a&gt; 題意&lt;/h1&gt;
+&lt;p&gt;給一個羅馬數字的字串&lt;code&gt;s&lt;/code&gt;，求這個羅馬數字所代表的整數&lt;/p&gt;
+&lt;p&gt;例如&lt;code&gt;VI&lt;/code&gt;是&lt;code&gt;5 + 1 = 6&lt;/code&gt;，將&lt;code&gt;V&lt;/code&gt;跟&lt;code&gt;I&lt;/code&gt;的位置對調，&lt;code&gt;IV&lt;/code&gt;就變成&lt;code&gt;5 - 1 = 4&lt;/code&gt;了&lt;br /&gt;
+那從左到右一個一個加，要怎麼知道什麼時候該用減的呢？&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;符號&lt;/th&gt;
+&lt;th&gt;I&lt;/th&gt;
+&lt;th&gt;V&lt;/th&gt;
+&lt;th&gt;X&lt;/th&gt;
+&lt;th&gt;L&lt;/th&gt;
+&lt;th&gt;C&lt;/th&gt;
+&lt;th&gt;D&lt;/th&gt;
+&lt;th&gt;M&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;值&lt;/td&gt;
+&lt;td&gt;1&lt;/td&gt;
+&lt;td&gt;5&lt;/td&gt;
+&lt;td&gt;10&lt;/td&gt;
+&lt;td&gt;50&lt;/td&gt;
+&lt;td&gt;100&lt;/td&gt;
+&lt;td&gt;500&lt;/td&gt;
+&lt;td&gt;1000&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h1 id=&#34;思路&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#思路&#34;&gt;#&lt;/a&gt; 思路&lt;/h1&gt;
+&lt;p&gt;這邊我用&lt;code&gt;unordered_map&lt;/code&gt;儲存各符號的值，從左到右將符號的值加總&lt;br /&gt;
+如果當前符號的值比前一個大，前一個就要改成用減的&lt;/p&gt;
+&lt;p&gt;那為什麼程式碼裡是減掉&lt;code&gt;dict[tmp] * 2&lt;/code&gt;呢？&lt;/p&gt;
+&lt;p&gt;以&lt;code&gt;IV&lt;/code&gt;為例&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;讀到&lt;code&gt;I&lt;/code&gt;，&lt;code&gt;ret = 1&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;讀到&lt;code&gt;V&lt;/code&gt;，先加上&lt;code&gt;5&lt;/code&gt;，這時候&lt;code&gt;ret = 6&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;因為&lt;code&gt;I&lt;/code&gt;比&lt;code&gt;V&lt;/code&gt;小，剛剛的&lt;code&gt;1&lt;/code&gt;要改成用減的&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;如果只減一次，就只是把剛剛加的&lt;code&gt;1&lt;/code&gt;扣掉，這樣會得到&lt;code&gt;5&lt;/code&gt;&lt;br /&gt;
+所以還要再減一次，&lt;code&gt;ret = 6 - 1 * 2 = 4&lt;/code&gt;&lt;br /&gt;
+同理，&lt;code&gt;IX&lt;/code&gt;就會是&lt;code&gt;1 + 10 - 1 * 2 = 9&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;這邊我用&lt;code&gt;tmp&lt;/code&gt;紀錄前一個符號，一開始先給&lt;code&gt;M&lt;/code&gt;&lt;br /&gt;
+因為&lt;code&gt;M&lt;/code&gt;的值最大，所以讀到第一個符號時就不會多減&lt;/p&gt;
+&lt;p&gt;再來看一下&lt;code&gt;MCMXCIV&lt;/code&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;M&lt;/code&gt;，&lt;code&gt;ret = 1000&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;CM&lt;/code&gt;，&lt;code&gt;ret = 1000 + 100 + 1000 - 100 * 2 = 1900&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;XC&lt;/code&gt;，&lt;code&gt;ret = 1900 + 10 + 100 - 10 * 2 = 1990&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;IV&lt;/code&gt;，&lt;code&gt;ret = 1990 + 1 + 5 - 1 * 2 = 1994&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h1 id=&#34;複雜度&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#複雜度&#34;&gt;#&lt;/a&gt; 複雜度&lt;/h1&gt;
+&lt;p&gt;令&lt;code&gt;n&lt;/code&gt;為&lt;code&gt;s&lt;/code&gt;的長度&lt;/p&gt;
+&lt;p&gt;時間複雜度為&lt;code&gt;O(n)&lt;/code&gt;，整個字串跑一次&lt;br /&gt;
+額外空間複雜度為&lt;code&gt;O(1)&lt;/code&gt;，&lt;code&gt;dict&lt;/code&gt;只會存這&lt;code&gt;7&lt;/code&gt;個符號&lt;br /&gt;
+如果把傳入時複製的字串&lt;code&gt;s&lt;/code&gt;也算進去，則為&lt;code&gt;O(n)&lt;/code&gt;&lt;/p&gt;
 &lt;h1 id=&#34;參考程式碼&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考程式碼&#34;&gt;#&lt;/a&gt; 參考程式碼&lt;/h1&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-cpp&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#AB5959;--shiki-dark:#CB7676&#34;&gt;static&lt;/span&gt;&lt;span style=&#34;color:#AB5959;--shiki-dark:#CB7676&#34;&gt; auto&lt;/span&gt;&lt;span style=&#34;color:#393A34;--shiki-dark:#DBD7CAEE&#34;&gt; fast_io &lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;=&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt; &lt;/span&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;[&lt;/span&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;]&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;&amp;#123;&lt;/span&gt;&lt;/span&gt;
@@ -137,6 +191,12 @@
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;        return&lt;/span&gt;&lt;span style=&#34;color:#393A34;--shiki-dark:#DBD7CAEE&#34;&gt; ret&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;    &lt;/span&gt;&lt;span style=&#34;color:#1e754f;--shiki-dark:#4d9375&#34;&gt;&amp;#125;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;&amp;#125;&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;h1 id=&#34;相關題目&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#相關題目&#34;&gt;#&lt;/a&gt; 相關題目&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;/leetcode/LeetCode-1-Two-Sum/&#34;&gt;LeetCode 1. Two Sum&lt;/a&gt;，一樣用&lt;code&gt;unordered_map&lt;/code&gt;查值&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;/leetcode/LeetCode-9-Palindrome-Number/&#34;&gt;LeetCode 9. Palindrome Number&lt;/a&gt;，將數字顛倒後跟原本的數字比較&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;/leetcode/LeetCode-66-Plus-One/&#34;&gt;LeetCode 66. Plus One&lt;/a&gt;，從個位數開始處理進位&lt;/li&gt;
+&lt;/ul&gt;
  ]]></description>
         </item>
         <item>
