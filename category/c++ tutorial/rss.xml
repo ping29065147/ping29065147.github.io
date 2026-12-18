@@ -16,9 +16,9 @@
         <category>queue</category>
         <category>string</category>
         <category>map</category>
+        <category>dfs</category>
         <category>Closest Pair</category>
         <category>DNC</category>
-        <category>dfs</category>
         <category>topological sort</category>
         <category>Coin Change</category>
         <category>Maximum flow</category>
@@ -26,40 +26,40 @@
         <category>Edmonds-Karp</category>
         <category>unordered set</category>
         <category>bellman</category>
-        <category>Minimum cost</category>
         <category>LIS</category>
         <category>LDS</category>
         <category>greedy</category>
+        <category>Minimum cost</category>
         <category>knapsack</category>
-        <category>Kadane&#39;s Algorithm</category>
         <category>bfs</category>
+        <category>Kadane&#39;s Algorithm</category>
         <category>articulation point</category>
         <category>bridge</category>
         <category>priority queue</category>
-        <category>bcc</category>
         <category>dijkstra</category>
         <category>Convex Hull</category>
         <category>Andrew&#39;s Monotone Chain</category>
+        <category>bcc</category>
         <category>set</category>
         <category>union find</category>
         <category>kruskcal</category>
-        <category>merge sort</category>
         <category>scc</category>
+        <category>merge sort</category>
         <category>bitwise</category>
         <category>unordered_map</category>
         <category>list</category>
         <category>deque</category>
-        <category>A=B</category>
-        <category>steam</category>
+        <category>LeetCode</category>
+        <category>tree</category>
         <category>Java</category>
         <category>Gobang</category>
+        <category>A=B</category>
+        <category>steam</category>
         <category>LARP</category>
         <category>Paper Reading</category>
         <category>VR</category>
-        <category>LeetCode</category>
         <category>Information Security</category>
         <category>Big Data</category>
-        <category>tree</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/cpp-tutorial/Privacy-preserving-big-data-analytics-paper-reading/</guid>
             <title>【Privacy-preserving big data analytics - A comprehensive survey】 Paper Reading</title>
@@ -510,7 +510,7 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
             <category>C++</category>
             <category>UVa</category>
             <pubDate>Sun, 07 Feb 2021 20:56:50 +0800</pubDate>
-            <description><![CDATA[ &lt;p&gt;&lt;strong&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/&#34;&gt;CPE官網&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+            <description><![CDATA[ &lt;p&gt;&lt;strong&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/&#34;&gt;CPE官網（報名）&lt;/a&gt; · &lt;a href=&#34;#cpe考試&#34;&gt;本站考試介紹&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
 &lt;h1 id=&#34;cpe介紹&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#cpe介紹&#34;&gt;#&lt;/a&gt; CPE介紹&lt;/h1&gt;
 &lt;p&gt;&lt;code&gt;CPE&lt;/code&gt;的全名為&lt;code&gt;Collegiate Programming Examination&lt;/code&gt;，中文為&lt;code&gt;大學程式能力檢定&lt;/code&gt;&lt;br /&gt;
 &lt;code&gt;CPE&lt;/code&gt;的目標是做為全台灣程式檢定的標準與提升台灣學生的程式能力，目前已經有多校將其列入畢業門檻&lt;br /&gt;
@@ -526,7 +526,7 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
 &lt;li&gt;題目會提供題目測資與人工公開測資供考生除錯，能多次提交結果，並當場知道正確與否&lt;/li&gt;
 &lt;/ol&gt;
 &lt;h1 id=&#34;cpe歷屆考題-參考解答&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#cpe歷屆考題-參考解答&#34;&gt;#&lt;/a&gt; CPE歷屆考題 參考解答&lt;/h1&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/history.php&#34;&gt;CPE歷屆考題&lt;/a&gt;&lt;/strong&gt;&lt;br /&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href=&#34;https://yuihuang.com/cpe/&#34;&gt;CPE歷屆考題（Yui Huang 整理，非官方）&lt;/a&gt;&lt;/strong&gt;&lt;br /&gt;
 ( 以下題目以UVa原題為準 )&lt;/p&gt;
 &lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;2022/03/22&lt;/strong&gt;&lt;/p&gt;
