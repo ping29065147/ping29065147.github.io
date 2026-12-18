@@ -11,36 +11,36 @@
         <category>UVa</category>
         <category>DP</category>
         <category>vector</category>
+        <category>Floyd-Warshall</category>
         <category>stack</category>
         <category>queue</category>
-        <category>Floyd-Warshall</category>
         <category>string</category>
-        <category>dfs</category>
+        <category>map</category>
         <category>Closest Pair</category>
         <category>DNC</category>
-        <category>map</category>
-        <category>Coin Change</category>
+        <category>dfs</category>
         <category>topological sort</category>
-        <category>LIS</category>
-        <category>LDS</category>
-        <category>greedy</category>
-        <category>unordered set</category>
-        <category>bellman</category>
+        <category>Coin Change</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
+        <category>unordered set</category>
+        <category>bellman</category>
         <category>Minimum cost</category>
+        <category>LIS</category>
+        <category>LDS</category>
+        <category>greedy</category>
         <category>knapsack</category>
-        <category>bfs</category>
         <category>Kadane&#39;s Algorithm</category>
+        <category>bfs</category>
         <category>articulation point</category>
         <category>bridge</category>
         <category>priority queue</category>
-        <category>dijkstra</category>
         <category>bcc</category>
-        <category>set</category>
+        <category>dijkstra</category>
         <category>Convex Hull</category>
         <category>Andrew&#39;s Monotone Chain</category>
+        <category>set</category>
         <category>union find</category>
         <category>kruskcal</category>
         <category>merge sort</category>
@@ -49,17 +49,17 @@
         <category>unordered_map</category>
         <category>list</category>
         <category>deque</category>
-        <category>Paper Reading</category>
-        <category>VR</category>
-        <category>Information Security</category>
-        <category>Big Data</category>
-        <category>Java</category>
-        <category>Gobang</category>
         <category>A=B</category>
         <category>steam</category>
-        <category>LeetCode</category>
-        <category>tree</category>
+        <category>Java</category>
+        <category>Gobang</category>
         <category>LARP</category>
+        <category>Paper Reading</category>
+        <category>VR</category>
+        <category>LeetCode</category>
+        <category>Information Security</category>
+        <category>Big Data</category>
+        <category>tree</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/UVa-11566-Let-s-Yum-Cha/</guid>
             <title>UVa 11566 - Let&#39;s Yum Cha</title>
@@ -69,7 +69,7 @@
             <category>DP</category>
             <category>knapsack</category>
             <pubDate>Thu, 18 Mar 2021 16:22:50 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11566-lets-yum-cha&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11566-lets-yum-cha&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-11566&#34;&gt;UVa 11566 - Let&#39;s Yum Cha&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11566-lets-yum-cha&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11566-lets-yum-cha&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/115/11566.pdf&#34;&gt;UVa 11566 - Let&#39;s Yum Cha&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;&lt;a href=&#34;http://unfortunatedog.blogspot.com/2013/07/11566-lets-yum-cha_23.html&#34;&gt;中文題目說明&lt;/a&gt;&lt;/p&gt;
 &lt;hr /&gt;
@@ -158,7 +158,7 @@
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;	return&lt;/span&gt;&lt;span style=&#34;color:#2F798A;--shiki-dark:#4C9A91&#34;&gt; 0&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考資料&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考資料&#34;&gt;#&lt;/a&gt; 參考資料&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://summon528.github.io/2017/12/07/UVA-11566-Let-s-Yum-Cha/&#34;&gt;https://summon528.github.io/2017/12/07/UVA-11566-Let-s-Yum-Cha/&lt;/a&gt;&lt;br /&gt;
+&lt;p&gt;&lt;a href=&#34;https://web.archive.org/web/20200920181630/https://summon528.github.io/2017/12/07/UVA-11566-Let-s-Yum-Cha/&#34;&gt;https://summon528.github.io/2017/12/07/UVA-11566-Let-s-Yum-Cha/&lt;/a&gt;（網頁典藏）&lt;br /&gt;
 &lt;a href=&#34;https://blog.csdn.net/samlee946/article/details/38481533&#34;&gt;https://blog.csdn.net/samlee946/article/details/38481533&lt;/a&gt;&lt;br /&gt;
 &lt;a href=&#34;http://unfortunatedog.blogspot.com/2013/07/11566-lets-yum-cha_23.html&#34;&gt;http://unfortunatedog.blogspot.com/2013/07/11566-lets-yum-cha_23.html&lt;/a&gt;&lt;/p&gt;
  ]]></description>
@@ -172,7 +172,7 @@
             <category>DP</category>
             <category>knapsack</category>
             <pubDate>Wed, 17 Mar 2021 00:55:21 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10616-divisible-group-sums&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10616-divisible-group-sums&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-10616&#34;&gt;UVa 10616 - Divisible Group Sums&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10616-divisible-group-sums&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10616-divisible-group-sums&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/106/10616.pdf&#34;&gt;UVa 10616 - Divisible Group Sums&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;給一個有&lt;code&gt;N&lt;/code&gt;個數字的序列，取出&lt;code&gt;M&lt;/code&gt;個數字相加，使結果能整除&lt;code&gt;D&lt;/code&gt;，求總方法數&lt;/p&gt;
 &lt;hr /&gt;
@@ -248,7 +248,7 @@
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考資料&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考資料&#34;&gt;#&lt;/a&gt; 參考資料&lt;/h1&gt;
 &lt;p&gt;&lt;a href=&#34;https://blog.csdn.net/mobius_strip/article/details/41252307&#34;&gt;https://blog.csdn.net/mobius_strip/article/details/41252307&lt;/a&gt;&lt;br /&gt;
-&lt;a href=&#34;https://summon528.github.io/2017/12/05/UVA-10616-Divisible-Group-Sums/&#34;&gt;https://summon528.github.io/2017/12/05/UVA-10616-Divisible-Group-Sums/&lt;/a&gt;&lt;/p&gt;
+&lt;a href=&#34;https://web.archive.org/web/20200920181629/https://summon528.github.io/2017/12/05/UVA-10616-Divisible-Group-Sums/&#34;&gt;https://summon528.github.io/2017/12/05/UVA-10616-Divisible-Group-Sums/&lt;/a&gt;（網頁典藏）&lt;/p&gt;
  ]]></description>
         </item>
         <item>
@@ -260,7 +260,7 @@
             <category>DP</category>
             <category>knapsack</category>
             <pubDate>Tue, 16 Mar 2021 23:01:14 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-1213-sum-of-different-primes&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-1213-sum-of-different-primes&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-1213&#34;&gt;UVa 1213 - Sum of Different Primes&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-1213-sum-of-different-primes&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-1213-sum-of-different-primes&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/12/1213.pdf&#34;&gt;UVa 1213 - Sum of Different Primes&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;求將&lt;code&gt;K&lt;/code&gt;個小於等於&lt;code&gt;N&lt;/code&gt;的質數相加後等於&lt;code&gt;N&lt;/code&gt;的方法數量&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;

@@ -11,36 +11,36 @@
         <category>UVa</category>
         <category>DP</category>
         <category>vector</category>
+        <category>Floyd-Warshall</category>
         <category>stack</category>
         <category>queue</category>
-        <category>Floyd-Warshall</category>
         <category>string</category>
-        <category>dfs</category>
+        <category>map</category>
         <category>Closest Pair</category>
         <category>DNC</category>
-        <category>map</category>
-        <category>Coin Change</category>
+        <category>dfs</category>
         <category>topological sort</category>
-        <category>LIS</category>
-        <category>LDS</category>
-        <category>greedy</category>
-        <category>unordered set</category>
-        <category>bellman</category>
+        <category>Coin Change</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
+        <category>unordered set</category>
+        <category>bellman</category>
         <category>Minimum cost</category>
+        <category>LIS</category>
+        <category>LDS</category>
+        <category>greedy</category>
         <category>knapsack</category>
-        <category>bfs</category>
         <category>Kadane&#39;s Algorithm</category>
+        <category>bfs</category>
         <category>articulation point</category>
         <category>bridge</category>
         <category>priority queue</category>
-        <category>dijkstra</category>
         <category>bcc</category>
-        <category>set</category>
+        <category>dijkstra</category>
         <category>Convex Hull</category>
         <category>Andrew&#39;s Monotone Chain</category>
+        <category>set</category>
         <category>union find</category>
         <category>kruskcal</category>
         <category>merge sort</category>
@@ -49,17 +49,17 @@
         <category>unordered_map</category>
         <category>list</category>
         <category>deque</category>
-        <category>Paper Reading</category>
-        <category>VR</category>
-        <category>Information Security</category>
-        <category>Big Data</category>
-        <category>Java</category>
-        <category>Gobang</category>
         <category>A=B</category>
         <category>steam</category>
-        <category>LeetCode</category>
-        <category>tree</category>
+        <category>Java</category>
+        <category>Gobang</category>
         <category>LARP</category>
+        <category>Paper Reading</category>
+        <category>VR</category>
+        <category>LeetCode</category>
+        <category>Information Security</category>
+        <category>Big Data</category>
+        <category>tree</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/UVa-12627-Erratic-Expansion/</guid>
             <title>UVa 12627 - Erratic Expansion</title>
@@ -68,7 +68,7 @@
             <category>UVa</category>
             <category>dfs</category>
             <pubDate>Fri, 01 Apr 2022 17:58:33 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-12627-erratic-expansion&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-12627-erratic-expansion&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-12627&#34;&gt;UVa 12627 - Erratic Expansion&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-12627-erratic-expansion&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-12627-erratic-expansion&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/126/12627.pdf&#34;&gt;UVa 12627 - Erratic Expansion&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;一開始有一顆紅氣球，每過&lt;code&gt;1&lt;/code&gt;小時，紅氣球會變成&lt;code&gt;3&lt;/code&gt;顆紅氣球與&lt;code&gt;1&lt;/code&gt;顆藍氣球、藍氣球會變成&lt;code&gt;4&lt;/code&gt;顆藍氣球&lt;br /&gt;
 求過了&lt;code&gt;k&lt;/code&gt;小時後，從第&lt;code&gt;a&lt;/code&gt;行到第&lt;code&gt;b&lt;/code&gt;行的氣球數和&lt;/p&gt;
@@ -146,7 +146,7 @@
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;	&lt;/span&gt;&lt;span style=&#34;color:#1e754f;--shiki-dark:#4d9375&#34;&gt;}&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考資料&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考資料&#34;&gt;#&lt;/a&gt; 參考資料&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.twblogs.net/a/5e505f33bd9eee2117beb0b7&#34;&gt;https://www.twblogs.net/a/5e505f33bd9eee2117beb0b7&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;https://www.twblogs.net/a/5e505f33bd9eee2117beb0b7（原連結失效，&lt;a href=&#34;https://www.cnblogs.com/hkxy125/p/8138289.html&#34;&gt;同題解說&lt;/a&gt;）&lt;/p&gt;
  ]]></description>
         </item>
         <item>
@@ -159,7 +159,7 @@
             <category>dfs</category>
             <category>unordered set</category>
             <pubDate>Fri, 26 Mar 2021 20:19:53 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-12218-an-industrial-spy&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-12218-an-industrial-spy&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-12218&#34;&gt;UVa 12218 - An Industrial Spy&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-12218-an-industrial-spy&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-12218-an-industrial-spy&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/122/12218.pdf&#34;&gt;UVa 12218 - An Industrial Spy&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;給一個至多7位的數，求每個數字排列後，為質數的數量&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
@@ -262,10 +262,10 @@
             <category>C++</category>
             <category>UVa</category>
             <category>vector</category>
-            <category>dfs</category>
             <category>map</category>
+            <category>dfs</category>
             <pubDate>Sun, 31 Jan 2021 18:33:52 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-615-is-it-a-tree&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-615-is-it-a-tree&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-615&#34;&gt;UVa 615 - Is It A Tree&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-615-is-it-a-tree&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-615-is-it-a-tree&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/6/615.pdf&#34;&gt;UVa 615 - Is It A Tree&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;給你一串&lt;code&gt;node&lt;/code&gt;的連結關係，求是否為一個tree&lt;/p&gt;
 &lt;hr /&gt;
@@ -354,7 +354,7 @@
             <category>string</category>
             <category>dfs</category>
             <pubDate>Wed, 27 Jan 2021 14:41:34 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10267-graphical-editor&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10267-graphical-editor&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-10267&#34;&gt;UVa 10267 - Graphical Editor&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10267-graphical-editor&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10267-graphical-editor&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/102/10267.pdf&#34;&gt;UVa 10267 - Graphical Editor&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;你需要實做一個編輯圖像的程式&lt;/p&gt;
 &lt;hr /&gt;
@@ -488,7 +488,7 @@
             <category>articulation point</category>
             <category>bridge</category>
             <pubDate>Fri, 18 Dec 2020 23:01:48 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10765-doves-and-bombs&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10765-doves-and-bombs&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-10765&#34;&gt;UVa 10765 - Doves and Bombs&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10765-doves-and-bombs&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10765-doves-and-bombs&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/107/10765.pdf&#34;&gt;UVa 10765 - Doves and Bombs&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;給一個無向圖，當拿掉一個割點時，此圖會分成數個連通圖&lt;br /&gt;
 求前&lt;code&gt;m&lt;/code&gt;個可以分為最多連通圖的點及連通圖的數量&lt;/p&gt;
@@ -584,7 +584,7 @@
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;	return&lt;/span&gt;&lt;span style=&#34;color:#2F798A;--shiki-dark:#4C9A91&#34;&gt; 0&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考資料&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考資料&#34;&gt;#&lt;/a&gt; 參考資料&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.larrysprognotes.com/UVa%20-%2010765/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%2010765/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://larrylai.dev/UVa-10765/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%2010765/&lt;/a&gt;&lt;/p&gt;
  ]]></description>
         </item>
         <item>
@@ -598,7 +598,7 @@
             <category>dfs</category>
             <category>bridge</category>
             <pubDate>Fri, 18 Dec 2020 22:41:15 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-796-critical-links&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-796-critical-links&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-796&#34;&gt;UVa 796 - Critical Links&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-796-critical-links&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-796-critical-links&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/7/796.pdf&#34;&gt;UVa 796 - Critical Links&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;給一個無向圖，求&lt;code&gt;bridge&lt;/code&gt;的數量及&lt;code&gt;bridge&lt;/code&gt;為哪兩個點連接&lt;/p&gt;
 &lt;p&gt;bridge定義:&lt;/p&gt;
@@ -682,7 +682,7 @@
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;	return&lt;/span&gt;&lt;span style=&#34;color:#2F798A;--shiki-dark:#4C9A91&#34;&gt; 0&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考資料&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考資料&#34;&gt;#&lt;/a&gt; 參考資料&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.larrysprognotes.com/UVa%20-%20796/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%20796/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://larrylai.dev/UVa-796/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%20796/&lt;/a&gt;&lt;/p&gt;
  ]]></description>
         </item>
         <item>
@@ -696,7 +696,7 @@
             <category>dfs</category>
             <category>articulation point</category>
             <pubDate>Fri, 18 Dec 2020 22:11:02 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-315-network&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-315-network&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-315&#34;&gt;UVa 315 - Network&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-315-network&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-315-network&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/3/315.pdf&#34;&gt;UVa 315 - Network&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;給一個點皆連通的無向圖&lt;br /&gt;
 求&lt;code&gt;割點(Articulation Points&lt;/code&gt;的數量&lt;/p&gt;
@@ -790,7 +790,7 @@
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;	return&lt;/span&gt;&lt;span style=&#34;color:#2F798A;--shiki-dark:#4C9A91&#34;&gt; 0&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考資料&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考資料&#34;&gt;#&lt;/a&gt; 參考資料&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.larrysprognotes.com/UVa%20-%20315/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%20315/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://larrylai.dev/UVa-315/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%20315/&lt;/a&gt;&lt;/p&gt;
  ]]></description>
         </item>
         <item>
@@ -802,7 +802,7 @@
             <category>dfs</category>
             <category>topological sort</category>
             <pubDate>Fri, 18 Dec 2020 17:05:28 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10305-ordering-tasks&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10305-ordering-tasks&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-10305&#34;&gt;UVa 10305 - Ordering Tasks&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10305-ordering-tasks&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10305-ordering-tasks&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/103/10305.pdf&#34;&gt;UVa 10305 - Ordering Tasks&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;給&lt;code&gt;n&lt;/code&gt;件事及&lt;code&gt;m&lt;/code&gt;個規則，求符合的順序&lt;/p&gt;
 &lt;hr /&gt;
@@ -864,7 +864,7 @@
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;	return&lt;/span&gt;&lt;span style=&#34;color:#2F798A;--shiki-dark:#4C9A91&#34;&gt; 0&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考資料&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考資料&#34;&gt;#&lt;/a&gt; 參考資料&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.larrysprognotes.com/UVa%20-%2010305/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%2010305/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://larrylai.dev/UVa-10305/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%2010305/&lt;/a&gt;&lt;/p&gt;
  ]]></description>
         </item>
         <item>
@@ -877,7 +877,7 @@
             <category>dfs</category>
             <category>topological sort</category>
             <pubDate>Fri, 18 Dec 2020 16:49:59 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-872-ordering&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-872-ordering&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-872&#34;&gt;UVa 872 - Ordering&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-872-ordering&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-872-ordering&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/8/872.pdf&#34;&gt;UVa 872 - Ordering&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;題目給數個字母及排列順序&lt;br /&gt;
 求所有的可能排序&lt;/p&gt;
@@ -968,7 +968,7 @@
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;	return&lt;/span&gt;&lt;span style=&#34;color:#2F798A;--shiki-dark:#4C9A91&#34;&gt; 0&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考資料&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考資料&#34;&gt;#&lt;/a&gt; 參考資料&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.larrysprognotes.com/UVa%20-%20872/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%20872/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://larrylai.dev/UVa-872/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%20872/&lt;/a&gt;&lt;/p&gt;
  ]]></description>
         </item>
         <item>
@@ -982,7 +982,7 @@
             <category>unordered set</category>
             <category>bellman</category>
             <pubDate>Fri, 18 Dec 2020 02:23:09 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10557-xyzzy&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10557-xyzzy&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-10557&#34;&gt;UVa 10557 – XYZZY&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10557-xyzzy&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10557-xyzzy&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/105/10557.pdf&#34;&gt;UVa 10557 – XYZZY&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;給一張有向圖，每個點都有能量變化(可能正可能負)，起點為100能量&lt;br /&gt;
 求起點是否能走到終點&lt;/p&gt;
@@ -1078,7 +1078,7 @@
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;	return&lt;/span&gt;&lt;span style=&#34;color:#2F798A;--shiki-dark:#4C9A91&#34;&gt; 0&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考資料&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考資料&#34;&gt;#&lt;/a&gt; 參考資料&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.larrysprognotes.com/UVa%20-%2010557/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%2010557/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://larrylai.dev/UVa-10557/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%2010557/&lt;/a&gt;&lt;/p&gt;
  ]]></description>
         </item>
         <item>
@@ -1093,7 +1093,7 @@
             <category>topological sort</category>
             <category>unordered set</category>
             <pubDate>Wed, 16 Dec 2020 18:08:06 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-200-rare-order&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-200-rare-order&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-200&#34;&gt;UVa 200 - Rare Order&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-200-rare-order&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-200-rare-order&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/2/200.pdf&#34;&gt;UVa 200 - Rare Order&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;有一本書，裡面的文字是英文字母，但排列字典序與英文字典序不同&lt;br /&gt;
 求該書的字典序為何&lt;/p&gt;
@@ -1167,7 +1167,7 @@
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;	return&lt;/span&gt;&lt;span style=&#34;color:#2F798A;--shiki-dark:#4C9A91&#34;&gt; 0&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考資料&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考資料&#34;&gt;#&lt;/a&gt; 參考資料&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.larrysprognotes.com/UVa%20-%20200/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%20200/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://larrylai.dev/UVa-200/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%20200/&lt;/a&gt;&lt;/p&gt;
  ]]></description>
         </item>
         <item>
@@ -1179,7 +1179,7 @@
             <category>vector</category>
             <category>dfs</category>
             <pubDate>Mon, 14 Dec 2020 01:29:36 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-12442-forwarding-emails&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-12442-forwarding-emails&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-12442&#34;&gt;UVa 12442 - Forwarding Emails&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-12442-forwarding-emails&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-12442-forwarding-emails&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/124/12442.pdf&#34;&gt;UVa 12442 - Forwarding Emails&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;一個小鎮裡面，每一個人都會寄信給另外一個人&lt;br /&gt;
 求第一封信寄給誰能讓最多人看到&lt;/p&gt;
@@ -1251,7 +1251,7 @@
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;	return&lt;/span&gt;&lt;span style=&#34;color:#2F798A;--shiki-dark:#4C9A91&#34;&gt; 0&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考資料&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考資料&#34;&gt;#&lt;/a&gt; 參考資料&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.larrysprognotes.com/UVa%20-%2012442/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%2012442/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://larrylai.dev/UVa-12442/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%2012442/&lt;/a&gt;&lt;/p&gt;
  ]]></description>
         </item>
         <item>
@@ -1263,7 +1263,7 @@
             <category>vector</category>
             <category>dfs</category>
             <pubDate>Mon, 14 Dec 2020 01:06:34 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11906-knight-in-a-war-grid&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11906-knight-in-a-war-grid&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-11906&#34;&gt;UVa 11906 - Knight in a War Grid&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11906-knight-in-a-war-grid&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11906-knight-in-a-war-grid&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/119/11906.pdf&#34;&gt;UVa 11906 - Knight in a War Grid&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;有一個騎士在&lt;code&gt;R*C&lt;/code&gt;的棋盤上移動，每次移動&lt;code&gt;(±M, ±N)&lt;/code&gt;及&lt;code&gt;(±N, ±M)&lt;/code&gt;格，有水則不能移動&lt;br /&gt;
 若一個點能從偶數個點移動過來，則標記為&lt;code&gt;even&lt;/code&gt;&lt;br /&gt;
@@ -1363,7 +1363,7 @@
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;	return&lt;/span&gt;&lt;span style=&#34;color:#2F798A;--shiki-dark:#4C9A91&#34;&gt; 0&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考資料&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考資料&#34;&gt;#&lt;/a&gt; 參考資料&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.larrysprognotes.com/UVa%20-%2011906/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%2011906/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://larrylai.dev/UVa-11906/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%2011906/&lt;/a&gt;&lt;/p&gt;
  ]]></description>
         </item>
         <item>
@@ -1375,7 +1375,7 @@
             <category>vector</category>
             <category>dfs</category>
             <pubDate>Fri, 11 Dec 2020 20:52:29 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-168-theseus-and-the-minotaur&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-168-theseus-and-the-minotaur&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-168&#34;&gt;UVa 168 - Theseus and the Minotaur&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-168-theseus-and-the-minotaur&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-168-theseus-and-the-minotaur&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/1/168.pdf&#34;&gt;UVa 168 - Theseus and the Minotaur&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;一個勇者正在迷宮中追逐怪物，怪物會怕光線&lt;br /&gt;
 勇者每隔一段距離就會插上一個蠟燭，怪物就不會走到那裡&lt;br /&gt;
@@ -1452,7 +1452,7 @@
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;	return&lt;/span&gt;&lt;span style=&#34;color:#2F798A;--shiki-dark:#4C9A91&#34;&gt; 0&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考資料&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考資料&#34;&gt;#&lt;/a&gt; 參考資料&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.larrysprognotes.com/UVa%20-%20168/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%20168/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://larrylai.dev/UVa-168/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%20168/&lt;/a&gt;&lt;/p&gt;
  ]]></description>
         </item>
         <item>
@@ -1464,7 +1464,7 @@
             <category>stack</category>
             <category>dfs</category>
             <pubDate>Tue, 08 Dec 2020 21:48:47 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-732-anagrams-by-stack&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-732-anagrams-by-stack&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-732&#34;&gt;UVa 732 - Anagrams by Stack&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-732-anagrams-by-stack&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-732-anagrams-by-stack&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/7/732.pdf&#34;&gt;UVa 732 - Anagrams by Stack&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;給你兩個字串及一個&lt;code&gt;stack&lt;/code&gt;，找出所有能使前者變成後者的所有&lt;code&gt;input&lt;/code&gt;、&lt;code&gt;output&lt;/code&gt;組合&lt;/p&gt;
 &lt;hr /&gt;
@@ -1572,7 +1572,7 @@
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;	&lt;/span&gt;&lt;span style=&#34;color:#1e754f;--shiki-dark:#4d9375&#34;&gt;}&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考資料&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考資料&#34;&gt;#&lt;/a&gt; 參考資料&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.larrysprognotes.com/UVa%20-%20732/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%20732/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://larrylai.dev/UVa-732/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%20732/&lt;/a&gt;&lt;/p&gt;
  ]]></description>
         </item>
         <item>
@@ -1584,7 +1584,7 @@
             <category>dfs</category>
             <category>scc</category>
             <pubDate>Thu, 03 Dec 2020 21:31:19 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11838-come-and-go&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11838-come-and-go&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-11838&#34;&gt;UVa 11838 - Come and Go&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11838-come-and-go&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11838-come-and-go&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/118/11838.pdf&#34;&gt;UVa 11838 - Come and Go&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;一座城市以單向道及雙向道連接各處&lt;br /&gt;
 你需要寫一個程式來判斷任意地點是否都能通往任意地點&lt;/p&gt;
@@ -1661,7 +1661,7 @@
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;	return&lt;/span&gt;&lt;span style=&#34;color:#2F798A;--shiki-dark:#4C9A91&#34;&gt; 0&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考文章&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考文章&#34;&gt;#&lt;/a&gt; 參考文章:&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.larrysprognotes.com/UVa%20-%2011838/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%2011838/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://larrylai.dev/UVa-11838/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%2011838/&lt;/a&gt;&lt;/p&gt;
  ]]></description>
         </item>
         <item>
@@ -1673,7 +1673,7 @@
             <category>dfs</category>
             <category>scc</category>
             <pubDate>Wed, 02 Dec 2020 19:18:17 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目uva-11504-dominos&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目uva-11504-dominos&#34;&gt;#&lt;/a&gt; 題目:&lt;a href=&#34;https://vjudge.net/problem/UVA-11504&#34;&gt;UVa 11504 - Dominos&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目uva-11504-dominos&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目uva-11504-dominos&#34;&gt;#&lt;/a&gt; 題目:&lt;a href=&#34;https://onlinejudge.org/external/115/11504.pdf&#34;&gt;UVa 11504 - Dominos&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;你的目標是找出一個骨牌需要推多少次才會全倒&lt;/p&gt;
 &lt;hr /&gt;
@@ -1686,7 +1686,7 @@
 輸出要使所有骨牌倒下，需要推動幾個骨牌&lt;/p&gt;
 &lt;h1 id=&#34;解題方法&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#解題方法&#34;&gt;#&lt;/a&gt; 解題方法&lt;/h1&gt;
 &lt;div class=&#34;note info&#34;&gt;
-&lt;p&gt;點 &lt;a href=&#34;http://web.ntnu.edu.tw/~algo/Component.html#8&#34;&gt;這裡&lt;/a&gt; 有關&lt;code&gt;Tarjan&#39;s Algorithm&lt;/code&gt;與&lt;code&gt;Kosaraju&#39;s Algorithm&lt;/code&gt;的詳細說明&lt;/p&gt;
+&lt;p&gt;點 &lt;a href=&#34;https://web.ntnu.edu.tw/~algo/ConnectedComponent.html&#34;&gt;這裡&lt;/a&gt; 有關&lt;code&gt;Tarjan&#39;s Algorithm&lt;/code&gt;與&lt;code&gt;Kosaraju&#39;s Algorithm&lt;/code&gt;的詳細說明&lt;/p&gt;
 &lt;/div&gt;
 &lt;ul&gt;
 &lt;li&gt;
@@ -1824,8 +1824,8 @@
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考文章&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考文章&#34;&gt;#&lt;/a&gt; 參考文章:&lt;/h1&gt;
 &lt;p&gt;感謝&lt;code&gt;瑋倫&lt;/code&gt;修正解法二的解題說明&lt;br /&gt;
-&lt;a href=&#34;http://web.ntnu.edu.tw/~algo/Component.html#8&#34;&gt;http://web.ntnu.edu.tw/~algo/Component.html#8&lt;/a&gt;&lt;br /&gt;
-&lt;a href=&#34;https://www.larrysprognotes.com/UVa-11504/&#34;&gt;https://www.larrysprognotes.com/UVa-11504/&lt;/a&gt;&lt;/p&gt;
+&lt;a href=&#34;https://web.ntnu.edu.tw/~algo/ConnectedComponent.html&#34;&gt;http://web.ntnu.edu.tw/~algo/Component.html#8&lt;/a&gt;&lt;br /&gt;
+&lt;a href=&#34;https://larrylai.dev/UVa-11504/&#34;&gt;https://www.larrysprognotes.com/UVa-11504/&lt;/a&gt;&lt;/p&gt;
  ]]></description>
         </item>
         <item>
@@ -1837,7 +1837,7 @@
             <category>dfs</category>
             <category>scc</category>
             <pubDate>Tue, 01 Dec 2020 21:14:57 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目uva-247-calling-circles&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目uva-247-calling-circles&#34;&gt;#&lt;/a&gt; 題目:&lt;a href=&#34;https://vjudge.net/problem/UVA-247&#34;&gt;UVa 247 - Calling Circles&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目uva-247-calling-circles&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目uva-247-calling-circles&#34;&gt;#&lt;/a&gt; 題目:&lt;a href=&#34;https://onlinejudge.org/external/2/247.pdf&#34;&gt;UVa 247 - Calling Circles&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;電信公司有一種名為朋友圈的服務，由你提供一組名單，當你打電話給名單上的朋友時，你會獲得折扣&lt;br /&gt;
 LibertyBell Phone Co是一間新的電信公司，它們認為它們可以讓其他公司倒閉&lt;br /&gt;
@@ -1931,7 +1931,7 @@ LibertyBell Phone Co也有朋友圈的服務，相較其他電信公司，它們
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;    return&lt;/span&gt;&lt;span style=&#34;color:#2F798A;--shiki-dark:#4C9A91&#34;&gt; 0&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考文章&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考文章&#34;&gt;#&lt;/a&gt; 參考文章:&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.larrysprognotes.com/UVa%20-%20247/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%20247/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://larrylai.dev/UVa-247/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%20247/&lt;/a&gt;&lt;/p&gt;
  ]]></description>
         </item>
         <item>
@@ -1943,7 +1943,7 @@ LibertyBell Phone Co也有朋友圈的服務，相較其他電信公司，它們
             <category>dfs</category>
             <category>bcc</category>
             <pubDate>Mon, 30 Nov 2020 21:55:48 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10972-revolc-faelon&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10972-revolc-faelon&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-10972&#34;&gt;UVa 10972 - RevolC FaeLoN&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10972-revolc-faelon&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10972-revolc-faelon&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/109/10972.pdf&#34;&gt;UVa 10972 - RevolC FaeLoN&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;Koorosh現在是一名高級顧問，他在沒有你的幫助下解決了Basm的問題&lt;br /&gt;
 跟往常一樣，Basm征服了一個新地區，叫做RevolC FaeLoN&lt;br /&gt;
@@ -2055,7 +2055,7 @@ LibertyBell Phone Co也有朋友圈的服務，相較其他電信公司，它們
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;    return&lt;/span&gt;&lt;span style=&#34;color:#2F798A;--shiki-dark:#4C9A91&#34;&gt; 0&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考文章&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考文章&#34;&gt;#&lt;/a&gt; 參考文章:&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.larrysprognotes.com/UVa%20-%2010972/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%2010972/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://larrylai.dev/UVa-10972/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%2010972/&lt;/a&gt;&lt;/p&gt;
  ]]></description>
         </item>
         <item>
@@ -2067,7 +2067,7 @@ LibertyBell Phone Co也有朋友圈的服務，相較其他電信公司，它們
             <category>dfs</category>
             <category>bcc</category>
             <pubDate>Sun, 29 Nov 2020 17:30:39 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-1108-mining-your-own-business&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-1108-mining-your-own-business&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-1108&#34;&gt;UVA 1108 - Mining Your Own Business&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-1108-mining-your-own-business&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-1108-mining-your-own-business&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/11/1108.pdf&#34;&gt;UVA 1108 - Mining Your Own Business&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;John Digger是一座礦坑的擁有者，礦坑是由大量的地道及連接點組成&lt;br /&gt;
 不像某些人，Digger關心礦工的安全，他擔心礦坑會崩塌，於是他打算設置安全通道&lt;br /&gt;
@@ -2085,7 +2085,7 @@ LibertyBell Phone Co也有朋友圈的服務，相較其他電信公司，它們
 &lt;div class=&#34;note info&#34;&gt;
 &lt;p&gt;點雙連通分量：對於一個連通圖，任意兩點間至少存在兩條點不重複的路徑，那這個圖就是點雙連通(biconnected)&lt;/p&gt;
 &lt;/div&gt;
-&lt;p&gt;點&lt;a href=&#34;https://www.larrysprognotes.com/UVa%20-%201108/&#34;&gt;這裡&lt;/a&gt;詳細解釋點雙連通分量，及此題的另一種參考解法&lt;/p&gt;
+&lt;p&gt;點&lt;a href=&#34;https://larrylai.dev/UVa-1108/&#34;&gt;這裡&lt;/a&gt;詳細解釋點雙連通分量，及此題的另一種參考解法&lt;/p&gt;
 &lt;hr /&gt;
 &lt;p&gt;先找到每個連通圖的割點數量&lt;/p&gt;
 &lt;ul&gt;

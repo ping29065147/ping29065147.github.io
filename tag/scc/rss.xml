@@ -11,36 +11,36 @@
         <category>UVa</category>
         <category>DP</category>
         <category>vector</category>
+        <category>Floyd-Warshall</category>
         <category>stack</category>
         <category>queue</category>
-        <category>Floyd-Warshall</category>
         <category>string</category>
-        <category>dfs</category>
+        <category>map</category>
         <category>Closest Pair</category>
         <category>DNC</category>
-        <category>map</category>
-        <category>Coin Change</category>
+        <category>dfs</category>
         <category>topological sort</category>
-        <category>LIS</category>
-        <category>LDS</category>
-        <category>greedy</category>
-        <category>unordered set</category>
-        <category>bellman</category>
+        <category>Coin Change</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
+        <category>unordered set</category>
+        <category>bellman</category>
         <category>Minimum cost</category>
+        <category>LIS</category>
+        <category>LDS</category>
+        <category>greedy</category>
         <category>knapsack</category>
-        <category>bfs</category>
         <category>Kadane&#39;s Algorithm</category>
+        <category>bfs</category>
         <category>articulation point</category>
         <category>bridge</category>
         <category>priority queue</category>
-        <category>dijkstra</category>
         <category>bcc</category>
-        <category>set</category>
+        <category>dijkstra</category>
         <category>Convex Hull</category>
         <category>Andrew&#39;s Monotone Chain</category>
+        <category>set</category>
         <category>union find</category>
         <category>kruskcal</category>
         <category>merge sort</category>
@@ -49,17 +49,17 @@
         <category>unordered_map</category>
         <category>list</category>
         <category>deque</category>
-        <category>Paper Reading</category>
-        <category>VR</category>
-        <category>Information Security</category>
-        <category>Big Data</category>
-        <category>Java</category>
-        <category>Gobang</category>
         <category>A=B</category>
         <category>steam</category>
-        <category>LeetCode</category>
-        <category>tree</category>
+        <category>Java</category>
+        <category>Gobang</category>
         <category>LARP</category>
+        <category>Paper Reading</category>
+        <category>VR</category>
+        <category>LeetCode</category>
+        <category>Information Security</category>
+        <category>Big Data</category>
+        <category>tree</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/UVa-11838-Come-and-Go/</guid>
             <title>UVa 11838 - Come and Go</title>
@@ -69,7 +69,7 @@
             <category>dfs</category>
             <category>scc</category>
             <pubDate>Thu, 03 Dec 2020 21:31:19 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11838-come-and-go&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11838-come-and-go&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-11838&#34;&gt;UVa 11838 - Come and Go&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11838-come-and-go&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11838-come-and-go&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/118/11838.pdf&#34;&gt;UVa 11838 - Come and Go&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;一座城市以單向道及雙向道連接各處&lt;br /&gt;
 你需要寫一個程式來判斷任意地點是否都能通往任意地點&lt;/p&gt;
@@ -146,7 +146,7 @@
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;	return&lt;/span&gt;&lt;span style=&#34;color:#2F798A;--shiki-dark:#4C9A91&#34;&gt; 0&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考文章&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考文章&#34;&gt;#&lt;/a&gt; 參考文章:&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.larrysprognotes.com/UVa%20-%2011838/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%2011838/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://larrylai.dev/UVa-11838/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%2011838/&lt;/a&gt;&lt;/p&gt;
  ]]></description>
         </item>
         <item>
@@ -158,7 +158,7 @@
             <category>dfs</category>
             <category>scc</category>
             <pubDate>Wed, 02 Dec 2020 19:18:17 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目uva-11504-dominos&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目uva-11504-dominos&#34;&gt;#&lt;/a&gt; 題目:&lt;a href=&#34;https://vjudge.net/problem/UVA-11504&#34;&gt;UVa 11504 - Dominos&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目uva-11504-dominos&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目uva-11504-dominos&#34;&gt;#&lt;/a&gt; 題目:&lt;a href=&#34;https://onlinejudge.org/external/115/11504.pdf&#34;&gt;UVa 11504 - Dominos&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;你的目標是找出一個骨牌需要推多少次才會全倒&lt;/p&gt;
 &lt;hr /&gt;
@@ -171,7 +171,7 @@
 輸出要使所有骨牌倒下，需要推動幾個骨牌&lt;/p&gt;
 &lt;h1 id=&#34;解題方法&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#解題方法&#34;&gt;#&lt;/a&gt; 解題方法&lt;/h1&gt;
 &lt;div class=&#34;note info&#34;&gt;
-&lt;p&gt;點 &lt;a href=&#34;http://web.ntnu.edu.tw/~algo/Component.html#8&#34;&gt;這裡&lt;/a&gt; 有關&lt;code&gt;Tarjan&#39;s Algorithm&lt;/code&gt;與&lt;code&gt;Kosaraju&#39;s Algorithm&lt;/code&gt;的詳細說明&lt;/p&gt;
+&lt;p&gt;點 &lt;a href=&#34;https://web.ntnu.edu.tw/~algo/ConnectedComponent.html&#34;&gt;這裡&lt;/a&gt; 有關&lt;code&gt;Tarjan&#39;s Algorithm&lt;/code&gt;與&lt;code&gt;Kosaraju&#39;s Algorithm&lt;/code&gt;的詳細說明&lt;/p&gt;
 &lt;/div&gt;
 &lt;ul&gt;
 &lt;li&gt;
@@ -309,8 +309,8 @@
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考文章&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考文章&#34;&gt;#&lt;/a&gt; 參考文章:&lt;/h1&gt;
 &lt;p&gt;感謝&lt;code&gt;瑋倫&lt;/code&gt;修正解法二的解題說明&lt;br /&gt;
-&lt;a href=&#34;http://web.ntnu.edu.tw/~algo/Component.html#8&#34;&gt;http://web.ntnu.edu.tw/~algo/Component.html#8&lt;/a&gt;&lt;br /&gt;
-&lt;a href=&#34;https://www.larrysprognotes.com/UVa-11504/&#34;&gt;https://www.larrysprognotes.com/UVa-11504/&lt;/a&gt;&lt;/p&gt;
+&lt;a href=&#34;https://web.ntnu.edu.tw/~algo/ConnectedComponent.html&#34;&gt;http://web.ntnu.edu.tw/~algo/Component.html#8&lt;/a&gt;&lt;br /&gt;
+&lt;a href=&#34;https://larrylai.dev/UVa-11504/&#34;&gt;https://www.larrysprognotes.com/UVa-11504/&lt;/a&gt;&lt;/p&gt;
  ]]></description>
         </item>
         <item>
@@ -322,7 +322,7 @@
             <category>dfs</category>
             <category>scc</category>
             <pubDate>Tue, 01 Dec 2020 21:14:57 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目uva-247-calling-circles&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目uva-247-calling-circles&#34;&gt;#&lt;/a&gt; 題目:&lt;a href=&#34;https://vjudge.net/problem/UVA-247&#34;&gt;UVa 247 - Calling Circles&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目uva-247-calling-circles&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目uva-247-calling-circles&#34;&gt;#&lt;/a&gt; 題目:&lt;a href=&#34;https://onlinejudge.org/external/2/247.pdf&#34;&gt;UVa 247 - Calling Circles&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;電信公司有一種名為朋友圈的服務，由你提供一組名單，當你打電話給名單上的朋友時，你會獲得折扣&lt;br /&gt;
 LibertyBell Phone Co是一間新的電信公司，它們認為它們可以讓其他公司倒閉&lt;br /&gt;
@@ -416,7 +416,7 @@ LibertyBell Phone Co也有朋友圈的服務，相較其他電信公司，它們
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;    return&lt;/span&gt;&lt;span style=&#34;color:#2F798A;--shiki-dark:#4C9A91&#34;&gt; 0&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考文章&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考文章&#34;&gt;#&lt;/a&gt; 參考文章:&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.larrysprognotes.com/UVa%20-%20247/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%20247/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://larrylai.dev/UVa-247/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%20247/&lt;/a&gt;&lt;/p&gt;
  ]]></description>
         </item>
     </channel>

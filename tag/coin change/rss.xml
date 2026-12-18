@@ -11,36 +11,36 @@
         <category>UVa</category>
         <category>DP</category>
         <category>vector</category>
+        <category>Floyd-Warshall</category>
         <category>stack</category>
         <category>queue</category>
-        <category>Floyd-Warshall</category>
         <category>string</category>
-        <category>dfs</category>
+        <category>map</category>
         <category>Closest Pair</category>
         <category>DNC</category>
-        <category>map</category>
-        <category>Coin Change</category>
+        <category>dfs</category>
         <category>topological sort</category>
-        <category>LIS</category>
-        <category>LDS</category>
-        <category>greedy</category>
-        <category>unordered set</category>
-        <category>bellman</category>
+        <category>Coin Change</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
+        <category>unordered set</category>
+        <category>bellman</category>
         <category>Minimum cost</category>
+        <category>LIS</category>
+        <category>LDS</category>
+        <category>greedy</category>
         <category>knapsack</category>
-        <category>bfs</category>
         <category>Kadane&#39;s Algorithm</category>
+        <category>bfs</category>
         <category>articulation point</category>
         <category>bridge</category>
         <category>priority queue</category>
-        <category>dijkstra</category>
         <category>bcc</category>
-        <category>set</category>
+        <category>dijkstra</category>
         <category>Convex Hull</category>
         <category>Andrew&#39;s Monotone Chain</category>
+        <category>set</category>
         <category>union find</category>
         <category>kruskcal</category>
         <category>merge sort</category>
@@ -49,17 +49,17 @@
         <category>unordered_map</category>
         <category>list</category>
         <category>deque</category>
-        <category>Paper Reading</category>
-        <category>VR</category>
-        <category>Information Security</category>
-        <category>Big Data</category>
-        <category>Java</category>
-        <category>Gobang</category>
         <category>A=B</category>
         <category>steam</category>
-        <category>LeetCode</category>
-        <category>tree</category>
+        <category>Java</category>
+        <category>Gobang</category>
         <category>LARP</category>
+        <category>Paper Reading</category>
+        <category>VR</category>
+        <category>LeetCode</category>
+        <category>Information Security</category>
+        <category>Big Data</category>
+        <category>tree</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/UVa-11517-Exact-Change/</guid>
             <title>UVa 11517 - Exact Change</title>
@@ -69,7 +69,7 @@
             <category>DP</category>
             <category>Coin Change</category>
             <pubDate>Mon, 05 Apr 2021 19:53:12 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11517-exact-change&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11517-exact-change&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-11517&#34;&gt;UVa 11517 - Exact Change&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11517-exact-change&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11517-exact-change&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/115/11517.pdf&#34;&gt;UVa 11517 - Exact Change&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;給一個&lt;code&gt;price&lt;/code&gt;與&lt;code&gt;N&lt;/code&gt;個面額，求這些面額加總最接近&lt;code&gt;price&lt;/code&gt; (大於等於) 的值與面額數量&lt;/p&gt;
 &lt;hr /&gt;
@@ -128,7 +128,7 @@
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;	return&lt;/span&gt;&lt;span style=&#34;color:#2F798A;--shiki-dark:#4C9A91&#34;&gt; 0&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考資料&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考資料&#34;&gt;#&lt;/a&gt; 參考資料&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.larrysprognotes.com/UVa-11517/&#34;&gt;https://www.larrysprognotes.com/UVa-11517/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://larrylai.dev/UVa-11517/&#34;&gt;https://www.larrysprognotes.com/UVa-11517/&lt;/a&gt;&lt;/p&gt;
  ]]></description>
         </item>
         <item>
@@ -140,7 +140,7 @@
             <category>DP</category>
             <category>Coin Change</category>
             <pubDate>Mon, 05 Apr 2021 17:10:18 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10306-e-coins&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10306-e-coins&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-10306&#34;&gt;UVa 10306 - e-Coins&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10306-e-coins&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10306-e-coins&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/103/10306.pdf&#34;&gt;UVa 10306 - e-Coins&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;&lt;a href=&#34;http://unfortunatedog.blogspot.com/2013/01/10306-e-coins.html&#34;&gt;中文題目說明&lt;/a&gt;&lt;/p&gt;
 &lt;h1 id=&#34;解題方法&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#解題方法&#34;&gt;#&lt;/a&gt; 解題方法&lt;/h1&gt;
@@ -196,7 +196,7 @@
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考資料&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考資料&#34;&gt;#&lt;/a&gt; 參考資料&lt;/h1&gt;
 &lt;p&gt;&lt;a href=&#34;http://unfortunatedog.blogspot.com/2013/01/10306-e-coins.html&#34;&gt;http://unfortunatedog.blogspot.com/2013/01/10306-e-coins.html&lt;/a&gt;&lt;br /&gt;
-&lt;a href=&#34;https://www.larrysprognotes.com/UVa-10306/&#34;&gt;https://www.larrysprognotes.com/UVa-10306/&lt;/a&gt;&lt;/p&gt;
+&lt;a href=&#34;https://larrylai.dev/UVa-10306/&#34;&gt;https://www.larrysprognotes.com/UVa-10306/&lt;/a&gt;&lt;/p&gt;
  ]]></description>
         </item>
         <item>
@@ -208,7 +208,7 @@
             <category>DP</category>
             <category>Coin Change</category>
             <pubDate>Mon, 05 Apr 2021 16:24:47 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-357-let-me-count-the-ways&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-357-let-me-count-the-ways&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-357&#34;&gt;UVa 357 - Let Me Count The Ways&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-357-let-me-count-the-ways&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-357-let-me-count-the-ways&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/3/357.pdf&#34;&gt;UVa 357 - Let Me Count The Ways&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;有5種不同面額的幣值，&lt;code&gt;1、5、10、25、50&lt;/code&gt;&lt;br /&gt;
 給一個&lt;code&gt;N&lt;/code&gt;，求由以上幣值組合成&lt;code&gt;N&lt;/code&gt;共有幾種方法數&lt;/p&gt;
@@ -252,7 +252,7 @@
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;	return&lt;/span&gt;&lt;span style=&#34;color:#2F798A;--shiki-dark:#4C9A91&#34;&gt; 0&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考資料&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考資料&#34;&gt;#&lt;/a&gt; 參考資料&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.larrysprognotes.com/UVa-357/&#34;&gt;https://www.larrysprognotes.com/UVa-357/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://larrylai.dev/UVa-357/&#34;&gt;https://www.larrysprognotes.com/UVa-357/&lt;/a&gt;&lt;/p&gt;
  ]]></description>
         </item>
     </channel>

@@ -11,36 +11,36 @@
         <category>UVa</category>
         <category>DP</category>
         <category>vector</category>
+        <category>Floyd-Warshall</category>
         <category>stack</category>
         <category>queue</category>
-        <category>Floyd-Warshall</category>
         <category>string</category>
-        <category>dfs</category>
+        <category>map</category>
         <category>Closest Pair</category>
         <category>DNC</category>
-        <category>map</category>
-        <category>Coin Change</category>
+        <category>dfs</category>
         <category>topological sort</category>
-        <category>LIS</category>
-        <category>LDS</category>
-        <category>greedy</category>
-        <category>unordered set</category>
-        <category>bellman</category>
+        <category>Coin Change</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
+        <category>unordered set</category>
+        <category>bellman</category>
         <category>Minimum cost</category>
+        <category>LIS</category>
+        <category>LDS</category>
+        <category>greedy</category>
         <category>knapsack</category>
-        <category>bfs</category>
         <category>Kadane&#39;s Algorithm</category>
+        <category>bfs</category>
         <category>articulation point</category>
         <category>bridge</category>
         <category>priority queue</category>
-        <category>dijkstra</category>
         <category>bcc</category>
-        <category>set</category>
+        <category>dijkstra</category>
         <category>Convex Hull</category>
         <category>Andrew&#39;s Monotone Chain</category>
+        <category>set</category>
         <category>union find</category>
         <category>kruskcal</category>
         <category>merge sort</category>
@@ -49,17 +49,17 @@
         <category>unordered_map</category>
         <category>list</category>
         <category>deque</category>
-        <category>Paper Reading</category>
-        <category>VR</category>
-        <category>Information Security</category>
-        <category>Big Data</category>
-        <category>Java</category>
-        <category>Gobang</category>
         <category>A=B</category>
         <category>steam</category>
-        <category>LeetCode</category>
-        <category>tree</category>
+        <category>Java</category>
+        <category>Gobang</category>
         <category>LARP</category>
+        <category>Paper Reading</category>
+        <category>VR</category>
+        <category>LeetCode</category>
+        <category>Information Security</category>
+        <category>Big Data</category>
+        <category>tree</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/cpp-tutorial/Privacy-preserving-big-data-analytics-paper-reading/</guid>
             <title>【Privacy-preserving big data analytics - A comprehensive survey】 Paper Reading</title>
@@ -88,7 +88,7 @@
 &lt;li&gt;以&lt;strong&gt;數學、通訊&lt;/strong&gt;角度分析隱私保護框架。&lt;/li&gt;
 &lt;/ol&gt;
 &lt;hr /&gt;
-&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://i.imgur.com/nvV17IA.png&#34; alt=&#34;picture 1&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/assets/privacy-survey/image1.png&#34; alt=&#34;相關綜述與本文的比較&#34; /&gt;&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
 &lt;p&gt;相關的統整文章與本文的比較&lt;/p&gt;
 &lt;/div&gt;
@@ -102,7 +102,7 @@
 &lt;li&gt;討論了在大數據背景下保護隱私所面臨的挑戰。&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h1 id=&#34;2-overview-of-big-data-analytics-大數據分析概述&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#2-overview-of-big-data-analytics-大數據分析概述&#34;&gt;#&lt;/a&gt; 2 Overview of big data analytics 大數據分析概述&lt;/h1&gt;
-&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://i.imgur.com/bn3O1nC.png&#34; alt=&#34;picture 2&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/assets/privacy-survey/image2.png&#34; alt=&#34;一般大數據分析分類&#34; /&gt;&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
 &lt;p&gt;圖1中提出的分類包括該領域的主要方面。&lt;br /&gt;
 涵蓋了大數據的來源和特徵，開發高性能計算平台的需求，以及在考慮大數據安全和隱私的情況下，有效執行基本資料分析操作以提供智慧分析服務所需的適當資料處理方法。&lt;/p&gt;
@@ -126,7 +126,7 @@
 &lt;p&gt;在本部分中，將介紹通用的&lt;strong&gt;資料驅動&lt;/strong&gt;和&lt;strong&gt;計算驅動&lt;/strong&gt;的隱私保護機制。&lt;br /&gt;
 本文開發了一個基於框架的隱私保護機制分類法，由&lt;code&gt;保護方法&lt;/code&gt;、&lt;code&gt;模型&lt;/code&gt;和&lt;code&gt;指標&lt;/code&gt;組成。&lt;/p&gt;
 &lt;hr /&gt;
-&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://i.imgur.com/eVjvB0e.png&#34; alt=&#34;picture 3&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/assets/privacy-survey/image3.png&#34; alt=&#34;隱私保護機制的架構&#34; /&gt;&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
 &lt;p&gt;圖2中說明隱私保護機制通過滿足隱私模型的保護方法，並通過指標測量進行評估，確保資料的隱私性。&lt;/p&gt;
 &lt;/div&gt;
@@ -206,7 +206,7 @@ Facebook 營運商收集來自 Facebook 使用者的資料並與 SNA 等研究�
 使用 Google Cloud Machine Learning、Azure Machine Learning 等雲端學習服務服務時，需要保持資料和結果預測的隱密性。&lt;/p&gt;
 &lt;/div&gt;
 &lt;h2 id=&#34;42-proposed-taxonomy-擬議的分類法&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#42-proposed-taxonomy-擬議的分類法&#34;&gt;#&lt;/a&gt; 4.2 Proposed taxonomy 擬議的分類法&lt;/h2&gt;
-&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://i.imgur.com/z5RWnRX.png&#34; alt=&#34;picture 4&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/assets/privacy-survey/image4.png&#34; alt=&#34;隱私保護大數據分析分類&#34; /&gt;&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
 &lt;p&gt;本文提出的隱私保護大數據分析分類法。&lt;/p&gt;
 &lt;/div&gt;
@@ -263,7 +263,7 @@ Facebook 營運商收集來自 Facebook 使用者的資料並與 SNA 等研究�
 &lt;code&gt;論文出處&lt;/code&gt;: ACM CHI 2022&lt;br /&gt;
 &lt;code&gt;論文連結&lt;/code&gt;: &lt;a href=&#34;https://dl.acm.org/doi/10.1145/3491102.3501971&#34;&gt;ImpactVest: Rendering Spatio-Temporal Multilevel Impact Force Feedback on Body in VR&lt;/a&gt;&lt;br /&gt;
 &lt;code&gt;論文作者&lt;/code&gt;: Hsin-Ruey Tsai, Yu-So Liao, Chieh Tsai&lt;/p&gt;
-&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://imgur.com/YSaUcL5.png&#34; alt=&#34;ImpactVest picture 1&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/assets/post-images/YSaUcL5.png&#34; alt=&#34;ImpactVest picture 1&#34; /&gt;&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
 &lt;p&gt;ImpactVest擁有 3x3 個撞擊裝置，提供時空多層次的撞擊力反饋。&lt;br /&gt;
 上圖中，三個撞擊裝置會按照強度由高到低依次模擬切割的感覺。&lt;br /&gt;
@@ -306,14 +306,14 @@ Facebook 營運商收集來自 Facebook 使用者的資料並與 SNA 等研究�
 &lt;li&gt;&lt;code&gt;舒適與安全&lt;/code&gt;: 雖然更強的衝擊反饋可以實現更刺激與真實的 VR 體驗，但舒適和安全仍然是第一優先的考量&lt;/li&gt;
 &lt;li&gt;&lt;code&gt;移動性&lt;/code&gt;: 可穿戴設備的能讓使用者在 VR 中自由移動和探索&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://imgur.com/ZoRdBlz.png&#34; alt=&#34;ImpactVest picture 2&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/assets/post-images/ZoRdBlz.png&#34; alt=&#34;ImpactVest picture 2&#34; /&gt;&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
 &lt;p&gt;ImpactVest裝置結構圖。&lt;/p&gt;
 &lt;/div&gt;
 &lt;h2 id=&#34;32-implementation-實行&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#32-implementation-實行&#34;&gt;#&lt;/a&gt; 3.2 Implementation 實行&lt;/h2&gt;
 &lt;p&gt;ImpactVest 由九個衝擊裝置組成，排列在一個3×3的背心上。&lt;br /&gt;
 每個衝擊裝置都由鬆緊帶、馬達、機械式制動器(mechanical brake)、砲身和影響代理(impact proxy)組成。&lt;/p&gt;
-&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://imgur.com/DqKloB1.png&#34; alt=&#34;ImpactVest picture 3&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/assets/post-images/DqKloB1.png&#34; alt=&#34;ImpactVest picture 3&#34; /&gt;&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
 &lt;p&gt;衝擊裝置的位置。&lt;/p&gt;
 &lt;/div&gt;
@@ -322,7 +322,7 @@ Facebook 營運商收集來自 Facebook 使用者的資料並與 SNA 等研究�
 &lt;li&gt;不應該傷害使用者，符合舒適和安全的設計考量。&lt;/li&gt;
 &lt;li&gt;不應該使使用者難以感受到衝擊，所以衝擊裝置需要緊密附著於平整的身體部位。&lt;/li&gt;
 &lt;/ol&gt;
-&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://imgur.com/EnXIMiF.png&#34; alt=&#34;ImpactVest picture 4&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/assets/post-images/EnXIMiF.png&#34; alt=&#34;ImpactVest picture 4&#34; /&gt;&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
 &lt;p&gt;實際穿戴 ImpactVest 示意圖。&lt;/p&gt;
 &lt;/div&gt;
@@ -341,7 +341,7 @@ Facebook 營運商收集來自 Facebook 使用者的資料並與 SNA 等研究�
 &lt;h2 id=&#34;42-force-stimuli-力的刺激&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#42-force-stimuli-力的刺激&#34;&gt;#&lt;/a&gt; 4.2 Force Stimuli 力的刺激&lt;/h2&gt;
 &lt;p&gt;進行 JND 研究時，需要量化刺激強度。&lt;br /&gt;
 所以本文建造了一個裝置以測量馬達轉速與衝擊力之間的關係。&lt;/p&gt;
-&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://imgur.com/Z7zbksp.png&#34; alt=&#34;ImpactVest picture 5&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/assets/post-images/Z7zbksp.png&#34; alt=&#34;ImpactVest picture 5&#34; /&gt;&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
 &lt;p&gt;a. 測量衝擊裝置的設置。&lt;br /&gt;
 b. 力量感測器測量到的衝擊力。&lt;br /&gt;
@@ -368,7 +368,7 @@ c. 馬達轉速與衝擊力之間的關係。&lt;/p&gt;
 &lt;h2 id=&#34;44-results-and-discussion-結果與討論&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#44-results-and-discussion-結果與討論&#34;&gt;#&lt;/a&gt; 4.4 Results and Discussion 結果與討論&lt;/h2&gt;
 &lt;p&gt;在&lt;code&gt;最佳情況下的平均閾值為0.935N(JND=46.75%)&lt;/code&gt;和&lt;code&gt;最差情況下的0.942N(JND=47.1%)&lt;/code&gt;，兩者之間沒有顯著差異。&lt;br /&gt;
 這些結果顯示，衝擊力大小的變化必須高於或低於當前衝擊力至少&lt;code&gt;47.1%&lt;/code&gt;，使用者才能清楚地區分出差異。&lt;/p&gt;
-&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://imgur.com/SykQp8l.png&#34; alt=&#34;ImpactVest picture 6&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/assets/post-images/SykQp8l.png&#34; alt=&#34;ImpactVest picture 6&#34; /&gt;&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
 &lt;p&gt;左/右（最佳情況）和中間（最差情況）撞擊裝置位置的 JND 研究結果。&lt;/p&gt;
 &lt;/div&gt;
@@ -389,7 +389,7 @@ c. 馬達轉速與衝擊力之間的關係。&lt;/p&gt;
 &lt;li&gt;對於時間間隔上限，兩個衝擊刺激之間的初始時間間隔為 &lt;code&gt;160ms&lt;/code&gt;，參與者被問及是否感受到&lt;code&gt;離散&lt;/code&gt;的衝擊刺激，&lt;code&gt;是&lt;/code&gt;則時間間隔會減少。&lt;code&gt;否&lt;/code&gt;則間隔將增加。&lt;/li&gt;
 &lt;li&gt;對於時間間隔下限，兩個衝擊刺激之間的初始時間間隔為 &lt;code&gt;0ms&lt;/code&gt;，參與者被問及是否感受到&lt;code&gt;同時&lt;/code&gt;的衝擊刺激，&lt;code&gt;是&lt;/code&gt;則時間間隔會增加。&lt;code&gt;否&lt;/code&gt;則間隔將減少。&lt;/li&gt;
 &lt;/ol&gt;
-&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://imgur.com/axa6IgZ.png&#34; alt=&#34;ImpactVest picture 7&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/assets/post-images/axa6IgZ.png&#34; alt=&#34;ImpactVest picture 7&#34; /&gt;&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
 &lt;p&gt;時間間隔閾值研究中的五種不同衝擊裝置距離。&lt;/p&gt;
 &lt;/div&gt;
@@ -397,7 +397,7 @@ c. 馬達轉速與衝擊力之間的關係。&lt;/p&gt;
 &lt;p&gt;&lt;code&gt;時間間隔下限閾值(t1)&lt;/code&gt;的平均值為 &lt;code&gt;29.79 毫秒&lt;/code&gt;。&lt;br /&gt;
 &lt;code&gt;時間間隔上限閾值(t2)&lt;/code&gt;的平均值為 &lt;code&gt;68.99 毫秒&lt;/code&gt;。&lt;br /&gt;
 基於這些結果，本文將&lt;code&gt;最高的下限值(25.2公分時的32.57毫秒)&lt;/code&gt;和&lt;code&gt;最低的上限值(10.5公分時的61.87毫秒)&lt;/code&gt;進行平均，得出了連續衝擊在 ImpactVest 中的刺激之間的時間間隔為&lt;code&gt;47.22毫秒&lt;/code&gt;。&lt;/p&gt;
-&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://imgur.com/UikufwS.png&#34; alt=&#34;ImpactVest picture 8&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/assets/post-images/UikufwS.png&#34; alt=&#34;ImpactVest picture 8&#34; /&gt;&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
 &lt;p&gt;時間間隔閾值研究的結果。&lt;br /&gt;
 長條圖表示標準差。&lt;/p&gt;
@@ -407,7 +407,7 @@ c. 馬達轉速與衝擊力之間的關係。&lt;/p&gt;
 並驗證 ImpactVest 的衝擊反饋比振動觸覺驅動更加真實。&lt;/p&gt;
 &lt;h2 id=&#34;61-apparatus-and-participants-裝置與參與者&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#61-apparatus-and-participants-裝置與參與者&#34;&gt;#&lt;/a&gt; 6.1 Apparatus and Participants 裝置與參與者&lt;/h2&gt;
 &lt;p&gt;與上一個研究相同。&lt;/p&gt;
-&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://imgur.com/nWedDAb.png&#34; alt=&#34;ImpactVest picture 9&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/assets/post-images/nWedDAb.png&#34; alt=&#34;ImpactVest picture 9&#34; /&gt;&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
 &lt;p&gt;測量衝擊裝置之間延遲和衝擊水平 (左圖)。&lt;br /&gt;
 振動馬達提供的振動力反饋 (中圖)。&lt;br /&gt;
@@ -416,7 +416,7 @@ VR 研究中所描述的衝擊裝置座標圖 (右圖)。&lt;/p&gt;
 &lt;h2 id=&#34;62-task-and-procedure-任務與程序&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#62-task-and-procedure-任務與程序&#34;&gt;#&lt;/a&gt; 6.2 Task and Procedure 任務與程序&lt;/h2&gt;
 &lt;p&gt;參與者一開始在一個房間裡，隨後出現七個敵人，包括兩名士兵、兩名劍客、兩名拳擊手和一門大砲。&lt;br /&gt;
 分別以射擊、砍劈、拳擊和爆炸等方式逐一攻擊他們。&lt;/p&gt;
-&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://imgur.com/RuzrQ9B.png&#34; alt=&#34;ImpactVest picture 10&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/assets/post-images/RuzrQ9B.png&#34; alt=&#34;ImpactVest picture 10&#34; /&gt;&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
 &lt;p&gt;VR 體驗研究中，7 種場景不同的ImpactVest衝擊反饋。&lt;br /&gt;
 a. b. 士兵使用手槍、步槍射擊。&lt;br /&gt;
@@ -425,7 +425,7 @@ e. f. 拳擊手進行兩種打擊。&lt;br /&gt;
 g. 一門大炮發射炮彈爆炸。&lt;/p&gt;
 &lt;/div&gt;
 &lt;h2 id=&#34;63-results-and-discussion-結果與討論&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#63-results-and-discussion-結果與討論&#34;&gt;#&lt;/a&gt; 6.3 Results and Discussion 結果與討論&lt;/h2&gt;
-&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://imgur.com/Oj3Rr6V.png&#34; alt=&#34;ImpactVest picture 11&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/assets/post-images/Oj3Rr6V.png&#34; alt=&#34;ImpactVest picture 11&#34; /&gt;&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
 &lt;p&gt;驗證來自 ImpactVest 的觸覺反饋增強了 VR 真實感。&lt;br /&gt;
 ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性、享受程度。&lt;/p&gt;
@@ -510,7 +510,7 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
             <category>C++</category>
             <category>UVa</category>
             <pubDate>Sun, 07 Feb 2021 20:56:50 +0800</pubDate>
-            <description><![CDATA[ &lt;p&gt;&lt;strong&gt;&lt;a href=&#34;https://cpe.cse.nsysu.edu.tw/&#34;&gt;CPE官網&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+            <description><![CDATA[ &lt;p&gt;&lt;strong&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/&#34;&gt;CPE官網&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
 &lt;h1 id=&#34;cpe介紹&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#cpe介紹&#34;&gt;#&lt;/a&gt; CPE介紹&lt;/h1&gt;
 &lt;p&gt;&lt;code&gt;CPE&lt;/code&gt;的全名為&lt;code&gt;Collegiate Programming Examination&lt;/code&gt;，中文為&lt;code&gt;大學程式能力檢定&lt;/code&gt;&lt;br /&gt;
 &lt;code&gt;CPE&lt;/code&gt;的目標是做為全台灣程式檢定的標準與提升台灣學生的程式能力，目前已經有多校將其列入畢業門檻&lt;br /&gt;
@@ -526,7 +526,7 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
 &lt;li&gt;題目會提供題目測資與人工公開測資供考生除錯，能多次提交結果，並當場知道正確與否&lt;/li&gt;
 &lt;/ol&gt;
 &lt;h1 id=&#34;cpe歷屆考題-參考解答&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#cpe歷屆考題-參考解答&#34;&gt;#&lt;/a&gt; CPE歷屆考題 參考解答&lt;/h1&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href=&#34;https://cpe.cse.nsysu.edu.tw/history.php&#34;&gt;CPE歷屆考題&lt;/a&gt;&lt;/strong&gt;&lt;br /&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/history.php&#34;&gt;CPE歷屆考題&lt;/a&gt;&lt;/strong&gt;&lt;br /&gt;
 ( 以下題目以UVa原題為準 )&lt;/p&gt;
 &lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;2022/03/22&lt;/strong&gt;&lt;/p&gt;
@@ -810,7 +810,7 @@ AND運算結果為&lt;code&gt;0100&lt;/code&gt;，&lt;code&gt;0100&lt;/code&gt;�
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#A0ADA0;--shiki-dark:#758575DD&#34;&gt;// 印出 4 7 3 14 3&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;p&gt;&lt;code&gt;0111&lt;/code&gt;與&lt;code&gt;0100&lt;/code&gt;進行OR運算，結果為&lt;code&gt;0111&lt;/code&gt;，輸出7&lt;br /&gt;
 &lt;code&gt;0111&lt;/code&gt;與&lt;code&gt;0100&lt;/code&gt;進行XOR運算，結果為&lt;code&gt;0011&lt;/code&gt;，輸出3&lt;br /&gt;
-(詳細的XOR位元運算，可以參考&lt;a href=&#34;https://www.larrysprognotes.com/XOR%20%E4%BD%8D%E5%85%83%E9%81%8B%E7%AE%97%E4%BB%8B%E7%B4%B9/&#34;&gt;這篇&lt;/a&gt;)&lt;/p&gt;
+(詳細的XOR位元運算，可以參考&lt;a href=&#34;https://zh.wikipedia.org/wiki/%E5%BC%82%E6%88%96&#34;&gt;這篇&lt;/a&gt;（替代資料）)&lt;/p&gt;
 &lt;p&gt;前三個沒什麼問題，就是將值轉為2進位後進行運算&lt;br /&gt;
 而後兩個稱為左(右)移運算子&lt;/p&gt;
 &lt;ol&gt;

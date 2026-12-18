@@ -11,36 +11,36 @@
         <category>UVa</category>
         <category>DP</category>
         <category>vector</category>
+        <category>Floyd-Warshall</category>
         <category>stack</category>
         <category>queue</category>
-        <category>Floyd-Warshall</category>
         <category>string</category>
-        <category>dfs</category>
+        <category>map</category>
         <category>Closest Pair</category>
         <category>DNC</category>
-        <category>map</category>
-        <category>Coin Change</category>
+        <category>dfs</category>
         <category>topological sort</category>
-        <category>LIS</category>
-        <category>LDS</category>
-        <category>greedy</category>
-        <category>unordered set</category>
-        <category>bellman</category>
+        <category>Coin Change</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
+        <category>unordered set</category>
+        <category>bellman</category>
         <category>Minimum cost</category>
+        <category>LIS</category>
+        <category>LDS</category>
+        <category>greedy</category>
         <category>knapsack</category>
-        <category>bfs</category>
         <category>Kadane&#39;s Algorithm</category>
+        <category>bfs</category>
         <category>articulation point</category>
         <category>bridge</category>
         <category>priority queue</category>
-        <category>dijkstra</category>
         <category>bcc</category>
-        <category>set</category>
+        <category>dijkstra</category>
         <category>Convex Hull</category>
         <category>Andrew&#39;s Monotone Chain</category>
+        <category>set</category>
         <category>union find</category>
         <category>kruskcal</category>
         <category>merge sort</category>
@@ -49,17 +49,17 @@
         <category>unordered_map</category>
         <category>list</category>
         <category>deque</category>
-        <category>Paper Reading</category>
-        <category>VR</category>
-        <category>Information Security</category>
-        <category>Big Data</category>
-        <category>Java</category>
-        <category>Gobang</category>
         <category>A=B</category>
         <category>steam</category>
-        <category>LeetCode</category>
-        <category>tree</category>
+        <category>Java</category>
+        <category>Gobang</category>
         <category>LARP</category>
+        <category>Paper Reading</category>
+        <category>VR</category>
+        <category>LeetCode</category>
+        <category>Information Security</category>
+        <category>Big Data</category>
+        <category>tree</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/cpp-tutorial/ImpactVest-Paper-Reading/</guid>
             <title>【ImpactVest： Rendering Spatio-Temporal Multilevel Impact Force Feedback on Body in VR】 Paper Reading</title>
@@ -72,7 +72,7 @@
 &lt;code&gt;論文出處&lt;/code&gt;: ACM CHI 2022&lt;br /&gt;
 &lt;code&gt;論文連結&lt;/code&gt;: &lt;a href=&#34;https://dl.acm.org/doi/10.1145/3491102.3501971&#34;&gt;ImpactVest: Rendering Spatio-Temporal Multilevel Impact Force Feedback on Body in VR&lt;/a&gt;&lt;br /&gt;
 &lt;code&gt;論文作者&lt;/code&gt;: Hsin-Ruey Tsai, Yu-So Liao, Chieh Tsai&lt;/p&gt;
-&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://imgur.com/YSaUcL5.png&#34; alt=&#34;ImpactVest picture 1&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/assets/post-images/YSaUcL5.png&#34; alt=&#34;ImpactVest picture 1&#34; /&gt;&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
 &lt;p&gt;ImpactVest擁有 3x3 個撞擊裝置，提供時空多層次的撞擊力反饋。&lt;br /&gt;
 上圖中，三個撞擊裝置會按照強度由高到低依次模擬切割的感覺。&lt;br /&gt;
@@ -115,14 +115,14 @@
 &lt;li&gt;&lt;code&gt;舒適與安全&lt;/code&gt;: 雖然更強的衝擊反饋可以實現更刺激與真實的 VR 體驗，但舒適和安全仍然是第一優先的考量&lt;/li&gt;
 &lt;li&gt;&lt;code&gt;移動性&lt;/code&gt;: 可穿戴設備的能讓使用者在 VR 中自由移動和探索&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://imgur.com/ZoRdBlz.png&#34; alt=&#34;ImpactVest picture 2&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/assets/post-images/ZoRdBlz.png&#34; alt=&#34;ImpactVest picture 2&#34; /&gt;&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
 &lt;p&gt;ImpactVest裝置結構圖。&lt;/p&gt;
 &lt;/div&gt;
 &lt;h2 id=&#34;32-implementation-實行&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#32-implementation-實行&#34;&gt;#&lt;/a&gt; 3.2 Implementation 實行&lt;/h2&gt;
 &lt;p&gt;ImpactVest 由九個衝擊裝置組成，排列在一個3×3的背心上。&lt;br /&gt;
 每個衝擊裝置都由鬆緊帶、馬達、機械式制動器(mechanical brake)、砲身和影響代理(impact proxy)組成。&lt;/p&gt;
-&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://imgur.com/DqKloB1.png&#34; alt=&#34;ImpactVest picture 3&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/assets/post-images/DqKloB1.png&#34; alt=&#34;ImpactVest picture 3&#34; /&gt;&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
 &lt;p&gt;衝擊裝置的位置。&lt;/p&gt;
 &lt;/div&gt;
@@ -131,7 +131,7 @@
 &lt;li&gt;不應該傷害使用者，符合舒適和安全的設計考量。&lt;/li&gt;
 &lt;li&gt;不應該使使用者難以感受到衝擊，所以衝擊裝置需要緊密附著於平整的身體部位。&lt;/li&gt;
 &lt;/ol&gt;
-&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://imgur.com/EnXIMiF.png&#34; alt=&#34;ImpactVest picture 4&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/assets/post-images/EnXIMiF.png&#34; alt=&#34;ImpactVest picture 4&#34; /&gt;&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
 &lt;p&gt;實際穿戴 ImpactVest 示意圖。&lt;/p&gt;
 &lt;/div&gt;
@@ -150,7 +150,7 @@
 &lt;h2 id=&#34;42-force-stimuli-力的刺激&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#42-force-stimuli-力的刺激&#34;&gt;#&lt;/a&gt; 4.2 Force Stimuli 力的刺激&lt;/h2&gt;
 &lt;p&gt;進行 JND 研究時，需要量化刺激強度。&lt;br /&gt;
 所以本文建造了一個裝置以測量馬達轉速與衝擊力之間的關係。&lt;/p&gt;
-&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://imgur.com/Z7zbksp.png&#34; alt=&#34;ImpactVest picture 5&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/assets/post-images/Z7zbksp.png&#34; alt=&#34;ImpactVest picture 5&#34; /&gt;&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
 &lt;p&gt;a. 測量衝擊裝置的設置。&lt;br /&gt;
 b. 力量感測器測量到的衝擊力。&lt;br /&gt;
@@ -177,7 +177,7 @@ c. 馬達轉速與衝擊力之間的關係。&lt;/p&gt;
 &lt;h2 id=&#34;44-results-and-discussion-結果與討論&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#44-results-and-discussion-結果與討論&#34;&gt;#&lt;/a&gt; 4.4 Results and Discussion 結果與討論&lt;/h2&gt;
 &lt;p&gt;在&lt;code&gt;最佳情況下的平均閾值為0.935N(JND=46.75%)&lt;/code&gt;和&lt;code&gt;最差情況下的0.942N(JND=47.1%)&lt;/code&gt;，兩者之間沒有顯著差異。&lt;br /&gt;
 這些結果顯示，衝擊力大小的變化必須高於或低於當前衝擊力至少&lt;code&gt;47.1%&lt;/code&gt;，使用者才能清楚地區分出差異。&lt;/p&gt;
-&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://imgur.com/SykQp8l.png&#34; alt=&#34;ImpactVest picture 6&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/assets/post-images/SykQp8l.png&#34; alt=&#34;ImpactVest picture 6&#34; /&gt;&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
 &lt;p&gt;左/右（最佳情況）和中間（最差情況）撞擊裝置位置的 JND 研究結果。&lt;/p&gt;
 &lt;/div&gt;
@@ -198,7 +198,7 @@ c. 馬達轉速與衝擊力之間的關係。&lt;/p&gt;
 &lt;li&gt;對於時間間隔上限，兩個衝擊刺激之間的初始時間間隔為 &lt;code&gt;160ms&lt;/code&gt;，參與者被問及是否感受到&lt;code&gt;離散&lt;/code&gt;的衝擊刺激，&lt;code&gt;是&lt;/code&gt;則時間間隔會減少。&lt;code&gt;否&lt;/code&gt;則間隔將增加。&lt;/li&gt;
 &lt;li&gt;對於時間間隔下限，兩個衝擊刺激之間的初始時間間隔為 &lt;code&gt;0ms&lt;/code&gt;，參與者被問及是否感受到&lt;code&gt;同時&lt;/code&gt;的衝擊刺激，&lt;code&gt;是&lt;/code&gt;則時間間隔會增加。&lt;code&gt;否&lt;/code&gt;則間隔將減少。&lt;/li&gt;
 &lt;/ol&gt;
-&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://imgur.com/axa6IgZ.png&#34; alt=&#34;ImpactVest picture 7&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/assets/post-images/axa6IgZ.png&#34; alt=&#34;ImpactVest picture 7&#34; /&gt;&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
 &lt;p&gt;時間間隔閾值研究中的五種不同衝擊裝置距離。&lt;/p&gt;
 &lt;/div&gt;
@@ -206,7 +206,7 @@ c. 馬達轉速與衝擊力之間的關係。&lt;/p&gt;
 &lt;p&gt;&lt;code&gt;時間間隔下限閾值(t1)&lt;/code&gt;的平均值為 &lt;code&gt;29.79 毫秒&lt;/code&gt;。&lt;br /&gt;
 &lt;code&gt;時間間隔上限閾值(t2)&lt;/code&gt;的平均值為 &lt;code&gt;68.99 毫秒&lt;/code&gt;。&lt;br /&gt;
 基於這些結果，本文將&lt;code&gt;最高的下限值(25.2公分時的32.57毫秒)&lt;/code&gt;和&lt;code&gt;最低的上限值(10.5公分時的61.87毫秒)&lt;/code&gt;進行平均，得出了連續衝擊在 ImpactVest 中的刺激之間的時間間隔為&lt;code&gt;47.22毫秒&lt;/code&gt;。&lt;/p&gt;
-&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://imgur.com/UikufwS.png&#34; alt=&#34;ImpactVest picture 8&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/assets/post-images/UikufwS.png&#34; alt=&#34;ImpactVest picture 8&#34; /&gt;&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
 &lt;p&gt;時間間隔閾值研究的結果。&lt;br /&gt;
 長條圖表示標準差。&lt;/p&gt;
@@ -216,7 +216,7 @@ c. 馬達轉速與衝擊力之間的關係。&lt;/p&gt;
 並驗證 ImpactVest 的衝擊反饋比振動觸覺驅動更加真實。&lt;/p&gt;
 &lt;h2 id=&#34;61-apparatus-and-participants-裝置與參與者&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#61-apparatus-and-participants-裝置與參與者&#34;&gt;#&lt;/a&gt; 6.1 Apparatus and Participants 裝置與參與者&lt;/h2&gt;
 &lt;p&gt;與上一個研究相同。&lt;/p&gt;
-&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://imgur.com/nWedDAb.png&#34; alt=&#34;ImpactVest picture 9&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/assets/post-images/nWedDAb.png&#34; alt=&#34;ImpactVest picture 9&#34; /&gt;&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
 &lt;p&gt;測量衝擊裝置之間延遲和衝擊水平 (左圖)。&lt;br /&gt;
 振動馬達提供的振動力反饋 (中圖)。&lt;br /&gt;
@@ -225,7 +225,7 @@ VR 研究中所描述的衝擊裝置座標圖 (右圖)。&lt;/p&gt;
 &lt;h2 id=&#34;62-task-and-procedure-任務與程序&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#62-task-and-procedure-任務與程序&#34;&gt;#&lt;/a&gt; 6.2 Task and Procedure 任務與程序&lt;/h2&gt;
 &lt;p&gt;參與者一開始在一個房間裡，隨後出現七個敵人，包括兩名士兵、兩名劍客、兩名拳擊手和一門大砲。&lt;br /&gt;
 分別以射擊、砍劈、拳擊和爆炸等方式逐一攻擊他們。&lt;/p&gt;
-&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://imgur.com/RuzrQ9B.png&#34; alt=&#34;ImpactVest picture 10&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/assets/post-images/RuzrQ9B.png&#34; alt=&#34;ImpactVest picture 10&#34; /&gt;&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
 &lt;p&gt;VR 體驗研究中，7 種場景不同的ImpactVest衝擊反饋。&lt;br /&gt;
 a. b. 士兵使用手槍、步槍射擊。&lt;br /&gt;
@@ -234,7 +234,7 @@ e. f. 拳擊手進行兩種打擊。&lt;br /&gt;
 g. 一門大炮發射炮彈爆炸。&lt;/p&gt;
 &lt;/div&gt;
 &lt;h2 id=&#34;63-results-and-discussion-結果與討論&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#63-results-and-discussion-結果與討論&#34;&gt;#&lt;/a&gt; 6.3 Results and Discussion 結果與討論&lt;/h2&gt;
-&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://imgur.com/Oj3Rr6V.png&#34; alt=&#34;ImpactVest picture 11&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/assets/post-images/Oj3Rr6V.png&#34; alt=&#34;ImpactVest picture 11&#34; /&gt;&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
 &lt;p&gt;驗證來自 ImpactVest 的觸覺反饋增強了 VR 真實感。&lt;br /&gt;
 ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性、享受程度。&lt;/p&gt;

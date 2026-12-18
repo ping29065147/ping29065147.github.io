@@ -11,36 +11,36 @@
         <category>UVa</category>
         <category>DP</category>
         <category>vector</category>
+        <category>Floyd-Warshall</category>
         <category>stack</category>
         <category>queue</category>
-        <category>Floyd-Warshall</category>
         <category>string</category>
-        <category>dfs</category>
+        <category>map</category>
         <category>Closest Pair</category>
         <category>DNC</category>
-        <category>map</category>
-        <category>Coin Change</category>
+        <category>dfs</category>
         <category>topological sort</category>
-        <category>LIS</category>
-        <category>LDS</category>
-        <category>greedy</category>
-        <category>unordered set</category>
-        <category>bellman</category>
+        <category>Coin Change</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
+        <category>unordered set</category>
+        <category>bellman</category>
         <category>Minimum cost</category>
+        <category>LIS</category>
+        <category>LDS</category>
+        <category>greedy</category>
         <category>knapsack</category>
-        <category>bfs</category>
         <category>Kadane&#39;s Algorithm</category>
+        <category>bfs</category>
         <category>articulation point</category>
         <category>bridge</category>
         <category>priority queue</category>
-        <category>dijkstra</category>
         <category>bcc</category>
-        <category>set</category>
+        <category>dijkstra</category>
         <category>Convex Hull</category>
         <category>Andrew&#39;s Monotone Chain</category>
+        <category>set</category>
         <category>union find</category>
         <category>kruskcal</category>
         <category>merge sort</category>
@@ -49,17 +49,17 @@
         <category>unordered_map</category>
         <category>list</category>
         <category>deque</category>
-        <category>Paper Reading</category>
-        <category>VR</category>
-        <category>Information Security</category>
-        <category>Big Data</category>
-        <category>Java</category>
-        <category>Gobang</category>
         <category>A=B</category>
         <category>steam</category>
-        <category>LeetCode</category>
-        <category>tree</category>
+        <category>Java</category>
+        <category>Gobang</category>
         <category>LARP</category>
+        <category>Paper Reading</category>
+        <category>VR</category>
+        <category>LeetCode</category>
+        <category>Information Security</category>
+        <category>Big Data</category>
+        <category>tree</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/UVa-10534-Wavio-Sequence/</guid>
             <title>UVa 10534 - Wavio Sequence</title>
@@ -71,7 +71,7 @@
             <category>LDS</category>
             <category>greedy</category>
             <pubDate>Sun, 11 Apr 2021 21:45:23 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10534-wavio-sequence&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10534-wavio-sequence&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-10534&#34;&gt;UVa 10534 - Wavio Sequence&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10534-wavio-sequence&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10534-wavio-sequence&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/105/10534.pdf&#34;&gt;UVa 10534 - Wavio Sequence&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;給一個長度為&lt;code&gt;n&lt;/code&gt;的整數序列，求此序列的&lt;code&gt;LIS&lt;/code&gt;與&lt;code&gt;LDS&lt;/code&gt;相連最長為多少&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
@@ -174,7 +174,7 @@
             <category>DP</category>
             <category>Coin Change</category>
             <pubDate>Mon, 05 Apr 2021 19:53:12 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11517-exact-change&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11517-exact-change&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-11517&#34;&gt;UVa 11517 - Exact Change&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11517-exact-change&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11517-exact-change&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/115/11517.pdf&#34;&gt;UVa 11517 - Exact Change&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;給一個&lt;code&gt;price&lt;/code&gt;與&lt;code&gt;N&lt;/code&gt;個面額，求這些面額加總最接近&lt;code&gt;price&lt;/code&gt; (大於等於) 的值與面額數量&lt;/p&gt;
 &lt;hr /&gt;
@@ -233,7 +233,7 @@
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;	return&lt;/span&gt;&lt;span style=&#34;color:#2F798A;--shiki-dark:#4C9A91&#34;&gt; 0&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考資料&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考資料&#34;&gt;#&lt;/a&gt; 參考資料&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.larrysprognotes.com/UVa-11517/&#34;&gt;https://www.larrysprognotes.com/UVa-11517/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://larrylai.dev/UVa-11517/&#34;&gt;https://www.larrysprognotes.com/UVa-11517/&lt;/a&gt;&lt;/p&gt;
  ]]></description>
         </item>
         <item>
@@ -245,7 +245,7 @@
             <category>DP</category>
             <category>Coin Change</category>
             <pubDate>Mon, 05 Apr 2021 17:10:18 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10306-e-coins&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10306-e-coins&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-10306&#34;&gt;UVa 10306 - e-Coins&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10306-e-coins&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10306-e-coins&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/103/10306.pdf&#34;&gt;UVa 10306 - e-Coins&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;&lt;a href=&#34;http://unfortunatedog.blogspot.com/2013/01/10306-e-coins.html&#34;&gt;中文題目說明&lt;/a&gt;&lt;/p&gt;
 &lt;h1 id=&#34;解題方法&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#解題方法&#34;&gt;#&lt;/a&gt; 解題方法&lt;/h1&gt;
@@ -301,7 +301,7 @@
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考資料&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考資料&#34;&gt;#&lt;/a&gt; 參考資料&lt;/h1&gt;
 &lt;p&gt;&lt;a href=&#34;http://unfortunatedog.blogspot.com/2013/01/10306-e-coins.html&#34;&gt;http://unfortunatedog.blogspot.com/2013/01/10306-e-coins.html&lt;/a&gt;&lt;br /&gt;
-&lt;a href=&#34;https://www.larrysprognotes.com/UVa-10306/&#34;&gt;https://www.larrysprognotes.com/UVa-10306/&lt;/a&gt;&lt;/p&gt;
+&lt;a href=&#34;https://larrylai.dev/UVa-10306/&#34;&gt;https://www.larrysprognotes.com/UVa-10306/&lt;/a&gt;&lt;/p&gt;
  ]]></description>
         </item>
         <item>
@@ -313,7 +313,7 @@
             <category>DP</category>
             <category>Coin Change</category>
             <pubDate>Mon, 05 Apr 2021 16:24:47 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-357-let-me-count-the-ways&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-357-let-me-count-the-ways&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-357&#34;&gt;UVa 357 - Let Me Count The Ways&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-357-let-me-count-the-ways&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-357-let-me-count-the-ways&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/3/357.pdf&#34;&gt;UVa 357 - Let Me Count The Ways&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;有5種不同面額的幣值，&lt;code&gt;1、5、10、25、50&lt;/code&gt;&lt;br /&gt;
 給一個&lt;code&gt;N&lt;/code&gt;，求由以上幣值組合成&lt;code&gt;N&lt;/code&gt;共有幾種方法數&lt;/p&gt;
@@ -357,7 +357,7 @@
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;	return&lt;/span&gt;&lt;span style=&#34;color:#2F798A;--shiki-dark:#4C9A91&#34;&gt; 0&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考資料&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考資料&#34;&gt;#&lt;/a&gt; 參考資料&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.larrysprognotes.com/UVa-357/&#34;&gt;https://www.larrysprognotes.com/UVa-357/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://larrylai.dev/UVa-357/&#34;&gt;https://www.larrysprognotes.com/UVa-357/&lt;/a&gt;&lt;/p&gt;
  ]]></description>
         </item>
         <item>
@@ -369,7 +369,7 @@
             <category>DP</category>
             <category>Kadane&#39;s Algorithm</category>
             <pubDate>Tue, 30 Mar 2021 00:53:50 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10755-garbage-heap&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10755-garbage-heap&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-10755&#34;&gt;UVa 10755 - Garbage Heap&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10755-garbage-heap&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10755-garbage-heap&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/107/10755.pdf&#34;&gt;UVa 10755 - Garbage Heap&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;求一個&lt;code&gt;A * B * C&lt;/code&gt;大小矩陣的最大子矩陣合&lt;/p&gt;
 &lt;hr /&gt;
@@ -469,7 +469,7 @@
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;	return&lt;/span&gt;&lt;span style=&#34;color:#2F798A;--shiki-dark:#4C9A91&#34;&gt; 0&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考資料&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考資料&#34;&gt;#&lt;/a&gt; 參考資料&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.larrysprognotes.com/UVa-10755/&#34;&gt;https://www.larrysprognotes.com/UVa-10755/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://larrylai.dev/UVa-10755/&#34;&gt;https://www.larrysprognotes.com/UVa-10755/&lt;/a&gt;&lt;/p&gt;
  ]]></description>
         </item>
         <item>
@@ -481,7 +481,7 @@
             <category>DP</category>
             <category>Kadane&#39;s Algorithm</category>
             <pubDate>Mon, 29 Mar 2021 22:49:33 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11951-area&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11951-area&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-11951&#34;&gt;UVa 11951 - Area&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11951-area&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11951-area&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/119/11951.pdf&#34;&gt;UVa 11951 - Area&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;有一個&lt;code&gt;N * M&lt;/code&gt;大小的矩陣，求&lt;code&gt;子矩陣合 &amp;lt;= K&lt;/code&gt;的&lt;code&gt;最大子矩陣範圍&lt;/code&gt;&lt;/p&gt;
 &lt;hr /&gt;
@@ -562,7 +562,7 @@
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;	return&lt;/span&gt;&lt;span style=&#34;color:#2F798A;--shiki-dark:#4C9A91&#34;&gt; 0&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考資料&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考資料&#34;&gt;#&lt;/a&gt; 參考資料&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.larrysprognotes.com/UVa-11951/&#34;&gt;https://www.larrysprognotes.com/UVa-11951/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://larrylai.dev/UVa-11951/&#34;&gt;https://www.larrysprognotes.com/UVa-11951/&lt;/a&gt;&lt;/p&gt;
  ]]></description>
         </item>
         <item>
@@ -574,7 +574,7 @@
             <category>DP</category>
             <category>Kadane&#39;s Algorithm</category>
             <pubDate>Mon, 29 Mar 2021 02:02:00 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10827-maximum-sum-on-a-torus&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10827-maximum-sum-on-a-torus&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-10827&#34;&gt;UVa 10827 - Maximum sum on a torus&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10827-maximum-sum-on-a-torus&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10827-maximum-sum-on-a-torus&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/108/10827.pdf&#34;&gt;UVa 10827 - Maximum sum on a torus&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;求一個&lt;code&gt;N * N&lt;/code&gt;大小矩陣的最大子矩陣合，子矩陣可跨越邊線組合&lt;/p&gt;
 &lt;hr /&gt;
@@ -658,7 +658,7 @@
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;	return&lt;/span&gt;&lt;span style=&#34;color:#2F798A;--shiki-dark:#4C9A91&#34;&gt; 0&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考資料&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考資料&#34;&gt;#&lt;/a&gt; 參考資料&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.larrysprognotes.com/UVa-10827/&#34;&gt;https://www.larrysprognotes.com/UVa-10827/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://larrylai.dev/UVa-10827/&#34;&gt;https://www.larrysprognotes.com/UVa-10827/&lt;/a&gt;&lt;/p&gt;
  ]]></description>
         </item>
         <item>
@@ -670,7 +670,7 @@
             <category>DP</category>
             <category>priority queue</category>
             <pubDate>Wed, 24 Mar 2021 16:47:33 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-725-division&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-725-division&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-725&#34;&gt;UVa 725 - Division&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-725-division&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-725-division&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/7/725.pdf&#34;&gt;UVa 725 - Division&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;輸入一個範圍&lt;code&gt;2 ~ 79&lt;/code&gt;的整數&lt;code&gt;N&lt;/code&gt;，找到 &lt;code&gt;abcde / fghij = N&lt;/code&gt;&lt;br /&gt;
 &lt;code&gt;abcdefghij&lt;/code&gt;為&lt;code&gt;0 ~ 9&lt;/code&gt;不重複數字&lt;/p&gt;
@@ -755,7 +755,7 @@
             <category>DP</category>
             <category>knapsack</category>
             <pubDate>Thu, 18 Mar 2021 16:22:50 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11566-lets-yum-cha&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11566-lets-yum-cha&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-11566&#34;&gt;UVa 11566 - Let&#39;s Yum Cha&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11566-lets-yum-cha&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11566-lets-yum-cha&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/115/11566.pdf&#34;&gt;UVa 11566 - Let&#39;s Yum Cha&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;&lt;a href=&#34;http://unfortunatedog.blogspot.com/2013/07/11566-lets-yum-cha_23.html&#34;&gt;中文題目說明&lt;/a&gt;&lt;/p&gt;
 &lt;hr /&gt;
@@ -844,7 +844,7 @@
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;	return&lt;/span&gt;&lt;span style=&#34;color:#2F798A;--shiki-dark:#4C9A91&#34;&gt; 0&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考資料&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考資料&#34;&gt;#&lt;/a&gt; 參考資料&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://summon528.github.io/2017/12/07/UVA-11566-Let-s-Yum-Cha/&#34;&gt;https://summon528.github.io/2017/12/07/UVA-11566-Let-s-Yum-Cha/&lt;/a&gt;&lt;br /&gt;
+&lt;p&gt;&lt;a href=&#34;https://web.archive.org/web/20200920181630/https://summon528.github.io/2017/12/07/UVA-11566-Let-s-Yum-Cha/&#34;&gt;https://summon528.github.io/2017/12/07/UVA-11566-Let-s-Yum-Cha/&lt;/a&gt;（網頁典藏）&lt;br /&gt;
 &lt;a href=&#34;https://blog.csdn.net/samlee946/article/details/38481533&#34;&gt;https://blog.csdn.net/samlee946/article/details/38481533&lt;/a&gt;&lt;br /&gt;
 &lt;a href=&#34;http://unfortunatedog.blogspot.com/2013/07/11566-lets-yum-cha_23.html&#34;&gt;http://unfortunatedog.blogspot.com/2013/07/11566-lets-yum-cha_23.html&lt;/a&gt;&lt;/p&gt;
  ]]></description>
@@ -858,7 +858,7 @@
             <category>DP</category>
             <category>knapsack</category>
             <pubDate>Wed, 17 Mar 2021 00:55:21 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10616-divisible-group-sums&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10616-divisible-group-sums&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-10616&#34;&gt;UVa 10616 - Divisible Group Sums&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10616-divisible-group-sums&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10616-divisible-group-sums&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/106/10616.pdf&#34;&gt;UVa 10616 - Divisible Group Sums&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;給一個有&lt;code&gt;N&lt;/code&gt;個數字的序列，取出&lt;code&gt;M&lt;/code&gt;個數字相加，使結果能整除&lt;code&gt;D&lt;/code&gt;，求總方法數&lt;/p&gt;
 &lt;hr /&gt;
@@ -934,7 +934,7 @@
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考資料&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考資料&#34;&gt;#&lt;/a&gt; 參考資料&lt;/h1&gt;
 &lt;p&gt;&lt;a href=&#34;https://blog.csdn.net/mobius_strip/article/details/41252307&#34;&gt;https://blog.csdn.net/mobius_strip/article/details/41252307&lt;/a&gt;&lt;br /&gt;
-&lt;a href=&#34;https://summon528.github.io/2017/12/05/UVA-10616-Divisible-Group-Sums/&#34;&gt;https://summon528.github.io/2017/12/05/UVA-10616-Divisible-Group-Sums/&lt;/a&gt;&lt;/p&gt;
+&lt;a href=&#34;https://web.archive.org/web/20200920181629/https://summon528.github.io/2017/12/05/UVA-10616-Divisible-Group-Sums/&#34;&gt;https://summon528.github.io/2017/12/05/UVA-10616-Divisible-Group-Sums/&lt;/a&gt;（網頁典藏）&lt;/p&gt;
  ]]></description>
         </item>
         <item>
@@ -946,7 +946,7 @@
             <category>DP</category>
             <category>knapsack</category>
             <pubDate>Tue, 16 Mar 2021 23:01:14 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-1213-sum-of-different-primes&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-1213-sum-of-different-primes&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-1213&#34;&gt;UVa 1213 - Sum of Different Primes&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-1213-sum-of-different-primes&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-1213-sum-of-different-primes&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/12/1213.pdf&#34;&gt;UVa 1213 - Sum of Different Primes&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;求將&lt;code&gt;K&lt;/code&gt;個小於等於&lt;code&gt;N&lt;/code&gt;的質數相加後等於&lt;code&gt;N&lt;/code&gt;的方法數量&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
@@ -1025,7 +1025,7 @@
             <category>LIS</category>
             <category>LDS</category>
             <pubDate>Tue, 09 Mar 2021 20:52:38 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11790-murcias-skyline&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11790-murcias-skyline&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-11790&#34;&gt;UVa 11790 - Murcia&#39;s Skyline&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11790-murcias-skyline&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11790-murcias-skyline&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/117/11790.pdf&#34;&gt;UVa 11790 - Murcia&#39;s Skyline&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;有&lt;code&gt;N&lt;/code&gt;棟建築，每棟建築有&lt;code&gt;高度h&lt;/code&gt;與&lt;code&gt;寬度n&lt;/code&gt;&lt;br /&gt;
 你需要依照高度找出從左至右的&lt;code&gt;longest increasing subsequence&lt;/code&gt;與&lt;code&gt;longest decreasing subsequence&lt;/code&gt;&lt;br /&gt;
@@ -1092,7 +1092,7 @@
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考資料&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考資料&#34;&gt;#&lt;/a&gt; 參考資料&lt;/h1&gt;
 &lt;p&gt;&lt;a href=&#34;https://www.pinghenotes.com/UVa-11456-Trainsorting/&#34;&gt;https://www.pinghenotes.com/UVa-11456-Trainsorting/&lt;/a&gt;&lt;br /&gt;
-&lt;a href=&#34;https://summon528.github.io/2017/12/05/UVA-11790-Murcia-s-Skyline/&#34;&gt;https://summon528.github.io/2017/12/05/UVA-11790-Murcia-s-Skyline/&lt;/a&gt;&lt;/p&gt;
+&lt;a href=&#34;https://web.archive.org/web/20200920181629/https://summon528.github.io/2017/12/05/UVA-11790-Murcia-s-Skyline/&#34;&gt;https://summon528.github.io/2017/12/05/UVA-11790-Murcia-s-Skyline/&lt;/a&gt;（網頁典藏）&lt;/p&gt;
  ]]></description>
         </item>
         <item>
@@ -1175,7 +1175,7 @@
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考資料&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考資料&#34;&gt;#&lt;/a&gt; 參考資料&lt;/h1&gt;
 &lt;p&gt;&lt;a href=&#34;https://yuihuang.com/dp-lis/&#34;&gt;https://yuihuang.com/dp-lis/&lt;/a&gt;&lt;br /&gt;
-&lt;a href=&#34;http://web.ntnu.edu.tw/~algo/Subsequence.html&#34;&gt;http://web.ntnu.edu.tw/~algo/Subsequence.html&lt;/a&gt;&lt;/p&gt;
+&lt;a href=&#34;https://web.ntnu.edu.tw/~algo/Subsequence.html&#34;&gt;http://web.ntnu.edu.tw/~algo/Subsequence.html&lt;/a&gt;&lt;/p&gt;
  ]]></description>
         </item>
         <item>
@@ -1187,7 +1187,7 @@
             <category>DP</category>
             <category>LIS</category>
             <pubDate>Mon, 08 Mar 2021 22:06:43 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11456-trainsorting&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11456-trainsorting&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-11456&#34;&gt;UVa 11456 - Trainsorting&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11456-trainsorting&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11456-trainsorting&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/114/11456.pdf&#34;&gt;UVa 11456 - Trainsorting&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;一節車廂可以選擇放在火車頭或火車尾&lt;br /&gt;
 車廂必須按照重量由重到輕從火車頭開始排列&lt;br /&gt;
@@ -1265,7 +1265,7 @@
             <category>UVa</category>
             <category>DP</category>
             <pubDate>Wed, 03 Mar 2021 21:03:39 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11420-chest-of-drawers&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11420-chest-of-drawers&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-11420&#34;&gt;UVa 11420 - Chest of Drawers&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11420-chest-of-drawers&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11420-chest-of-drawers&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/114/11420.pdf&#34;&gt;UVa 11420 - Chest of Drawers&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;題目中的櫃子由數個抽屜堆疊而成，但是這種櫃子有安全上的疑慮&lt;br /&gt;
 若你將一個抽屜完全抽出，那你能拿到下一層抽屜的東西&lt;br /&gt;
@@ -1370,7 +1370,7 @@
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;	return&lt;/span&gt;&lt;span style=&#34;color:#2F798A;--shiki-dark:#4C9A91&#34;&gt; 0&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考資料&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考資料&#34;&gt;#&lt;/a&gt; 參考資料&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.larrysprognotes.com/UVa-11420/&#34;&gt;https://www.larrysprognotes.com/UVa-11420/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://larrylai.dev/UVa-11420/&#34;&gt;https://www.larrysprognotes.com/UVa-11420/&lt;/a&gt;&lt;/p&gt;
  ]]></description>
         </item>
         <item>
@@ -1381,7 +1381,7 @@
             <category>UVa</category>
             <category>DP</category>
             <pubDate>Tue, 02 Mar 2021 19:37:52 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10912-simple-minded-hashing&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10912-simple-minded-hashing&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-10912&#34;&gt;UVa 10912 - Simple Minded Hashing&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10912-simple-minded-hashing&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10912-simple-minded-hashing&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/109/10912.pdf&#34;&gt;UVa 10912 - Simple Minded Hashing&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;題目定義一個&lt;code&gt;hashing&lt;/code&gt;函數，它是由小寫英文字母的嚴格遞增字串組成，函數值為英文字母的編號數之合&lt;br /&gt;
 求長度為&lt;code&gt;L&lt;/code&gt;，函數值為&lt;code&gt;S&lt;/code&gt;時的可能組數&lt;/p&gt;
@@ -1448,7 +1448,7 @@ L = 3, S = 10&lt;br /&gt;
             <category>UVa</category>
             <category>DP</category>
             <pubDate>Mon, 01 Mar 2021 00:14:09 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10003-cutting-sticks&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10003-cutting-sticks&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-10003&#34;&gt;UVa 10003 - Cutting Sticks&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10003-cutting-sticks&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10003-cutting-sticks&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/100/10003.pdf&#34;&gt;UVa 10003 - Cutting Sticks&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;你需要將一條木頭特定的點切割，每次cost木頭當前的長度，求最小的切割cost&lt;/p&gt;
 &lt;p&gt;例如:&lt;br /&gt;
@@ -1557,7 +1557,7 @@ input:&lt;br /&gt;
             <category>UVa</category>
             <category>DP</category>
             <pubDate>Thu, 25 Feb 2021 20:31:31 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10943-how-do-you-add&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10943-how-do-you-add&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-10943&#34;&gt;UVa 10943 - How do you add&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10943-how-do-you-add&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10943-how-do-you-add&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/109/10943.pdf&#34;&gt;UVa 10943 - How do you add&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;你需要解決一個計算的問題&lt;br /&gt;
 給一個最大數&lt;code&gt;N&lt;/code&gt;，由小於&lt;code&gt;N&lt;/code&gt;的數中取&lt;code&gt;K&lt;/code&gt;個數加至&lt;code&gt;N&lt;/code&gt;，求有幾種加法?&lt;/p&gt;
@@ -1598,7 +1598,7 @@ input:&lt;br /&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;	return&lt;/span&gt;&lt;span style=&#34;color:#2F798A;--shiki-dark:#4C9A91&#34;&gt; 0&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考資料&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考資料&#34;&gt;#&lt;/a&gt; 參考資料&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.larrysprognotes.com/UVa-10943/&#34;&gt;https://www.larrysprognotes.com/UVa-10943/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://larrylai.dev/UVa-10943/&#34;&gt;https://www.larrysprognotes.com/UVa-10943/&lt;/a&gt;&lt;/p&gt;
  ]]></description>
         </item>
         <item>
@@ -1609,7 +1609,7 @@ input:&lt;br /&gt;
             <category>UVa</category>
             <category>DP</category>
             <pubDate>Thu, 25 Feb 2021 15:57:16 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10721-bar-codes&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10721-bar-codes&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-10721&#34;&gt;UVa 10721 - Bar Codes&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10721-bar-codes&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10721-bar-codes&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/107/10721.pdf&#34;&gt;UVa 10721 - Bar Codes&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;&lt;code&gt;bar-code&lt;/code&gt;是由黑色及白色線條組成的，相鄰所有同顏色的線條視為一個區域&lt;br /&gt;
 有一個算法&lt;code&gt;BC(N, K, M)&lt;/code&gt;，代表總共有&lt;code&gt;N&lt;/code&gt;條線，&lt;code&gt;K&lt;/code&gt;個區域，每個區域最多有&lt;code&gt;M&lt;/code&gt;條線&lt;br /&gt;
@@ -1683,7 +1683,7 @@ input:&lt;br /&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考資料&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考資料&#34;&gt;#&lt;/a&gt; 參考資料&lt;/h1&gt;
 &lt;p&gt;&lt;a href=&#34;https://blog.csdn.net/mobius_strip/article/details/45092387&#34;&gt;https://blog.csdn.net/mobius_strip/article/details/45092387&lt;/a&gt;&lt;br /&gt;
-&lt;a href=&#34;https://summon528.github.io/2017/12/13/UVA-10721-Bar-Codes/&#34;&gt;https://summon528.github.io/2017/12/13/UVA-10721-Bar-Codes/&lt;/a&gt;&lt;/p&gt;
+&lt;a href=&#34;https://web.archive.org/web/20200920181631/https://summon528.github.io/2017/12/13/UVA-10721-Bar-Codes/&#34;&gt;https://summon528.github.io/2017/12/13/UVA-10721-Bar-Codes/&lt;/a&gt;（網頁典藏）&lt;/p&gt;
  ]]></description>
         </item>
         <item>
@@ -1695,7 +1695,7 @@ input:&lt;br /&gt;
             <category>DP</category>
             <category>vector</category>
             <pubDate>Wed, 24 Feb 2021 17:52:04 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10337-flight-planner&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10337-flight-planner&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-10337&#34;&gt;UVa 10337 - Flight Planner&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10337-flight-planner&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10337-flight-planner&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/103/10337.pdf&#34;&gt;UVa 10337 - Flight Planner&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;你需要為一架飛機規劃最省油的路線 (從&lt;code&gt;起點(0, 0)&lt;/code&gt;到&lt;code&gt;終點(0, X)&lt;/code&gt;)&lt;br /&gt;
 飛機有3種飛行方式&lt;/p&gt;
@@ -1776,7 +1776,7 @@ input:&lt;br /&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;	return&lt;/span&gt;&lt;span style=&#34;color:#2F798A;--shiki-dark:#4C9A91&#34;&gt; 0&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考資料&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考資料&#34;&gt;#&lt;/a&gt; 參考資料&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://summon528.github.io/2017/12/13/UVA-10337-Flight-Planner/&#34;&gt;https://summon528.github.io/2017/12/13/UVA-10337-Flight-Planner/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://web.archive.org/web/20200920181631/https://summon528.github.io/2017/12/13/UVA-10337-Flight-Planner/&#34;&gt;https://summon528.github.io/2017/12/13/UVA-10337-Flight-Planner/&lt;/a&gt;（網頁典藏）&lt;/p&gt;
  ]]></description>
         </item>
     </channel>

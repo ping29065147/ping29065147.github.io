@@ -11,36 +11,36 @@
         <category>UVa</category>
         <category>DP</category>
         <category>vector</category>
+        <category>Floyd-Warshall</category>
         <category>stack</category>
         <category>queue</category>
-        <category>Floyd-Warshall</category>
         <category>string</category>
-        <category>dfs</category>
+        <category>map</category>
         <category>Closest Pair</category>
         <category>DNC</category>
-        <category>map</category>
-        <category>Coin Change</category>
+        <category>dfs</category>
         <category>topological sort</category>
-        <category>LIS</category>
-        <category>LDS</category>
-        <category>greedy</category>
-        <category>unordered set</category>
-        <category>bellman</category>
+        <category>Coin Change</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
+        <category>unordered set</category>
+        <category>bellman</category>
         <category>Minimum cost</category>
+        <category>LIS</category>
+        <category>LDS</category>
+        <category>greedy</category>
         <category>knapsack</category>
-        <category>bfs</category>
         <category>Kadane&#39;s Algorithm</category>
+        <category>bfs</category>
         <category>articulation point</category>
         <category>bridge</category>
         <category>priority queue</category>
-        <category>dijkstra</category>
         <category>bcc</category>
-        <category>set</category>
+        <category>dijkstra</category>
         <category>Convex Hull</category>
         <category>Andrew&#39;s Monotone Chain</category>
+        <category>set</category>
         <category>union find</category>
         <category>kruskcal</category>
         <category>merge sort</category>
@@ -49,17 +49,17 @@
         <category>unordered_map</category>
         <category>list</category>
         <category>deque</category>
-        <category>Paper Reading</category>
-        <category>VR</category>
-        <category>Information Security</category>
-        <category>Big Data</category>
-        <category>Java</category>
-        <category>Gobang</category>
         <category>A=B</category>
         <category>steam</category>
-        <category>LeetCode</category>
-        <category>tree</category>
+        <category>Java</category>
+        <category>Gobang</category>
         <category>LARP</category>
+        <category>Paper Reading</category>
+        <category>VR</category>
+        <category>LeetCode</category>
+        <category>Information Security</category>
+        <category>Big Data</category>
+        <category>tree</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/leetcode/LeetCode-20-Valid-Parentheses/</guid>
             <title>LeetCode 20. Valid Parentheses</title>
@@ -108,7 +108,7 @@
             <category>UVa</category>
             <category>stack</category>
             <pubDate>Tue, 22 Dec 2020 00:57:47 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-673-parentheses-balance&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-673-parentheses-balance&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-673&#34;&gt;UVa 673 - Parentheses Balance&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-673-parentheses-balance&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-673-parentheses-balance&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/6/673.pdf&#34;&gt;UVa 673 - Parentheses Balance&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;有一個包含&lt;code&gt;[&lt;/code&gt;、&lt;code&gt;]&lt;/code&gt;、&lt;code&gt;(&lt;/code&gt;、&lt;code&gt;)&lt;/code&gt;這四種符號的字串，你需要判斷此字串是否符合以下規則&lt;/p&gt;
 &lt;ol&gt;
@@ -186,7 +186,7 @@
             <category>topological sort</category>
             <category>unordered set</category>
             <pubDate>Wed, 16 Dec 2020 18:08:06 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-200-rare-order&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-200-rare-order&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-200&#34;&gt;UVa 200 - Rare Order&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-200-rare-order&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-200-rare-order&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/2/200.pdf&#34;&gt;UVa 200 - Rare Order&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;有一本書，裡面的文字是英文字母，但排列字典序與英文字典序不同&lt;br /&gt;
 求該書的字典序為何&lt;/p&gt;
@@ -260,7 +260,7 @@
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;	return&lt;/span&gt;&lt;span style=&#34;color:#2F798A;--shiki-dark:#4C9A91&#34;&gt; 0&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考資料&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考資料&#34;&gt;#&lt;/a&gt; 參考資料&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.larrysprognotes.com/UVa%20-%20200/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%20200/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://larrylai.dev/UVa-200/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%20200/&lt;/a&gt;&lt;/p&gt;
  ]]></description>
         </item>
         <item>
@@ -273,7 +273,7 @@
             <category>stack</category>
             <category>queue</category>
             <pubDate>Wed, 09 Dec 2020 22:04:50 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10172-the-lonesome-cargo-distributor&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10172-the-lonesome-cargo-distributor&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-10172&#34;&gt;UVa 10172 - The Lonesome Cargo Distributor&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10172-the-lonesome-cargo-distributor&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10172-the-lonesome-cargo-distributor&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/101/10172.pdf&#34;&gt;UVa 10172 - The Lonesome Cargo Distributor&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;有一輛貨車跟數個站點，貨車與站點的容量有限制&lt;/p&gt;
 &lt;p&gt;貨車每到一個站會執行以下動作&lt;/p&gt;
@@ -365,7 +365,7 @@
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;	return&lt;/span&gt;&lt;span style=&#34;color:#2F798A;--shiki-dark:#4C9A91&#34;&gt; 0&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考資料&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考資料&#34;&gt;#&lt;/a&gt; 參考資料&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.larrysprognotes.com/UVa%20-%2010172/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%2010172/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://larrylai.dev/UVa-10172/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%2010172/&lt;/a&gt;&lt;/p&gt;
  ]]></description>
         </item>
         <item>
@@ -377,7 +377,7 @@
             <category>stack</category>
             <category>dfs</category>
             <pubDate>Tue, 08 Dec 2020 21:48:47 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-732-anagrams-by-stack&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-732-anagrams-by-stack&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-732&#34;&gt;UVa 732 - Anagrams by Stack&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-732-anagrams-by-stack&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-732-anagrams-by-stack&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/7/732.pdf&#34;&gt;UVa 732 - Anagrams by Stack&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;給你兩個字串及一個&lt;code&gt;stack&lt;/code&gt;，找出所有能使前者變成後者的所有&lt;code&gt;input&lt;/code&gt;、&lt;code&gt;output&lt;/code&gt;組合&lt;/p&gt;
 &lt;hr /&gt;
@@ -485,7 +485,7 @@
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;	&lt;/span&gt;&lt;span style=&#34;color:#1e754f;--shiki-dark:#4d9375&#34;&gt;}&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考資料&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考資料&#34;&gt;#&lt;/a&gt; 參考資料&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.larrysprognotes.com/UVa%20-%20732/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%20732/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://larrylai.dev/UVa-732/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%20732/&lt;/a&gt;&lt;/p&gt;
  ]]></description>
         </item>
         <item>
@@ -496,7 +496,7 @@
             <category>UVa</category>
             <category>stack</category>
             <pubDate>Tue, 08 Dec 2020 00:30:48 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-514-rails&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-514-rails&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-514&#34;&gt;UVa 514 - Rails&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-514-rails&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-514-rails&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/5/514.pdf&#34;&gt;UVa 514 - Rails&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;有一個火車站，出去及進來都只有一條路&lt;br /&gt;
 有一對列按照編號順序排列的火車&lt;br /&gt;
@@ -554,7 +554,7 @@
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;	return&lt;/span&gt;&lt;span style=&#34;color:#2F798A;--shiki-dark:#4C9A91&#34;&gt; 0&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考資料&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考資料&#34;&gt;#&lt;/a&gt; 參考資料&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.larrysprognotes.com/UVa%20-%20514/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%20514/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://larrylai.dev/UVa-514/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%20514/&lt;/a&gt;&lt;/p&gt;
  ]]></description>
         </item>
     </channel>

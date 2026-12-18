@@ -11,36 +11,36 @@
         <category>UVa</category>
         <category>DP</category>
         <category>vector</category>
+        <category>Floyd-Warshall</category>
         <category>stack</category>
         <category>queue</category>
-        <category>Floyd-Warshall</category>
         <category>string</category>
-        <category>dfs</category>
+        <category>map</category>
         <category>Closest Pair</category>
         <category>DNC</category>
-        <category>map</category>
-        <category>Coin Change</category>
+        <category>dfs</category>
         <category>topological sort</category>
-        <category>LIS</category>
-        <category>LDS</category>
-        <category>greedy</category>
-        <category>unordered set</category>
-        <category>bellman</category>
+        <category>Coin Change</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
+        <category>unordered set</category>
+        <category>bellman</category>
         <category>Minimum cost</category>
+        <category>LIS</category>
+        <category>LDS</category>
+        <category>greedy</category>
         <category>knapsack</category>
-        <category>bfs</category>
         <category>Kadane&#39;s Algorithm</category>
+        <category>bfs</category>
         <category>articulation point</category>
         <category>bridge</category>
         <category>priority queue</category>
-        <category>dijkstra</category>
         <category>bcc</category>
-        <category>set</category>
+        <category>dijkstra</category>
         <category>Convex Hull</category>
         <category>Andrew&#39;s Monotone Chain</category>
+        <category>set</category>
         <category>union find</category>
         <category>kruskcal</category>
         <category>merge sort</category>
@@ -49,17 +49,17 @@
         <category>unordered_map</category>
         <category>list</category>
         <category>deque</category>
-        <category>Paper Reading</category>
-        <category>VR</category>
-        <category>Information Security</category>
-        <category>Big Data</category>
-        <category>Java</category>
-        <category>Gobang</category>
         <category>A=B</category>
         <category>steam</category>
-        <category>LeetCode</category>
-        <category>tree</category>
+        <category>Java</category>
+        <category>Gobang</category>
         <category>LARP</category>
+        <category>Paper Reading</category>
+        <category>VR</category>
+        <category>LeetCode</category>
+        <category>Information Security</category>
+        <category>Big Data</category>
+        <category>tree</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/UVa-10800-Not-That-Kind-of-Graph/</guid>
             <title>UVa 10800 - Not That Kind of Graph</title>
@@ -69,7 +69,7 @@
             <category>vector</category>
             <category>string</category>
             <pubDate>Sat, 02 Apr 2022 21:39:35 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10800-not-that-kind-of-graph&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10800-not-that-kind-of-graph&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-10800&#34;&gt;UVa 10800 - Not That Kind of Graph&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10800-not-that-kind-of-graph&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10800-not-that-kind-of-graph&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/108/10800.pdf&#34;&gt;UVa 10800 - Not That Kind of Graph&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;給一個由&lt;code&gt;R&lt;/code&gt;、&lt;code&gt;F&lt;/code&gt;、&lt;code&gt;C&lt;/code&gt;組成的字串，使用&lt;code&gt;/&lt;/code&gt;、&lt;code&gt;\&lt;/code&gt;、&lt;code&gt;_&lt;/code&gt;畫出圖表&lt;/p&gt;
 &lt;ol&gt;
@@ -165,7 +165,7 @@
             <category>string</category>
             <category>unordered_map</category>
             <pubDate>Sat, 02 Apr 2022 15:33:44 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-118-mutant-flatworld-explorers&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-118-mutant-flatworld-explorers&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-118&#34;&gt;UVa 118 - Mutant Flatworld Explorers&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-118-mutant-flatworld-explorers&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-118-mutant-flatworld-explorers&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/1/118.pdf&#34;&gt;UVa 118 - Mutant Flatworld Explorers&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;給一個&lt;code&gt;x * y&lt;/code&gt;大小的棋盤與機器人的位置與朝向&lt;br /&gt;
 再經過一連串的指令後，求機器人最後的位置與朝向&lt;br /&gt;
@@ -259,7 +259,7 @@
             <category>string</category>
             <category>dfs</category>
             <pubDate>Wed, 27 Jan 2021 14:41:34 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10267-graphical-editor&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10267-graphical-editor&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-10267&#34;&gt;UVa 10267 - Graphical Editor&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10267-graphical-editor&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10267-graphical-editor&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/102/10267.pdf&#34;&gt;UVa 10267 - Graphical Editor&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;你需要實做一個編輯圖像的程式&lt;/p&gt;
 &lt;hr /&gt;
@@ -390,7 +390,7 @@
             <category>UVa</category>
             <category>string</category>
             <pubDate>Tue, 26 Jan 2021 21:01:52 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-389-basically-speaking&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-389-basically-speaking&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-389&#34;&gt;UVa 389 - Basically Speaking&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-389-basically-speaking&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-389-basically-speaking&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/3/389.pdf&#34;&gt;UVa 389 - Basically Speaking&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;給一串數字，並告訴你它是&lt;code&gt;n&lt;/code&gt;進位的數字，將它轉為&lt;code&gt;m&lt;/code&gt;進位的數字，並遵守以下規則:&lt;/p&gt;
 &lt;ol&gt;
@@ -469,7 +469,7 @@
             <category>UVa</category>
             <category>string</category>
             <pubDate>Tue, 26 Jan 2021 16:43:57 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-458-the-decoder&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-458-the-decoder&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-458&#34;&gt;UVa 458 - The Decoder&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-458-the-decoder&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-458-the-decoder&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/4/458.pdf&#34;&gt;UVa 458 - The Decoder&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;你需要將一串亂碼解碼成正常句子&lt;/p&gt;
 &lt;hr /&gt;
@@ -513,7 +513,7 @@
             <category>Floyd-Warshall</category>
             <category>string</category>
             <pubDate>Sun, 24 Jan 2021 21:23:27 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-12319-edgetowns-traffic-jams&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-12319-edgetowns-traffic-jams&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-12319&#34;&gt;UVa 12319 - Edgetown&#39;s Traffic Jams&#39;&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-12319-edgetowns-traffic-jams&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-12319-edgetowns-traffic-jams&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/123/12319.pdf&#34;&gt;UVa 12319 - Edgetown&#39;s Traffic Jams&#39;&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;給一張無向圖，一張有像圖&lt;br /&gt;
 求有像圖中任兩點的距離不能大於無向圖中任兩點距離的&lt;code&gt;a&lt;/code&gt;倍+&lt;code&gt;b&lt;/code&gt;&lt;/p&gt;
@@ -610,7 +610,7 @@
             <category>string</category>
             <category>map</category>
             <pubDate>Mon, 11 Jan 2021 21:29:26 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10415-eb-alto-saxophone-player&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10415-eb-alto-saxophone-player&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-10415&#34;&gt;UVa 10415 - Eb Alto Saxophone Player&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10415-eb-alto-saxophone-player&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10415-eb-alto-saxophone-player&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/104/10415.pdf&#34;&gt;UVa 10415 - Eb Alto Saxophone Player&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;你喜歡薩克斯風嗎?&lt;br /&gt;
 寫一個程式計算彈奏一段旋律，每根手指的按壓次數&lt;/p&gt;
@@ -704,7 +704,7 @@
             <category>vector</category>
             <category>string</category>
             <pubDate>Mon, 11 Jan 2021 21:11:22 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10188-automated-judge-script&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10188-automated-judge-script&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-10188&#34;&gt;UVa 10188 - Automated Judge Script&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10188-automated-judge-script&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10188-automated-judge-script&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/101/10188.pdf&#34;&gt;UVa 10188 - Automated Judge Script&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;程式競賽的評審很嚴格但又很懶散，他們希望能少一點工作及多一點錯誤答案&lt;br /&gt;
 你需要寫一個自動化的評審系統，根據標準答案及回答，給出:&lt;br /&gt;
@@ -803,7 +803,7 @@
             <category>dfs</category>
             <category>articulation point</category>
             <pubDate>Fri, 18 Dec 2020 22:11:02 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-315-network&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-315-network&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-315&#34;&gt;UVa 315 - Network&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-315-network&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-315-network&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/3/315.pdf&#34;&gt;UVa 315 - Network&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;給一個點皆連通的無向圖&lt;br /&gt;
 求&lt;code&gt;割點(Articulation Points&lt;/code&gt;的數量&lt;/p&gt;
@@ -897,7 +897,7 @@
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;	return&lt;/span&gt;&lt;span style=&#34;color:#2F798A;--shiki-dark:#4C9A91&#34;&gt; 0&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考資料&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考資料&#34;&gt;#&lt;/a&gt; 參考資料&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.larrysprognotes.com/UVa%20-%20315/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%20315/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://larrylai.dev/UVa-315/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%20315/&lt;/a&gt;&lt;/p&gt;
  ]]></description>
         </item>
         <item>
@@ -910,7 +910,7 @@
             <category>dfs</category>
             <category>topological sort</category>
             <pubDate>Fri, 18 Dec 2020 16:49:59 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-872-ordering&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-872-ordering&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-872&#34;&gt;UVa 872 - Ordering&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-872-ordering&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-872-ordering&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/8/872.pdf&#34;&gt;UVa 872 - Ordering&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;題目給數個字母及排列順序&lt;br /&gt;
 求所有的可能排序&lt;/p&gt;
@@ -1001,7 +1001,7 @@
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;	return&lt;/span&gt;&lt;span style=&#34;color:#2F798A;--shiki-dark:#4C9A91&#34;&gt; 0&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考資料&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考資料&#34;&gt;#&lt;/a&gt; 參考資料&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.larrysprognotes.com/UVa%20-%20872/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%20872/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://larrylai.dev/UVa-872/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%20872/&lt;/a&gt;&lt;/p&gt;
  ]]></description>
         </item>
     </channel>

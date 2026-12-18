@@ -416,7 +416,7 @@
   content: "\e6c1";
 }
 .i-star:before,
-.page .body h3 .anchor::before {
+.page .body :is(h1,h2,h3,h4,h5,h6):where(h3:not([data-depth]),[data-depth="3"]) .anchor::before {
   content: "\f0d4";
 }
 .i-link-alt:before {
@@ -445,7 +445,7 @@
   content: "\f03e";
 }
 .i-sakura:before,
-.page .body h1 .anchor::before {
+.page .body :is(h1,h2,h3,h4,h5,h6):where(h1:not([data-depth]),[data-depth="1"]) .anchor::before {
   content: "\e695";
 }
 .i-tag:before {
@@ -519,7 +519,7 @@
   content: "\f013";
 }
 .i-heartbeat:before,
-.page .body h2 .anchor::before {
+.page .body :is(h1,h2,h3,h4,h5,h6):where(h2:not([data-depth]),[data-depth="2"]) .anchor::before {
   content: "\f017";
 }
 .i-search:before {
@@ -705,18 +705,18 @@ body.loaded::-webkit-scrollbar-thumb {
   background-color: var(--color-pink-light);
 }
 .rotate,
-.page .body h1 .anchor::before {
+.page .body :is(h1,h2,h3,h4,h5,h6):where(h1:not([data-depth]),[data-depth="1"]) .anchor::before {
   animation: rotate 6s linear infinite;
 }
 .rotate.stop-animation {
   animation-play-state: paused;
 }
 .beat,
-.page .body h2 .anchor::before {
+.page .body :is(h1,h2,h3,h4,h5,h6):where(h2:not([data-depth]),[data-depth="2"]) .anchor::before {
   animation: beat 1.33s ease-in-out infinite;
 }
 .flash,
-.page .body h3 .anchor::before {
+.page .body :is(h1,h2,h3,h4,h5,h6):where(h3:not([data-depth]),[data-depth="3"]) .anchor::before {
   animation: flash 6s cubic-bezier(0.22, 0.61, 0.36, 1) infinite;
 }
 .shake,
@@ -3180,26 +3180,26 @@ use.stop-animation {
   .post.block {
     padding: initial !important;
   }
-  .md h1,
-  .md h2,
-  .md h3,
-  .md h4,
-  .md h5,
-  .md h6 {
+  .md :is(h1,h2,h3,h4,h5,h6):where(h1:not([data-depth]),[data-depth="1"]),
+  .md :is(h1,h2,h3,h4,h5,h6):where(h2:not([data-depth]),[data-depth="2"]),
+  .md :is(h1,h2,h3,h4,h5,h6):where(h3:not([data-depth]),[data-depth="3"]),
+  .md :is(h1,h2,h3,h4,h5,h6):where(h4:not([data-depth]),[data-depth="4"]),
+  .md :is(h1,h2,h3,h4,h5,h6):where(h5:not([data-depth]),[data-depth="5"]),
+  .md :is(h1,h2,h3,h4,h5,h6):where(h6:not([data-depth]),[data-depth="6"]) {
     padding-left: 1.25rem;
   }
-  .md .note h1,
-  .md .tabs .tab-content .tab-pane h1,
-  .md .note h2,
-  .md .tabs .tab-content .tab-pane h2,
-  .md .note h3,
-  .md .tabs .tab-content .tab-pane h3,
-  .md .note h4,
-  .md .tabs .tab-content .tab-pane h4,
-  .md .note h5,
-  .md .tabs .tab-content .tab-pane h5,
-  .md .note h6,
-  .md .tabs .tab-content .tab-pane h6 {
+  .md .note :is(h1,h2,h3,h4,h5,h6):where(h1:not([data-depth]),[data-depth="1"]),
+  .md .tabs .tab-content .tab-pane :is(h1,h2,h3,h4,h5,h6):where(h1:not([data-depth]),[data-depth="1"]),
+  .md .note :is(h1,h2,h3,h4,h5,h6):where(h2:not([data-depth]),[data-depth="2"]),
+  .md .tabs .tab-content .tab-pane :is(h1,h2,h3,h4,h5,h6):where(h2:not([data-depth]),[data-depth="2"]),
+  .md .note :is(h1,h2,h3,h4,h5,h6):where(h3:not([data-depth]),[data-depth="3"]),
+  .md .tabs .tab-content .tab-pane :is(h1,h2,h3,h4,h5,h6):where(h3:not([data-depth]),[data-depth="3"]),
+  .md .note :is(h1,h2,h3,h4,h5,h6):where(h4:not([data-depth]),[data-depth="4"]),
+  .md .tabs .tab-content .tab-pane :is(h1,h2,h3,h4,h5,h6):where(h4:not([data-depth]),[data-depth="4"]),
+  .md .note :is(h1,h2,h3,h4,h5,h6):where(h5:not([data-depth]),[data-depth="5"]),
+  .md .tabs .tab-content .tab-pane :is(h1,h2,h3,h4,h5,h6):where(h5:not([data-depth]),[data-depth="5"]),
+  .md .note :is(h1,h2,h3,h4,h5,h6):where(h6:not([data-depth]),[data-depth="6"]),
+  .md .tabs .tab-content .tab-pane :is(h1,h2,h3,h4,h5,h6):where(h6:not([data-depth]),[data-depth="6"]) {
     margin: 0 0.3125rem;
   }
   .md img,
@@ -4486,22 +4486,22 @@ use.stop-animation {
     left: -0.1875rem;
   }
 }
-.page .body h1 .anchor::before {
+.page .body :is(h1,h2,h3,h4,h5,h6):where(h1:not([data-depth]),[data-depth="1"]) .anchor::before {
   font-size: 0.875em;
   margin-top: 0.15rem;
   color: #ffc0cb;
   left: -1.875rem;
 }
 @media (max-width: 567px) {
-  .page .body h1 .anchor::before {
+  .page .body :is(h1,h2,h3,h4,h5,h6):where(h1:not([data-depth]),[data-depth="1"]) .anchor::before {
     left: -0.3125rem;
   }
 }
-.page .body h2 .anchor::before {
+.page .body :is(h1,h2,h3,h4,h5,h6):where(h2:not([data-depth]),[data-depth="2"]) .anchor::before {
   font-size: 0.8125em;
   color: var(--color-pink);
 }
-.page .body h3 .anchor::before {
+.page .body :is(h1,h2,h3,h4,h5,h6):where(h3:not([data-depth]),[data-depth="3"]) .anchor::before {
   font-size: 0.75em;
   color: var(--color-orange);
 }

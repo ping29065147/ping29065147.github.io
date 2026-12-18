@@ -11,36 +11,36 @@
         <category>UVa</category>
         <category>DP</category>
         <category>vector</category>
+        <category>Floyd-Warshall</category>
         <category>stack</category>
         <category>queue</category>
-        <category>Floyd-Warshall</category>
         <category>string</category>
-        <category>dfs</category>
+        <category>map</category>
         <category>Closest Pair</category>
         <category>DNC</category>
-        <category>map</category>
-        <category>Coin Change</category>
+        <category>dfs</category>
         <category>topological sort</category>
-        <category>LIS</category>
-        <category>LDS</category>
-        <category>greedy</category>
-        <category>unordered set</category>
-        <category>bellman</category>
+        <category>Coin Change</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
+        <category>unordered set</category>
+        <category>bellman</category>
         <category>Minimum cost</category>
+        <category>LIS</category>
+        <category>LDS</category>
+        <category>greedy</category>
         <category>knapsack</category>
-        <category>bfs</category>
         <category>Kadane&#39;s Algorithm</category>
+        <category>bfs</category>
         <category>articulation point</category>
         <category>bridge</category>
         <category>priority queue</category>
-        <category>dijkstra</category>
         <category>bcc</category>
-        <category>set</category>
+        <category>dijkstra</category>
         <category>Convex Hull</category>
         <category>Andrew&#39;s Monotone Chain</category>
+        <category>set</category>
         <category>union find</category>
         <category>kruskcal</category>
         <category>merge sort</category>
@@ -49,17 +49,17 @@
         <category>unordered_map</category>
         <category>list</category>
         <category>deque</category>
-        <category>Paper Reading</category>
-        <category>VR</category>
-        <category>Information Security</category>
-        <category>Big Data</category>
-        <category>Java</category>
-        <category>Gobang</category>
         <category>A=B</category>
         <category>steam</category>
-        <category>LeetCode</category>
-        <category>tree</category>
+        <category>Java</category>
+        <category>Gobang</category>
         <category>LARP</category>
+        <category>Paper Reading</category>
+        <category>VR</category>
+        <category>LeetCode</category>
+        <category>Information Security</category>
+        <category>Big Data</category>
+        <category>tree</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/UVa-165-Stamps/</guid>
             <title>UVa 165 - Stamps</title>
@@ -69,7 +69,7 @@
             <category>vector</category>
             <category>map</category>
             <pubDate>Sat, 06 Feb 2021 15:46:06 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-165-stamps&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-165-stamps&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-165&#34;&gt;UVa 165 - Stamps&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-165-stamps&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-165-stamps&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/1/165.pdf&#34;&gt;UVa 165 - Stamps&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;有&lt;code&gt;k&lt;/code&gt;種面額郵票，每張明信片上最多能貼&lt;code&gt;h&lt;/code&gt;張郵票&lt;br /&gt;
 &lt;code&gt;n(h, k)&lt;/code&gt;代表從&lt;code&gt;k&lt;/code&gt;種面額中選擇至多&lt;code&gt;h&lt;/code&gt;張郵票，使得可以組成面額為&lt;code&gt;1 2 3 4 ... n&lt;/code&gt;的連續整數明信片&lt;br /&gt;
@@ -179,7 +179,7 @@
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;	return&lt;/span&gt;&lt;span style=&#34;color:#2F798A;--shiki-dark:#4C9A91&#34;&gt; 0&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考資料&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考資料&#34;&gt;#&lt;/a&gt; 參考資料&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://blog.enmingw32.dev/2018/09/15/UVa-165-Stamps/&#34;&gt;https://blog.enmingw32.dev/2018/09/15/UVa-165-Stamps/&lt;/a&gt;&lt;br /&gt;
+&lt;p&gt;https://blog.enmingw32.dev/2018/09/15/UVa-165-Stamps/（原連結失效，&lt;a href=&#34;https://tobygameac.blogspot.com/2013/08/uva-165-stamps.html&#34;&gt;同題解說&lt;/a&gt;）&lt;br /&gt;
 &lt;a href=&#34;https://blog.csdn.net/shuangde800/article/details/7755452&#34;&gt;https://blog.csdn.net/shuangde800/article/details/7755452&lt;/a&gt;&lt;/p&gt;
  ]]></description>
         </item>
@@ -190,10 +190,10 @@
             <category>C++</category>
             <category>UVa</category>
             <category>vector</category>
-            <category>dfs</category>
             <category>map</category>
+            <category>dfs</category>
             <pubDate>Sun, 31 Jan 2021 18:33:52 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-615-is-it-a-tree&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-615-is-it-a-tree&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-615&#34;&gt;UVa 615 - Is It A Tree&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-615-is-it-a-tree&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-615-is-it-a-tree&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/6/615.pdf&#34;&gt;UVa 615 - Is It A Tree&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;給你一串&lt;code&gt;node&lt;/code&gt;的連結關係，求是否為一個tree&lt;/p&gt;
 &lt;hr /&gt;
@@ -283,7 +283,7 @@
             <category>string</category>
             <category>map</category>
             <pubDate>Mon, 11 Jan 2021 21:29:26 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10415-eb-alto-saxophone-player&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10415-eb-alto-saxophone-player&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-10415&#34;&gt;UVa 10415 - Eb Alto Saxophone Player&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10415-eb-alto-saxophone-player&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10415-eb-alto-saxophone-player&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/104/10415.pdf&#34;&gt;UVa 10415 - Eb Alto Saxophone Player&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;你喜歡薩克斯風嗎?&lt;br /&gt;
 寫一個程式計算彈奏一段旋律，每根手指的按壓次數&lt;/p&gt;
@@ -376,7 +376,7 @@
             <category>UVa</category>
             <category>map</category>
             <pubDate>Sat, 05 Dec 2020 02:10:09 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11286-conformity&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11286-conformity&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-11286&#34;&gt;UVa 11286 – Conformity&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11286-conformity&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11286-conformity&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/112/11286.pdf&#34;&gt;UVa 11286 – Conformity&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;Waterloo大學的新生因為興趣不同，而選擇不同的課&lt;br /&gt;
 但學校希望他們選的課能盡量一樣，所以設置了一個獎項&lt;/p&gt;
@@ -445,7 +445,7 @@
             <category>UVa</category>
             <category>map</category>
             <pubDate>Sat, 05 Dec 2020 01:59:31 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10282-babelfish&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10282-babelfish&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-10282&#34;&gt;UVa 10282 - Babelfish&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10282-babelfish&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10282-babelfish&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/102/10282.pdf&#34;&gt;UVa 10282 - Babelfish&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;你剛剛移民到一個大城市，這裡的語言對你來說很陌生，幸運的是，你有一個字典&lt;br /&gt;
 寫一個程式將未知語言翻譯成英文&lt;/p&gt;
@@ -493,7 +493,7 @@
             <category>UVa</category>
             <category>map</category>
             <pubDate>Fri, 04 Dec 2020 02:03:14 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10226-hardwood-species&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10226-hardwood-species&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-10226&#34;&gt;UVa 10226 - Hardwood Species&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10226-hardwood-species&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10226-hardwood-species&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/102/10226.pdf&#34;&gt;UVa 10226 - Hardwood Species&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;計算每種樹的出現比例&lt;/p&gt;
 &lt;hr /&gt;
@@ -535,7 +535,7 @@
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;	return&lt;/span&gt;&lt;span style=&#34;color:#2F798A;--shiki-dark:#4C9A91&#34;&gt; 0&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考文章&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考文章&#34;&gt;#&lt;/a&gt; 參考文章:&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.larrysprognotes.com/UVa%20-%2010226/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%2010226/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://larrylai.dev/UVa-10226/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%2010226/&lt;/a&gt;&lt;/p&gt;
  ]]></description>
         </item>
     </channel>

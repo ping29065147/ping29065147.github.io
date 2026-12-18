@@ -11,36 +11,36 @@
         <category>UVa</category>
         <category>DP</category>
         <category>vector</category>
+        <category>Floyd-Warshall</category>
         <category>stack</category>
         <category>queue</category>
-        <category>Floyd-Warshall</category>
         <category>string</category>
-        <category>dfs</category>
+        <category>map</category>
         <category>Closest Pair</category>
         <category>DNC</category>
-        <category>map</category>
-        <category>Coin Change</category>
+        <category>dfs</category>
         <category>topological sort</category>
-        <category>LIS</category>
-        <category>LDS</category>
-        <category>greedy</category>
-        <category>unordered set</category>
-        <category>bellman</category>
+        <category>Coin Change</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
+        <category>unordered set</category>
+        <category>bellman</category>
         <category>Minimum cost</category>
+        <category>LIS</category>
+        <category>LDS</category>
+        <category>greedy</category>
         <category>knapsack</category>
-        <category>bfs</category>
         <category>Kadane&#39;s Algorithm</category>
+        <category>bfs</category>
         <category>articulation point</category>
         <category>bridge</category>
         <category>priority queue</category>
-        <category>dijkstra</category>
         <category>bcc</category>
-        <category>set</category>
+        <category>dijkstra</category>
         <category>Convex Hull</category>
         <category>Andrew&#39;s Monotone Chain</category>
+        <category>set</category>
         <category>union find</category>
         <category>kruskcal</category>
         <category>merge sort</category>
@@ -49,17 +49,17 @@
         <category>unordered_map</category>
         <category>list</category>
         <category>deque</category>
-        <category>Paper Reading</category>
-        <category>VR</category>
-        <category>Information Security</category>
-        <category>Big Data</category>
-        <category>Java</category>
-        <category>Gobang</category>
         <category>A=B</category>
         <category>steam</category>
-        <category>LeetCode</category>
-        <category>tree</category>
+        <category>Java</category>
+        <category>Gobang</category>
         <category>LARP</category>
+        <category>Paper Reading</category>
+        <category>VR</category>
+        <category>LeetCode</category>
+        <category>Information Security</category>
+        <category>Big Data</category>
+        <category>tree</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/UVa-11572-Unique-Snowflakes/</guid>
             <title>UVa 11572 - Unique Snowflakes</title>
@@ -68,7 +68,7 @@
             <category>UVa</category>
             <category>set</category>
             <pubDate>Sat, 05 Dec 2020 03:03:10 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11572-unique-snowflakes&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11572-unique-snowflakes&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-11572&#34;&gt;UVa 11572 - Unique Snowflakes&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11572-unique-snowflakes&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11572-unique-snowflakes&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/115/11572.pdf&#34;&gt;UVa 11572 - Unique Snowflakes&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;Emily有一個很酷的想法:包裝雪花並販售&lt;br /&gt;
 她設計了一個自動包裝雪花的機器&lt;br /&gt;
@@ -125,7 +125,7 @@
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;	return&lt;/span&gt;&lt;span style=&#34;color:#2F798A;--shiki-dark:#4C9A91&#34;&gt; 0&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考資料&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考資料&#34;&gt;#&lt;/a&gt; 參考資料&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.larrysprognotes.com/UVa%20-%2011572/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%2011572/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://larrylai.dev/UVa-11572/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%2011572/&lt;/a&gt;&lt;/p&gt;
  ]]></description>
         </item>
         <item>
@@ -136,7 +136,7 @@
             <category>UVa</category>
             <category>set</category>
             <pubDate>Sat, 05 Dec 2020 02:46:48 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11136-hoax-or-what&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11136-hoax-or-what&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-11136&#34;&gt;UVa 11136 - Hoax or what&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11136-hoax-or-what&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11136-hoax-or-what&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/111/11136.pdf&#34;&gt;UVa 11136 - Hoax or what&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;Mal-Wart超市正在進行促銷，以下是說明&lt;/p&gt;
 &lt;ul&gt;
@@ -191,7 +191,7 @@
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;	return&lt;/span&gt;&lt;span style=&#34;color:#2F798A;--shiki-dark:#4C9A91&#34;&gt; 0&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考資料&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考資料&#34;&gt;#&lt;/a&gt; 參考資料&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.larrysprognotes.com/UVa%20-%2011136/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%2011136/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://larrylai.dev/UVa-11136/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%2011136/&lt;/a&gt;&lt;/p&gt;
  ]]></description>
         </item>
         <item>
@@ -202,7 +202,7 @@
             <category>UVa</category>
             <category>set</category>
             <pubDate>Sat, 05 Dec 2020 02:25:55 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-978-lemmings-battle&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-978-lemmings-battle&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://vjudge.net/problem/UVA-978&#34;&gt;UVa 978 - Lemmings Battle&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-978-lemmings-battle&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-978-lemmings-battle&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/9/978.pdf&#34;&gt;UVa 978 - Lemmings Battle&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;兩個種族正在進行戰鬥，到底是綠色種族贏還是藍色種族贏呢?&lt;br /&gt;
 寫一個程式來判斷哪個種族獲得了勝利&lt;/p&gt;
@@ -282,7 +282,7 @@
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;	return&lt;/span&gt;&lt;span style=&#34;color:#2F798A;--shiki-dark:#4C9A91&#34;&gt; 0&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;h1 id=&#34;參考資料&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考資料&#34;&gt;#&lt;/a&gt; 參考資料&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.larrysprognotes.com/UVa%20-%20978/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%20978/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://larrylai.dev/UVa-978/&#34;&gt;https://www.larrysprognotes.com/UVa%20-%20978/&lt;/a&gt;&lt;/p&gt;
  ]]></description>
         </item>
     </channel>
