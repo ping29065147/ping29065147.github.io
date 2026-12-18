@@ -1,0 +1,10 @@
+.waline-preview{font-size:.9rem;color:var(--grey-6);padding:1rem 0}
+#comments{--waline-theme-color:#c54861;--waline-active-color:#ad3650;overflow-wrap:anywhere}
+#imgs{background:linear-gradient(135deg,#66798f,#b7a4b8)}
+.pagefind{--pagefind-ui-scale:.9;--pagefind-ui-primary:#b64258;--pagefind-ui-text:var(--text-color);--pagefind-ui-background:var(--grey-1);--pagefind-ui-border:var(--grey-4)}
+@media(max-width:700px){
+  body .pagefind{margin:.6rem;top:3.5rem;width:calc(100vw - 1.2rem);max-height:80dvh;padding:.8rem;box-sizing:border-box}
+  .pagefind input{font-size:16px!important}
+  .md pre,.md table{max-width:100%;overflow-x:auto}
+  .md img{max-width:100%;height:auto}
+}
