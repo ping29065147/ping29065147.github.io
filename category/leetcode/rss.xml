@@ -13,22 +13,22 @@
         <category>vector</category>
         <category>stack</category>
         <category>queue</category>
+        <category>Floyd-Warshall</category>
         <category>string</category>
-        <category>map</category>
+        <category>dfs</category>
         <category>Closest Pair</category>
         <category>DNC</category>
-        <category>Floyd-Warshall</category>
-        <category>dfs</category>
+        <category>map</category>
         <category>Coin Change</category>
         <category>topological sort</category>
-        <category>Maximum flow</category>
-        <category>Ford Fulkerson</category>
-        <category>Edmonds-Karp</category>
         <category>LIS</category>
         <category>LDS</category>
         <category>greedy</category>
         <category>unordered set</category>
         <category>bellman</category>
+        <category>Maximum flow</category>
+        <category>Ford Fulkerson</category>
+        <category>Edmonds-Karp</category>
         <category>Minimum cost</category>
         <category>knapsack</category>
         <category>bfs</category>
@@ -36,30 +36,30 @@
         <category>articulation point</category>
         <category>bridge</category>
         <category>priority queue</category>
-        <category>bcc</category>
         <category>dijkstra</category>
+        <category>bcc</category>
+        <category>set</category>
         <category>Convex Hull</category>
         <category>Andrew&#39;s Monotone Chain</category>
-        <category>set</category>
         <category>union find</category>
         <category>kruskcal</category>
         <category>merge sort</category>
-        <category>bitwise</category>
         <category>scc</category>
+        <category>bitwise</category>
         <category>unordered_map</category>
         <category>list</category>
         <category>deque</category>
-        <category>A=B</category>
-        <category>steam</category>
-        <category>LARP</category>
         <category>Paper Reading</category>
+        <category>VR</category>
         <category>Information Security</category>
         <category>Big Data</category>
-        <category>LeetCode</category>
-        <category>tree</category>
-        <category>VR</category>
         <category>Java</category>
         <category>Gobang</category>
+        <category>A=B</category>
+        <category>steam</category>
+        <category>LeetCode</category>
+        <category>tree</category>
+        <category>LARP</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/leetcode/LeetCode-110-Balanced-Binary-Tree/</guid>
             <title>LeetCode 110. Balanced Binary Tree</title>
@@ -516,9 +516,30 @@
             <link>https://www.pinghenotes.com/leetcode/LeetCode-66-Plus-One/</link>
             <category>LeetCode</category>
             <pubDate>Thu, 28 Apr 2022 00:26:06 +0800</pubDate>
-            <description><![CDATA[ &lt;h1 id=&#34;思路&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#思路&#34;&gt;#&lt;/a&gt; 思路&lt;/h1&gt;
+            <description><![CDATA[ &lt;h1 id=&#34;題意&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題意&#34;&gt;#&lt;/a&gt; 題意&lt;/h1&gt;
+&lt;p&gt;給一個&lt;code&gt;vector&lt;/code&gt;，每個位置存一位數，最高位在最前面&lt;br /&gt;
+求這個數&lt;code&gt;+1&lt;/code&gt;後的結果&lt;/p&gt;
+&lt;p&gt;例如&lt;code&gt;[1, 2, 3]&lt;/code&gt;代表&lt;code&gt;123&lt;/code&gt;，&lt;code&gt;123 + 1 = 124&lt;/code&gt;，所以回傳&lt;code&gt;[1, 2, 4]&lt;/code&gt;&lt;/p&gt;
+&lt;h1 id=&#34;思路&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#思路&#34;&gt;#&lt;/a&gt; 思路&lt;/h1&gt;
 &lt;p&gt;將&lt;code&gt;vector&lt;/code&gt;最後&lt;code&gt;+1&lt;/code&gt;&lt;br /&gt;
 需要一路往前處理進位&lt;/p&gt;
+&lt;p&gt;從後面往前看，如果&lt;code&gt;digits[i] == 10&lt;/code&gt;，就將這一位&lt;code&gt;-10&lt;/code&gt;，前一位&lt;code&gt;+1&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;例如&lt;code&gt;[1, 9, 9]&lt;/code&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;個位數&lt;code&gt;+1&lt;/code&gt;，變成&lt;code&gt;[1, 9, 10]&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;個位數進位，變成&lt;code&gt;[1, 10, 0]&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;十位數再進位，變成&lt;code&gt;[2, 0, 0]&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;那如果是&lt;code&gt;[9, 9, 9]&lt;/code&gt;呢？&lt;/p&gt;
+&lt;p&gt;一路進位到&lt;code&gt;i == 0&lt;/code&gt;時，&lt;code&gt;digits&lt;/code&gt;會是&lt;code&gt;[10, 0, 0]&lt;/code&gt;&lt;br /&gt;
+將第一位&lt;code&gt;-10&lt;/code&gt;後就全部都是&lt;code&gt;0&lt;/code&gt;了，這時候前面已經沒有位置可以進位&lt;/p&gt;
+&lt;p&gt;這邊我用&lt;code&gt;push_back(0)&lt;/code&gt;多補一位，最後將&lt;code&gt;digits[0]&lt;/code&gt;加一，就會得到&lt;code&gt;[1, 0, 0, 0]&lt;/code&gt;&lt;br /&gt;
+其實這時候全部都是&lt;code&gt;0&lt;/code&gt;，所以程式碼裡的&lt;code&gt;rotate&lt;/code&gt;省略也沒差&lt;/p&gt;
+&lt;h1 id=&#34;複雜度&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#複雜度&#34;&gt;#&lt;/a&gt; 複雜度&lt;/h1&gt;
+&lt;p&gt;令&lt;code&gt;n&lt;/code&gt;為&lt;code&gt;digits&lt;/code&gt;的長度&lt;/p&gt;
+&lt;p&gt;時間複雜度為&lt;code&gt;O(n)&lt;/code&gt;，這邊就算沒有進位，&lt;code&gt;for&lt;/code&gt;還是會跑完全部的位數&lt;br /&gt;
+不計輸出及&lt;code&gt;vector&lt;/code&gt;擴充時的配置，額外空間複雜度為&lt;code&gt;O(1)&lt;/code&gt;，直接在原本的&lt;code&gt;vector&lt;/code&gt;上處理進位，另外只用到&lt;code&gt;i&lt;/code&gt;&lt;br /&gt;
+如果把回傳時複製的&lt;code&gt;vector&lt;/code&gt;也算進去，則為&lt;code&gt;O(n)&lt;/code&gt;&lt;/p&gt;
 &lt;h1 id=&#34;參考程式碼&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考程式碼&#34;&gt;#&lt;/a&gt; 參考程式碼&lt;/h1&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-cpp&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#AB5959;--shiki-dark:#CB7676&#34;&gt;static&lt;/span&gt;&lt;span style=&#34;color:#AB5959;--shiki-dark:#CB7676&#34;&gt; auto&lt;/span&gt;&lt;span style=&#34;color:#393A34;--shiki-dark:#DBD7CAEE&#34;&gt; fast_io &lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;=&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt; &lt;/span&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;[&lt;/span&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;]&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;{&lt;/span&gt;&lt;/span&gt;
