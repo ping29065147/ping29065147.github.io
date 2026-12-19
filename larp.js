@@ -101,7 +101,7 @@
           }
         } else if (entries.length) entries.at(-1).rest.push(block)
       }
-      if (!entries.length || entries.some(e=>e.title.nextElementSibling?.nextElementSibling?.tagName!=='BR') ||
+      if (!entries.length || entries.some(e=>!e.title.parentElement.matches('h4.lr-heading')) ||
           blocks.some(b=>b.tagName==='OL' && !entries.some(e=>e.item.parentElement===b))) continue
       const shortcut = make('a','',label.id.replace(/排名$/,''))
       shortcut.href = '#'+label.id
@@ -116,13 +116,15 @@
         const badge = make('span','lr-number',String(number).padStart(2,'0'))
         badge.setAttribute('aria-label','第'+number+'名')
         const back = title.nextElementSibling
-        back.nextElementSibling.remove()
+        const reviewHeading = title.parentElement
+        const headingText = title.textContent+' 劇本殺心得'
         detail.id = title.id
         title.removeAttribute('id')
         title.className = 'lr-book'
         const plays = records.filter(r=>r.review===detail.id)
         const scores = [...new Set(plays.map(r=>r.score).filter(Boolean))]
         summary.append(badge,title)
+        reviewHeading.textContent = headingText
         if (scores.length) summary.append(make('span','lr-score',scores.join('／')))
         const toggle = make('span','lr-toggle','心得')
         summary.append(toggle)
@@ -152,7 +154,7 @@
         }
         footer.append(close)
         body.append(...item.childNodes,...rest,footer)
-        if (body.querySelector('.bulr')) body.prepend(make('div','lr-note','模糊處含劇透，請斟酌閱讀。'))
+        if (body.querySelector('.bulr')) body.querySelector('.lr-facts').after(make('div','lr-note','模糊處含劇透，請斟酌閱讀。'))
         detail.append(summary,body)
         list.append(detail)
       }

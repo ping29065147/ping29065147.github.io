@@ -180,3 +180,9 @@
   .md .lr-review>summary {padding-inline:.6rem}
   .md .lr-extras .lr-book {font-size:.88rem}
 }
+
+/* Review metadata stays inside the native disclosure. */
+.md .lr-review h4.lr-heading {margin:0 0 .4rem;padding:0;border:0;font-size:1.04rem;line-height:1.6}
+.md .lr-review h4.lr-heading::before,.md .lr-review h4.lr-heading::after {display:none}
+.md .lr-facts {display:flex;flex-wrap:wrap;gap:.25rem 0;margin:0 0 1rem;padding-bottom:.75rem;border-bottom:1px dashed var(--grey-3);color:var(--grey-6);font-size:.88rem;line-height:1.65}
+.md .lr-facts span {margin-right:.85rem;overflow-wrap:anywhere}
