@@ -10,37 +10,37 @@
         <category>C++</category>
         <category>UVa</category>
         <category>vector</category>
-        <category>string</category>
         <category>DP</category>
+        <category>Floyd-Warshall</category>
         <category>stack</category>
         <category>queue</category>
-        <category>Floyd-Warshall</category>
         <category>map</category>
         <category>Closest Pair</category>
         <category>DNC</category>
+        <category>string</category>
         <category>dfs</category>
-        <category>Coin Change</category>
         <category>topological sort</category>
+        <category>Coin Change</category>
+        <category>LIS</category>
+        <category>LDS</category>
+        <category>greedy</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
         <category>unordered set</category>
         <category>bellman</category>
-        <category>LIS</category>
-        <category>LDS</category>
-        <category>greedy</category>
-        <category>knapsack</category>
         <category>Minimum cost</category>
-        <category>bfs</category>
+        <category>knapsack</category>
         <category>Kadane&#39;s Algorithm</category>
         <category>articulation point</category>
         <category>bridge</category>
+        <category>bfs</category>
         <category>bcc</category>
         <category>priority queue</category>
         <category>dijkstra</category>
-        <category>set</category>
         <category>Convex Hull</category>
         <category>Andrew&#39;s Monotone Chain</category>
+        <category>set</category>
         <category>union find</category>
         <category>kruskcal</category>
         <category>merge sort</category>
@@ -51,24 +51,24 @@
         <category>deque</category>
         <category>LeetCode</category>
         <category>tree</category>
-        <category>Paper Reading</category>
-        <category>VR</category>
         <category>A=B</category>
         <category>steam</category>
-        <category>Information Security</category>
-        <category>Big Data</category>
         <category>LARP</category>
         <category>Java</category>
         <category>Gobang</category>
+        <category>Paper Reading</category>
+        <category>VR</category>
+        <category>Information Security</category>
+        <category>Big Data</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/game/LARP/</guid>
-            <title>劇本殺推薦與心得｜213 場遊玩紀錄、劇本排名與角色評價</title>
+            <title>劇本殺推薦與心得｜219 場遊玩紀錄、劇本排名與角色評價</title>
             <link>https://www.pinghenotes.com/game/LARP/</link>
             <category>LARP</category>
             <pubDate>Fri, 16 Jan 2026 12:21:11 +0800</pubDate>
             <description><![CDATA[ &lt;p&gt;&lt;span class=&#34;rainbow&#34;&gt;&lt;strong&gt;【Ping 的劇本殺紀錄】&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;不知不覺劇本殺也玩超過 200 場了，原本只是想記一下自己玩過哪些本，結果越寫越多 XD&lt;/p&gt;
-&lt;p&gt;想找下一本可以先看我的情感本、推理本、恐怖本跟機制本排名。排名很主觀，同一本換個角色重刷，感受也會差很多，像《蒼岐2：青川》我就玩了三次！&lt;/p&gt;
+&lt;p&gt;不知不覺劇本殺也玩超過 200 本了，原本只是想記一下自己玩過哪些本，結果越寫越多 XD&lt;/p&gt;
+&lt;p&gt;想找推薦的劇本可以先看我的情感本、推理本、恐怖本跟機制本排名。排名很主觀，同一本換個角色重刷，感受也會差很多，所以僅供參考。&lt;/p&gt;
 &lt;h1 id=&#34;劇本殺資料庫&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#劇本殺資料庫&#34;&gt;#&lt;/a&gt; 劇本殺資料庫&lt;/h1&gt;
 &lt;h1 id=&#34;劇本排名與心得&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#劇本排名與心得&#34;&gt;#&lt;/a&gt; 劇本排名與心得&lt;/h1&gt;
 &lt;h2 id=&#34;情感本排名&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#情感本排名&#34;&gt;#&lt;/a&gt; 情感本排名：&lt;/h2&gt;
@@ -208,14 +208,14 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;/ul&gt;
 &lt;ol start=&#34;6&#34;&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;span class=&#34;rainbow&#34;&gt;《燈影裡的烏有鄉》&lt;/span&gt;&lt;br /&gt;
-&lt;strong&gt;【他鄉縱有當頭月，不及家鄉一盞燈】&lt;/strong&gt;&lt;br /&gt;
-第一本在吉米家玩的劇本，吉米的演繹真的很厲害，可以輕鬆的帶動玩家的情緒，沉浸到故事中&lt;br /&gt;
-民國背景的大親情本，能感受到身處時代洪流中的身不由己&lt;br /&gt;
-燈，是什麼？&lt;br /&gt;
-影，是什麼？&lt;br /&gt;
-烏有鄉，又是什麼呢？&lt;br /&gt;
-這是一個關於家、關於愛的故事，歡迎回家&lt;/p&gt;
+&lt;p&gt;&lt;span class=&#34;rainbow&#34;&gt;《流芳》&lt;/span&gt;&lt;br /&gt;
+&lt;strong&gt;【守護江陰，義不容辭】&lt;/strong&gt;&lt;br /&gt;
+在凱葳家玩，幾乎都是在看GM演繹，能自己輸出的時間比較少，但是我還是非常喜歡&lt;br /&gt;
+我覺得他們整體呈現的效果非常好，羈絆也拉的很足，導致我幾乎每條線都在一直哭&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;span class=&#34;rainbow&#34;&gt;《無圖區》&lt;/span&gt;&lt;br /&gt;
+心得待補&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;span class=&#34;rainbow&#34;&gt;《山崗上的長風》&lt;/span&gt;&lt;br /&gt;
@@ -234,12 +234,16 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 這次反而沒吃到姊姊，但吃到友情與愛情&lt;br /&gt;
 熟人車好快樂喔，好喜歡這次的體驗&lt;/li&gt;
 &lt;/ul&gt;
-&lt;ol start=&#34;8&#34;&gt;
+&lt;ol start=&#34;9&#34;&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;span class=&#34;rainbow&#34;&gt;《流芳》&lt;/span&gt;&lt;br /&gt;
-&lt;strong&gt;【守護江陰，義不容辭】&lt;/strong&gt;&lt;br /&gt;
-在凱葳家玩，幾乎都是在看GM演繹，能自己輸出的時間比較少，但是我還是非常喜歡&lt;br /&gt;
-我覺得他們整體呈現的效果非常好，羈絆也拉的很足，導致我幾乎每條線都在一直哭&lt;/p&gt;
+&lt;p&gt;&lt;span class=&#34;rainbow&#34;&gt;《燈影裡的烏有鄉》&lt;/span&gt;&lt;br /&gt;
+&lt;strong&gt;【他鄉縱有當頭月，不及家鄉一盞燈】&lt;/strong&gt;&lt;br /&gt;
+第一本在吉米家玩的劇本，吉米的演繹真的很厲害，可以輕鬆的帶動玩家的情緒，沉浸到故事中&lt;br /&gt;
+民國背景的大親情本，能感受到身處時代洪流中的身不由己&lt;br /&gt;
+燈，是什麼？&lt;br /&gt;
+影，是什麼？&lt;br /&gt;
+烏有鄉，又是什麼呢？&lt;br /&gt;
+這是一個關於家、關於愛的故事，歡迎回家&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;span class=&#34;rainbow&#34;&gt;《河西家萬里》&lt;/span&gt;&lt;br /&gt;
@@ -274,6 +278,10 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 開本第一幕眼眶就濕了，作為馬塞，連動太痛了，文本中滿滿的刀子&lt;br /&gt;
 看似圓滿的故事卻又不太圓滿&lt;br /&gt;
 秦、秦陽，似是而非，我好像在她身上看到過去的影子&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;span class=&#34;rainbow&#34;&gt;《天驕》&lt;/span&gt;&lt;br /&gt;
+心得待補&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;span class=&#34;rainbow&#34;&gt;《如故》&lt;/span&gt;&lt;br /&gt;
@@ -313,7 +321,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;p class=&#34;bulr&#34;&gt;【此岸為生滅，彼岸為不滅的涅槃。以至往生，天命開口，諸君當從此岸走向彼岸，去向輪迴。十年五載，兩世流離，相思如故】&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;ol start=&#34;14&#34;&gt;
+&lt;ol start=&#34;16&#34;&gt;
 &lt;li&gt;&lt;span class=&#34;rainbow&#34;&gt;《蟪蛄春秋》&lt;/span&gt;&lt;br /&gt;
 &lt;strong&gt;【朝菌不知晦朔，蟪蛄不知春秋】&lt;/strong&gt;&lt;br /&gt;
 山楂林作者的續作，題材與設定很有意思，有些科幻+奇幻的要素&lt;br /&gt;
@@ -345,15 +353,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 【除非，是我目送你漸行漸遠。】&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;ol start=&#34;15&#34;&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;span class=&#34;rainbow&#34;&gt;《蒼岐》&lt;/span&gt;&lt;br /&gt;
-&lt;strong&gt;【蒼山多岐路，誰識少年心】&lt;/strong&gt;&lt;br /&gt;
-一刷的時候是蕭原，體感普通&lt;br /&gt;
-二刷的時候是軒轅靈澈，體感超好&lt;br /&gt;
-多虧了超卷的車友，準備了超多東西，又被刀爛&lt;br /&gt;
-打之前沒有想過會哭，結果是哭最慘的一個&lt;/p&gt;
-&lt;/li&gt;
+&lt;ol start=&#34;17&#34;&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;span class=&#34;rainbow&#34;&gt;《永不褪色的山楂林》&lt;/span&gt;&lt;br /&gt;
 &lt;strong&gt;【山楂林裡，萬物永不褪色，永遠年輕】&lt;/strong&gt;&lt;br /&gt;
@@ -381,6 +381,14 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 三叔的新情感本，同樣是注重於故事與細節&lt;br /&gt;
 我覺得時久的愛情與成長線寫得很好&lt;br /&gt;
 整車的車配很好，CP也超級棒，所以我還蠻喜歡的&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;span class=&#34;rainbow&#34;&gt;《蒼岐》&lt;/span&gt;&lt;br /&gt;
+&lt;strong&gt;【蒼山多岐路，誰識少年心】&lt;/strong&gt;&lt;br /&gt;
+一刷的時候是蕭原，體感普通&lt;br /&gt;
+二刷的時候是軒轅靈澈，體感超好&lt;br /&gt;
+多虧了超卷的車友，準備了超多東西，又被刀爛&lt;br /&gt;
+打之前沒有想過會哭，結果是哭最慘的一個&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;span class=&#34;rainbow&#34;&gt;《歸桑梓》&lt;/span&gt;&lt;br /&gt;
@@ -472,6 +480,14 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 其中一案最譽為2025年最強單案，果然名不虛傳，超級精彩，盤案的時候驚呼連連&lt;br /&gt;
 故事也是我非常喜歡的風格，走一個日式溫馨治癒的風格&lt;/p&gt;
 &lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;span class=&#34;rainbow&#34;&gt;《唐人街捉妖》&lt;/span&gt;&lt;br /&gt;
+立意很感動，推理有別於一般的形式，蠻驚喜的&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;span class=&#34;rainbow&#34;&gt;《九不思議街2雪境迷航》&lt;/span&gt;&lt;br /&gt;
+電影畫面鏡頭的呈現，很漂亮的敘事手法&lt;/p&gt;
+&lt;/li&gt;
 &lt;/ol&gt;
 &lt;hr /&gt;
 &lt;h2 id=&#34;恐怖本排名&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#恐怖本排名&#34;&gt;#&lt;/a&gt; 恐怖本排名：&lt;/h2&gt;
@@ -483,6 +499,10 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 中間撲朔迷離的劇情發展更是在無形中增加了心理壓力&lt;br /&gt;
 無論恐怖氛圍的營造、劇本整體流程、兇案、反轉與故事我都很喜歡&lt;br /&gt;
 福爾謀殺寬敞與大量的房間更是增加了沉浸感與刺激感&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;span class=&#34;rainbow&#34;&gt;《鈴蘭女校3夏日再現》&lt;/span&gt;&lt;br /&gt;
+心得待補&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;span class=&#34;rainbow&#34;&gt;《崇山樂園1》&lt;/span&gt;&lt;br /&gt;
@@ -501,13 +521,19 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;hr /&gt;
 &lt;h2 id=&#34;機制陣營本排名&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#機制陣營本排名&#34;&gt;#&lt;/a&gt; 機制陣營本排名：&lt;/h2&gt;
 &lt;ol&gt;
-&lt;li&gt;&lt;span class=&#34;rainbow&#34;&gt;《白衣傾城》&lt;/span&gt;&lt;br /&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;span class=&#34;rainbow&#34;&gt;《紅顏易老》&lt;/span&gt;&lt;br /&gt;
+心得待補&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;span class=&#34;rainbow&#34;&gt;《白衣傾城》&lt;/span&gt;&lt;br /&gt;
 古風題材的機制、情感、陣營本，文字典雅優美&lt;br /&gt;
 有大量的私聊環節，自由度極高&lt;br /&gt;
-無論喜歡談戀愛、玩機制、推理兇案、還原故事，都能找到屬於自己的快樂&lt;/li&gt;
+無論喜歡談戀愛、玩機制、推理兇案、還原故事，都能找到屬於自己的快樂&lt;/p&gt;
+&lt;/li&gt;
 &lt;/ol&gt;
 &lt;p class=&#34;bulr&#34;&gt;雖然很荒謬，但魏大勇很快樂的在談戀愛，好愛喔&lt;/p&gt;
-&lt;ol start=&#34;2&#34;&gt;
+&lt;ol start=&#34;3&#34;&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;span class=&#34;rainbow&#34;&gt;《青山雲海》&lt;/span&gt;&lt;br /&gt;
 白衣傾城的前傳，同為古風題材的機制、情感、陣營本，文字也同樣典雅優美&lt;br /&gt;
@@ -524,7 +550,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;/li&gt;
 &lt;/ol&gt;
 &lt;p class=&#34;bulr&#34;&gt;最後水房獲得勝利，老大也選擇我，難得有一本機制本這麼圓滿的，我就是獨家古惑仔&lt;/p&gt;
-&lt;ol start=&#34;4&#34;&gt;
+&lt;ol start=&#34;5&#34;&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;span class=&#34;rainbow&#34;&gt;《高天原》&lt;/span&gt;&lt;br /&gt;
 日式背景的機制、陣營本&lt;br /&gt;
@@ -537,6 +563,10 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 哈利波特迷必玩！&lt;br /&gt;
 每個環節都好有趣，彷彿身臨其境來到魔法世界&lt;br /&gt;
 劇光燈還會贈送超精美紀念品&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;span class=&#34;rainbow&#34;&gt;《粉燈》&lt;/span&gt;&lt;br /&gt;
+心得待補&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ol&gt;
 &lt;hr /&gt;
@@ -562,6 +592,9 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;p&gt;&lt;span class=&#34;rainbow&#34;&gt;《蒼岐2:青川》離昭&lt;/span&gt;&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
+&lt;p&gt;&lt;span class=&#34;rainbow&#34;&gt;《天驕》南宮少年&lt;/span&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
 &lt;p&gt;&lt;span class=&#34;rainbow&#34;&gt;《蟪蛄春秋》螢火&lt;/span&gt;&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
@@ -584,6 +617,9 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;span class=&#34;red&#34;&gt;《永不褪色的山楂林》馬塞&lt;/span&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;span class=&#34;red&#34;&gt;《無圖區》沈昭野&lt;/span&gt;&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;span class=&#34;red&#34;&gt;《未逢春時》唐淨殊&lt;/span&gt;&lt;/p&gt;
@@ -811,23 +847,60 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;h2 id=&#34;親情羈絆排名&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#親情羈絆排名&#34;&gt;#&lt;/a&gt; 親情羈絆排名&lt;/h2&gt;
 &lt;h3 id=&#34;親人&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#親人&#34;&gt;#&lt;/a&gt; 【親人】&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;【哥哥】&lt;/strong&gt;&lt;span class=&#34;rainbow&#34;&gt;《如故》連世疆&lt;/span&gt;&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;【姊姊】&lt;/strong&gt;&lt;span class=&#34;rainbow&#34;&gt;《九州四海入鏡來》陸清禾&lt;/span&gt;&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;【哥哥】&lt;/strong&gt;&lt;span class=&#34;rainbow&#34;&gt;《黑貓3:他從東方來》段伯卿&lt;/span&gt;&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;【姊姊】&lt;/strong&gt;&lt;span class=&#34;rainbow&#34;&gt;《山崗上的長風》陳安華&lt;/span&gt;&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;【母親】&lt;/strong&gt;&lt;span class=&#34;rainbow&#34;&gt;《燈影裡的烏有鄉》謝瓊&lt;/span&gt;&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;【妹妹】&lt;/strong&gt;&lt;span class=&#34;rainbow&#34;&gt;《如故》連玥樓&lt;/span&gt;&lt;/li&gt;
-&lt;li&gt;&lt;span class=&#34;bulr&#34;&gt;&lt;strong&gt;【父親、母親】&lt;/strong&gt;&lt;/span&gt;&lt;span class=&#34;rainbow&#34;&gt;《蟪蛄春秋》&lt;/span&gt;&lt;span class=&#34;bulr&#34;&gt;天珠、雪衣&lt;/span&gt;&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;【哥哥】&lt;/strong&gt;&lt;span class=&#34;rainbow&#34;&gt;《流芳》陳明遇&lt;/span&gt;&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;【弟弟】&lt;/strong&gt;&lt;span class=&#34;rainbow&#34;&gt;《如故》李文瑙&lt;/span&gt;&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;【哥哥】&lt;/strong&gt;&lt;span class=&#34;rainbow&#34;&gt;《滄溟吟2:混沌》&lt;/span&gt;&lt;span class=&#34;bulr&#34;&gt;赤原&lt;/span&gt;&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;【哥哥】&lt;/strong&gt;&lt;span class=&#34;rainbow&#34;&gt;《流芳》閻應元&lt;/span&gt;&lt;/li&gt;
-&lt;li&gt;&lt;span class=&#34;bulr&#34;&gt;&lt;strong&gt;【母親】&lt;/strong&gt;&lt;/span&gt;&lt;span class=&#34;rainbow&#34;&gt;《梧桐:相見歡》&lt;/span&gt;&lt;span class=&#34;bulr&#34;&gt;帝辛&lt;/span&gt;&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;【哥哥】&lt;/strong&gt;&lt;span class=&#34;rainbow&#34;&gt;《流芳》方亨&lt;/span&gt;&lt;/li&gt;
-&lt;li&gt;&lt;span class=&#34;bulr&#34;&gt;&lt;strong&gt;【姊姊】&lt;/strong&gt;&lt;/span&gt;&lt;span class=&#34;rainbow&#34;&gt;《滄溟吟》&lt;/span&gt;&lt;span class=&#34;bulr&#34;&gt;秦湘&lt;/span&gt;&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;【妹妹】&lt;/strong&gt;&lt;span class=&#34;rainbow&#34;&gt;《流氓敘事》撒該&lt;/span&gt;&lt;/li&gt;
-&lt;li&gt;&lt;span class=&#34;bulr&#34;&gt;&lt;strong&gt;【妹妹】&lt;/strong&gt;&lt;/span&gt;&lt;span class=&#34;rainbow&#34;&gt;《梧桐:相見歡》&lt;/span&gt;&lt;span class=&#34;bulr&#34;&gt;昭昭&lt;/span&gt;&lt;/li&gt;
-&lt;li&gt;&lt;span class=&#34;bulr&#34;&gt;&lt;strong&gt;【父親】&lt;/strong&gt;&lt;/span&gt;&lt;span class=&#34;rainbow&#34;&gt;《兵臨城下(邪惡蛋版)》&lt;/span&gt;&lt;span class=&#34;bulr&#34;&gt;李志仁&lt;/span&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;【哥哥】&lt;/strong&gt;&lt;span class=&#34;rainbow&#34;&gt;《如故》連世疆&lt;/span&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;【姊姊】&lt;/strong&gt;&lt;span class=&#34;rainbow&#34;&gt;《九州四海入鏡來》陸清禾&lt;/span&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;【哥哥】&lt;/strong&gt;&lt;span class=&#34;rainbow&#34;&gt;《黑貓3:他從東方來》段伯卿&lt;/span&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;【姊姊】&lt;/strong&gt;&lt;span class=&#34;rainbow&#34;&gt;《山崗上的長風》陳安華&lt;/span&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;【母親】&lt;/strong&gt;&lt;span class=&#34;rainbow&#34;&gt;《燈影裡的烏有鄉》謝瓊&lt;/span&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;【姊姊】&lt;/strong&gt;&lt;span class=&#34;rainbow&#34;&gt;《天驕》南宮少虞&lt;/span&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;【妹妹】&lt;/strong&gt;&lt;span class=&#34;rainbow&#34;&gt;《如故》連玥樓&lt;/span&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;span class=&#34;bulr&#34;&gt;&lt;strong&gt;【父親、母親】&lt;/strong&gt;&lt;/span&gt;&lt;span class=&#34;rainbow&#34;&gt;《蟪蛄春秋》&lt;/span&gt;&lt;span class=&#34;bulr&#34;&gt;天珠、雪衣&lt;/span&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;【哥哥】&lt;/strong&gt;&lt;span class=&#34;rainbow&#34;&gt;《流芳》陳明遇&lt;/span&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;【弟弟】&lt;/strong&gt;&lt;span class=&#34;rainbow&#34;&gt;《如故》李文瑙&lt;/span&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;【哥哥】&lt;/strong&gt;&lt;span class=&#34;rainbow&#34;&gt;《滄溟吟2:混沌》&lt;/span&gt;&lt;span class=&#34;bulr&#34;&gt;赤原&lt;/span&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;【哥哥】&lt;/strong&gt;&lt;span class=&#34;rainbow&#34;&gt;《流芳》閻應元&lt;/span&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;span class=&#34;bulr&#34;&gt;&lt;strong&gt;【母親】&lt;/strong&gt;&lt;/span&gt;&lt;span class=&#34;rainbow&#34;&gt;《梧桐:相見歡》&lt;/span&gt;&lt;span class=&#34;bulr&#34;&gt;帝辛&lt;/span&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;【哥哥】&lt;/strong&gt;&lt;span class=&#34;rainbow&#34;&gt;《流芳》方亨&lt;/span&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;span class=&#34;bulr&#34;&gt;&lt;strong&gt;【姊姊】&lt;/strong&gt;&lt;/span&gt;&lt;span class=&#34;rainbow&#34;&gt;《滄溟吟》&lt;/span&gt;&lt;span class=&#34;bulr&#34;&gt;秦湘&lt;/span&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;【妹妹】&lt;/strong&gt;&lt;span class=&#34;red&#34;&gt;《流氓敘事》撒該&lt;/span&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;span class=&#34;bulr&#34;&gt;&lt;strong&gt;【妹妹】&lt;/strong&gt;&lt;/span&gt;&lt;span class=&#34;red&#34;&gt;《梧桐:相見歡》&lt;/span&gt;&lt;span class=&#34;bulr&#34;&gt;昭昭&lt;/span&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;span class=&#34;bulr&#34;&gt;&lt;strong&gt;【父親】&lt;/strong&gt;&lt;/span&gt;&lt;span class=&#34;red&#34;&gt;《兵臨城下(邪惡蛋版)》&lt;/span&gt;&lt;span class=&#34;bulr&#34;&gt;李志仁&lt;/span&gt;&lt;/p&gt;
+&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3 id=&#34;類親其他&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#類親其他&#34;&gt;#&lt;/a&gt; 【類親&amp;amp;其他】&lt;/h3&gt;
 &lt;ul&gt;
@@ -889,6 +962,9 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;p&gt;&lt;span class=&#34;rainbow&#34;&gt;《斑馬還沒睡》徐向暖&lt;/span&gt; (綿)&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
+&lt;p&gt;&lt;span class=&#34;rainbow&#34;&gt;《無圖區》梅朵&lt;/span&gt; (加薪)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
 &lt;p&gt;&lt;span class=&#34;rainbow&#34;&gt;《如故》衛上黎&lt;/span&gt; (綿)&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
@@ -904,10 +980,13 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;p&gt;&lt;span class=&#34;rainbow&#34;&gt;《永不褪色的山楂林》秦陽&lt;/span&gt; (小圓)&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
+&lt;p&gt;&lt;span class=&#34;rainbow&#34;&gt;《天驕》白璟鈺&lt;/span&gt; (沐沐)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
 &lt;p&gt;&lt;span class=&#34;rainbow&#34;&gt;《芸芸》南窗&lt;/span&gt; (綿)&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;[《山崗上的長風》周至] (華華)&lt;/p&gt;
+&lt;p&gt;&lt;span class=&#34;rainbow&#34;&gt;《山崗上的長風》周至&lt;/span&gt; (華華)&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;span class=&#34;rainbow&#34;&gt;《二流貨色II:青花》宋瓷&lt;/span&gt; (綿)&lt;/p&gt;
@@ -1602,7 +1681,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;安若山&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;推薦&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;莫里亞蒂&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;火花 (莫里亞蒂)&lt;/td&gt;
 &lt;/tr&gt;
 &lt;tr&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;30&lt;/td&gt;
@@ -1634,7 +1713,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;29歲 礦工&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;推薦&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;莫里亞蒂&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;火花 (莫里亞蒂)&lt;/td&gt;
 &lt;/tr&gt;
 &lt;tr&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;34&lt;/td&gt;
@@ -1642,7 +1721,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;斯諾&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;推薦&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;莫里亞蒂&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;火花 (莫里亞蒂)&lt;/td&gt;
 &lt;/tr&gt;
 &lt;tr&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;35&lt;/td&gt;
@@ -1898,7 +1977,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;武田&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;推薦&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;莫里亞蒂&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;火花 (莫里亞蒂)&lt;/td&gt;
 &lt;/tr&gt;
 &lt;tr&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;67&lt;/td&gt;
@@ -1920,7 +1999,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;69&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;yellow&#34;&gt;崇山樂園1&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;失控飛馳的過山車&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;推薦&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;大推&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;福爾謀殺&lt;/td&gt;
 &lt;/tr&gt;
@@ -1962,7 +2041,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;安柏&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;大推&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;莫里亞蒂&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;火花 (莫里亞蒂)&lt;/td&gt;
 &lt;/tr&gt;
 &lt;tr&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;75&lt;/td&gt;
@@ -2016,7 +2095,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;81&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;yellow&#34;&gt;崇山樂園2:小丑回魂&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;青木山川&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;推薦&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;大推&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;福爾謀殺&lt;/td&gt;
 &lt;/tr&gt;
@@ -2098,7 +2177,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;曹澤武&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;大推&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;orange&#34;&gt;普通&lt;/span&gt;&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;莫里亞蒂&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;火花 (莫里亞蒂)&lt;/td&gt;
 &lt;/tr&gt;
 &lt;tr&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;92&lt;/td&gt;
@@ -2602,7 +2681,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;康子峻&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;大推&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;yellow&#34;&gt;喜歡&lt;/span&gt;&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;火花&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;火花 (莫里亞蒂)&lt;/td&gt;
 &lt;/tr&gt;
 &lt;tr&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;155&lt;/td&gt;
@@ -2992,7 +3071,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;203&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;yellow&#34;&gt;鈴蘭女校3夏日再現&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;朝比奈比良子&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;推薦&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;大推&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;福爾謀殺&lt;/td&gt;
 &lt;/tr&gt;
@@ -3073,8 +3152,56 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;大浪&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;盤尼西林&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;大推&lt;/span&gt;&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;很喜歡&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;orange&#34;&gt;普通&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;KY私團&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;214&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;無圖區&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;沈昭野&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;大推&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;很喜歡&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;加薪私團&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;215&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;未有來時III:殺意循環&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;晴&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;大推&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;優雅&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;216&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;無相人考古奇案&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;頭顱記憶2&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;大推&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;火花 (莫里亞蒂)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;217&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;天驕&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;南宮少年&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;大推&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;人生角色&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;果子&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;218&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;玉藻前終焉之時&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;木村平吉&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;推薦&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;果子&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;219&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;因困成囚&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;大推&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;優雅&lt;/td&gt;
 &lt;/tr&gt;
 &lt;/tbody&gt;
 &lt;/table&gt;
