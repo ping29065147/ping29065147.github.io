@@ -10,15 +10,15 @@
         <category>C++</category>
         <category>UVa</category>
         <category>vector</category>
-        <category>DP</category>
         <category>Floyd-Warshall</category>
+        <category>DP</category>
+        <category>string</category>
         <category>stack</category>
         <category>queue</category>
-        <category>map</category>
         <category>Closest Pair</category>
         <category>DNC</category>
-        <category>string</category>
         <category>dfs</category>
+        <category>map</category>
         <category>topological sort</category>
         <category>Coin Change</category>
         <category>Maximum flow</category>
@@ -26,17 +26,17 @@
         <category>Edmonds-Karp</category>
         <category>unordered set</category>
         <category>bellman</category>
+        <category>Minimum cost</category>
         <category>LIS</category>
         <category>LDS</category>
         <category>greedy</category>
-        <category>Minimum cost</category>
         <category>knapsack</category>
-        <category>bfs</category>
         <category>Kadane&#39;s Algorithm</category>
+        <category>bfs</category>
         <category>articulation point</category>
         <category>bridge</category>
-        <category>priority queue</category>
         <category>bcc</category>
+        <category>priority queue</category>
         <category>dijkstra</category>
         <category>set</category>
         <category>union find</category>
@@ -49,17 +49,17 @@
         <category>unordered_map</category>
         <category>list</category>
         <category>deque</category>
-        <category>Java</category>
-        <category>Gobang</category>
-        <category>Paper Reading</category>
-        <category>VR</category>
-        <category>Information Security</category>
-        <category>Big Data</category>
         <category>A=B</category>
         <category>steam</category>
+        <category>Java</category>
+        <category>Gobang</category>
+        <category>LARP</category>
+        <category>Paper Reading</category>
+        <category>VR</category>
         <category>LeetCode</category>
         <category>tree</category>
-        <category>LARP</category>
+        <category>Information Security</category>
+        <category>Big Data</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/game/LARP/</guid>
             <title>Ping&#39;s LARP record</title>
@@ -67,12 +67,7 @@
             <category>LARP</category>
             <pubDate>Fri, 16 Jan 2026 12:21:11 +0800</pubDate>
             <description><![CDATA[ &lt;p&gt;&lt;span class=&#34;rainbow&#34;&gt;&lt;strong&gt;【Ping 的劇本殺紀錄】&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;div class=&#34;note info&#34;&gt;
-&lt;p&gt;紀錄目前玩過的劇本殺資訊、心得、售後與評分&lt;/p&gt;
-&lt;/div&gt;
-&lt;div class=&#34;note warning&#34;&gt;
-&lt;p&gt;模糊的地方可能有劇透，請謹慎觀看!&lt;/p&gt;
-&lt;/div&gt;
+&lt;h1 id=&#34;劇本殺資料庫&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#劇本殺資料庫&#34;&gt;#&lt;/a&gt; 劇本殺資料庫&lt;/h1&gt;
 &lt;h1 id=&#34;劇本排名與心得&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#劇本排名與心得&#34;&gt;#&lt;/a&gt; 劇本排名與心得&lt;/h1&gt;
 &lt;h2 id=&#34;情感本排名&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#情感本排名&#34;&gt;#&lt;/a&gt; 情感本排名：&lt;/h2&gt;
 &lt;ol&gt;
