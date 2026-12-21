@@ -9,57 +9,57 @@
         <lastBuildDate>Fri, 16 Jan 2026 12:21:11 +0800</lastBuildDate>
         <category>C++</category>
         <category>UVa</category>
-        <category>vector</category>
         <category>DP</category>
-        <category>Floyd-Warshall</category>
+        <category>vector</category>
         <category>stack</category>
         <category>queue</category>
+        <category>Floyd-Warshall</category>
         <category>map</category>
         <category>Closest Pair</category>
         <category>DNC</category>
         <category>string</category>
         <category>dfs</category>
-        <category>topological sort</category>
         <category>Coin Change</category>
-        <category>LIS</category>
-        <category>LDS</category>
-        <category>greedy</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
+        <category>topological sort</category>
+        <category>LIS</category>
+        <category>LDS</category>
+        <category>greedy</category>
         <category>unordered set</category>
         <category>bellman</category>
         <category>Minimum cost</category>
         <category>knapsack</category>
+        <category>bfs</category>
         <category>Kadane&#39;s Algorithm</category>
         <category>articulation point</category>
         <category>bridge</category>
-        <category>bfs</category>
-        <category>bcc</category>
         <category>priority queue</category>
+        <category>bcc</category>
         <category>dijkstra</category>
         <category>Convex Hull</category>
         <category>Andrew&#39;s Monotone Chain</category>
-        <category>set</category>
         <category>union find</category>
         <category>kruskcal</category>
+        <category>set</category>
         <category>merge sort</category>
         <category>scc</category>
         <category>bitwise</category>
         <category>unordered_map</category>
         <category>list</category>
         <category>deque</category>
-        <category>LeetCode</category>
-        <category>tree</category>
         <category>A=B</category>
         <category>steam</category>
-        <category>LARP</category>
-        <category>Java</category>
-        <category>Gobang</category>
+        <category>LeetCode</category>
         <category>Paper Reading</category>
         <category>VR</category>
         <category>Information Security</category>
         <category>Big Data</category>
+        <category>tree</category>
+        <category>LARP</category>
+        <category>Java</category>
+        <category>Gobang</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/game/LARP/</guid>
             <title>劇本殺推薦與心得｜219 場遊玩紀錄、劇本排名與角色評價</title>
@@ -1436,7 +1436,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;h1 id=&#34;劇本殺評分清單&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#劇本殺評分清單&#34;&gt;#&lt;/a&gt; 劇本殺評分清單&lt;/h1&gt;
 &lt;div class=&#34;note info&#34;&gt;
 &lt;p&gt;劇本類型 : &lt;span class=&#34;blue&#34;&gt;情感本&lt;/span&gt;、&lt;span class=&#34;green&#34;&gt;推理本&lt;/span&gt;、&lt;span class=&#34;yellow&#34;&gt;恐怖本&lt;/span&gt;、&lt;span class=&#34;orange&#34;&gt;機制陣營本&lt;/span&gt;、&lt;span class=&#34;red&#34;&gt;還原&amp;amp;其他本&lt;/span&gt;&lt;br /&gt;
-劇本評分 : &lt;span class=&#34;blue&#34;&gt;大推&lt;/span&gt;、&lt;span class=&#34;green&#34;&gt;推薦&lt;/span&gt;、&lt;span class=&#34;yellow&#34;&gt;普通&lt;/span&gt;、&lt;span class=&#34;orange&#34;&gt;不推&lt;/span&gt;、&lt;span class=&#34;red&#34;&gt;燒掉&lt;/span&gt;&lt;br /&gt;
+劇本評分 : &lt;span class=&#34;rainbow&#34;&gt;必玩&lt;/span&gt;、&lt;span class=&#34;blue&#34;&gt;大推&lt;/span&gt;、&lt;span class=&#34;green&#34;&gt;推薦&lt;/span&gt;、&lt;span class=&#34;yellow&#34;&gt;普通&lt;/span&gt;、&lt;span class=&#34;orange&#34;&gt;不推&lt;/span&gt;、&lt;span class=&#34;red&#34;&gt;燒掉&lt;/span&gt;&lt;br /&gt;
 角色評分 : &lt;span class=&#34;blue&#34;&gt;人生角色&lt;/span&gt;、&lt;span class=&#34;green&#34;&gt;很喜歡&lt;/span&gt;、&lt;span class=&#34;yellow&#34;&gt;喜歡&lt;/span&gt;、&lt;span class=&#34;orange&#34;&gt;普通&lt;/span&gt;、&lt;span class=&#34;red&#34;&gt;不喜歡&lt;/span&gt;&lt;/p&gt;
 &lt;/div&gt;
 &lt;table&gt;
@@ -1455,7 +1455,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;1&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;red&#34;&gt;赤紅之瞳&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;?&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;orange&#34;&gt;不推&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;red&#34;&gt;燒掉&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;福爾謀殺&lt;/td&gt;
 &lt;/tr&gt;
@@ -1463,7 +1463,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;2&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;yellow&#34;&gt;女廁&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;武良森&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;yellow&#34;&gt;普通&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;orange&#34;&gt;不推&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;W劇本&lt;/td&gt;
 &lt;/tr&gt;
@@ -1543,7 +1543,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;12&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;red&#34;&gt;迪賽普&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;波特哥&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;yellow&#34;&gt;普通&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;orange&#34;&gt;不推&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;玩硬&lt;/td&gt;
 &lt;/tr&gt;
@@ -1551,7 +1551,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;13&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;yellow&#34;&gt;鈴蘭女校2:富江花子&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;旗木堪十郎&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;大推&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;rainbow&#34;&gt;必玩&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;福爾謀殺&lt;/td&gt;
 &lt;/tr&gt;
@@ -1591,7 +1591,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;18&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;yellow&#34;&gt;還願&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;K4M9&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;推薦&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;yellow&#34;&gt;普通&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;玩硬&lt;/td&gt;
 &lt;/tr&gt;
@@ -1599,7 +1599,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;19&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;因火成煙&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;3&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;大推&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;rainbow&#34;&gt;必玩&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;優雅&lt;/td&gt;
 &lt;/tr&gt;
@@ -1623,7 +1623,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;22&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;red&#34;&gt;病嬌男孩的戀愛日記&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;星期二&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;推薦&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;yellow&#34;&gt;普通&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;玩硬&lt;/td&gt;
 &lt;/tr&gt;
@@ -1631,7 +1631,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;23&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;天才在左我在右&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;低語者&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;orange&#34;&gt;不推&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;red&#34;&gt;燒掉&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;410&lt;/td&gt;
 &lt;/tr&gt;
@@ -1703,7 +1703,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;32&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;花與挽歌&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;阿昭&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;推薦&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;yellow&#34;&gt;普通&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;orange&#34;&gt;普通&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;步正敞&lt;/td&gt;
 &lt;/tr&gt;
@@ -1815,7 +1815,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;46&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;yellow&#34;&gt;雪姑&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;灰色半袖浴衣&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;推薦&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;yellow&#34;&gt;普通&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;劇光燈&lt;/td&gt;
 &lt;/tr&gt;
@@ -1831,7 +1831,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;48&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;那一束月光&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;林沐陽&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;orange&#34;&gt;不推&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;red&#34;&gt;燒掉&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;red&#34;&gt;不喜歡&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;劇光燈&lt;/td&gt;
 &lt;/tr&gt;
@@ -1855,7 +1855,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;51&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;安美納斯DE死亡推想o&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;R&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;大推&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;rainbow&#34;&gt;必玩&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;優雅&lt;/td&gt;
 &lt;/tr&gt;
@@ -1871,7 +1871,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;53&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;red&#34;&gt;大山3:河流&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;蔓頭鼠&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;推薦&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;yellow&#34;&gt;普通&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;步正敞&lt;/td&gt;
 &lt;/tr&gt;
@@ -1919,7 +1919,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;59&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;red&#34;&gt;醫學院詭談2&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;蘇萌&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;yellow&#34;&gt;普通&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;orange&#34;&gt;不推&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;步正敞&lt;/td&gt;
 &lt;/tr&gt;
@@ -1927,7 +1927,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;60&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;北緯52度&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;尚冠宇&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;大推&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;推薦&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;沙拉私團&lt;/td&gt;
 &lt;/tr&gt;
@@ -1967,7 +1967,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;65&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;red&#34;&gt;DM又死了&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;風水&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;yellow&#34;&gt;普通&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;orange&#34;&gt;不推&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;步正敞&lt;/td&gt;
 &lt;/tr&gt;
@@ -2007,7 +2007,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;70&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;焦骨三生花&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;楊正&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;推薦&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;yellow&#34;&gt;普通&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;yellow&#34;&gt;喜歡&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;拉普旗艦&lt;/td&gt;
 &lt;/tr&gt;
@@ -2015,7 +2015,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;71&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;red&#34;&gt;零落之丘&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;白石誠&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;orange&#34;&gt;不推&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;red&#34;&gt;燒掉&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;步正敞&lt;/td&gt;
 &lt;/tr&gt;
@@ -2023,7 +2023,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;72&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;日日是好日&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;田中植人&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;yellow&#34;&gt;普通&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;orange&#34;&gt;不推&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;red&#34;&gt;不喜歡&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;拉普旗艦&lt;/td&gt;
 &lt;/tr&gt;
@@ -2031,7 +2031,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;73&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;red&#34;&gt;畸形屋2&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;赫莎&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;推薦&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;yellow&#34;&gt;普通&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;玩硬&lt;/td&gt;
 &lt;/tr&gt;
@@ -2047,7 +2047,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;75&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;蒼岐&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;蕭原&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;大推&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;推薦&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;yellow&#34;&gt;喜歡&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;拉普松山&lt;/td&gt;
 &lt;/tr&gt;
@@ -2111,7 +2111,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;83&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;大話西遊之一生所愛&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;孫悟空&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;大推&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;推薦&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;子子私團&lt;/td&gt;
 &lt;/tr&gt;
@@ -2127,7 +2127,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;85&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;作者不詳&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;卷軸五&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;orange&#34;&gt;不推&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;red&#34;&gt;燒掉&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;遊域&lt;/td&gt;
 &lt;/tr&gt;
@@ -2135,7 +2135,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;86&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;red&#34;&gt;調音師:深淵下的泛音&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;傑西卡&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;推薦&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;yellow&#34;&gt;普通&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;步正敞&lt;/td&gt;
 &lt;/tr&gt;
@@ -2167,7 +2167,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;90&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;密室情侶生存指南&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;張偉&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;大推&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;推薦&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;優雅&lt;/td&gt;
 &lt;/tr&gt;
@@ -2223,7 +2223,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;97&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;red&#34;&gt;七日囚徒&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;小六&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;yellow&#34;&gt;普通&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;orange&#34;&gt;不推&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;玩硬&lt;/td&gt;
 &lt;/tr&gt;
@@ -2239,7 +2239,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;99&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;red&#34;&gt;人事&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;孟晉&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;推薦&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;orange&#34;&gt;不推&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;優雅&lt;/td&gt;
 &lt;/tr&gt;
@@ -2327,7 +2327,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;110&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;蒼岐&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;軒轅靈澈&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;大推&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;推薦&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;yellow&#34;&gt;喜歡&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;夢迴&lt;/td&gt;
 &lt;/tr&gt;
@@ -2359,7 +2359,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;114&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;蒼岐2:青川&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;軒轅禮&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;大推&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;rainbow&#34;&gt;必玩&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;人生角色&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;夢迴&lt;/td&gt;
 &lt;/tr&gt;
@@ -2383,7 +2383,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;117&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;南牆&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;白恬&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;orange&#34;&gt;不推&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;red&#34;&gt;燒掉&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;orange&#34;&gt;普通&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;拉普旗艦&lt;/td&gt;
 &lt;/tr&gt;
@@ -2415,7 +2415,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;121&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;有花無實&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;A&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;推薦&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;yellow&#34;&gt;普通&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;劉禎私團&lt;/td&gt;
 &lt;/tr&gt;
@@ -2527,7 +2527,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;135&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;雨疏風驟 海棠依舊&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;凌柒&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;推薦&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;yellow&#34;&gt;普通&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;orange&#34;&gt;普通&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;羊羊私團&lt;/td&gt;
 &lt;/tr&gt;
@@ -2575,7 +2575,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;141&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;雨霖鈴&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;王希孟&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;推薦&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;yellow&#34;&gt;普通&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;yellow&#34;&gt;喜歡&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;浮生半日&lt;/td&gt;
 &lt;/tr&gt;
@@ -2591,7 +2591,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;143&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;兵臨城下(邪惡蛋版)&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;張烈&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;大推&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;rainbow&#34;&gt;必玩&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;很喜歡&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;邪惡蛋私團&lt;/td&gt;
 &lt;/tr&gt;
@@ -2631,7 +2631,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;148&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;蒼岐2:青川&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;應長留&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;大推&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;rainbow&#34;&gt;必玩&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;很喜歡&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;拉普松山&lt;/td&gt;
 &lt;/tr&gt;
@@ -2647,7 +2647,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;150&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;red&#34;&gt;殺死巫師&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;馮&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;orange&#34;&gt;不推&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;red&#34;&gt;燒掉&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;劇光燈&lt;/td&gt;
 &lt;/tr&gt;
@@ -2671,7 +2671,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;153&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;梧桐:相見歡&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;戚蘭生&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;大推&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;yellow&#34;&gt;普通&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;red&#34;&gt;不喜歡&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;曲中人私團&lt;/td&gt;
 &lt;/tr&gt;
@@ -2679,7 +2679,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;154&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;歸桑梓&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;康子峻&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;大推&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;推薦&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;yellow&#34;&gt;喜歡&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;火花 (莫里亞蒂)&lt;/td&gt;
 &lt;/tr&gt;
@@ -2695,7 +2695,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;156&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;一夫一妻環島異聞&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;主瞳E&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;大推&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;推薦&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;優雅&lt;/td&gt;
 &lt;/tr&gt;
@@ -2703,7 +2703,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;157&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;蒼岐2:青川&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;離昭&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;大推&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;rainbow&#34;&gt;必玩&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;人生角色&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;夢迴&lt;/td&gt;
 &lt;/tr&gt;
@@ -2727,7 +2727,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;160&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;竊雲台&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;蘇月白&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;大推&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;rainbow&#34;&gt;必玩&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;人生角色&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;南極圈&lt;/td&gt;
 &lt;/tr&gt;
@@ -2775,7 +2775,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;166&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;罪示錄.夙&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;汪浩&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;yellow&#34;&gt;普通&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;orange&#34;&gt;不推&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;優雅&lt;/td&gt;
 &lt;/tr&gt;
@@ -2791,7 +2791,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;168&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;風禾盡起&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;李嗣升&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;yellow&#34;&gt;普通&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;orange&#34;&gt;不推&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;orange&#34;&gt;普通&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;從前從前&lt;/td&gt;
 &lt;/tr&gt;
@@ -2799,7 +2799,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;169&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;秦風頌&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;蒙昭&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;大推&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;推薦&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;很喜歡&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;拉普旗艦&lt;/td&gt;
 &lt;/tr&gt;
@@ -2807,7 +2807,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;170&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;暗黑者&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;曾日華&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;推薦&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;orange&#34;&gt;不推&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;優雅&lt;/td&gt;
 &lt;/tr&gt;
@@ -2815,7 +2815,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;171&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;璃火&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;月寒&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;大推&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;推薦&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;很喜歡&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;吉米私團&lt;/td&gt;
 &lt;/tr&gt;
@@ -2831,7 +2831,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;173&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;罪示錄.妄&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;蘇文&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;推薦&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;orange&#34;&gt;不推&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;優雅&lt;/td&gt;
 &lt;/tr&gt;
@@ -2839,7 +2839,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;174&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;竊雲台&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;朱懿珩&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;大推&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;rainbow&#34;&gt;必玩&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;yellow&#34;&gt;喜歡&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;南極圈&lt;/td&gt;
 &lt;/tr&gt;
@@ -2855,7 +2855,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;176&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;凌州城八棺奇案【上卷】&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;屠山&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;大推&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;推薦&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;優雅&lt;/td&gt;
 &lt;/tr&gt;
@@ -2887,7 +2887,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;180&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;六角館の謀殺鑒賞&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;新井直人&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;大推&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;rainbow&#34;&gt;必玩&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;優雅&lt;/td&gt;
 &lt;/tr&gt;
@@ -2903,7 +2903,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;182&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;那時的我們&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;林澤&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;推薦&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;yellow&#34;&gt;普通&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;orange&#34;&gt;普通&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;拉普松山&lt;/td&gt;
 &lt;/tr&gt;
@@ -3007,7 +3007,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;195&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;東君書院&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;莫軒庭&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;yellow&#34;&gt;普通&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;orange&#34;&gt;不推&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;orange&#34;&gt;普通&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;從前從前&lt;/td&gt;
 &lt;/tr&gt;
@@ -3031,7 +3031,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;198&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;竊雲台&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;朱懿安&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;大推&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;rainbow&#34;&gt;必玩&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;yellow&#34;&gt;喜歡&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;南極圈&lt;/td&gt;
 &lt;/tr&gt;
@@ -3047,7 +3047,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;200&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;竊雲台&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;朱懿珩&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;大推&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;rainbow&#34;&gt;必玩&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;yellow&#34;&gt;喜歡&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;南極圈&lt;/td&gt;
 &lt;/tr&gt;
@@ -3055,7 +3055,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;201&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;二流貨色II:青花&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;周禮&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;yellow&#34;&gt;普通&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;orange&#34;&gt;不推&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;orange&#34;&gt;普通&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;栗蔘私團&lt;/td&gt;
 &lt;/tr&gt;
@@ -3087,7 +3087,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;205&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;她未能歌頌的明日&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;見證人五&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;大推&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;推薦&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;優雅&lt;/td&gt;
 &lt;/tr&gt;
@@ -3127,7 +3127,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;210&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;終極本源&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;伊娃&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;大推&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;推薦&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;優雅&lt;/td&gt;
 &lt;/tr&gt;
@@ -3135,7 +3135,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;211&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;碌碌無為的我與等候千年的神&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;許岱山&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;大推&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;推薦&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;很喜歡&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;拉普旗艦&lt;/td&gt;
 &lt;/tr&gt;
@@ -3143,7 +3143,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;212&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;草芥&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;林長羽&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;大推&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;推薦&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;很喜歡&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;陌陌私團&lt;/td&gt;
 &lt;/tr&gt;
@@ -3159,7 +3159,7 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;td style=&#34;text-align:center&#34;&gt;214&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;無圖區&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;沈昭野&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;大推&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;rainbow&#34;&gt;必玩&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;很喜歡&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;加薪私團&lt;/td&gt;
 &lt;/tr&gt;
@@ -3198,8 +3198,8 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;tr&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;219&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;green&#34;&gt;因困成囚&lt;/span&gt;&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
-&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;blue&#34;&gt;大推&lt;/span&gt;&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;鴨太郎&lt;/td&gt;
+&lt;td style=&#34;text-align:center&#34;&gt;&lt;span class=&#34;rainbow&#34;&gt;必玩&lt;/span&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;&lt;/td&gt;
 &lt;td style=&#34;text-align:center&#34;&gt;優雅&lt;/td&gt;
 &lt;/tr&gt;

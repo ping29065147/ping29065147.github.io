@@ -7,7 +7,9 @@
   if (!table || !table.tBodies.length) return
 
   const genres = {blue:'情感本', green:'推理本', yellow:'恐怖本', orange:'機制陣營本', red:'還原&其他本'}
-  const ratings = ['大推','推薦','普通','不推','燒掉']
+  const ratings = ['必玩','大推','推薦','普通','不推','燒掉']
+  const roleColors = ['blue','green','yellow','orange','red']
+  const scoreColors = ['rainbow',...roleColors]
   const roles = ['人生角色','很喜歡','喜歡','普通','不喜歡','未評分']
   const normalize = text => text.normalize('NFKC').toLowerCase().replace(/[《》\s:·・]/g, '')
   const make = (tag, cls, text) => {
@@ -317,7 +319,7 @@
     for (const [label,value] of [['劇本',r.score],['角色',r.feeling]]) {
       const cell = make('div','lr-rating')
       const badge = make('span','lr-badge',value)
-      badge.dataset.color = ['blue','green','yellow','orange','red'][
+      badge.dataset.color = (label==='劇本'?scoreColors:roleColors)[
         (label==='劇本'?ratings:roles).indexOf(value)] || 'none'
       cell.append(make('small','',label),badge)
       row.append(cell)

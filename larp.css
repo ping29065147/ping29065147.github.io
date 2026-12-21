@@ -67,6 +67,7 @@
 #larp-db .lr-rating small {color:var(--soft);font-size:.72rem}
 #larp-db .lr-badge {font-weight:600;font-size:.81rem;padding:.16rem .52rem;border-radius:6px;
   color:color-mix(in srgb,var(--tone) 62%,var(--ink));background:color-mix(in srgb,var(--tone) 12%,var(--paper))}
+#larp-db .lr-badge[data-color=rainbow] {background:linear-gradient(115deg,#ffdeda,#fff0be,#c6f5ed,#e4daff);color:#92426a}
 #larp-db [data-color=none] {color:var(--soft);background:none;font-weight:400}
 #larp-db .lr-links {display:grid;justify-items:end;gap:.25rem}
 #larp-db .lr-pager {font-size:.82rem;gap:.35rem}
