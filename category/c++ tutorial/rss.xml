@@ -15,42 +15,43 @@
         <category>Python 3</category>
         <category>math</category>
         <category>CPE</category>
-        <category>vector</category>
         <category>搜尋</category>
         <category>string</category>
+        <category>vector</category>
         <category>Floyd-Warshall</category>
         <category>stack</category>
         <category>queue</category>
-        <category>map</category>
+        <category>dfs</category>
         <category>Closest Pair</category>
         <category>DNC</category>
-        <category>dfs</category>
-        <category>Coin Change</category>
         <category>topological sort</category>
+        <category>map</category>
+        <category>sort</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
-        <category>simulation</category>
+        <category>Coin Change</category>
+        <category>unordered set</category>
+        <category>bellman</category>
         <category>LIS</category>
         <category>LDS</category>
         <category>greedy</category>
-        <category>unordered set</category>
-        <category>bellman</category>
+        <category>simulation</category>
         <category>Minimum cost</category>
         <category>knapsack</category>
         <category>bfs</category>
-        <category>Kadane&#39;s Algorithm</category>
         <category>articulation point</category>
         <category>bridge</category>
+        <category>Kadane&#39;s Algorithm</category>
+        <category>set</category>
+        <category>bcc</category>
         <category>priority queue</category>
         <category>dijkstra</category>
-        <category>bcc</category>
-        <category>set</category>
+        <category>array</category>
         <category>Convex Hull</category>
         <category>Andrew&#39;s Monotone Chain</category>
         <category>union find</category>
         <category>kruskcal</category>
-        <category>sort</category>
         <category>merge sort</category>
         <category>scc</category>
         <category>geometry</category>
@@ -58,16 +59,17 @@
         <category>unordered_map</category>
         <category>list</category>
         <category>deque</category>
+        <category>DFS</category>
+        <category>Gobang</category>
         <category>A=B</category>
         <category>steam</category>
         <category>LARP</category>
-        <category>Gobang</category>
-        <category>LeetCode</category>
-        <category>tree</category>
         <category>Paper Reading</category>
         <category>VR</category>
+        <category>LeetCode</category>
         <category>Information Security</category>
         <category>Big Data</category>
+        <category>tree</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/cpp-tutorial/Privacy-preserving-big-data-analytics-paper-reading/</guid>
             <title>【Privacy-preserving big data analytics - A comprehensive survey】 Paper Reading</title>
@@ -589,6 +591,7 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
 &lt;p&gt;
 &lt;ol&gt;
   &lt;li value=&#34;1&#34;&gt;&lt;a href=&#34;/UVa-100-The-3n-1-problem/&#34;&gt;UVa 100 - The 3n + 1 problem&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-483-Word-Scramble/&#34;&gt;UVa 483 - Word Scramble&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-673-Parentheses-Balance/&#34;&gt;UVa 673 - Parentheses Balance&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
@@ -596,6 +599,9 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
 &lt;p&gt;&lt;strong&gt;2025/05/20&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;
 &lt;ol&gt;
+  &lt;li value=&#34;1&#34;&gt;&lt;a href=&#34;/UVa-11063-B2-Sequence/&#34;&gt;UVa 11063 - B2-Sequence&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-541-Error-Correction/&#34;&gt;UVa 541 - Error Correction&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-441-Lotto/&#34;&gt;UVa 441 - Lotto&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-357-Let-Me-Count-The-Ways/&#34;&gt;UVa 357 - Let Me Count The Ways&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
@@ -603,7 +609,19 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
 &lt;p&gt;&lt;strong&gt;2025/03/25&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;
 &lt;ol&gt;
+  &lt;li value=&#34;1&#34;&gt;&lt;a href=&#34;/UVa-11461-Square-Numbers/&#34;&gt;UVa 11461 - Square Numbers&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-10327-Flip-Sort/&#34;&gt;UVa 10327 - Flip Sort&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-10815-Andys-First-Dictionary/&#34;&gt;UVa 10815 - Andy&#39;s First Dictionary&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-12442-Forwarding-Emails/&#34;&gt;UVa 12442 - Forwarding Emails&lt;/a&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;strong&gt;2024/12/10&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;
+&lt;ol&gt;
+  &lt;li value=&#34;1&#34;&gt;&lt;a href=&#34;/UVa-12250-Language-Detection/&#34;&gt;UVa 12250 - Language Detection&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-382-Perfection/&#34;&gt;UVa 382 - Perfection&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-10268-498-bis/&#34;&gt;UVa 10268 - 498-bis&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -672,6 +690,13 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
 &lt;li&gt;&lt;a href=&#34;https://www.pinghenotes.com/UVa-11498-Division-of-Nlogonia/&#34;&gt;UVa 11498 - Division of Nlogonia&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href=&#34;https://www.pinghenotes.com/UVa-10189-Minesweeper/&#34;&gt;UVa 10189 - Minesweeper&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;strong&gt;2020/05/26&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;
+&lt;ol&gt;
+  &lt;li value=&#34;1&#34;&gt;&lt;a href=&#34;/UVa-10268-498-bis/&#34;&gt;UVa 10268 - 498-bis&lt;/a&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/p&gt;
 &lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;2019/12/17&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;
@@ -774,6 +799,13 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
+&lt;p&gt;&lt;strong&gt;2013/03/26&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;
+&lt;ol&gt;
+  &lt;li value=&#34;1&#34;&gt;&lt;a href=&#34;/UVa-382-Perfection/&#34;&gt;UVa 382 - Perfection&lt;/a&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/p&gt;
+&lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;2012/12/18&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;
 &lt;ol&gt;
@@ -792,6 +824,7 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
 &lt;p&gt;&lt;strong&gt;2012/05/29&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;
 &lt;ol&gt;
+  &lt;li value=&#34;1&#34;&gt;&lt;a href=&#34;/UVa-11063-B2-Sequence/&#34;&gt;UVa 11063 - B2-Sequence&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-118-Mutant-Flatworld-Explorers/&#34;&gt;UVa 118 - Mutant Flatworld Explorers&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
