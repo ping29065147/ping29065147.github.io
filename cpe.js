@@ -1,0 +1,184 @@
+(() => {
+  const root = document.getElementById('cpe-db')
+  const heading = document.getElementById('cpe歷屆考題-參考解答')
+  if (!root || !heading || !root.hidden) return
+
+  // Optional topic hints. New links work without an entry here.
+  const topics = {
+    12908:'數學 累加', 10642:'數學 座標', 13171:'模擬 顏料計數', 11360:'模擬 矩陣',
+    10326:'數學 多項式', 12627:'遞迴與搜尋 DFS', 11659:'枚舉 位元運算',
+    1260:'陣列 雙迴圈', 11728:'數學 因數和', 118:'模擬 機器人',
+    11078:'陣列 前綴最大值', 10800:'模擬 繪圖', 11792:'圖論 Dijkstra',
+    12019:'模擬 日期', 10921:'字串 電話號碼', 725:'枚舉 暴力搜尋',
+    11489:'數學 博弈', 12218:'遞迴與搜尋 DFS 質數', 11495:'排序 Merge Sort',
+    11689:'模擬 空瓶交換', 10188:'字串 比對', 10415:'模擬 指法',
+    11536:'陣列 滑動視窗', 11960:'數學 質因數分解', 12319:'圖論 Floyd-Warshall',
+    11633:'枚舉 窮舉', 10050:'模擬 日期', 458:'字串 字元轉換',
+    389:'數學 進位轉換', 10267:'遞迴與搜尋 DFS 填色', 615:'圖論 DFS',
+    1746:'枚舉 暴力搜尋', 165:'遞迴與搜尋 DFS', 11498:'模擬 座標判斷', 10189:'模擬 踩地雷'
+  }
+  const norm = text => text.normalize('NFKC').toLowerCase().replace(/[\s_./-]+/g,'')
+  const records = []
+  const original = []
+  let date = ''
+  for (let el=heading.nextElementSibling; el && !el.matches('h2,.tags,footer'); el=el.nextElementSibling) {
+    const found = el.textContent.trim().match(/^(\d{4})[/-](\d{1,2})[/-](\d{1,2})$/)
+    if (found) date = found.slice(1).map(n=>n.padStart(2,'0')).join('/')
+    if (!date) continue
+    original.push(el)
+    if (el.tagName !== 'OL') continue
+    let pos = el.start
+    for (const li of el.children) {
+      if (li.hasAttribute('value')) pos = li.value
+      const number = pos++
+      const a = li.querySelector('a[href]')
+      if (!a) continue
+      const path = new URL(a.href).pathname
+      const id = path.match(/^\/UVa-(\d+)-/i)?.[1]
+      if (!id) continue
+      const title = a.textContent.trim().replace(/^UVa\s*\d+\s*[-–—]\s*/i,'')
+      const topic = topics[id] || '未分類'
+      const category = topic.split(' ')[0]
+      records.push({date,number,id,title,path,topic,category,
+        search:norm([date,'UVa',id,title,topic,'第'+number+'題'].join(' '))})
+    }
+  }
+  if (!records.length) return
+  const unique = field => [...new Set(records.map(r=>r[field]))]
+  const dates = unique('date').sort().reverse()
+  root.innerHTML = `
+    <div class="cp-head">
+      <div><div class="cp-title"><svg viewBox="0 0 24 24" width="25" height="25" aria-hidden="true"><path d="M5 3h14v18H5zM8 8l1 1 2-2m2 1h3M8 13l1 1 2-2m2 1h3M8 17h8"/></svg>CPE 歷屆考題資料庫</div>
+        <div class="cp-sub">${dates.length} 場考試 · ${records.length} 筆題解 · ${dates.at(-1).slice(0,7)} – ${dates[0].slice(0,7)}</div></div>
+      <a href="#cpe介紹">看考試介紹 ↓</a>
+    </div>
+    <div class="cp-bar">
+      <label class="cp-search"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+        <input type="search" aria-label="搜尋題號、題名、日期或解法" placeholder="搜尋題號、題名、日期或解法" autocomplete="off"></label>
+      <div class="cp-pills" role="group" aria-label="快速篩選"></div>
+      <div class="cp-positions" role="group" aria-label="題序（可複選）"><span>題序（可複選，未勾選時顯示全部）</span></div>
+      <div class="cp-fields"></div>
+      <div class="cp-tools"><strong role="status"></strong><button class="cp-reset" type="button">清除篩選</button>
+        <label>排序<select aria-label="排序"><option>最新場次</option><option>最早場次</option><option>題號由小到大</option></select></label>
+      </div>
+    </div>
+    <div class="cp-results"></div>
+    <div class="cp-pages"><button type="button">上一頁</button><select aria-label="選擇頁碼"></select><button type="button">下一頁</button></div>`
+  const $ = s => root.querySelector(s)
+  const make = (name,text,cls) => {
+    const e=document.createElement(name)
+    e.textContent=text
+    if (cls) e.className=cls
+    return e
+  }
+  const query=$('input'), order=$('.cp-tools select'), pager=$('.cp-pages'), pages=$('.cp-pages select')
+  const limit=7
+  let page=0, year=''
+  function field(label,all,options) {
+    const l=make('label',label)
+    const s=document.createElement('select')
+    s.add(new Option(all,''))
+    for(const v of options) s.add(new Option(v,v))
+    l.append(s)
+    $('.cp-fields').append(l)
+    return s
+  }
+  const session=field('考試場次','全部場次',dates)
+  const kind=field('解題類型','全部類型',unique('category').sort((a,b)=>a.localeCompare(b,'zh-TW')))
+  const boxes=unique('number').sort((a,b)=>a-b).map(n=>{
+    const label=make('label','')
+    const box=document.createElement('input')
+    box.type='checkbox'
+    box.value=n
+    box.onchange=refresh
+    label.append(box,'第 '+n+' 題')
+    $('.cp-positions').append(label)
+    return box
+  })
+  const firstOnly=()=>boxes.every(box=>box.checked===(Number(box.value)<=3))
+  function setPositions(first=false) {
+    for (const box of boxes) box.checked=first && Number(box.value)<=3
+  }
+  const pills=$('.cp-pills')
+  function pill(label,value,amount) {
+    const b=make('button',label)
+    b.type='button'
+    b.append(make('small',amount))
+    b.dataset.filter=value
+    b.onclick=()=>{
+      if(value==='first') setPositions(!firstOnly())
+      else if(value==='all') { year='';session.value='';setPositions() }
+      else { year=year===value?'':value;session.value='' }
+      refresh()
+    }
+    pills.append(b)
+  }
+  pill('全部','all',records.length)
+  pill('前三題','first',records.filter(r=>r.number<=3).length)
+  for(const y of new Set(dates.map(d=>d.slice(0,4)))) pill(y,y,records.filter(r=>r.date.startsWith(y)).length)
+  function row(r) {
+    const line=make('div','','cp-row')
+    const info=make('div','','cp-info')
+    const title=make('a',r.title,'cp-name')
+    title.href=r.path
+    const meta=make('div',r.date+' · 第 '+r.number+' 題','cp-meta')
+    meta.prepend(make('span','UVa '+r.id,'cp-id'))
+    info.append(title,meta)
+    const link=make('a','看題解 →','cp-link')
+    link.href=r.path
+    link.setAttribute('aria-label','查看 UVa '+r.id+' 題解')
+    line.append(info,make('span',r.topic,'cp-topic'),link)
+    return line
+  }
+  function draw() {
+    const selected=boxes.filter(box=>box.checked).map(box=>Number(box.value))
+    for (const b of pills.children) {
+      const v=b.dataset.filter
+      b.setAttribute('aria-pressed',String(v==='first'?firstOnly():v==='all'?!year&&!selected.length&&!session.value:year===v))
+    }
+    const terms=query.value.trim().split(/\s+/).map(norm)
+    const matches=records.filter(r=>r.date.startsWith(year) && (!session.value||session.value===r.date)
+      && (!selected.length||selected.includes(r.number))
+      && (!kind.value||r.category===kind.value)
+      && terms.every(t=>r.search.includes(t)))
+    matches.sort((a,b)=>order.selectedIndex===2?a.id-b.id:
+      (order.selectedIndex===1?1:-1)*a.date.localeCompare(b.date)||a.number-b.number)
+    const count=Math.ceil(matches.length/limit)
+    page=Math.max(0,Math.min(page,count-1))
+    $('.cp-tools strong').textContent=matches.length+' / '+records.length+' 筆'
+    $('.cp-results').replaceChildren(...matches.slice(page*limit,(page+1)*limit).map(row))
+    if (!matches.length) $('.cp-results').append(make('div','找不到符合的題目，試試其他關鍵字或清除篩選。','cp-empty'))
+    pager.hidden=count<2
+    pager.firstElementChild.disabled=page===0
+    pager.lastElementChild.disabled=page>=count-1
+    pages.replaceChildren()
+    for(let i=0;i<count;i++) pages.add(new Option((i+1)+' / '+count,i))
+    pages.selectedIndex=page
+  }
+  function refresh(){page=0;draw()}
+  function jump(i){
+    page=i
+    draw()
+    $('.cp-tools').scrollIntoView({block:'start'})
+    pages.focus({preventScroll:true})
+  }
+  pages.onchange=()=>jump(pages.selectedIndex)
+  pager.firstElementChild.onclick=()=>jump(page-1)
+  pager.lastElementChild.onclick=()=>jump(page+1)
+  query.oninput=refresh
+  session.onchange=()=>{year=session.value.slice(0,4);refresh()}
+  for (const s of [kind,order]) s.onchange=refresh
+  $('.cp-reset').onclick=()=>{
+    setPositions()
+    year=query.value=''
+    for(const s of [session,kind,order]) s.selectedIndex=0
+    refresh()
+    query.focus()
+  }
+  draw()
+  const archive=make('details','','cp-original')
+  archive.append(make('summary','展開原始歷屆考題清單（'+records.length+' 筆）'))
+  original[0].before(archive)
+  archive.append(...original)
+  root.hidden=false
+})()
