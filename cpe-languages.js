@@ -1,0 +1,50 @@
+(() => {
+  const group = document.querySelector('.solution-switch')
+  if (!group) return
+  const bar = group.querySelector('.solution-options')
+  const buttons = [...bar.querySelectorAll('button')]
+  const panels = [...group.querySelectorAll('.solution-panel')]
+  const key = 'cpe-solution-language'
+  const valid = lang => buttons.some(b => b.dataset.lang === lang)
+  const fromHash = () => {
+    let id = location.hash.slice(1)
+    try { id = decodeURIComponent(id) } catch {}
+    return document.getElementById(id)?.closest('.solution-panel')?.dataset.lang
+  }
+  function show(lang) {
+    for (const panel of panels) panel.hidden = panel.dataset.lang !== lang
+    for (const b of buttons) b.setAttribute('aria-pressed', String(b.dataset.lang === lang))
+  }
+  let initial = fromHash()
+  if (!initial) {
+    try { initial = localStorage.getItem(key) } catch {}
+  }
+  show(valid(initial) ? initial : 'cpp')
+  group.classList.add('ready')
+  bar.hidden = false
+  for (const b of buttons) {
+    b.addEventListener('click', () => {
+      show(b.dataset.lang)
+      try { localStorage.setItem(key, b.dataset.lang) } catch {}
+      if (fromHash()) history.replaceState(null, '', '#參考程式碼')
+    })
+  }
+  bar.addEventListener('keydown', e => {
+    const i = buttons.indexOf(e.target)
+    if (i < 0) return
+    const target = { ArrowRight: (i + 1) % buttons.length,
+      ArrowLeft: (i + buttons.length - 1) % buttons.length,
+      Home: 0, End: buttons.length - 1 }[e.key]
+    if (target == null) return
+    e.preventDefault()
+    buttons[target].focus()
+    buttons[target].click()
+  })
+  window.addEventListener('hashchange', () => {
+    const lang = fromHash()
+    if (valid(lang)) {
+      show(lang)
+      document.querySelector('.solution-panel:not([hidden])').scrollIntoView()
+    }
+  })
+})()
