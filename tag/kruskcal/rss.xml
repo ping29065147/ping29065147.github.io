@@ -12,9 +12,9 @@
         <category>DP</category>
         <category>vector</category>
         <category>Floyd-Warshall</category>
-        <category>string</category>
         <category>stack</category>
         <category>queue</category>
+        <category>string</category>
         <category>map</category>
         <category>Closest Pair</category>
         <category>DNC</category>
@@ -24,18 +24,20 @@
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
+        <category>simulation</category>
+        <category>CPE</category>
         <category>unordered set</category>
         <category>bellman</category>
         <category>Minimum cost</category>
         <category>LIS</category>
         <category>LDS</category>
         <category>greedy</category>
-        <category>knapsack</category>
-        <category>Kadane&#39;s Algorithm</category>
+        <category>math</category>
         <category>bfs</category>
+        <category>knapsack</category>
         <category>articulation point</category>
         <category>bridge</category>
-        <category>CPE</category>
+        <category>Kadane&#39;s Algorithm</category>
         <category>priority queue</category>
         <category>dijkstra</category>
         <category>bcc</category>
@@ -50,17 +52,17 @@
         <category>unordered_map</category>
         <category>list</category>
         <category>deque</category>
+        <category>Paper Reading</category>
+        <category>VR</category>
+        <category>Information Security</category>
+        <category>Big Data</category>
+        <category>LeetCode</category>
+        <category>tree</category>
         <category>A=B</category>
         <category>steam</category>
         <category>Java</category>
         <category>Gobang</category>
         <category>LARP</category>
-        <category>Paper Reading</category>
-        <category>VR</category>
-        <category>LeetCode</category>
-        <category>Information Security</category>
-        <category>Big Data</category>
-        <category>tree</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/UVa-11747-Heavy-Cycle-Edges/</guid>
             <title>UVa 11747 - Heavy Cycle Edges</title>
