@@ -70,3 +70,7 @@
   #cpe-db .cp-pages button {padding:.45rem}
   #cpe-db .cp-title {font-size:1.02rem}
 }
+
+/* Keep the official question numbers when only some solutions are available. */
+.md #cpe歷屆考題-參考解答 ~ ol > li[value]::before,
+.md .cp-original ol > li[value]::before { content:attr(value) }

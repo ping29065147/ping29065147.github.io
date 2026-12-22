@@ -5,6 +5,12 @@
 
   // Optional topic hints. New links work without an entry here.
   const topics = {
+    10226:'資料結構 Map 樹種統計', 10534:'貪心 雙向 LIS', 1062:'貪心 LIS 貨櫃堆疊',
+    10721:'動態規劃 DP 組合計數', 10954:'貪心 優先佇列合併', 11286:'排序 Map 組合計數',
+    11456:'動態規劃 LIS 火車排序', 11747:'圖論 Kruskal 並查集', 11995:'資料結構 容器模擬',
+    1203:'資料結構 優先佇列排程', 12442:'圖論 DFS 可達點計數', 315:'圖論 DFS 割點',
+    357:'動態規劃 DP 零錢組合', 514:'資料結構 Stack 車廂調度', 673:'資料結構 Stack 括號配對',
+    820:'圖論 Ford-Fulkerson 最大流', 821:'圖論 Floyd-Warshall', 929:'圖論 Dijkstra 最短路徑',
     10922:'數學 數位和',
     12908:'數學 等差級數累加', 10642:'數學 對角線座標', 13171:'模擬 顏料計數',
     11360:'模擬 矩陣操作', 10326:'數學 多項式展開', 12627:'遞迴與搜尋 分治計數',
@@ -54,7 +60,7 @@
   root.innerHTML = `
     <div class="cp-head">
       <div><div class="cp-title"><svg viewBox="0 0 24 24" width="25" height="25" aria-hidden="true"><path d="M5 3h14v18H5zM8 8l1 1 2-2m2 1h3M8 13l1 1 2-2m2 1h3M8 17h8"/></svg>CPE 歷屆考題資料庫</div>
-        <div class="cp-sub">${dates.length} 場考試 · ${records.length} 筆題解 · ${dates.at(-1).slice(0,7)} – ${dates[0].slice(0,7)}</div></div>
+        <div class="cp-sub">${dates.length} 場考試 · ${records.length} 筆紀錄 · ${unique('id').length} 篇題解 · ${dates.at(-1).slice(0,7)} – ${dates[0].slice(0,7)}</div></div>
       <a href="#cpe介紹">看考試介紹 ↓</a>
     </div>
     <div class="cp-bar">
