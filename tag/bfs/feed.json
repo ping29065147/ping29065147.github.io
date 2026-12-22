@@ -13,10 +13,10 @@
             "tags": [
                 "C++",
                 "UVa",
+                "bellman",
                 "Maximum flow",
                 "Ford Fulkerson",
                 "Edmonds-Karp",
-                "bellman",
                 "Minimum cost",
                 "bfs"
             ]
