@@ -11,56 +11,56 @@
         <category>UVa</category>
         <category>vector</category>
         <category>Floyd-Warshall</category>
-        <category>stack</category>
-        <category>queue</category>
         <category>DP</category>
         <category>string</category>
+        <category>map</category>
         <category>Closest Pair</category>
         <category>DNC</category>
-        <category>map</category>
+        <category>stack</category>
+        <category>queue</category>
         <category>dfs</category>
         <category>topological sort</category>
         <category>Coin Change</category>
-        <category>unordered set</category>
-        <category>bellman</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
+        <category>unordered set</category>
+        <category>bellman</category>
         <category>LIS</category>
         <category>LDS</category>
         <category>greedy</category>
         <category>Minimum cost</category>
         <category>knapsack</category>
         <category>bfs</category>
-        <category>Kadane&#39;s Algorithm</category>
         <category>articulation point</category>
         <category>bridge</category>
+        <category>Kadane&#39;s Algorithm</category>
         <category>CPE</category>
+        <category>bcc</category>
         <category>priority queue</category>
         <category>dijkstra</category>
-        <category>bcc</category>
         <category>Convex Hull</category>
         <category>Andrew&#39;s Monotone Chain</category>
+        <category>set</category>
         <category>union find</category>
         <category>kruskcal</category>
-        <category>set</category>
         <category>merge sort</category>
         <category>scc</category>
-        <category>bitwise</category>
         <category>unordered_map</category>
+        <category>bitwise</category>
         <category>list</category>
         <category>deque</category>
+        <category>Paper Reading</category>
+        <category>VR</category>
+        <category>Information Security</category>
+        <category>Big Data</category>
+        <category>A=B</category>
+        <category>steam</category>
+        <category>LARP</category>
         <category>LeetCode</category>
         <category>tree</category>
         <category>Java</category>
         <category>Gobang</category>
-        <category>A=B</category>
-        <category>steam</category>
-        <category>Paper Reading</category>
-        <category>VR</category>
-        <category>LARP</category>
-        <category>Information Security</category>
-        <category>Big Data</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/cpp-tutorial/Privacy-preserving-big-data-analytics-paper-reading/</guid>
             <title>【Privacy-preserving big data analytics - A comprehensive survey】 Paper Reading</title>
@@ -513,22 +513,27 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
             <pubDate>Sun, 07 Feb 2021 20:56:50 +0800</pubDate>
             <description><![CDATA[ &lt;p&gt;&lt;strong&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/&#34;&gt;CPE官網（報名）&lt;/a&gt; · &lt;a href=&#34;#cpe考試&#34;&gt;本站考試介紹&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
 &lt;h1 id=&#34;cpe介紹&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#cpe介紹&#34;&gt;#&lt;/a&gt; CPE介紹&lt;/h1&gt;
-&lt;p&gt;&lt;code&gt;CPE&lt;/code&gt;的全名為&lt;code&gt;Collegiate Programming Examination&lt;/code&gt;，中文為&lt;code&gt;大學程式能力檢定&lt;/code&gt;&lt;br /&gt;
-&lt;code&gt;CPE&lt;/code&gt;的目標是做為全台灣程式檢定的標準與提升台灣學生的程式能力，目前已經有多校將其列入畢業門檻&lt;br /&gt;
-( 通常與資訊相關的科系都會被要求去考 )&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;CPE&lt;/code&gt;的全名為&lt;code&gt;Collegiate Programming Examination&lt;/code&gt;，中文為&lt;code&gt;大學程式能力檢定&lt;/code&gt;。&lt;br /&gt;
+簡單來說，就是在時間內把題目解出來，寫成程式交給系統評判。&lt;/p&gt;
+&lt;p&gt;有些系會把&lt;code&gt;CPE&lt;/code&gt;列為畢業門檻，至於要過幾題、能不能累計，就要看自己系上的規定了。&lt;/p&gt;
+&lt;p&gt;如果是第一次準備，可以先在上面的題庫勾選第 1、2 題來練習，再試著把第 3 題也解出來。&lt;br /&gt;
+題序是當次考試的出題順序，解題類型則是依照我這邊的寫法分類，同一題也可以有其他解法。&lt;/p&gt;
 &lt;h1 id=&#34;cpe考試&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#cpe考試&#34;&gt;#&lt;/a&gt; CPE考試&lt;/h1&gt;
 &lt;ol&gt;
-&lt;li&gt;&lt;code&gt;CPE&lt;/code&gt;每年舉辦4次&lt;/li&gt;
-&lt;li&gt;採取當場上機考的形式，封閉網路、不能攜帶資料，每次考試3小時&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;CPE&lt;/code&gt;的題目來源為&lt;code&gt;UVa&lt;/code&gt; &lt;a href=&#34;https://onlinejudge.org/&#34;&gt;Online Judge&lt;/a&gt; 但可能會修改題目&lt;/li&gt;
-&lt;li&gt;總共有7題，前3題為基本題(至少有1題難度為1星)，第4-5題通常需要用到不同的容器及演算法，第6-7題則需要一定的英文能力才能理解題目&lt;/li&gt;
-&lt;li&gt;使用&lt;code&gt;瘋狂程設&lt;/code&gt;的評判系統，與一般compiler不太一樣，需要熟悉一下，例如: 要使用&lt;code&gt;string&lt;/code&gt;需要&lt;code&gt;include &amp;lt;string&amp;gt;&lt;/code&gt;&lt;/li&gt;
-&lt;li&gt;能使用&lt;code&gt;C&lt;/code&gt;、&lt;code&gt;C++&lt;/code&gt;、&lt;code&gt;Java&lt;/code&gt;程式語言&lt;/li&gt;
-&lt;li&gt;題目會提供題目測資與人工公開測資供考生除錯，能多次提交結果，並當場知道正確與否&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;CPE&lt;/code&gt;每年舉辦 4 次，正式考試時間為 3 小時。每場都要另外報名，時間和考場可以看&lt;a href=&#34;https://cpe.mcu.edu.tw/newest.php&#34;&gt;最新考試公告&lt;/a&gt;。&lt;/li&gt;
+&lt;li&gt;採現場上機考試，一人一台電腦，不能帶參考資料進場，也不能使用與考試無關的網路。&lt;/li&gt;
+&lt;li&gt;題目以英文出題，可能出自 &lt;a href=&#34;https://onlinejudge.org/&#34;&gt;UVa Online Judge&lt;/a&gt; 或類似題目。練習時可以看原題，考試時記得再看一次輸入、輸出格式。&lt;/li&gt;
+&lt;li&gt;以 &lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/test_data/2026-12-08&#34;&gt;2026/12/08 這場&lt;/a&gt;為例，總共有 7 題。主辦單位會把相對簡單的 3 題排在前面，每場至少有 1 題出自「一顆星選集」。所以第一題卡住的話，可以先往後看，不用照順序解。&lt;/li&gt;
+&lt;li&gt;評判系統使用「瘋狂程設」，可以用 &lt;code&gt;C&lt;/code&gt;、&lt;code&gt;C++&lt;/code&gt;、&lt;code&gt;Java&lt;/code&gt; 或 &lt;code&gt;Python 3&lt;/code&gt; 作答。編譯器版本、操作手冊和一顆星選集都可以在&lt;a href=&#34;https://cpe.mcu.edu.tw/environment.php&#34;&gt;環境與教材&lt;/a&gt;找到。&lt;/li&gt;
+&lt;li&gt;除錯時可以跑題目預設的測資、自己輸入測資，或使用人工公開測資。這些測試都不算正式送繳。正式送繳後，系統會用隱藏測資評判，所以範例過了也別忘了送繳。&lt;/li&gt;
+&lt;li&gt;排名先看答對幾題，題數相同再比解題總時間。最後有答對的題目，從開考算到答對，之前每答錯一次再加 20 分鐘。最後沒答對的題目不計時間。&lt;/li&gt;
 &lt;/ol&gt;
+&lt;p&gt;舉例來說，開考後第 10 分鐘送繳第一題，結果是 &lt;code&gt;WRONG-ANSWER&lt;/code&gt;，第 25 分鐘再送一次才拿到 &lt;code&gt;CORRECT&lt;/code&gt;，這題就算 &lt;code&gt;25 + 20 = 45&lt;/code&gt; 分鐘。&lt;br /&gt;
+如果第 10 分鐘只是自己跑測資，第 25 分鐘第一次正式送繳就答對，那就只算 25 分鐘。&lt;/p&gt;
+&lt;p&gt;資料核對於 2026/12/22，考前記得再看一下&lt;a href=&#34;https://cpe.mcu.edu.tw/index.php&#34;&gt;官方簡介&lt;/a&gt;、&lt;a href=&#34;https://cpe.mcu.edu.tw/doc/CPE_exam_rule.pdf&#34;&gt;考試規則&lt;/a&gt;和&lt;a href=&#34;https://cpe.mcu.edu.tw/doc/CPE_examinee_notes.pdf&#34;&gt;考生注意事項&lt;/a&gt;。&lt;/p&gt;
 &lt;h1 id=&#34;cpe歷屆考題-參考解答&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#cpe歷屆考題-參考解答&#34;&gt;#&lt;/a&gt; CPE歷屆考題 參考解答&lt;/h1&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href=&#34;https://yuihuang.com/cpe/&#34;&gt;CPE歷屆考題（Yui Huang 整理，非官方）&lt;/a&gt;&lt;/strong&gt;&lt;br /&gt;
-( 以下題目以UVa原題為準 )&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/history.php&#34;&gt;官方歷屆考試&lt;/a&gt;&lt;/strong&gt; · &lt;a href=&#34;https://yuihuang.com/cpe/&#34;&gt;CPE歷屆考題（Yui Huang 整理，非官方）&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;以下依照考試日期整理我寫過的題解，內容以 UVa 原題為準，部分場次只收錄了幾題。&lt;/p&gt;
 &lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;2026/12/08&lt;/strong&gt;&lt;/p&gt;
 &lt;ol&gt;
