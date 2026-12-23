@@ -8,31 +8,32 @@
         <pubDate>Wed, 23 Dec 2026 20:00:04 +0800</pubDate>
         <lastBuildDate>Wed, 23 Dec 2026 20:00:04 +0800</lastBuildDate>
         <category>C++</category>
-        <category>UVa</category>
-        <category>DP</category>
         <category>C</category>
         <category>Java</category>
         <category>Python 3</category>
+        <category>UVa</category>
         <category>string</category>
         <category>sort</category>
         <category>CPE</category>
-        <category>math</category>
         <category>simulation</category>
+        <category>math</category>
+        <category>DP</category>
         <category>搜尋</category>
         <category>bit manipulation</category>
         <category>array</category>
         <category>vector</category>
         <category>probability</category>
         <category>recursion</category>
-        <category>Floyd-Warshall</category>
+        <category>binary search</category>
         <category>stack</category>
         <category>queue</category>
         <category>geometry</category>
+        <category>Floyd-Warshall</category>
         <category>map</category>
         <category>prime</category>
+        <category>dfs</category>
         <category>Closest Pair</category>
         <category>DNC</category>
-        <category>dfs</category>
         <category>topological sort</category>
         <category>Coin Change</category>
         <category>Maximum flow</category>
@@ -41,7 +42,6 @@
         <category>unordered set</category>
         <category>bellman</category>
         <category>two pointers</category>
-        <category>binary search</category>
         <category>LIS</category>
         <category>LDS</category>
         <category>greedy</category>
@@ -52,9 +52,11 @@
         <category>articulation point</category>
         <category>bridge</category>
         <category>set</category>
-        <category>bcc</category>
         <category>priority queue</category>
+        <category>bcc</category>
+        <category>prefix sum</category>
         <category>dijkstra</category>
+        <category>enumeration</category>
         <category>brute force</category>
         <category>Convex Hull</category>
         <category>Andrew&#39;s Monotone Chain</category>
@@ -66,27 +68,28 @@
         <category>unordered_map</category>
         <category>list</category>
         <category>deque</category>
+        <category>date</category>
         <category>search</category>
         <category>DFS</category>
         <category>Paper Reading</category>
         <category>VR</category>
-        <category>Gobang</category>
         <category>Information Security</category>
         <category>Big Data</category>
+        <category>Gobang</category>
+        <category>LeetCode</category>
         <category>A=B</category>
         <category>steam</category>
-        <category>LARP</category>
-        <category>LeetCode</category>
         <category>tree</category>
+        <category>LARP</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/UVa-11054-Wine-trading-in-Gergovia/</guid>
             <title>UVa 11054 - Wine trading in Gergovia</title>
             <link>https://www.pinghenotes.com/UVa-11054-Wine-trading-in-Gergovia/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>CPE</category>
             <category>math</category>
             <category>greedy</category>
@@ -217,10 +220,10 @@
             <title>UVa 948 - Fibonaccimal Base</title>
             <link>https://www.pinghenotes.com/UVa-948-Fibonaccimal-Base/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>CPE</category>
             <category>math</category>
             <category>greedy</category>
@@ -378,10 +381,10 @@
             <title>UVa 11389 - The Bus Driver Problem</title>
             <link>https://www.pinghenotes.com/UVa-11389-The-Bus-Driver-Problem/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>sort</category>
             <category>CPE</category>
             <category>greedy</category>
@@ -531,10 +534,10 @@
             <title>UVa 11364 - Parking</title>
             <link>https://www.pinghenotes.com/UVa-11364-Parking/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>CPE</category>
             <category>math</category>
             <category>greedy</category>
@@ -653,10 +656,10 @@
             <title>UVa 11636 - Hello World!</title>
             <link>https://www.pinghenotes.com/UVa-11636-Hello-World/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>CPE</category>
             <category>greedy</category>
             <pubDate>Wed, 23 Dec 2026 16:33:03 +0800</pubDate>
@@ -768,10 +771,10 @@
             <title>UVa 11824 - A Minimum Land Price</title>
             <link>https://www.pinghenotes.com/UVa-11824-A-Minimum-Land-Price/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>sort</category>
             <category>CPE</category>
             <category>greedy</category>
@@ -950,11 +953,11 @@
             <title>UVa 10534 - Wavio Sequence</title>
             <link>https://www.pinghenotes.com/UVa-10534-Wavio-Sequence/</link>
             <category>C++</category>
-            <category>UVa</category>
-            <category>DP</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
+            <category>DP</category>
             <category>LIS</category>
             <category>LDS</category>
             <category>greedy</category>
