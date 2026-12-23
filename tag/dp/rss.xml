@@ -8,46 +8,46 @@
         <pubDate>Sun, 11 Apr 2021 21:45:23 +0800</pubDate>
         <lastBuildDate>Sun, 11 Apr 2021 21:45:23 +0800</lastBuildDate>
         <category>C++</category>
-        <category>UVa</category>
-        <category>DP</category>
         <category>C</category>
         <category>Java</category>
         <category>Python 3</category>
+        <category>UVa</category>
         <category>math</category>
         <category>CPE</category>
-        <category>搜尋</category>
+        <category>DP</category>
         <category>string</category>
+        <category>sort</category>
+        <category>搜尋</category>
         <category>vector</category>
         <category>Floyd-Warshall</category>
         <category>stack</category>
         <category>queue</category>
-        <category>dfs</category>
+        <category>map</category>
         <category>Closest Pair</category>
         <category>DNC</category>
-        <category>topological sort</category>
-        <category>map</category>
-        <category>sort</category>
+        <category>dfs</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
         <category>Coin Change</category>
-        <category>unordered set</category>
-        <category>bellman</category>
+        <category>topological sort</category>
         <category>LIS</category>
         <category>LDS</category>
         <category>greedy</category>
         <category>simulation</category>
+        <category>unordered set</category>
+        <category>bellman</category>
         <category>Minimum cost</category>
         <category>knapsack</category>
         <category>bfs</category>
+        <category>Kadane&#39;s Algorithm</category>
         <category>articulation point</category>
         <category>bridge</category>
-        <category>Kadane&#39;s Algorithm</category>
         <category>set</category>
-        <category>bcc</category>
-        <category>priority queue</category>
-        <category>dijkstra</category>
         <category>array</category>
+        <category>priority queue</category>
+        <category>bcc</category>
+        <category>dijkstra</category>
         <category>Convex Hull</category>
         <category>Andrew&#39;s Monotone Chain</category>
         <category>union find</category>
@@ -60,26 +60,26 @@
         <category>list</category>
         <category>deque</category>
         <category>DFS</category>
+        <category>LeetCode</category>
+        <category>tree</category>
         <category>Gobang</category>
         <category>A=B</category>
         <category>steam</category>
         <category>LARP</category>
         <category>Paper Reading</category>
         <category>VR</category>
-        <category>LeetCode</category>
         <category>Information Security</category>
         <category>Big Data</category>
-        <category>tree</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/UVa-10534-Wavio-Sequence/</guid>
             <title>UVa 10534 - Wavio Sequence</title>
             <link>https://www.pinghenotes.com/UVa-10534-Wavio-Sequence/</link>
             <category>C++</category>
-            <category>UVa</category>
-            <category>DP</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
+            <category>DP</category>
             <category>LIS</category>
             <category>LDS</category>
             <category>greedy</category>
@@ -445,11 +445,11 @@
             <title>UVa 357 - Let Me Count The Ways</title>
             <link>https://www.pinghenotes.com/UVa-357-Let-Me-Count-The-Ways/</link>
             <category>C++</category>
-            <category>UVa</category>
-            <category>DP</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
+            <category>DP</category>
             <category>Coin Change</category>
             <pubDate>Mon, 05 Apr 2021 16:24:47 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-357-let-me-count-the-ways&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-357-let-me-count-the-ways&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/3/357.pdf&#34;&gt;UVa 357 - Let Me Count The Ways&lt;/a&gt;&lt;/h2&gt;
@@ -864,11 +864,11 @@
             <title>UVa 725 - Division</title>
             <link>https://www.pinghenotes.com/UVa-725-Division/</link>
             <category>C++</category>
-            <category>UVa</category>
-            <category>DP</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
+            <category>DP</category>
             <category>priority queue</category>
             <pubDate>Wed, 24 Mar 2021 16:47:33 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-725-division&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-725-division&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/7/725.pdf&#34;&gt;UVa 725 - Division&lt;/a&gt;&lt;/h2&gt;
@@ -1471,11 +1471,11 @@
             <title>UVa 11456 - Trainsorting</title>
             <link>https://www.pinghenotes.com/UVa-11456-Trainsorting/</link>
             <category>C++</category>
-            <category>UVa</category>
-            <category>DP</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
+            <category>DP</category>
             <category>LIS</category>
             <pubDate>Mon, 08 Mar 2021 22:06:43 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11456-trainsorting&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11456-trainsorting&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/114/11456.pdf&#34;&gt;UVa 11456 - Trainsorting&lt;/a&gt;&lt;/h2&gt;
@@ -1985,11 +1985,11 @@ input:&lt;br /&gt;
             <title>UVa 10721 - Bar Codes</title>
             <link>https://www.pinghenotes.com/UVa-10721-Bar-Codes/</link>
             <category>C++</category>
-            <category>UVa</category>
-            <category>DP</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
+            <category>DP</category>
             <pubDate>Thu, 25 Feb 2021 15:57:16 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10721-bar-codes&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10721-bar-codes&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/107/10721.pdf&#34;&gt;UVa 10721 - Bar Codes&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
