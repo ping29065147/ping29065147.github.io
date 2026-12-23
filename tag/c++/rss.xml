@@ -8,39 +8,39 @@
         <pubDate>Wed, 23 Dec 2026 22:08:09 +0800</pubDate>
         <lastBuildDate>Wed, 23 Dec 2026 22:08:09 +0800</lastBuildDate>
         <category>C++</category>
+        <category>UVa</category>
+        <category>DP</category>
         <category>C</category>
         <category>Java</category>
         <category>Python 3</category>
-        <category>UVa</category>
         <category>math</category>
         <category>CPE</category>
-        <category>DP</category>
-        <category>graph</category>
-        <category>BFS</category>
         <category>搜尋</category>
         <category>string</category>
         <category>sort</category>
+        <category>graph</category>
+        <category>BFS</category>
         <category>prime</category>
         <category>Josephus</category>
         <category>DFS</category>
         <category>geometry</category>
         <category>simulation</category>
         <category>bit manipulation</category>
-        <category>vector</category>
-        <category>probability</category>
         <category>array</category>
+        <category>probability</category>
+        <category>vector</category>
         <category>recursion</category>
-        <category>knapsack</category>
         <category>binary search</category>
+        <category>knapsack</category>
         <category>Floyd-Warshall</category>
+        <category>binary</category>
         <category>stack</category>
         <category>queue</category>
-        <category>binary</category>
         <category>map</category>
         <category>Closest Pair</category>
         <category>DNC</category>
-        <category>Coin Change</category>
         <category>topological sort</category>
+        <category>Coin Change</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
@@ -53,13 +53,13 @@
         <category>LIS</category>
         <category>LDS</category>
         <category>Minimum cost</category>
+        <category>Kadane&#39;s Algorithm</category>
         <category>articulation point</category>
         <category>bridge</category>
-        <category>Kadane&#39;s Algorithm</category>
         <category>set</category>
         <category>priority queue</category>
-        <category>dijkstra</category>
         <category>bcc</category>
+        <category>dijkstra</category>
         <category>prefix sum</category>
         <category>brute force</category>
         <category>Convex Hull</category>
@@ -68,8 +68,8 @@
         <category>bitwise</category>
         <category>union find</category>
         <category>kruskcal</category>
-        <category>merge sort</category>
         <category>scc</category>
+        <category>merge sort</category>
         <category>unordered_map</category>
         <category>list</category>
         <category>deque</category>
@@ -78,13 +78,13 @@
         <category>LCM</category>
         <category>bitmask</category>
         <category>tree</category>
-        <category>Gobang</category>
         <category>A=B</category>
         <category>steam</category>
+        <category>LeetCode</category>
         <category>LARP</category>
+        <category>Gobang</category>
         <category>Paper Reading</category>
         <category>VR</category>
-        <category>LeetCode</category>
         <category>Information Security</category>
         <category>Big Data</category>
         <item>
@@ -92,10 +92,10 @@
             <title>UVa 993 - Product of Digits</title>
             <link>https://www.pinghenotes.com/UVa-993-Product-of-Digits/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>math</category>
             <category>CPE</category>
             <category>greedy</category>
@@ -262,12 +262,12 @@
             <title>UVa 11067 - Little Red Riding Hood</title>
             <link>https://www.pinghenotes.com/UVa-11067-Little-Red-Riding-Hood/</link>
             <category>C++</category>
+            <category>UVa</category>
+            <category>DP</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
-            <category>DP</category>
             <category>array</category>
             <pubDate>Wed, 23 Dec 2026 22:08:08 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11067-little-red-riding-hood&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11067-little-red-riding-hood&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/110/11067.pdf&#34;&gt;UVa 11067 - Little Red Riding Hood&lt;/a&gt;&lt;/h2&gt;
@@ -444,10 +444,10 @@
             <title>UVa 1644 - Prime Gap</title>
             <link>https://www.pinghenotes.com/UVa-1644-Prime-Gap/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>math</category>
             <category>CPE</category>
             <category>prime</category>
@@ -586,12 +586,12 @@
             <title>UVa 10066 - The Twin Towers</title>
             <link>https://www.pinghenotes.com/UVa-10066-The-Twin-Towers/</link>
             <category>C++</category>
+            <category>UVa</category>
+            <category>DP</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
-            <category>DP</category>
             <category>array</category>
             <pubDate>Wed, 23 Dec 2026 22:08:06 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10066-the-twin-towers&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10066-the-twin-towers&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/100/10066.pdf&#34;&gt;UVa 10066 - The Twin Towers&lt;/a&gt;&lt;/h2&gt;
@@ -737,10 +737,10 @@
             <title>UVa 11344 - The Huge One</title>
             <link>https://www.pinghenotes.com/UVa-11344-The-Huge-One/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>math</category>
             <category>CPE</category>
             <category>string</category>
@@ -877,10 +877,10 @@
             <title>UVa 12694 - Meeting Room Arrangement</title>
             <link>https://www.pinghenotes.com/UVa-12694-Meeting-Room-Arrangement/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>array</category>
             <category>greedy</category>
@@ -1017,10 +1017,10 @@
             <title>UVa 10200 - Prime Time</title>
             <link>https://www.pinghenotes.com/UVa-10200-Prime-Time/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>math</category>
             <category>CPE</category>
             <category>prime</category>
@@ -1164,10 +1164,10 @@
             <title>UVa 10106 - Product</title>
             <link>https://www.pinghenotes.com/UVa-10106-Product/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>math</category>
             <category>CPE</category>
             <category>string</category>
@@ -1311,10 +1311,10 @@
             <title>UVa 10382 - Watering Grass</title>
             <link>https://www.pinghenotes.com/UVa-10382-Watering-Grass/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>sort</category>
             <category>geometry</category>
@@ -1549,10 +1549,10 @@
             <title>UVa 748 - Exponentiation</title>
             <link>https://www.pinghenotes.com/UVa-748-Exponentiation/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>math</category>
             <category>CPE</category>
             <category>string</category>
@@ -1763,10 +1763,10 @@ Python 可以直接用整數算次方，再用字串把小數點放回去&lt;br 
             <title>UVa 13185 - DPA Numbers I</title>
             <link>https://www.pinghenotes.com/UVa-13185-DPA-Numbers-I/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>math</category>
             <category>CPE</category>
             <pubDate>Wed, 23 Dec 2026 21:58:09 +0800</pubDate>
@@ -1890,10 +1890,10 @@ Python 可以直接用整數算次方，再用字串把小數點放回去&lt;br 
             <title>UVa 686 - Goldbach&#39;s Conjecture (II)</title>
             <link>https://www.pinghenotes.com/UVa-686-Goldbach-s-Conjecture-II/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>math</category>
             <category>CPE</category>
             <category>prime</category>
@@ -2023,10 +2023,10 @@ Python 可以直接用整數算次方，再用字串把小數點放回去&lt;br 
             <title>UVa 1730 - Sum of MSLCM</title>
             <link>https://www.pinghenotes.com/UVa-1730-Sum-of-MSLCM/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>math</category>
             <category>CPE</category>
             <pubDate>Wed, 23 Dec 2026 21:58:07 +0800</pubDate>
@@ -2146,10 +2146,10 @@ Python 可以直接用整數算次方，再用字串把小數點放回去&lt;br 
             <title>UVa 10004 - Bicoloring</title>
             <link>https://www.pinghenotes.com/UVa-10004-Bicoloring/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>graph</category>
             <category>BFS</category>
@@ -2366,10 +2366,10 @@ Python 可以直接用整數算次方，再用字串把小數點放回去&lt;br 
             <title>UVa 10142 - Australian Voting</title>
             <link>https://www.pinghenotes.com/UVa-10142-Australian-Voting/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>string</category>
             <category>simulation</category>
@@ -2652,13 +2652,13 @@ Python 可以直接用整數算次方，再用字串把小數點放回去&lt;br 
             <title>UVa 12382 - Grid of Lamps</title>
             <link>https://www.pinghenotes.com/UVa-12382-Grid-of-Lamps/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
-            <category>graph</category>
             <category>sort</category>
+            <category>graph</category>
             <pubDate>Wed, 23 Dec 2026 21:58:04 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-12382-grid-of-lamps&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-12382-grid-of-lamps&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/123/12382.pdf&#34;&gt;UVa 12382 - Grid of Lamps&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/problemPdf/12382.pdf&#34;&gt;CPE 2017/12/19 第五題&lt;/a&gt;&lt;/p&gt;
@@ -2831,10 +2831,10 @@ Python 可以直接用整數算次方，再用字串把小數點放回去&lt;br 
             <title>UVa 696 - How Many Knights</title>
             <link>https://www.pinghenotes.com/UVa-696-How-Many-Knights/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>math</category>
             <category>CPE</category>
             <pubDate>Wed, 23 Dec 2026 21:58:03 +0800</pubDate>
@@ -2968,10 +2968,10 @@ Python 可以直接用整數算次方，再用字串把小數點放回去&lt;br 
             <title>UVa 11264 - Coin Collector</title>
             <link>https://www.pinghenotes.com/UVa-11264-Coin-Collector/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>array</category>
             <category>greedy</category>
@@ -3107,10 +3107,10 @@ Python 可以直接用整數算次方，再用字串把小數點放回去&lt;br 
             <title>UVa 1200 - A DP Problem</title>
             <link>https://www.pinghenotes.com/UVa-1200-A-DP-Problem/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>math</category>
             <category>CPE</category>
             <category>string</category>
@@ -3330,10 +3330,10 @@ Python 可以直接用整數算次方，再用字串把小數點放回去&lt;br 
             <title>UVa 12797 - Letters</title>
             <link>https://www.pinghenotes.com/UVa-12797-Letters/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>graph</category>
             <category>BFS</category>

@@ -8,39 +8,39 @@
         <pubDate>Wed, 23 Dec 2026 22:08:08 +0800</pubDate>
         <lastBuildDate>Wed, 23 Dec 2026 22:08:08 +0800</lastBuildDate>
         <category>C++</category>
+        <category>UVa</category>
+        <category>DP</category>
         <category>C</category>
         <category>Java</category>
         <category>Python 3</category>
-        <category>UVa</category>
         <category>math</category>
         <category>CPE</category>
-        <category>DP</category>
-        <category>graph</category>
-        <category>BFS</category>
         <category>搜尋</category>
         <category>string</category>
         <category>sort</category>
+        <category>graph</category>
+        <category>BFS</category>
         <category>prime</category>
         <category>Josephus</category>
         <category>DFS</category>
         <category>geometry</category>
         <category>simulation</category>
         <category>bit manipulation</category>
-        <category>vector</category>
-        <category>probability</category>
         <category>array</category>
+        <category>probability</category>
+        <category>vector</category>
         <category>recursion</category>
-        <category>knapsack</category>
         <category>binary search</category>
+        <category>knapsack</category>
         <category>Floyd-Warshall</category>
+        <category>binary</category>
         <category>stack</category>
         <category>queue</category>
-        <category>binary</category>
         <category>map</category>
         <category>Closest Pair</category>
         <category>DNC</category>
-        <category>Coin Change</category>
         <category>topological sort</category>
+        <category>Coin Change</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
@@ -53,13 +53,13 @@
         <category>LIS</category>
         <category>LDS</category>
         <category>Minimum cost</category>
+        <category>Kadane&#39;s Algorithm</category>
         <category>articulation point</category>
         <category>bridge</category>
-        <category>Kadane&#39;s Algorithm</category>
         <category>set</category>
         <category>priority queue</category>
-        <category>dijkstra</category>
         <category>bcc</category>
+        <category>dijkstra</category>
         <category>prefix sum</category>
         <category>brute force</category>
         <category>Convex Hull</category>
@@ -68,8 +68,8 @@
         <category>bitwise</category>
         <category>union find</category>
         <category>kruskcal</category>
-        <category>merge sort</category>
         <category>scc</category>
+        <category>merge sort</category>
         <category>unordered_map</category>
         <category>list</category>
         <category>deque</category>
@@ -78,13 +78,13 @@
         <category>LCM</category>
         <category>bitmask</category>
         <category>tree</category>
-        <category>Gobang</category>
         <category>A=B</category>
         <category>steam</category>
+        <category>LeetCode</category>
         <category>LARP</category>
+        <category>Gobang</category>
         <category>Paper Reading</category>
         <category>VR</category>
-        <category>LeetCode</category>
         <category>Information Security</category>
         <category>Big Data</category>
         <item>
@@ -92,12 +92,12 @@
             <title>UVa 11067 - Little Red Riding Hood</title>
             <link>https://www.pinghenotes.com/UVa-11067-Little-Red-Riding-Hood/</link>
             <category>C++</category>
+            <category>UVa</category>
+            <category>DP</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
-            <category>DP</category>
             <category>array</category>
             <pubDate>Wed, 23 Dec 2026 22:08:08 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11067-little-red-riding-hood&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11067-little-red-riding-hood&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/110/11067.pdf&#34;&gt;UVa 11067 - Little Red Riding Hood&lt;/a&gt;&lt;/h2&gt;
@@ -274,12 +274,12 @@
             <title>UVa 10066 - The Twin Towers</title>
             <link>https://www.pinghenotes.com/UVa-10066-The-Twin-Towers/</link>
             <category>C++</category>
+            <category>UVa</category>
+            <category>DP</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
-            <category>DP</category>
             <category>array</category>
             <pubDate>Wed, 23 Dec 2026 22:08:06 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10066-the-twin-towers&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10066-the-twin-towers&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/100/10066.pdf&#34;&gt;UVa 10066 - The Twin Towers&lt;/a&gt;&lt;/h2&gt;
@@ -425,12 +425,12 @@
             <title>UVa 1207 - AGTC</title>
             <link>https://www.pinghenotes.com/UVa-1207-AGTC/</link>
             <category>C++</category>
+            <category>UVa</category>
+            <category>DP</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
-            <category>DP</category>
             <category>string</category>
             <pubDate>Wed, 23 Dec 2026 21:46:03 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-1207-agtc&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-1207-agtc&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/12/1207.pdf&#34;&gt;UVa 1207 - AGTC&lt;/a&gt;&lt;/h2&gt;
@@ -624,12 +624,12 @@
             <title>UVa 11957 - Checkers</title>
             <link>https://www.pinghenotes.com/UVa-11957-Checkers/</link>
             <category>C++</category>
+            <category>UVa</category>
+            <category>DP</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
-            <category>DP</category>
             <category>array</category>
             <pubDate>Wed, 23 Dec 2026 21:17:09 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11957-checkers&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11957-checkers&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/119/11957.pdf&#34;&gt;UVa 11957 - Checkers&lt;/a&gt;&lt;/h2&gt;
@@ -831,12 +831,12 @@
             <title>UVa 108 - Maximum Sum</title>
             <link>https://www.pinghenotes.com/UVa-108-Maximum-Sum/</link>
             <category>C++</category>
+            <category>UVa</category>
+            <category>DP</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
-            <category>DP</category>
             <category>array</category>
             <pubDate>Wed, 23 Dec 2026 21:17:06 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-108-maximum-sum&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-108-maximum-sum&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/1/108.pdf&#34;&gt;UVa 108 - Maximum Sum&lt;/a&gt;&lt;/h2&gt;
@@ -1021,12 +1021,12 @@
             <title>UVa 12455 - Bars</title>
             <link>https://www.pinghenotes.com/UVa-12455-Bars/</link>
             <category>C++</category>
+            <category>UVa</category>
+            <category>DP</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
-            <category>DP</category>
             <category>knapsack</category>
             <pubDate>Wed, 23 Dec 2026 21:06:05 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-12455-bars&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-12455-bars&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/124/12455.pdf&#34;&gt;UVa 12455 - Bars&lt;/a&gt;&lt;/h2&gt;
@@ -1150,12 +1150,12 @@
             <title>UVa 10130 - SuperSale</title>
             <link>https://www.pinghenotes.com/UVa-10130-SuperSale/</link>
             <category>C++</category>
+            <category>UVa</category>
+            <category>DP</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
-            <category>DP</category>
             <category>knapsack</category>
             <pubDate>Wed, 23 Dec 2026 20:41:08 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10130-supersale&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10130-supersale&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/101/10130.pdf&#34;&gt;UVa 10130 - SuperSale&lt;/a&gt;&lt;/h2&gt;
@@ -1294,12 +1294,12 @@
             <title>UVa 10405 - Longest Common Subsequence</title>
             <link>https://www.pinghenotes.com/UVa-10405-Longest-Common-Subsequence/</link>
             <category>C++</category>
+            <category>UVa</category>
+            <category>DP</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
-            <category>DP</category>
             <category>string</category>
             <pubDate>Wed, 23 Dec 2026 20:41:02 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10405-longest-common-subsequence&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10405-longest-common-subsequence&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/104/10405.pdf&#34;&gt;UVa 10405 - Longest Common Subsequence&lt;/a&gt;&lt;/h2&gt;
@@ -1445,12 +1445,12 @@
             <title>UVa 10465 - Homer Simpson</title>
             <link>https://www.pinghenotes.com/UVa-10465-Homer-Simpson/</link>
             <category>C++</category>
+            <category>UVa</category>
+            <category>DP</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
-            <category>DP</category>
             <category>knapsack</category>
             <pubDate>Wed, 23 Dec 2026 20:30:03 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10465-homer-simpson&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10465-homer-simpson&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/104/10465.pdf&#34;&gt;UVa 10465 - Homer Simpson&lt;/a&gt;&lt;/h2&gt;
@@ -1591,12 +1591,12 @@
             <title>UVa 11000 - Bee</title>
             <link>https://www.pinghenotes.com/UVa-11000-Bee/</link>
             <category>C++</category>
+            <category>UVa</category>
+            <category>DP</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
-            <category>DP</category>
             <pubDate>Wed, 23 Dec 2026 13:33:02 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11000-bee&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11000-bee&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/110/11000.pdf&#34;&gt;UVa 11000 - Bee&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/problemPdf/11000.pdf&#34;&gt;CPE 2022/05/24 第二題&lt;/a&gt;&lt;/p&gt;
@@ -1748,11 +1748,11 @@
             <title>UVa 10534 - Wavio Sequence</title>
             <link>https://www.pinghenotes.com/UVa-10534-Wavio-Sequence/</link>
             <category>C++</category>
+            <category>UVa</category>
+            <category>DP</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
-            <category>DP</category>
             <category>greedy</category>
             <category>LIS</category>
             <category>LDS</category>
@@ -2118,11 +2118,11 @@
             <title>UVa 357 - Let Me Count The Ways</title>
             <link>https://www.pinghenotes.com/UVa-357-Let-Me-Count-The-Ways/</link>
             <category>C++</category>
+            <category>UVa</category>
+            <category>DP</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
-            <category>DP</category>
             <category>Coin Change</category>
             <pubDate>Mon, 05 Apr 2021 16:24:47 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-357-let-me-count-the-ways&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-357-let-me-count-the-ways&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/3/357.pdf&#34;&gt;UVa 357 - Let Me Count The Ways&lt;/a&gt;&lt;/h2&gt;
@@ -2537,11 +2537,11 @@
             <title>UVa 725 - Division</title>
             <link>https://www.pinghenotes.com/UVa-725-Division/</link>
             <category>C++</category>
+            <category>UVa</category>
+            <category>DP</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
-            <category>DP</category>
             <category>priority queue</category>
             <pubDate>Wed, 24 Mar 2021 16:47:33 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-725-division&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-725-division&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/7/725.pdf&#34;&gt;UVa 725 - Division&lt;/a&gt;&lt;/h2&gt;

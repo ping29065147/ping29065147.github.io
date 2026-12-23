@@ -8,39 +8,39 @@
         <pubDate>Wed, 23 Dec 2026 20:11:09 +0800</pubDate>
         <lastBuildDate>Wed, 23 Dec 2026 20:11:09 +0800</lastBuildDate>
         <category>C++</category>
+        <category>UVa</category>
+        <category>DP</category>
         <category>C</category>
         <category>Java</category>
         <category>Python 3</category>
-        <category>UVa</category>
         <category>math</category>
         <category>CPE</category>
-        <category>DP</category>
-        <category>graph</category>
-        <category>BFS</category>
         <category>搜尋</category>
         <category>string</category>
         <category>sort</category>
+        <category>graph</category>
+        <category>BFS</category>
         <category>prime</category>
         <category>Josephus</category>
         <category>DFS</category>
         <category>geometry</category>
         <category>simulation</category>
         <category>bit manipulation</category>
-        <category>vector</category>
-        <category>probability</category>
         <category>array</category>
+        <category>probability</category>
+        <category>vector</category>
         <category>recursion</category>
-        <category>knapsack</category>
         <category>binary search</category>
+        <category>knapsack</category>
         <category>Floyd-Warshall</category>
+        <category>binary</category>
         <category>stack</category>
         <category>queue</category>
-        <category>binary</category>
         <category>map</category>
         <category>Closest Pair</category>
         <category>DNC</category>
-        <category>Coin Change</category>
         <category>topological sort</category>
+        <category>Coin Change</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
@@ -53,13 +53,13 @@
         <category>LIS</category>
         <category>LDS</category>
         <category>Minimum cost</category>
+        <category>Kadane&#39;s Algorithm</category>
         <category>articulation point</category>
         <category>bridge</category>
-        <category>Kadane&#39;s Algorithm</category>
         <category>set</category>
         <category>priority queue</category>
-        <category>dijkstra</category>
         <category>bcc</category>
+        <category>dijkstra</category>
         <category>prefix sum</category>
         <category>brute force</category>
         <category>Convex Hull</category>
@@ -68,8 +68,8 @@
         <category>bitwise</category>
         <category>union find</category>
         <category>kruskcal</category>
-        <category>merge sort</category>
         <category>scc</category>
+        <category>merge sort</category>
         <category>unordered_map</category>
         <category>list</category>
         <category>deque</category>
@@ -78,13 +78,13 @@
         <category>LCM</category>
         <category>bitmask</category>
         <category>tree</category>
-        <category>Gobang</category>
         <category>A=B</category>
         <category>steam</category>
+        <category>LeetCode</category>
         <category>LARP</category>
+        <category>Gobang</category>
         <category>Paper Reading</category>
         <category>VR</category>
-        <category>LeetCode</category>
         <category>Information Security</category>
         <category>Big Data</category>
         <item>
@@ -92,10 +92,10 @@
             <title>UVa 141 - The Spot Game</title>
             <link>https://www.pinghenotes.com/UVa-141-The-Spot-Game/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>simulation</category>
             <category>set</category>
@@ -325,10 +325,10 @@
             <title>UVa 409 - Excuses, Excuses!</title>
             <link>https://www.pinghenotes.com/UVa-409-Excuses-Excuses/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>string</category>
             <category>set</category>
@@ -531,10 +531,10 @@
             <title>UVa 496 - Simply Subsets</title>
             <link>https://www.pinghenotes.com/UVa-496-Simply-Subsets/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>string</category>
             <category>set</category>
@@ -762,10 +762,10 @@ C++ 的時間複雜度為&lt;code&gt;O((n + m) log(n + m + 1))&lt;/code&gt;&lt;/
             <title>UVa 11678 - Cards&#39; Exchange</title>
             <link>https://www.pinghenotes.com/UVa-11678-Cards-Exchange/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>set</category>
             <pubDate>Wed, 23 Dec 2026 16:33:06 +0800</pubDate>
@@ -900,10 +900,10 @@ Alice 雖然有兩張&lt;code&gt;1&lt;/code&gt;，不過 Betty 只想要一張�
             <title>UVa 10815 - Andy&#39;s First Dictionary</title>
             <link>https://www.pinghenotes.com/UVa-10815-Andys-First-Dictionary/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>string</category>
             <category>set</category>

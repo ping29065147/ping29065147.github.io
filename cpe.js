@@ -274,13 +274,9 @@
     <div class="cp-bar">
       <label class="cp-search"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
         <input type="search" aria-label="搜尋題號、題名、日期或解法" placeholder="搜尋題號、題名、日期或解法" autocomplete="off"></label>
-      <div class="cp-learn">
-        <label>學習路線<select class="cp-track"><option value="">自由練習</option></select></label>
-        <label class="cp-once"><input type="checkbox">相同題目只列一次</label>
-      </div>
-      <div class="cp-guide" hidden></div>
-      <div class="cp-pills" role="group" aria-label="快速篩選"></div>
-      <div class="cp-positions" role="group" aria-label="題序（可複選）"><span>題序（可複選，未勾選時顯示全部）</span></div>
+      <div class="cp-pills" role="group" aria-label="年份篩選"></div>
+      <div class="cp-options"><span>題序（可複選，未勾選時顯示全部）</span><label class="cp-once"><input type="checkbox">相同題目只列一次</label></div>
+      <div class="cp-positions" role="group" aria-label="題序（可複選）"></div>
       <div class="cp-fields"></div>
       <div class="cp-tools"><strong role="status"></strong><button class="cp-reset" type="button">清除篩選</button>
         <button class="cp-share" type="button">複製篩選連結</button>
@@ -322,54 +318,51 @@
     $('.cp-positions').append(label)
     return box
   })
-  const firstOnly=()=>boxes.every(box=>box.checked===(Number(box.value)<=3))
-  function setPositions(first=false) {
-    for (const box of boxes) box.checked=first && Number(box.value)<=3
-  }
   const pills=$('.cp-pills')
-  function pill(label,value,amount) {
-    const b=make('button',label)
+  function yearPill(value,amount) {
+    const b=make('button',value)
     b.type='button'
     b.append(make('small',amount))
     b.dataset.filter=value
     b.onclick=()=>{
-      if(value==='first') setPositions(!firstOnly())
-      else if(value==='all') clear()
-      else { year=year===value?'':value;session.value='' }
+      year=year===value?'':value
+      session.value=''
       refresh()
     }
     pills.append(b)
   }
-  pill('全部','all',records.length)
-  pill('前三題','first',records.filter(r=>r.number<=3).length)
-  for(const y of new Set(dates.map(d=>d.slice(0,4)))) pill(y,y,records.filter(r=>r.date.startsWith(y)).length)
-  const tracks=JSON.parse(root.dataset.paths)
-  const track=$('.cp-track'),once=$('.cp-once input'),hint=$('.cp-guide')
+  for(const y of new Set(dates.map(d=>d.slice(0,4)))) yearPill(y,records.filter(r=>r.date.startsWith(y)).length)
+  const once=$('.cp-once input')
   const note=$('.cp-note'),copy=$('.cp-copy')
-  for(const [key,label] of tracks)track.add(new Option(label,key))
-  const chosen=()=>tracks.find(p=>p[0]===track.value)
   const appearances=new Map()
   for(const r of records)appearances.set(r.id,(appearances.get(r.id)||0)+1)
-  const keys=['path','q','year','session','kind','pos','sort','once','page']
+  const keys=['q','year','session','kind','pos','sort','once','page']
   function state(){
-    const values=[track.value,query.value,year,session.value,kind.value,
+    const values=[query.value,year,session.value,kind.value,
       boxes.filter(b=>b.checked).map(b=>b.value).join(','),order.selectedIndex,once.checked?1:0,page?page+1:0]
     const params=new URLSearchParams()
     keys.forEach((key,i)=>{if(values[i])params.set('cp_'+key,values[i])})
     return params
   }
+  let copyAttempt=0
+  function resetCopy(){
+    copyAttempt++
+    note.textContent=''
+    copy.hidden=true
+    copy.value=''
+  }
   function save(){
     const url=new URL(location.href)
+    url.searchParams.delete('cp_path')
     for(const key of keys)url.searchParams.delete('cp_'+key)
     for(const [k,v] of state())url.searchParams.set(k,v)
     if(url.href!==location.href)history.replaceState(history.state,'',url)
-    note.textContent=''
-    copy.hidden=true
+    resetCopy()
   }
   function load(){
     const params=new URLSearchParams(location.search)
     const get=key=>params.get('cp_'+key)||''
-    for(const [key,field] of [['path',track],['session',session],['kind',kind]]){
+    for(const [key,field] of [['session',session],['kind',kind]]){
       field.value=get(key)
       if(field.selectedIndex<0)field.selectedIndex=0
     }
@@ -380,26 +373,30 @@
     order.selectedIndex=/^[12]$/.test(get('sort'))?Number(get('sort')):0
     page=/^\d{1,6}$/.test(get('page'))?Math.max(0,Number(get('page'))-1):0
     draw()
+    if(params.has('cp_path'))save()
   }
   $('.cp-results').addEventListener('click',event=>{
     const link=event.target.closest('a')
     if(!link)return
-    const filters=state().toString(),route=chosen()
+    const filters=state().toString()
     try{
       const key='cpe-list-context'
       if(!filters){sessionStorage.removeItem(key);return}
-      const steps=route?[...root.querySelectorAll('.cp-name')].map(a=>a.pathname):[]
-      sessionStorage.setItem(key,JSON.stringify({filters,steps,label:route?.[1],from:location.pathname,to:link.pathname}))
+      sessionStorage.setItem(key,JSON.stringify({filters,from:location.pathname,to:link.pathname}))
     }catch{}
   })
   $('.cp-share').onclick=async()=>{
+    resetCopy()
+    const attempt=copyAttempt
     const url=new URL(location.pathname,location.origin)
     url.search=state().toString()
     url.hash='cpe-db'
     try{
       await navigator.clipboard.writeText(url.href)
+      if(attempt!==copyAttempt)return
       note.textContent='已複製目前的篩選連結'
     }catch{
+      if(attempt!==copyAttempt)return
       copy.value=url.href
       copy.hidden=false
       copy.select()
@@ -407,28 +404,21 @@
     }
   }
   function clear(){
-    setPositions()
+    for(const box of boxes)box.checked=false
     year=query.value=''
-    for(const s of [session,kind,order,track])s.selectedIndex=0
+    for(const s of [session,kind,order])s.selectedIndex=0
     once.checked=false
-  }
-  track.onchange=()=>{
-    const path=track.value
-    clear()
-    track.value=path
-    refresh()
   }
   once.onchange=refresh
   window.addEventListener('popstate',load)
   window.addEventListener('pageshow',e=>{if(e.persisted)load()})
-  function row(r,step) {
+  function row(r) {
     const line=make('div','','cp-row')
     const info=make('div','','cp-info')
     const title=make('a',r.title,'cp-name')
     title.href=r.path
     const meta=make('div',r.date+' · 第 '+r.number+' 題','cp-meta')
     meta.prepend(make('span','UVa '+r.id,'cp-id'))
-    if(step)info.append(make('span','第 '+step+' 步','cp-step'))
     const times=appearances.get(r.id)
     if(times>1)meta.append(make('span','歷年考過 '+times+' 次','cp-repeat'))
     info.append(title,meta)
@@ -440,29 +430,14 @@
   }
   function draw() {
     const selected=boxes.filter(box=>box.checked).map(box=>Number(box.value))
-    const route=chosen()
-    const steps=route?.[3].map(String)
-    const single=Boolean(route)||once.checked
-    once.disabled=Boolean(route)
-    once.checked=single
-    order.disabled=Boolean(route)
-    order.parentElement.hidden=Boolean(route)
-    hint.hidden=!route
-    if(route)hint.replaceChildren(make('strong','共 '+steps.length+' 題'),route[2])
-    if(route&&order.selectedIndex)order.selectedIndex=0
-    for (const b of pills.children) {
-      const v=b.dataset.filter
-      b.setAttribute('aria-pressed',String(v==='first'?firstOnly():v==='all'?!year&&!selected.length&&!session.value&&!route&&!kind.value&&!query.value:year===v))
-    }
+    const single=once.checked
+    for(const b of pills.children)b.setAttribute('aria-pressed',String(year===b.dataset.filter))
     const terms=query.value.trim().split(/\s+/).map(norm)
     const exact=query.value.trim().normalize('NFKC').match(/^(?:uva\s*|#)(\d+)$/i)?.[1]
     let matches=records.filter(r=>r.date.startsWith(year) && (!session.value||session.value===r.date)
       && (!selected.length||selected.includes(r.number))
       && (!kind.value||r.category===kind.value)
-      && (exact?r.id===exact:terms.every(t=>r.search.includes(t)))
-      && (!steps||steps.includes(r.id))
-      && (track.value!=='start'||r.number===1)
-      && (track.value!=='next'||[2,3].includes(r.number)))
+      && (exact?r.id===exact:terms.every(t=>r.search.includes(t))))
     matches.sort((a,b)=>order.selectedIndex===2?a.id-b.id||b.date.localeCompare(a.date):
       (order.selectedIndex===1?1:-1)*a.date.localeCompare(b.date)||a.number-b.number)
     const total=matches.length
@@ -470,12 +445,10 @@
       const seen=new Set()
       matches=matches.filter(r=>!seen.has(r.id)&&seen.add(r.id))
     }
-    if(steps)matches.sort((a,b)=>steps.indexOf(a.id)-steps.indexOf(b.id))
     const count=Math.ceil(matches.length/limit)
     page=Math.max(0,Math.min(page,count-1))
-    $('.cp-tools strong').textContent=route? matches.length+' / '+steps.length+' 題':
-      single?matches.length+' 題 · '+total+' 筆':matches.length+' / '+records.length+' 筆'
-    $('.cp-results').replaceChildren(...matches.slice(page*limit,(page+1)*limit).map(r=>row(r,steps?steps.indexOf(r.id)+1:0)))
+    $('.cp-tools strong').textContent=single?matches.length+' 題 · '+total+' 筆':matches.length+' / '+records.length+' 筆'
+    $('.cp-results').replaceChildren(...matches.slice(page*limit,(page+1)*limit).map(row))
     if (!matches.length) $('.cp-results').append(make('div','找不到符合的題目，試試其他關鍵字或清除篩選。','cp-empty'))
     pager.hidden=count<2
     pager.firstElementChild.disabled=page===0

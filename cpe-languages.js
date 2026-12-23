@@ -71,20 +71,5 @@
   ret.href=back
   ret.textContent='← 回到篩選結果'
   box.append(ret)
-  const index=context.steps.indexOf(location.pathname)
-  if(index>=0){
-    const next=context.steps[index+1]
-    const id=next?.match(/^\/UVa-(\d+)-[^/]+\/$/i)?.[1]
-    ret.textContent='← '+context.label+' · '+(index+1)+' / '+context.steps.length
-    if(id){
-      const a=document.createElement('a')
-      a.textContent='下一題 UVa '+id+' →'
-      a.href=next
-      a.addEventListener('click',()=>{
-        try{sessionStorage.setItem(key,JSON.stringify({...context,from:location.pathname,to:next}))}catch{}
-      })
-      box.append(a)
-    }
-  }
   nav.prepend(box)
 })()

@@ -49,4 +49,3 @@
 
 .cp-related .cp-follow{display:flex;gap:.5rem;justify-content:space-between;flex-wrap:wrap;align-items:center}
 .cp-related .cp-follow a{padding:.65rem .8rem;font-size:.85rem;background:var(--grey-2);border-color:transparent}
-.cp-related .cp-follow a+a{color:var(--primary-color)}
