@@ -8,55 +8,56 @@
         <pubDate>Wed, 23 Dec 2026 18:21:04 +0800</pubDate>
         <lastBuildDate>Wed, 23 Dec 2026 18:21:04 +0800</lastBuildDate>
         <category>C++</category>
-        <category>UVa</category>
-        <category>DP</category>
         <category>C</category>
         <category>Java</category>
         <category>Python 3</category>
+        <category>UVa</category>
         <category>math</category>
         <category>CPE</category>
-        <category>simulation</category>
-        <category>sort</category>
-        <category>搜尋</category>
         <category>string</category>
-        <category>vector</category>
+        <category>sort</category>
+        <category>DP</category>
+        <category>搜尋</category>
         <category>array</category>
+        <category>simulation</category>
+        <category>vector</category>
         <category>probability</category>
         <category>recursion</category>
+        <category>Floyd-Warshall</category>
         <category>stack</category>
         <category>queue</category>
-        <category>Floyd-Warshall</category>
         <category>geometry</category>
-        <category>map</category>
-        <category>dfs</category>
-        <category>topological sort</category>
         <category>Closest Pair</category>
         <category>DNC</category>
+        <category>dfs</category>
+        <category>map</category>
+        <category>topological sort</category>
         <category>Coin Change</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
         <category>unordered set</category>
         <category>bellman</category>
+        <category>two pointers</category>
         <category>LIS</category>
         <category>LDS</category>
         <category>greedy</category>
-        <category>Minimum cost</category>
         <category>knapsack</category>
+        <category>Minimum cost</category>
         <category>bfs</category>
         <category>Kadane&#39;s Algorithm</category>
         <category>articulation point</category>
         <category>bridge</category>
         <category>set</category>
         <category>priority queue</category>
-        <category>dijkstra</category>
         <category>bcc</category>
+        <category>dijkstra</category>
         <category>Convex Hull</category>
         <category>Andrew&#39;s Monotone Chain</category>
         <category>union find</category>
         <category>kruskcal</category>
-        <category>merge sort</category>
         <category>scc</category>
+        <category>merge sort</category>
         <category>bitwise</category>
         <category>unordered_map</category>
         <category>list</category>
@@ -64,14 +65,14 @@
         <category>search</category>
         <category>brute force</category>
         <category>DFS</category>
-        <category>Gobang</category>
+        <category>LARP</category>
         <category>A=B</category>
         <category>steam</category>
-        <category>LeetCode</category>
-        <category>tree</category>
-        <category>LARP</category>
         <category>Paper Reading</category>
         <category>VR</category>
+        <category>Gobang</category>
+        <category>LeetCode</category>
+        <category>tree</category>
         <category>Information Security</category>
         <category>Big Data</category>
         <item>
@@ -79,10 +80,10 @@
             <title>UVa 496 - Simply Subsets</title>
             <link>https://www.pinghenotes.com/UVa-496-Simply-Subsets/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>CPE</category>
             <category>string</category>
             <category>set</category>
@@ -310,10 +311,10 @@ C++ 的時間複雜度為&lt;code&gt;O((n + m) log(n + m + 1))&lt;/code&gt;&lt;/
             <title>UVa 11678 - Cards&#39; Exchange</title>
             <link>https://www.pinghenotes.com/UVa-11678-Cards-Exchange/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>CPE</category>
             <category>set</category>
             <pubDate>Wed, 23 Dec 2026 16:33:06 +0800</pubDate>
@@ -448,10 +449,10 @@ Alice 雖然有兩張&lt;code&gt;1&lt;/code&gt;，不過 Betty 只想要一張�
             <title>UVa 10815 - Andy&#39;s First Dictionary</title>
             <link>https://www.pinghenotes.com/UVa-10815-Andys-First-Dictionary/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>CPE</category>
             <category>string</category>
             <category>set</category>
