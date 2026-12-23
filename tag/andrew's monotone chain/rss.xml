@@ -8,26 +8,28 @@
         <pubDate>Fri, 14 May 2021 00:31:55 +0800</pubDate>
         <lastBuildDate>Fri, 14 May 2021 00:31:55 +0800</lastBuildDate>
         <category>C++</category>
+        <category>UVa</category>
+        <category>DP</category>
         <category>C</category>
         <category>Java</category>
         <category>Python 3</category>
-        <category>UVa</category>
-        <category>math</category>
-        <category>CPE</category>
         <category>string</category>
         <category>sort</category>
-        <category>DP</category>
-        <category>搜尋</category>
-        <category>vector</category>
+        <category>CPE</category>
+        <category>math</category>
         <category>simulation</category>
+        <category>搜尋</category>
+        <category>bit manipulation</category>
         <category>array</category>
+        <category>vector</category>
         <category>probability</category>
         <category>recursion</category>
         <category>Floyd-Warshall</category>
-        <category>geometry</category>
         <category>stack</category>
         <category>queue</category>
+        <category>geometry</category>
         <category>map</category>
+        <category>prime</category>
         <category>Closest Pair</category>
         <category>DNC</category>
         <category>dfs</category>
@@ -36,10 +38,10 @@
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
-        <category>two pointers</category>
-        <category>binary search</category>
         <category>unordered set</category>
         <category>bellman</category>
+        <category>two pointers</category>
+        <category>binary search</category>
         <category>LIS</category>
         <category>LDS</category>
         <category>greedy</category>
@@ -66,16 +68,16 @@
         <category>deque</category>
         <category>search</category>
         <category>DFS</category>
-        <category>Gobang</category>
         <category>Paper Reading</category>
         <category>VR</category>
-        <category>LeetCode</category>
-        <category>tree</category>
+        <category>Gobang</category>
         <category>Information Security</category>
         <category>Big Data</category>
         <category>A=B</category>
         <category>steam</category>
         <category>LARP</category>
+        <category>LeetCode</category>
+        <category>tree</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/UVa-11096-Nails/</guid>
             <title>UVa 11096 - Nails</title>

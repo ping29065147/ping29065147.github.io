@@ -8,26 +8,28 @@
         <pubDate>Wed, 23 Dec 2026 19:50:03 +0800</pubDate>
         <lastBuildDate>Wed, 23 Dec 2026 19:50:03 +0800</lastBuildDate>
         <category>C++</category>
+        <category>UVa</category>
+        <category>DP</category>
         <category>C</category>
         <category>Java</category>
         <category>Python 3</category>
-        <category>UVa</category>
-        <category>math</category>
-        <category>CPE</category>
         <category>string</category>
         <category>sort</category>
-        <category>DP</category>
-        <category>搜尋</category>
-        <category>vector</category>
+        <category>CPE</category>
+        <category>math</category>
         <category>simulation</category>
+        <category>搜尋</category>
+        <category>bit manipulation</category>
         <category>array</category>
+        <category>vector</category>
         <category>probability</category>
         <category>recursion</category>
         <category>Floyd-Warshall</category>
-        <category>geometry</category>
         <category>stack</category>
         <category>queue</category>
+        <category>geometry</category>
         <category>map</category>
+        <category>prime</category>
         <category>Closest Pair</category>
         <category>DNC</category>
         <category>dfs</category>
@@ -36,10 +38,10 @@
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
-        <category>two pointers</category>
-        <category>binary search</category>
         <category>unordered set</category>
         <category>bellman</category>
+        <category>two pointers</category>
+        <category>binary search</category>
         <category>LIS</category>
         <category>LDS</category>
         <category>greedy</category>
@@ -66,27 +68,27 @@
         <category>deque</category>
         <category>search</category>
         <category>DFS</category>
-        <category>Gobang</category>
         <category>Paper Reading</category>
         <category>VR</category>
-        <category>LeetCode</category>
-        <category>tree</category>
+        <category>Gobang</category>
         <category>Information Security</category>
         <category>Big Data</category>
         <category>A=B</category>
         <category>steam</category>
         <category>LARP</category>
+        <category>LeetCode</category>
+        <category>tree</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/UVa-10487-Closest-Sums/</guid>
             <title>UVa 10487 - Closest Sums</title>
             <link>https://www.pinghenotes.com/UVa-10487-Closest-Sums/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
-            <category>CPE</category>
             <category>sort</category>
+            <category>CPE</category>
             <category>two pointers</category>
             <pubDate>Wed, 23 Dec 2026 19:50:03 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10487-closest-sums&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10487-closest-sums&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/104/10487.pdf&#34;&gt;UVa 10487 - Closest Sums&lt;/a&gt;&lt;/h2&gt;

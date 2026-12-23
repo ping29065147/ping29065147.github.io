@@ -8,26 +8,28 @@
         <pubDate>Thu, 05 Oct 2023 15:15:42 +0800</pubDate>
         <lastBuildDate>Thu, 05 Oct 2023 15:15:42 +0800</lastBuildDate>
         <category>C++</category>
+        <category>UVa</category>
+        <category>DP</category>
         <category>C</category>
         <category>Java</category>
         <category>Python 3</category>
-        <category>UVa</category>
-        <category>math</category>
-        <category>CPE</category>
         <category>string</category>
         <category>sort</category>
-        <category>DP</category>
-        <category>搜尋</category>
-        <category>vector</category>
+        <category>CPE</category>
+        <category>math</category>
         <category>simulation</category>
+        <category>搜尋</category>
+        <category>bit manipulation</category>
         <category>array</category>
+        <category>vector</category>
         <category>probability</category>
         <category>recursion</category>
         <category>Floyd-Warshall</category>
-        <category>geometry</category>
         <category>stack</category>
         <category>queue</category>
+        <category>geometry</category>
         <category>map</category>
+        <category>prime</category>
         <category>Closest Pair</category>
         <category>DNC</category>
         <category>dfs</category>
@@ -36,10 +38,10 @@
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
-        <category>two pointers</category>
-        <category>binary search</category>
         <category>unordered set</category>
         <category>bellman</category>
+        <category>two pointers</category>
+        <category>binary search</category>
         <category>LIS</category>
         <category>LDS</category>
         <category>greedy</category>
@@ -66,16 +68,16 @@
         <category>deque</category>
         <category>search</category>
         <category>DFS</category>
-        <category>Gobang</category>
         <category>Paper Reading</category>
         <category>VR</category>
-        <category>LeetCode</category>
-        <category>tree</category>
+        <category>Gobang</category>
         <category>Information Security</category>
         <category>Big Data</category>
         <category>A=B</category>
         <category>steam</category>
         <category>LARP</category>
+        <category>LeetCode</category>
+        <category>tree</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/cpp-tutorial/Privacy-preserving-big-data-analytics-paper-reading/</guid>
             <title>【Privacy-preserving big data analytics - A comprehensive survey】 Paper Reading</title>
@@ -946,6 +948,7 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;1&#34;&gt;&lt;a href=&#34;/UVa-11764-Jumping-Mario/&#34;&gt;UVa 11764 - Jumping Mario&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-10082-WERTYU/&#34;&gt;UVa 10082 - WERTYU&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-10062-Tell-me-the-frequencies/&#34;&gt;UVa 10062 - Tell me the frequencies!&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-406-Prime-Cuts/&#34;&gt;UVa 406 - Prime Cuts&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -1008,6 +1011,8 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
 &lt;p&gt;
 &lt;ol&gt;
   &lt;li value=&#34;1&#34;&gt;&lt;a href=&#34;/UVa-10783-Odd-Sum/&#34;&gt;UVa 10783 - Odd Sum&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-141-The-Spot-Game/&#34;&gt;UVa 141 - The Spot Game&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-105-The-Skyline-Problem/&#34;&gt;UVa 105 - The Skyline Problem&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -1015,8 +1020,19 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
 &lt;p&gt;
 &lt;ol&gt;
   &lt;li value=&#34;1&#34;&gt;&lt;a href=&#34;/UVa-10931-Parity/&#34;&gt;UVa 10931 - Parity&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-406-Prime-Cuts/&#34;&gt;UVa 406 - Prime Cuts&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-401-Palindromes/&#34;&gt;UVa 401 - Palindromes&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-929-Number-Maze/&#34;&gt;UVa 929 - Number Maze&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-315-Network/&#34;&gt;UVa 315 - Network&lt;/a&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;strong&gt;2013/12/17&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;
+&lt;ol&gt;
+  &lt;li value=&#34;1&#34;&gt;&lt;a href=&#34;/UVa-12602-Nice-Licence-Plates/&#34;&gt;UVa 12602 - Nice Licence Plates&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-10235-Simply-Emirp/&#34;&gt;UVa 10235 - Simply Emirp&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-11917-Do-Your-Own-Homework/&#34;&gt;UVa 11917 - Do Your Own Homework!&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -1024,12 +1040,15 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
 &lt;p&gt;
 &lt;ol&gt;
   &lt;li value=&#34;1&#34;&gt;&lt;a href=&#34;/UVa-10190-Divide-But-Not-Quite-Conquer/&#34;&gt;UVa 10190 - Divide, But Not Quite Conquer!&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-264-Count-on-Cantor/&#34;&gt;UVa 264 - Count on Cantor&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-10018-Reverse-and-Add/&#34;&gt;UVa 10018 - Reverse and Add&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;2013/05/28&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;
 &lt;ol&gt;
+  &lt;li value=&#34;1&#34;&gt;&lt;a href=&#34;/UVa-10019-Funny-Encryption-Method/&#34;&gt;UVa 10019 - Funny Encryption Method&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-11639-Guard-the-Land/&#34;&gt;UVa 11639 - Guard the Land&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-10954-Add-All/&#34;&gt;UVa 10954 - Add All&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
