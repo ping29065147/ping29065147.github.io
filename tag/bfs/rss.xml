@@ -17,25 +17,25 @@
         <category>graph</category>
         <category>BFS</category>
         <category>DP</category>
+        <category>搜尋</category>
         <category>string</category>
         <category>sort</category>
-        <category>搜尋</category>
         <category>prime</category>
         <category>Josephus</category>
         <category>DFS</category>
         <category>geometry</category>
-        <category>bit manipulation</category>
         <category>simulation</category>
+        <category>bit manipulation</category>
         <category>array</category>
-        <category>probability</category>
         <category>vector</category>
+        <category>probability</category>
         <category>recursion</category>
         <category>binary search</category>
+        <category>knapsack</category>
         <category>Floyd-Warshall</category>
         <category>stack</category>
         <category>queue</category>
         <category>binary</category>
-        <category>knapsack</category>
         <category>map</category>
         <category>Closest Pair</category>
         <category>DNC</category>
@@ -44,18 +44,18 @@
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
-        <category>permutation</category>
         <category>enumeration</category>
+        <category>permutation</category>
         <category>greedy</category>
         <category>unordered set</category>
         <category>bellman</category>
         <category>two pointers</category>
-        <category>Minimum cost</category>
         <category>LIS</category>
         <category>LDS</category>
+        <category>Minimum cost</category>
+        <category>Kadane&#39;s Algorithm</category>
         <category>articulation point</category>
         <category>bridge</category>
-        <category>Kadane&#39;s Algorithm</category>
         <category>set</category>
         <category>bcc</category>
         <category>priority queue</category>
@@ -72,21 +72,21 @@
         <category>scc</category>
         <category>unordered_map</category>
         <category>list</category>
+        <category>deque</category>
         <category>search</category>
         <category>date</category>
         <category>LCM</category>
         <category>bitmask</category>
-        <category>deque</category>
         <category>tree</category>
-        <category>LARP</category>
-        <category>A=B</category>
-        <category>steam</category>
-        <category>Gobang</category>
         <category>Paper Reading</category>
         <category>VR</category>
+        <category>A=B</category>
+        <category>steam</category>
         <category>LeetCode</category>
+        <category>LARP</category>
         <category>Information Security</category>
         <category>Big Data</category>
+        <category>Gobang</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/UVa-10004-Bicoloring/</guid>
             <title>UVa 10004 - Bicoloring</title>
@@ -2163,14 +2163,16 @@ C 的版本將字典排序後用二分搜尋來找&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;INPUT:&lt;/strong&gt;&lt;br /&gt;
 每筆資料第一行有兩個整數&lt;code&gt;R&lt;/code&gt;和&lt;code&gt;C&lt;/code&gt;，代表地圖的大小&lt;br /&gt;
 第二行有一個整數&lt;code&gt;N&lt;/code&gt;，代表以下有幾筆資料&lt;br /&gt;
-接下來有&lt;code&gt;N&lt;/code&gt;行，每行先讀入兩個整數&lt;code&gt;r&lt;/code&gt;和&lt;code&gt;k&lt;/code&gt;，代表第幾行與炸彈數&lt;br /&gt;
-接下來&lt;code&gt;k&lt;/code&gt;個資料，讀入一個整數&lt;code&gt;c&lt;/code&gt;代表炸彈位於&lt;code&gt;r&lt;/code&gt;行&lt;code&gt;c&lt;/code&gt;排&lt;br /&gt;
+接下來有&lt;code&gt;N&lt;/code&gt;行，每行先讀入兩個整數&lt;code&gt;r&lt;/code&gt;和&lt;code&gt;k&lt;/code&gt;，代表第幾列與炸彈數&lt;br /&gt;
+接下來&lt;code&gt;k&lt;/code&gt;個資料，讀入一個整數&lt;code&gt;c&lt;/code&gt;代表炸彈位於第&lt;code&gt;r&lt;/code&gt;列第&lt;code&gt;c&lt;/code&gt;行&lt;br /&gt;
+最後輸入起點的列、行及終點的列、行，座標從&lt;code&gt;0&lt;/code&gt;開始算&lt;br /&gt;
 當&lt;code&gt;R&lt;/code&gt;和&lt;code&gt;C&lt;/code&gt;為&lt;code&gt;0&lt;/code&gt;時，結束程式&lt;/p&gt;
 &lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;OUTPUT:&lt;/strong&gt;&lt;br /&gt;
 輸出起點到終點最短路徑的步數&lt;/p&gt;
 &lt;h1 id=&#34;解題方法&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#解題方法&#34;&gt;#&lt;/a&gt; 解題方法&lt;/h1&gt;
-&lt;p&gt;先建圖，將炸彈標至圖上&lt;code&gt;-1&lt;/code&gt;&lt;br /&gt;
+&lt;p&gt;先建圖，將有炸彈的位置標為&lt;code&gt;1&lt;/code&gt;，代表不能走&lt;br /&gt;
+如果起點就是終點，直接回傳&lt;code&gt;0&lt;/code&gt;即可&lt;br /&gt;
 接著進行bfs，將每次走過的步數紀錄，當現在的位置=終點時結束&lt;/p&gt;
 &lt;h1 id=&#34;參考程式碼&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考程式碼&#34;&gt;#&lt;/a&gt; 參考程式碼&lt;/h1&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-cpp&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;#&lt;/span&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;include&lt;/span&gt;&lt;span style=&#34;color:#B5695977;--shiki-dark:#C98A7D77&#34;&gt; &amp;#x3C;&lt;/span&gt;&lt;span style=&#34;color:#B56959;--shiki-dark:#C98A7D&#34;&gt;iostream&lt;/span&gt;&lt;span style=&#34;color:#B5695977;--shiki-dark:#C98A7D77&#34;&gt;&gt;&lt;/span&gt;&lt;/span&gt;
@@ -2187,6 +2189,7 @@ C 的版本將字典排序後用二分搜尋來找&lt;/p&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#AB5959;--shiki-dark:#CB7676&#34;&gt;int&lt;/span&gt;&lt;span style=&#34;color:#59873A;--shiki-dark:#80A665&#34;&gt; bfs&lt;/span&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;(&lt;/span&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;)&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#2993a3;--shiki-dark:#5eaab5&#34;&gt;{&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;    if&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt; &lt;/span&gt;&lt;span style=&#34;color:#1e754f;--shiki-dark:#4d9375&#34;&gt;(&lt;/span&gt;&lt;span style=&#34;color:#393A34;--shiki-dark:#DBD7CAEE&#34;&gt;x_1 &lt;/span&gt;&lt;span style=&#34;color:#AB5959;--shiki-dark:#CB7676&#34;&gt;==&lt;/span&gt;&lt;span style=&#34;color:#393A34;--shiki-dark:#DBD7CAEE&#34;&gt; x_2 &lt;/span&gt;&lt;span style=&#34;color:#AB5959;--shiki-dark:#CB7676&#34;&gt;&amp;#x26;&amp;#x26;&lt;/span&gt;&lt;span style=&#34;color:#393A34;--shiki-dark:#DBD7CAEE&#34;&gt; y_1 &lt;/span&gt;&lt;span style=&#34;color:#AB5959;--shiki-dark:#CB7676&#34;&gt;==&lt;/span&gt;&lt;span style=&#34;color:#393A34;--shiki-dark:#DBD7CAEE&#34;&gt; y_2&lt;/span&gt;&lt;span style=&#34;color:#1e754f;--shiki-dark:#4d9375&#34;&gt;)&lt;/span&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt; return&lt;/span&gt;&lt;span style=&#34;color:#2F798A;--shiki-dark:#4C9A91&#34;&gt; 0&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#393A34;--shiki-dark:#DBD7CAEE&#34;&gt;    queue&lt;/span&gt;&lt;span style=&#34;color:#AB5959;--shiki-dark:#CB7676&#34;&gt;&amp;#x3C;&lt;/span&gt;&lt;span style=&#34;color:#393A34;--shiki-dark:#DBD7CAEE&#34;&gt; pair&lt;/span&gt;&lt;span style=&#34;color:#AB5959;--shiki-dark:#CB7676&#34;&gt;&amp;#x3C;&lt;/span&gt;&lt;span style=&#34;color:#AB5959;--shiki-dark:#CB7676&#34;&gt;int&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;,&lt;/span&gt;&lt;span style=&#34;color:#AB5959;--shiki-dark:#CB7676&#34;&gt; int&lt;/span&gt;&lt;span style=&#34;color:#AB5959;--shiki-dark:#CB7676&#34;&gt;&gt;&lt;/span&gt;&lt;span style=&#34;color:#AB5959;--shiki-dark:#CB7676&#34;&gt; &lt;/span&gt;&lt;span style=&#34;color:#AB5959;--shiki-dark:#CB7676&#34;&gt;&gt;&lt;/span&gt;&lt;span style=&#34;color:#393A34;--shiki-dark:#DBD7CAEE&#34;&gt; Q&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#B07D48;--shiki-dark:#BD976A&#34;&gt;    Q&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;.&lt;/span&gt;&lt;span style=&#34;color:#59873A;--shiki-dark:#80A665&#34;&gt;push&lt;/span&gt;&lt;span style=&#34;color:#1e754f;--shiki-dark:#4d9375&#34;&gt;(&lt;/span&gt;&lt;span style=&#34;color:#a65e2b;--shiki-dark:#d4976c&#34;&gt;{&lt;/span&gt;&lt;span style=&#34;color:#393A34;--shiki-dark:#DBD7CAEE&#34;&gt; x_1&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;,&lt;/span&gt;&lt;span style=&#34;color:#393A34;--shiki-dark:#DBD7CAEE&#34;&gt; y_1 &lt;/span&gt;&lt;span style=&#34;color:#a65e2b;--shiki-dark:#d4976c&#34;&gt;}&lt;/span&gt;&lt;span style=&#34;color:#1e754f;--shiki-dark:#4d9375&#34;&gt;)&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#B07D48;--shiki-dark:#BD976A&#34;&gt;    M&lt;/span&gt;&lt;span style=&#34;color:#1e754f;--shiki-dark:#4d9375&#34;&gt;[&lt;/span&gt;&lt;span style=&#34;color:#393A34;--shiki-dark:#DBD7CAEE&#34;&gt;x_1&lt;/span&gt;&lt;span style=&#34;color:#1e754f;--shiki-dark:#4d9375&#34;&gt;]&lt;/span&gt;&lt;span style=&#34;color:#1e754f;--shiki-dark:#4d9375&#34;&gt;[&lt;/span&gt;&lt;span style=&#34;color:#393A34;--shiki-dark:#DBD7CAEE&#34;&gt;y_1&lt;/span&gt;&lt;span style=&#34;color:#1e754f;--shiki-dark:#4d9375&#34;&gt;]&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt; =&lt;/span&gt;&lt;span style=&#34;color:#2F798A;--shiki-dark:#4C9A91&#34;&gt; 1&lt;/span&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;;&lt;/span&gt;&lt;/span&gt;
