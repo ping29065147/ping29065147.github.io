@@ -12,35 +12,35 @@
         <category>Java</category>
         <category>Python 3</category>
         <category>UVa</category>
+        <category>math</category>
+        <category>CPE</category>
+        <category>DP</category>
         <category>string</category>
         <category>sort</category>
-        <category>CPE</category>
-        <category>math</category>
-        <category>DP</category>
         <category>simulation</category>
         <category>vector</category>
-        <category>recursion</category>
         <category>搜尋</category>
+        <category>recursion</category>
         <category>Floyd-Warshall</category>
         <category>stack</category>
         <category>queue</category>
         <category>geometry</category>
         <category>map</category>
+        <category>dfs</category>
         <category>Closest Pair</category>
         <category>DNC</category>
-        <category>dfs</category>
-        <category>topological sort</category>
         <category>Coin Change</category>
+        <category>topological sort</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
+        <category>unordered set</category>
+        <category>bellman</category>
         <category>LIS</category>
         <category>LDS</category>
         <category>greedy</category>
-        <category>unordered set</category>
-        <category>bellman</category>
-        <category>Minimum cost</category>
         <category>knapsack</category>
+        <category>Minimum cost</category>
         <category>bfs</category>
         <category>Kadane&#39;s Algorithm</category>
         <category>articulation point</category>
@@ -54,8 +54,8 @@
         <category>Andrew&#39;s Monotone Chain</category>
         <category>union find</category>
         <category>kruskcal</category>
-        <category>scc</category>
         <category>merge sort</category>
+        <category>scc</category>
         <category>bitwise</category>
         <category>unordered_map</category>
         <category>list</category>
@@ -63,16 +63,16 @@
         <category>search</category>
         <category>brute force</category>
         <category>DFS</category>
-        <category>A=B</category>
-        <category>steam</category>
         <category>LeetCode</category>
         <category>tree</category>
         <category>Gobang</category>
-        <category>LARP</category>
         <category>Paper Reading</category>
         <category>VR</category>
+        <category>A=B</category>
+        <category>steam</category>
         <category>Information Security</category>
         <category>Big Data</category>
+        <category>LARP</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/UVa-10972-RevolC-FaeLoN/</guid>
             <title>UVa 10972 - RevolC FaeLoN</title>
