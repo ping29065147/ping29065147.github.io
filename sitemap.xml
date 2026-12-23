@@ -1703,7 +1703,7 @@
   </url>
   
   <url>
-    <loc>https://www.pinghenotes.com/UVa-13055-Inception/</loc>
+    <loc>https://www.pinghenotes.com/UVa-12959-Strategy-Game/</loc>
     
     <lastmod>2026-12-23</lastmod>
     
@@ -1712,7 +1712,7 @@
   </url>
   
   <url>
-    <loc>https://www.pinghenotes.com/UVa-12959-Strategy-Game/</loc>
+    <loc>https://www.pinghenotes.com/UVa-13055-Inception/</loc>
     
     <lastmod>2026-12-23</lastmod>
     
@@ -1748,7 +1748,7 @@
   </url>
   
   <url>
-    <loc>https://www.pinghenotes.com/UVa-11219-How-old-are-you/</loc>
+    <loc>https://www.pinghenotes.com/UVa-11000-Bee/</loc>
     
     <lastmod>2026-12-23</lastmod>
     
@@ -1757,7 +1757,7 @@
   </url>
   
   <url>
-    <loc>https://www.pinghenotes.com/UVa-11000-Bee/</loc>
+    <loc>https://www.pinghenotes.com/UVa-11219-How-old-are-you/</loc>
     
     <lastmod>2026-12-23</lastmod>
     
@@ -2387,7 +2387,7 @@
   </url>
   
   <url>
-    <loc>https://www.pinghenotes.com/UVa-11498-Division-of-Nlogonia/</loc>
+    <loc>https://www.pinghenotes.com/UVa-11495-Bubbles-and-Buckets/</loc>
     
     <lastmod>2026-12-22</lastmod>
     
@@ -2396,7 +2396,7 @@
   </url>
   
   <url>
-    <loc>https://www.pinghenotes.com/UVa-11495-Bubbles-and-Buckets/</loc>
+    <loc>https://www.pinghenotes.com/UVa-11498-Division-of-Nlogonia/</loc>
     
     <lastmod>2026-12-22</lastmod>
     
@@ -2468,7 +2468,7 @@
   </url>
   
   <url>
-    <loc>https://www.pinghenotes.com/UVa-10721-Bar-Codes/</loc>
+    <loc>https://www.pinghenotes.com/UVa-10696-f91/</loc>
     
     <lastmod>2026-12-22</lastmod>
     
@@ -2477,7 +2477,7 @@
   </url>
   
   <url>
-    <loc>https://www.pinghenotes.com/UVa-10696-f91/</loc>
+    <loc>https://www.pinghenotes.com/UVa-10721-Bar-Codes/</loc>
     
     <lastmod>2026-12-22</lastmod>
     
@@ -2513,7 +2513,7 @@
   </url>
   
   <url>
-    <loc>https://www.pinghenotes.com/UVa-1062-Containers/</loc>
+    <loc>https://www.pinghenotes.com/UVa-10642-Can-You-Solve-It/</loc>
     
     <lastmod>2026-12-22</lastmod>
     
@@ -2522,7 +2522,7 @@
   </url>
   
   <url>
-    <loc>https://www.pinghenotes.com/UVa-10642-Can-You-Solve-It/</loc>
+    <loc>https://www.pinghenotes.com/UVa-1062-Containers/</loc>
     
     <lastmod>2026-12-22</lastmod>
     
@@ -2639,7 +2639,16 @@
   </url>
   
   <url>
-    <loc>https://www.pinghenotes.com/leetcode/LeetCode-9-Palindrome-Number/</loc>
+    <loc>https://www.pinghenotes.com/leetcode/LeetCode-70-Climbing-Stairs/</loc>
+    
+    <lastmod>2025-02-26</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.pinghenotes.com/leetcode/LeetCode-88-Merge-Sorted-Array/</loc>
     
     <lastmod>2025-02-26</lastmod>
     
@@ -2657,16 +2666,7 @@
   </url>
   
   <url>
-    <loc>https://www.pinghenotes.com/leetcode/LeetCode-70-Climbing-Stairs/</loc>
-    
-    <lastmod>2025-02-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.pinghenotes.com/leetcode/LeetCode-88-Merge-Sorted-Array/</loc>
+    <loc>https://www.pinghenotes.com/leetcode/LeetCode-9-Palindrome-Number/</loc>
     
     <lastmod>2025-02-26</lastmod>
     
@@ -2693,7 +2693,7 @@
   </url>
   
   <url>
-    <loc>https://www.pinghenotes.com/leetcode/LeetCode-58-Length-of-Last-Word/</loc>
+    <loc>https://www.pinghenotes.com/leetcode/LeetCode-69-Sqrt-x/</loc>
     
     <lastmod>2025-02-26</lastmod>
     
@@ -2711,16 +2711,7 @@
   </url>
   
   <url>
-    <loc>https://www.pinghenotes.com/leetcode/LeetCode-69-Sqrt-x/</loc>
-    
-    <lastmod>2025-02-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.pinghenotes.com/leetcode/LeetCode-21-Merge-Two-Sorted-Lists/</loc>
+    <loc>https://www.pinghenotes.com/leetcode/LeetCode-58-Length-of-Last-Word/</loc>
     
     <lastmod>2025-02-26</lastmod>
     
@@ -2730,6 +2721,15 @@
   
   <url>
     <loc>https://www.pinghenotes.com/leetcode/LeetCode-20-Valid-Parentheses/</loc>
+    
+    <lastmod>2025-02-26</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.pinghenotes.com/leetcode/LeetCode-21-Merge-Two-Sorted-Lists/</loc>
     
     <lastmod>2025-02-26</lastmod>
     
@@ -2756,15 +2756,6 @@
   </url>
   
   <url>
-    <loc>https://www.pinghenotes.com/leetcode/LeetCode-28-Implement-strStr/</loc>
-    
-    <lastmod>2025-02-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://www.pinghenotes.com/leetcode/LeetCode-35-Search-Insert-Position/</loc>
     
     <lastmod>2025-02-26</lastmod>
@@ -2774,7 +2765,7 @@
   </url>
   
   <url>
-    <loc>https://www.pinghenotes.com/leetcode/LeetCode-101-Symmetric-Tree/</loc>
+    <loc>https://www.pinghenotes.com/leetcode/LeetCode-28-Implement-strStr/</loc>
     
     <lastmod>2025-02-26</lastmod>
     
@@ -2784,6 +2775,15 @@
   
   <url>
     <loc>https://www.pinghenotes.com/leetcode/LeetCode-108-Convert-Sorted-Array-to-Binary-Search-Tree/</loc>
+    
+    <lastmod>2025-02-26</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.pinghenotes.com/leetcode/LeetCode-101-Symmetric-Tree/</loc>
     
     <lastmod>2025-02-26</lastmod>
     
@@ -2846,7 +2846,7 @@
   </url>
   
   <url>
-    <loc>https://www.pinghenotes.com/game/a-equals-b/</loc>
+    <loc>https://www.pinghenotes.com/game/a-equals-b-en/</loc>
     
     <lastmod>2025-02-26</lastmod>
     
@@ -2855,7 +2855,7 @@
   </url>
   
   <url>
-    <loc>https://www.pinghenotes.com/game/a-equals-b-en/</loc>
+    <loc>https://www.pinghenotes.com/game/a-equals-b/</loc>
     
     <lastmod>2025-02-26</lastmod>
     
@@ -2882,7 +2882,7 @@
   </url>
   
   <url>
-    <loc>https://www.pinghenotes.com/cpp-tutorial/Privacy-preserving-big-data-analytics-paper-reading/</loc>
+    <loc>https://www.pinghenotes.com/cpp-tutorial/Introduction-to-Algorithms-UVa-Collections/</loc>
     
     <lastmod>2025-02-26</lastmod>
     
@@ -2891,7 +2891,7 @@
   </url>
   
   <url>
-    <loc>https://www.pinghenotes.com/cpp-tutorial/Introduction-to-Algorithms-UVa-Collections/</loc>
+    <loc>https://www.pinghenotes.com/cpp-tutorial/Privacy-preserving-big-data-analytics-paper-reading/</loc>
     
     <lastmod>2025-02-26</lastmod>
     
@@ -3035,7 +3035,7 @@
   </url>
   
   <url>
-    <loc>https://www.pinghenotes.com/UVa-11506-Angry-Programmer/</loc>
+    <loc>https://www.pinghenotes.com/UVa-11517-Exact-Change/</loc>
     
     <lastmod>2025-02-26</lastmod>
     
@@ -3044,7 +3044,7 @@
   </url>
   
   <url>
-    <loc>https://www.pinghenotes.com/UVa-11517-Exact-Change/</loc>
+    <loc>https://www.pinghenotes.com/UVa-11506-Angry-Programmer/</loc>
     
     <lastmod>2025-02-26</lastmod>
     
@@ -3143,15 +3143,6 @@
   </url>
   
   <url>
-    <loc>https://www.pinghenotes.com/UVa-10827-Maximum-sum-on-a-torus/</loc>
-    
-    <lastmod>2025-02-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://www.pinghenotes.com/UVa-10901-Ferry-Loading-III/</loc>
     
     <lastmod>2025-02-26</lastmod>
@@ -3171,6 +3162,15 @@
   
   <url>
     <loc>https://www.pinghenotes.com/UVa-10943-How-do-you-add/</loc>
+    
+    <lastmod>2025-02-26</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.pinghenotes.com/UVa-10827-Maximum-sum-on-a-torus/</loc>
     
     <lastmod>2025-02-26</lastmod>
     
@@ -3206,7 +3206,7 @@
   </url>
   
   <url>
-    <loc>https://www.pinghenotes.com/UVa-10330-Power-Transmission/</loc>
+    <loc>https://www.pinghenotes.com/UVa-10337-Flight-Planner/</loc>
     
     <lastmod>2025-02-26</lastmod>
     
@@ -3215,7 +3215,7 @@
   </url>
   
   <url>
-    <loc>https://www.pinghenotes.com/UVa-10337-Flight-Planner/</loc>
+    <loc>https://www.pinghenotes.com/UVa-10330-Power-Transmission/</loc>
     
     <lastmod>2025-02-26</lastmod>
     
@@ -3303,20 +3303,6 @@
   </url>
   
   <url>
-    <loc>https://www.pinghenotes.com/tags/UVa/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.pinghenotes.com/tags/DP/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://www.pinghenotes.com/tags/C-language/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
@@ -3338,6 +3324,13 @@
   </url>
   
   <url>
+    <loc>https://www.pinghenotes.com/tags/UVa/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://www.pinghenotes.com/tags/math/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
@@ -3352,7 +3345,21 @@
   </url>
   
   <url>
-    <loc>https://www.pinghenotes.com/tags/%E6%90%9C%E5%B0%8B/</loc>
+    <loc>https://www.pinghenotes.com/tags/graph/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.pinghenotes.com/tags/BFS/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.pinghenotes.com/tags/DP/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -3373,14 +3380,7 @@
   </url>
   
   <url>
-    <loc>https://www.pinghenotes.com/tags/graph/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.pinghenotes.com/tags/BFS/</loc>
+    <loc>https://www.pinghenotes.com/tags/%E6%90%9C%E5%B0%8B/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -3415,14 +3415,14 @@
   </url>
   
   <url>
-    <loc>https://www.pinghenotes.com/tags/simulation/</loc>
+    <loc>https://www.pinghenotes.com/tags/bit-manipulation/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://www.pinghenotes.com/tags/bit-manipulation/</loc>
+    <loc>https://www.pinghenotes.com/tags/simulation/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -3464,21 +3464,7 @@
   </url>
   
   <url>
-    <loc>https://www.pinghenotes.com/tags/knapsack/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://www.pinghenotes.com/tags/Floyd-Warshall/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.pinghenotes.com/tags/binary/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -3493,6 +3479,20 @@
   
   <url>
     <loc>https://www.pinghenotes.com/tags/queue/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.pinghenotes.com/tags/binary/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.pinghenotes.com/tags/knapsack/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -3597,6 +3597,13 @@
   </url>
   
   <url>
+    <loc>https://www.pinghenotes.com/tags/Minimum-cost/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://www.pinghenotes.com/tags/LIS/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
@@ -3605,20 +3612,6 @@
   
   <url>
     <loc>https://www.pinghenotes.com/tags/LDS/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.pinghenotes.com/tags/Minimum-cost/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.pinghenotes.com/tags/Kadane-s-Algorithm/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -3639,6 +3632,13 @@
   </url>
   
   <url>
+    <loc>https://www.pinghenotes.com/tags/Kadane-s-Algorithm/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://www.pinghenotes.com/tags/set/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
@@ -3646,14 +3646,14 @@
   </url>
   
   <url>
-    <loc>https://www.pinghenotes.com/tags/priority-queue/</loc>
+    <loc>https://www.pinghenotes.com/tags/bcc/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://www.pinghenotes.com/tags/bcc/</loc>
+    <loc>https://www.pinghenotes.com/tags/priority-queue/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -3723,14 +3723,14 @@
   </url>
   
   <url>
-    <loc>https://www.pinghenotes.com/tags/scc/</loc>
+    <loc>https://www.pinghenotes.com/tags/merge-sort/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://www.pinghenotes.com/tags/merge-sort/</loc>
+    <loc>https://www.pinghenotes.com/tags/scc/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -3745,13 +3745,6 @@
   
   <url>
     <loc>https://www.pinghenotes.com/tags/list/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.pinghenotes.com/tags/deque/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -3786,7 +3779,21 @@
   </url>
   
   <url>
+    <loc>https://www.pinghenotes.com/tags/deque/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://www.pinghenotes.com/tags/tree/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.pinghenotes.com/tags/LARP/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -3801,20 +3808,6 @@
   
   <url>
     <loc>https://www.pinghenotes.com/tags/steam/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.pinghenotes.com/tags/LeetCode/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.pinghenotes.com/tags/LARP/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -3836,6 +3829,13 @@
   
   <url>
     <loc>https://www.pinghenotes.com/tags/VR/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.pinghenotes.com/tags/LeetCode/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -3872,13 +3872,6 @@
   </url>
   
   <url>
-    <loc>https://www.pinghenotes.com/categories/leetcode/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://www.pinghenotes.com/categories/java-program/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
@@ -3887,6 +3880,13 @@
   
   <url>
     <loc>https://www.pinghenotes.com/categories/cpp-tutorial/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.pinghenotes.com/categories/leetcode/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>

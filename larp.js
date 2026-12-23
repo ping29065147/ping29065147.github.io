@@ -48,13 +48,22 @@
     return {id,title,role,score,feeling,place,color,genre,search,
       review:reviews.get(title),extra:extras.get(title)}
   })
+  function byTitle(rows) {
+    const groups = new Map()
+    for (const r of rows) {
+      if (!groups.has(r.title)) groups.set(r.title,[])
+      groups.get(r.title).push(r)
+    }
+    return groups
+  }
+  const games = byTitle(records)
   const total = records.length
   const size = 8
   let page = 0, genre = ''
   root.innerHTML = `
   <div class="lr-top">
     <div><div class="lr-title"><svg viewBox="0 0 32 32" width="30" height="30" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true"><path d="M3 7h26v6a3 3 0 0 0 0 6v6H3v-6a3 3 0 0 0 0-6Z"/><path d="M21 7v18" stroke-dasharray="3 3"/><path d="m12 11 1.6 3.2 3.6.5-2.6 2.5.6 3.5-3.2-1.6-3.2 1.6.6-3.5-2.6-2.5 3.6-.5Z" fill="currentColor" stroke="none"/></svg>劇本殺資料庫</div>
-    <div class="lr-stats">累計遊玩 ${total} 場 · ${new Set(records.map(r=>r.title)).size} 個劇名 · ${new Set(reviews.values()).size} 篇排名心得</div></div>
+    <div class="lr-stats">累計遊玩 ${total} 場 · ${games.size} 個劇名 · ${new Set(reviews.values()).size} 篇排名心得</div></div>
     <a href="#劇本排名與心得">看排名與心得 ↓</a>
   </div>
   <div class="lr-bar">
@@ -295,21 +304,20 @@
   const venue = menu(filters,'地點',choices('place').sort((a,b)=>a.localeCompare(b,'zh-TW')),'全部地點')
   const note = menu(filters,'紀錄篩選',['有心得','有售後','有重刷'],'全部紀錄')
   const order = menu('.lr-tools','排序',['編號由大到小','編號由小到大','劇本評分高到低','角色評分高到低'])
-  const counts = new Map()
-  for (const r of records) counts.set(r.title,(counts.get(r.title)||0)+1)
   const types = ['', ...Object.values(genres)]
   if (choices('genre').includes('未分類')) types.push('未分類')
   for (const value of types) {
     const chip = button(value || '全部',()=>{genre=value; resetPage()})
     chip.dataset.genre = value
-    chip.append(make('small','',value ? records.filter(r=>r.genre===value).length : total))
+    chip.append(make('small','',value ? byTitle(records.filter(r=>r.genre===value)).size : games.size))
     $('.lr-types').append(chip)
   }
-  function result(r) {
+  function playRow(r, primary) {
     const row = make('div','lr-row')
     const info = make('div','lr-info')
     const title = make('div','lr-name')
-    title.append(make('small','','#'+r.id),make('b','',r.title))
+    title.append(make('small','','#'+r.id))
+    if (primary) title.append(make('b','',r.title))
     const meta = make('div','lr-meta')
     const kind = make('span','lr-kind',r.genre)
     kind.dataset.color = r.color
@@ -324,6 +332,7 @@
       cell.append(make('small','',label),badge)
       row.append(cell)
     }
+    if (!primary) return row
     const actions = make('div','lr-links')
     for (const [id,text] of [[r.review,'看心得'],[r.extra,'售後・有雷']]) {
       if (!id) continue
@@ -335,6 +344,34 @@
     row.append(actions)
     return row
   }
+  function result(plays) {
+    const first = plays[0]
+    const row = playRow(first,true)
+    const count = games.get(first.title).length
+    if (count===1) return row
+    const label = '共 '+count+' 場'+(plays.length<count?' · 符合 '+plays.length+' 場':'')
+    const title = row.querySelector('.lr-name')
+    if (plays.length===1) {
+      title.append(make('small','',label))
+      return row
+    }
+    const more = make('div','lr-more')
+    more.id = 'lr-plays-'+first.id
+    more.hidden = !reviewFilter
+    more.append(...plays.slice(1).map(r=>playRow(r,false)))
+    const toggle = button('',()=>{more.hidden = !more.hidden; sync()})
+    function sync() {
+      toggle.textContent = label+(more.hidden?' ▾':' ▴')
+      toggle.setAttribute('aria-expanded',String(!more.hidden))
+      toggle.setAttribute('aria-label', (more.hidden?'展開':'收合')+first.title+'遊玩紀錄，'+label)
+    }
+    toggle.className = 'lr-plays'
+    toggle.setAttribute('aria-controls',more.id)
+    sync()
+    title.append(toggle)
+    row.append(more)
+    return row
+  }
   function draw() {
     for (const chip of $('.lr-types').children)
       chip.setAttribute('aria-pressed',String(chip.dataset.genre===genre))
@@ -343,15 +380,17 @@
       (!reviewFilter || r.review===reviewFilter) &&
       (!genre || genre===r.genre) && (!score.value || score.value===r.score) &&
       (!role.value || role.value===r.feeling) && (!venue.value || venue.value===r.place) &&
-      (!note.value || [true,r.review,r.extra,counts.get(r.title)>1][note.selectedIndex]) &&
+      (!note.value || [true,r.review,r.extra,games.get(r.title).length>1][note.selectedIndex]) &&
       words.every(w=>w.startsWith('#') ? r.id===w.slice(1) : r.search.includes(w) || r.id===w))
     rows.reverse()
     if(order.selectedIndex===1) rows.reverse()
     if(order.selectedIndex===2) rows.sort((a,b)=>ratings.indexOf(a.score)-ratings.indexOf(b.score))
     if(order.selectedIndex===3) rows.sort((a,b)=>roles.indexOf(a.feeling)-roles.indexOf(b.feeling))
-    const start = size*page, pages = Math.ceil(rows.length/size)
-    $('.lr-tools strong').textContent = rows.length+' / '+total+' 筆'
-    $('.lr-list').replaceChildren(...rows.slice(start,start+size).map(result))
+    // The first matching play in the selected order represents each title.
+    const groups = [...byTitle(rows).values()]
+    const start = size*page, pages = Math.ceil(groups.length/size)
+    $('.lr-tools strong').textContent = groups.length+' / '+games.size+' 本 · '+rows.length+' 場'
+    $('.lr-list').replaceChildren(...groups.slice(start,start+size).map(result))
     if (!rows.length) $('.lr-list').append(make('div','lr-empty','沒有符合的紀錄，試試其他關鍵字或清除篩選。'))
     const pager = $('.lr-pager')
     pager.replaceChildren()
