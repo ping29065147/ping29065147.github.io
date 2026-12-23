@@ -323,9 +323,9 @@
                 "Python 3",
                 "UVa",
                 "DP",
+                "greedy",
                 "LIS",
-                "LDS",
-                "greedy"
+                "LDS"
             ]
         },
         {
@@ -338,8 +338,8 @@
                 "C++",
                 "UVa",
                 "DP",
-                "LIS",
-                "greedy"
+                "greedy",
+                "LIS"
             ]
         }
     ]

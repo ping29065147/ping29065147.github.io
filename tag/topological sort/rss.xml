@@ -16,50 +16,50 @@
         <category>CPE</category>
         <category>string</category>
         <category>sort</category>
+        <category>搜尋</category>
+        <category>simulation</category>
         <category>DP</category>
         <category>graph</category>
         <category>BFS</category>
         <category>prime</category>
         <category>Josephus</category>
-        <category>搜尋</category>
         <category>array</category>
-        <category>simulation</category>
+        <category>vector</category>
         <category>DFS</category>
         <category>geometry</category>
-        <category>bit manipulation</category>
-        <category>vector</category>
-        <category>recursion</category>
         <category>probability</category>
-        <category>knapsack</category>
+        <category>recursion</category>
         <category>binary search</category>
+        <category>bit manipulation</category>
         <category>Floyd-Warshall</category>
         <category>stack</category>
         <category>queue</category>
+        <category>knapsack</category>
         <category>binary</category>
         <category>map</category>
-        <category>topological sort</category>
         <category>Closest Pair</category>
         <category>DNC</category>
-        <category>Coin Change</category>
+        <category>topological sort</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
         <category>permutation</category>
-        <category>enumeration</category>
+        <category>greedy</category>
+        <category>Coin Change</category>
         <category>unordered set</category>
         <category>bellman</category>
         <category>two pointers</category>
         <category>LIS</category>
         <category>LDS</category>
-        <category>greedy</category>
+        <category>enumeration</category>
         <category>Minimum cost</category>
+        <category>Kadane&#39;s Algorithm</category>
         <category>articulation point</category>
         <category>bridge</category>
-        <category>Kadane&#39;s Algorithm</category>
         <category>set</category>
         <category>priority queue</category>
-        <category>dijkstra</category>
         <category>bcc</category>
+        <category>dijkstra</category>
         <category>prefix sum</category>
         <category>brute force</category>
         <category>Convex Hull</category>
@@ -68,25 +68,25 @@
         <category>bitwise</category>
         <category>union find</category>
         <category>kruskcal</category>
-        <category>merge sort</category>
         <category>scc</category>
         <category>unordered_map</category>
+        <category>merge sort</category>
         <category>list</category>
         <category>deque</category>
-        <category>search</category>
         <category>date</category>
+        <category>search</category>
         <category>LCM</category>
         <category>bitmask</category>
         <category>tree</category>
+        <category>Gobang</category>
         <category>A=B</category>
         <category>steam</category>
-        <category>LARP</category>
         <category>Paper Reading</category>
         <category>VR</category>
-        <category>LeetCode</category>
         <category>Information Security</category>
         <category>Big Data</category>
-        <category>Gobang</category>
+        <category>LeetCode</category>
+        <category>LARP</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/UVa-10305-Ordering-Tasks/</guid>
             <title>UVa 10305 - Ordering Tasks</title>
@@ -271,8 +271,8 @@
             <link>https://www.pinghenotes.com/UVa-200-Rare-Order/</link>
             <category>C++</category>
             <category>UVa</category>
-            <category>DFS</category>
             <category>vector</category>
+            <category>DFS</category>
             <category>stack</category>
             <category>topological sort</category>
             <category>unordered set</category>

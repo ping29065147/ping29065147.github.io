@@ -98,8 +98,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "DFS",
                 "vector",
+                "DFS",
                 "unordered set"
             ]
         },
@@ -115,8 +115,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "DFS",
                 "vector",
+                "DFS",
                 "map"
             ]
         },
@@ -145,8 +145,8 @@
             "tags": [
                 "C++",
                 "UVa",
-                "DFS",
                 "vector",
+                "DFS",
                 "articulation point",
                 "bridge"
             ]
@@ -160,8 +160,8 @@
             "tags": [
                 "C++",
                 "UVa",
-                "DFS",
                 "vector",
+                "DFS",
                 "queue",
                 "bridge"
             ]
@@ -179,8 +179,8 @@
                 "Python 3",
                 "UVa",
                 "string",
-                "DFS",
                 "vector",
+                "DFS",
                 "articulation point"
             ]
         },
@@ -220,8 +220,8 @@
             "tags": [
                 "C++",
                 "UVa",
-                "DFS",
                 "vector",
+                "DFS",
                 "unordered set",
                 "bellman"
             ]
@@ -235,8 +235,8 @@
             "tags": [
                 "C++",
                 "UVa",
-                "DFS",
                 "vector",
+                "DFS",
                 "stack",
                 "topological sort",
                 "unordered set"
@@ -254,8 +254,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "DFS",
-                "vector"
+                "vector",
+                "DFS"
             ]
         },
         {
@@ -267,8 +267,8 @@
             "tags": [
                 "C++",
                 "UVa",
-                "DFS",
-                "vector"
+                "vector",
+                "DFS"
             ]
         },
         {
@@ -280,8 +280,8 @@
             "tags": [
                 "C++",
                 "UVa",
-                "DFS",
-                "vector"
+                "vector",
+                "DFS"
             ]
         },
         {
