@@ -8,95 +8,95 @@
         <pubDate>Wed, 23 Dec 2026 21:17:08 +0800</pubDate>
         <lastBuildDate>Wed, 23 Dec 2026 21:17:08 +0800</lastBuildDate>
         <category>C++</category>
-        <category>UVa</category>
-        <category>DP</category>
         <category>C</category>
         <category>Java</category>
         <category>Python 3</category>
+        <category>UVa</category>
         <category>math</category>
         <category>CPE</category>
-        <category>string</category>
-        <category>sort</category>
-        <category>搜尋</category>
         <category>DFS</category>
         <category>geometry</category>
+        <category>DP</category>
+        <category>string</category>
+        <category>sort</category>
         <category>simulation</category>
-        <category>bit manipulation</category>
+        <category>搜尋</category>
         <category>prime</category>
         <category>Josephus</category>
+        <category>bit manipulation</category>
         <category>array</category>
-        <category>probability</category>
         <category>vector</category>
-        <category>recursion</category>
+        <category>probability</category>
         <category>binary search</category>
+        <category>recursion</category>
         <category>knapsack</category>
         <category>BFS</category>
-        <category>Floyd-Warshall</category>
         <category>stack</category>
         <category>queue</category>
+        <category>Floyd-Warshall</category>
         <category>binary</category>
-        <category>map</category>
         <category>Closest Pair</category>
         <category>DNC</category>
         <category>dfs</category>
-        <category>topological sort</category>
+        <category>map</category>
         <category>Coin Change</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
-        <category>permutation</category>
         <category>graph</category>
+        <category>permutation</category>
         <category>enumeration</category>
+        <category>topological sort</category>
+        <category>two pointers</category>
         <category>unordered set</category>
         <category>bellman</category>
         <category>LIS</category>
         <category>LDS</category>
         <category>greedy</category>
-        <category>two pointers</category>
         <category>Minimum cost</category>
         <category>bfs</category>
-        <category>Kadane&#39;s Algorithm</category>
         <category>articulation point</category>
         <category>bridge</category>
+        <category>Kadane&#39;s Algorithm</category>
         <category>set</category>
         <category>bcc</category>
-        <category>prefix sum</category>
         <category>priority queue</category>
         <category>dijkstra</category>
+        <category>prefix sum</category>
         <category>brute force</category>
         <category>Convex Hull</category>
         <category>Andrew&#39;s Monotone Chain</category>
-        <category>combination</category>
-        <category>bitwise</category>
         <category>union find</category>
         <category>kruskcal</category>
-        <category>merge sort</category>
+        <category>combination</category>
+        <category>bitwise</category>
         <category>scc</category>
+        <category>merge sort</category>
         <category>unordered_map</category>
         <category>list</category>
         <category>deque</category>
         <category>search</category>
-        <category>date</category>
         <category>LCM</category>
+        <category>date</category>
         <category>Gobang</category>
+        <category>Paper Reading</category>
+        <category>VR</category>
         <category>A=B</category>
         <category>steam</category>
+        <category>LARP</category>
         <category>LeetCode</category>
         <category>tree</category>
-        <category>LARP</category>
-        <category>Paper Reading</category>
         <category>Information Security</category>
         <category>Big Data</category>
-        <category>VR</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/UVa-815-Flooded/</guid>
             <title>UVa 815 - Flooded!</title>
             <link>https://www.pinghenotes.com/UVa-815-Flooded/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>CPE</category>
             <category>sort</category>
             <category>simulation</category>
@@ -269,10 +269,10 @@
             <title>UVa 855 - Lunch in Grid City</title>
             <link>https://www.pinghenotes.com/UVa-855-Lunch-in-Grid-City/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>math</category>
             <category>CPE</category>
             <category>sort</category>
@@ -421,13 +421,13 @@
             <title>UVa 1193 - Radar Installation</title>
             <link>https://www.pinghenotes.com/UVa-1193-Radar-Installation/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>CPE</category>
-            <category>sort</category>
             <category>geometry</category>
+            <category>sort</category>
             <category>greedy</category>
             <pubDate>Wed, 23 Dec 2026 21:06:06 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-1193-radar-installation&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-1193-radar-installation&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/11/1193.pdf&#34;&gt;UVa 1193 - Radar Installation&lt;/a&gt;&lt;/h2&gt;
@@ -630,10 +630,10 @@
             <title>UVa 10336 - Rank the Languages</title>
             <link>https://www.pinghenotes.com/UVa-10336-Rank-the-Languages/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>CPE</category>
             <category>sort</category>
             <category>BFS</category>
@@ -877,10 +877,10 @@
             <title>UVa 10665 - Diatribe against Pigeonholes</title>
             <link>https://www.pinghenotes.com/UVa-10665-Diatribe-against-Pigeonholes/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>CPE</category>
             <category>sort</category>
             <category>greedy</category>
@@ -1120,10 +1120,10 @@
             <title>UVa 10125 - Sumsets</title>
             <link>https://www.pinghenotes.com/UVa-10125-Sumsets/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>CPE</category>
             <category>sort</category>
             <category>binary search</category>
@@ -1363,10 +1363,10 @@
             <title>UVa 11039 - Building designing</title>
             <link>https://www.pinghenotes.com/UVa-11039-Building-designing/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>CPE</category>
             <category>sort</category>
             <category>greedy</category>
@@ -1520,10 +1520,10 @@ Java 這邊將大小乘以&lt;code&gt;2&lt;/code&gt;，藍色再加&lt;code&gt;1
             <title>UVa 10474 - Where is the Marble?</title>
             <link>https://www.pinghenotes.com/UVa-10474-Where-is-the-Marble/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>CPE</category>
             <category>sort</category>
             <category>binary search</category>
@@ -1692,10 +1692,10 @@ Java 這邊將大小乘以&lt;code&gt;2&lt;/code&gt;，藍色再加&lt;code&gt;1
             <title>UVa 630 - Anagrams (II)</title>
             <link>https://www.pinghenotes.com/UVa-630-Anagrams-II/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>CPE</category>
             <category>string</category>
             <category>sort</category>
@@ -1891,10 +1891,10 @@ Java 這邊將大小乘以&lt;code&gt;2&lt;/code&gt;，藍色再加&lt;code&gt;1
             <title>UVa 10062 - Tell me the frequencies!</title>
             <link>https://www.pinghenotes.com/UVa-10062-Tell-me-the-frequencies/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>CPE</category>
             <category>string</category>
             <category>sort</category>
@@ -2048,10 +2048,10 @@ Java 這邊將大小乘以&lt;code&gt;2&lt;/code&gt;，藍色再加&lt;code&gt;1
             <title>UVa 10487 - Closest Sums</title>
             <link>https://www.pinghenotes.com/UVa-10487-Closest-Sums/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>CPE</category>
             <category>sort</category>
             <category>two pointers</category>
@@ -2245,10 +2245,10 @@ Java 這邊將大小乘以&lt;code&gt;2&lt;/code&gt;，藍色再加&lt;code&gt;1
             <title>UVa 11389 - The Bus Driver Problem</title>
             <link>https://www.pinghenotes.com/UVa-11389-The-Bus-Driver-Problem/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>CPE</category>
             <category>sort</category>
             <category>greedy</category>
@@ -2398,13 +2398,13 @@ Java 這邊將大小乘以&lt;code&gt;2&lt;/code&gt;，藍色再加&lt;code&gt;1
             <title>UVa 1587 - Box</title>
             <link>https://www.pinghenotes.com/UVa-1587-Box/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>CPE</category>
-            <category>sort</category>
             <category>geometry</category>
+            <category>sort</category>
             <pubDate>Wed, 23 Dec 2026 18:21:00 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-1587-box&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-1587-box&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/15/1587.pdf&#34;&gt;UVa 1587 - Box&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/problemPdf/1587.pdf&#34;&gt;CPE 2016/10/04 第二題&lt;/a&gt;&lt;/p&gt;
@@ -2556,10 +2556,10 @@ Java 這邊將大小乘以&lt;code&gt;2&lt;/code&gt;，藍色再加&lt;code&gt;1
             <title>UVa 11455 - Behold My Quadrangle</title>
             <link>https://www.pinghenotes.com/UVa-11455-Behold-My-Quadrangle/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>math</category>
             <category>CPE</category>
             <category>sort</category>
@@ -2696,10 +2696,10 @@ Java 這邊將大小乘以&lt;code&gt;2&lt;/code&gt;，藍色再加&lt;code&gt;1
             <title>UVa 299 - Train Swapping</title>
             <link>https://www.pinghenotes.com/UVa-299-Train-Swapping/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>CPE</category>
             <category>sort</category>
             <pubDate>Wed, 23 Dec 2026 17:46:01 +0800</pubDate>
@@ -2824,10 +2824,10 @@ Java 這邊將大小乘以&lt;code&gt;2&lt;/code&gt;，藍色再加&lt;code&gt;1
             <title>UVa 263 - Number Chains</title>
             <link>https://www.pinghenotes.com/UVa-263-Number-Chains/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>CPE</category>
             <category>sort</category>
             <category>simulation</category>
@@ -2991,10 +2991,10 @@ Java 這邊將大小乘以&lt;code&gt;2&lt;/code&gt;，藍色再加&lt;code&gt;1
             <title>UVa 11824 - A Minimum Land Price</title>
             <link>https://www.pinghenotes.com/UVa-11824-A-Minimum-Land-Price/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>CPE</category>
             <category>sort</category>
             <category>greedy</category>
@@ -3173,10 +3173,10 @@ Java 這邊將大小乘以&lt;code&gt;2&lt;/code&gt;，藍色再加&lt;code&gt;1
             <title>UVa 10008 - What&#39;s Cryptanalysis?</title>
             <link>https://www.pinghenotes.com/UVa-10008-Whats-Cryptanalysis/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>CPE</category>
             <category>string</category>
             <category>sort</category>
@@ -3330,10 +3330,10 @@ Java 這邊將大小乘以&lt;code&gt;2&lt;/code&gt;，藍色再加&lt;code&gt;1
             <title>UVa 10107 - What is the Median?</title>
             <link>https://www.pinghenotes.com/UVa-10107-What-is-the-Median/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>CPE</category>
             <category>sort</category>
             <pubDate>Wed, 23 Dec 2026 12:15:08 +0800</pubDate>
@@ -3447,10 +3447,10 @@ Java 這邊將大小乘以&lt;code&gt;2&lt;/code&gt;，藍色再加&lt;code&gt;1
             <title>UVa 10041 - Vito&#39;s family</title>
             <link>https://www.pinghenotes.com/UVa-10041-Vitos-family/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>math</category>
             <category>CPE</category>
             <category>sort</category>

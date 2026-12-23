@@ -8,86 +8,86 @@
         <pubDate>Thu, 05 Oct 2023 15:15:42 +0800</pubDate>
         <lastBuildDate>Thu, 05 Oct 2023 15:15:42 +0800</lastBuildDate>
         <category>C++</category>
-        <category>UVa</category>
-        <category>DP</category>
         <category>C</category>
         <category>Java</category>
         <category>Python 3</category>
+        <category>UVa</category>
         <category>math</category>
         <category>CPE</category>
-        <category>string</category>
-        <category>sort</category>
-        <category>搜尋</category>
         <category>DFS</category>
         <category>geometry</category>
+        <category>DP</category>
+        <category>string</category>
+        <category>sort</category>
         <category>simulation</category>
-        <category>bit manipulation</category>
+        <category>搜尋</category>
         <category>prime</category>
         <category>Josephus</category>
+        <category>bit manipulation</category>
         <category>array</category>
-        <category>probability</category>
         <category>vector</category>
-        <category>recursion</category>
+        <category>probability</category>
         <category>binary search</category>
+        <category>recursion</category>
         <category>knapsack</category>
         <category>BFS</category>
-        <category>Floyd-Warshall</category>
         <category>stack</category>
         <category>queue</category>
+        <category>Floyd-Warshall</category>
         <category>binary</category>
-        <category>map</category>
         <category>Closest Pair</category>
         <category>DNC</category>
         <category>dfs</category>
-        <category>topological sort</category>
+        <category>map</category>
         <category>Coin Change</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
-        <category>permutation</category>
         <category>graph</category>
+        <category>permutation</category>
         <category>enumeration</category>
+        <category>topological sort</category>
+        <category>two pointers</category>
         <category>unordered set</category>
         <category>bellman</category>
         <category>LIS</category>
         <category>LDS</category>
         <category>greedy</category>
-        <category>two pointers</category>
         <category>Minimum cost</category>
         <category>bfs</category>
-        <category>Kadane&#39;s Algorithm</category>
         <category>articulation point</category>
         <category>bridge</category>
+        <category>Kadane&#39;s Algorithm</category>
         <category>set</category>
         <category>bcc</category>
-        <category>prefix sum</category>
         <category>priority queue</category>
         <category>dijkstra</category>
+        <category>prefix sum</category>
         <category>brute force</category>
         <category>Convex Hull</category>
         <category>Andrew&#39;s Monotone Chain</category>
-        <category>combination</category>
-        <category>bitwise</category>
         <category>union find</category>
         <category>kruskcal</category>
-        <category>merge sort</category>
+        <category>combination</category>
+        <category>bitwise</category>
         <category>scc</category>
+        <category>merge sort</category>
         <category>unordered_map</category>
         <category>list</category>
         <category>deque</category>
         <category>search</category>
-        <category>date</category>
         <category>LCM</category>
+        <category>date</category>
         <category>Gobang</category>
+        <category>Paper Reading</category>
+        <category>VR</category>
         <category>A=B</category>
         <category>steam</category>
+        <category>LARP</category>
         <category>LeetCode</category>
         <category>tree</category>
-        <category>LARP</category>
-        <category>Paper Reading</category>
         <category>Information Security</category>
         <category>Big Data</category>
-        <category>VR</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/cpp-tutorial/Privacy-preserving-big-data-analytics-paper-reading/</guid>
             <title>【Privacy-preserving big data analytics - A comprehensive survey】 Paper Reading</title>
@@ -533,12 +533,17 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
         </item>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/</guid>
-            <title>CPE Collections</title>
+            <title>CPE 歷屆試題與解答總整理｜UVa 題解、考古題搜尋與分類</title>
             <link>https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/</link>
             <category>C++</category>
+            <category>C</category>
+            <category>Java</category>
+            <category>Python 3</category>
             <category>UVa</category>
+            <category>CPE</category>
             <pubDate>Sun, 07 Feb 2021 20:56:50 +0800</pubDate>
-            <description><![CDATA[ &lt;p&gt;&lt;strong&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/&#34;&gt;CPE官網（報名）&lt;/a&gt; · &lt;a href=&#34;#cpe考試&#34;&gt;本站考試介紹&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+            <description><![CDATA[ &lt;p&gt;這邊整理了我寫過的 CPE 歷屆考題跟 UVa 題解，原本只是想記錄一下自己解過哪些題目，結果越寫越多 XD&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/&#34;&gt;CPE官網（報名）&lt;/a&gt; · &lt;a href=&#34;#cpe考試&#34;&gt;本站考試介紹&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
 &lt;h1 id=&#34;cpe介紹&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#cpe介紹&#34;&gt;#&lt;/a&gt; CPE介紹&lt;/h1&gt;
 &lt;p&gt;&lt;code&gt;CPE&lt;/code&gt;的全名為&lt;code&gt;Collegiate Programming Examination&lt;/code&gt;，中文為&lt;code&gt;大學程式能力檢定&lt;/code&gt;。&lt;br /&gt;
 簡單來說，就是在時間內把題目解出來，寫成程式交給系統評判。&lt;/p&gt;
@@ -558,6 +563,23 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
 &lt;p&gt;舉例來說，開考後第 10 分鐘送繳第一題，結果是 &lt;code&gt;WRONG-ANSWER&lt;/code&gt;，第 25 分鐘再送一次才拿到 &lt;code&gt;CORRECT&lt;/code&gt;，這題就算 &lt;code&gt;25 + 20 = 45&lt;/code&gt; 分鐘。&lt;br /&gt;
 如果第 10 分鐘只是自己跑測資，第 25 分鐘第一次正式送繳就答對，那就只算 25 分鐘。&lt;/p&gt;
 &lt;p&gt;資料核對於 2026/12/22，考前記得再看一下&lt;a href=&#34;https://cpe.mcu.edu.tw/index.php&#34;&gt;官方簡介&lt;/a&gt;、&lt;a href=&#34;https://cpe.mcu.edu.tw/doc/CPE_exam_rule.pdf&#34;&gt;考試規則&lt;/a&gt;和&lt;a href=&#34;https://cpe.mcu.edu.tw/doc/CPE_examinee_notes.pdf&#34;&gt;考生注意事項&lt;/a&gt;。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;CPE 常見問題&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;
+&lt;details&gt;
+&lt;summary&gt;第一次寫 CPE 考古題，可以先寫哪一題？&lt;/summary&gt;
+&lt;p&gt;可以先試試看 &lt;a href=&#34;/UVa-10922-2-the-9s/&#34;&gt;UVa 10922 - 2 the 9s&lt;/a&gt;。這題的數字很長，直接用字串讀進來，再把每一位數加起來就好。&lt;/p&gt;
+&lt;/details&gt;
+
+&lt;details&gt;
+&lt;summary&gt;為什麼同一題 UVa 會出現好幾次？&lt;/summary&gt;
+&lt;p&gt;同一題可能在不同場次考過，我會把每次考的日期跟題序都留下來。點進去會看到同一篇題解，所以考題筆數會比題解篇數多。&lt;/p&gt;
+&lt;/details&gt;
+
+&lt;details&gt;
+&lt;summary&gt;題解可以切換成 C、Java 或 Python 3 嗎？&lt;/summary&gt;
+&lt;p&gt;可以，點進題解後，在「參考程式碼」上方就能切換 C++、C、Java 跟 Python 3。像是 &lt;a href=&#34;/UVa-10878-Decode-the-tape/&#34;&gt;UVa 10878 - Decode the tape&lt;/a&gt;，就可以對照看看各個語言怎麼讀進一整行包含空白的字串。&lt;/p&gt;
+&lt;/details&gt;
+&lt;/p&gt;
 &lt;h1 id=&#34;cpe歷屆考題-參考解答&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#cpe歷屆考題-參考解答&#34;&gt;#&lt;/a&gt; CPE歷屆考題 參考解答&lt;/h1&gt;
 &lt;p&gt;&lt;strong&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/history.php&#34;&gt;官方歷屆考試&lt;/a&gt;&lt;/strong&gt; · &lt;a href=&#34;https://yuihuang.com/cpe/&#34;&gt;CPE歷屆考題（Yui Huang 整理，非官方）&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;以下依照考試日期整理我寫過的題解，內容以 UVa 原題為準，部分場次只收錄了幾題。&lt;/p&gt;

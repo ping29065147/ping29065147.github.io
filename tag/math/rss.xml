@@ -8,95 +8,95 @@
         <pubDate>Wed, 23 Dec 2026 21:17:07 +0800</pubDate>
         <lastBuildDate>Wed, 23 Dec 2026 21:17:07 +0800</lastBuildDate>
         <category>C++</category>
-        <category>UVa</category>
-        <category>DP</category>
         <category>C</category>
         <category>Java</category>
         <category>Python 3</category>
+        <category>UVa</category>
         <category>math</category>
         <category>CPE</category>
-        <category>string</category>
-        <category>sort</category>
-        <category>搜尋</category>
         <category>DFS</category>
         <category>geometry</category>
+        <category>DP</category>
+        <category>string</category>
+        <category>sort</category>
         <category>simulation</category>
-        <category>bit manipulation</category>
+        <category>搜尋</category>
         <category>prime</category>
         <category>Josephus</category>
+        <category>bit manipulation</category>
         <category>array</category>
-        <category>probability</category>
         <category>vector</category>
-        <category>recursion</category>
+        <category>probability</category>
         <category>binary search</category>
+        <category>recursion</category>
         <category>knapsack</category>
         <category>BFS</category>
-        <category>Floyd-Warshall</category>
         <category>stack</category>
         <category>queue</category>
+        <category>Floyd-Warshall</category>
         <category>binary</category>
-        <category>map</category>
         <category>Closest Pair</category>
         <category>DNC</category>
         <category>dfs</category>
-        <category>topological sort</category>
+        <category>map</category>
         <category>Coin Change</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
-        <category>permutation</category>
         <category>graph</category>
+        <category>permutation</category>
         <category>enumeration</category>
+        <category>topological sort</category>
+        <category>two pointers</category>
         <category>unordered set</category>
         <category>bellman</category>
         <category>LIS</category>
         <category>LDS</category>
         <category>greedy</category>
-        <category>two pointers</category>
         <category>Minimum cost</category>
         <category>bfs</category>
-        <category>Kadane&#39;s Algorithm</category>
         <category>articulation point</category>
         <category>bridge</category>
+        <category>Kadane&#39;s Algorithm</category>
         <category>set</category>
         <category>bcc</category>
-        <category>prefix sum</category>
         <category>priority queue</category>
         <category>dijkstra</category>
+        <category>prefix sum</category>
         <category>brute force</category>
         <category>Convex Hull</category>
         <category>Andrew&#39;s Monotone Chain</category>
-        <category>combination</category>
-        <category>bitwise</category>
         <category>union find</category>
         <category>kruskcal</category>
-        <category>merge sort</category>
+        <category>combination</category>
+        <category>bitwise</category>
         <category>scc</category>
+        <category>merge sort</category>
         <category>unordered_map</category>
         <category>list</category>
         <category>deque</category>
         <category>search</category>
-        <category>date</category>
         <category>LCM</category>
+        <category>date</category>
         <category>Gobang</category>
+        <category>Paper Reading</category>
+        <category>VR</category>
         <category>A=B</category>
         <category>steam</category>
+        <category>LARP</category>
         <category>LeetCode</category>
         <category>tree</category>
-        <category>LARP</category>
-        <category>Paper Reading</category>
         <category>Information Security</category>
         <category>Big Data</category>
-        <category>VR</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/UVa-1640-The-Counting-Problem/</guid>
             <title>UVa 1640 - The Counting Problem</title>
             <link>https://www.pinghenotes.com/UVa-1640-The-Counting-Problem/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>math</category>
             <category>CPE</category>
             <pubDate>Wed, 23 Dec 2026 21:17:07 +0800</pubDate>
@@ -290,10 +290,10 @@
             <title>UVa 12869 - Zeroes</title>
             <link>https://www.pinghenotes.com/UVa-12869-Zeroes/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>math</category>
             <category>CPE</category>
             <pubDate>Wed, 23 Dec 2026 21:17:05 +0800</pubDate>
@@ -385,10 +385,10 @@
             <title>UVa 855 - Lunch in Grid City</title>
             <link>https://www.pinghenotes.com/UVa-855-Lunch-in-Grid-City/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>math</category>
             <category>CPE</category>
             <category>sort</category>
@@ -537,10 +537,10 @@
             <title>UVa 12918 - Lucky Thief</title>
             <link>https://www.pinghenotes.com/UVa-12918-Lucky-Thief/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>math</category>
             <category>CPE</category>
             <pubDate>Wed, 23 Dec 2026 21:17:01 +0800</pubDate>
@@ -654,10 +654,10 @@
             <title>UVa 12546 - LCM Pair Sum</title>
             <link>https://www.pinghenotes.com/UVa-12546-LCM-Pair-Sum/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>math</category>
             <category>CPE</category>
             <category>LCM</category>
@@ -809,10 +809,10 @@
             <title>UVa 11121 - Base -2</title>
             <link>https://www.pinghenotes.com/UVa-11121-Base-Negative-2/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>math</category>
             <category>CPE</category>
             <category>binary</category>
@@ -947,10 +947,10 @@ Python 對正的&lt;code&gt;2&lt;/code&gt;取餘數已經是&lt;code&gt;0&lt;/co
             <title>UVa 442 - Matrix Chain Multiplication</title>
             <link>https://www.pinghenotes.com/UVa-442-Matrix-Chain-Multiplication/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>math</category>
             <category>CPE</category>
             <category>stack</category>
@@ -1188,10 +1188,10 @@ Python 對正的&lt;code&gt;2&lt;/code&gt;取餘數已經是&lt;code&gt;0&lt;/co
             <title>UVa 160 - Factors and Factorials</title>
             <link>https://www.pinghenotes.com/UVa-160-Factors-and-Factorials/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>math</category>
             <category>CPE</category>
             <category>prime</category>
@@ -1348,10 +1348,10 @@ Python 對正的&lt;code&gt;2&lt;/code&gt;取餘數已經是&lt;code&gt;0&lt;/co
             <title>UVa 543 - Goldbach&#39;s Conjecture</title>
             <link>https://www.pinghenotes.com/UVa-543-Goldbachs-Conjecture/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>math</category>
             <category>CPE</category>
             <category>prime</category>
@@ -1481,10 +1481,10 @@ Python 對正的&lt;code&gt;2&lt;/code&gt;取餘數已經是&lt;code&gt;0&lt;/co
             <title>UVa 13242 - Pool Filling</title>
             <link>https://www.pinghenotes.com/UVa-13242-Pool-Filling/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>math</category>
             <category>CPE</category>
             <category>enumeration</category>
@@ -1707,10 +1707,10 @@ Python 對正的&lt;code&gt;2&lt;/code&gt;取餘數已經是&lt;code&gt;0&lt;/co
             <title>UVa 10273 - Eat or Not to Eat?</title>
             <link>https://www.pinghenotes.com/UVa-10273-Eat-or-Not-to-Eat/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>math</category>
             <category>CPE</category>
             <category>simulation</category>
@@ -1961,10 +1961,10 @@ Python 對正的&lt;code&gt;2&lt;/code&gt;取餘數已經是&lt;code&gt;0&lt;/co
             <title>UVa 10539 - Almost Prime Numbers</title>
             <link>https://www.pinghenotes.com/UVa-10539-Almost-Prime-Numbers/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>math</category>
             <category>CPE</category>
             <category>prime</category>
@@ -2163,10 +2163,10 @@ Python 對正的&lt;code&gt;2&lt;/code&gt;取餘數已經是&lt;code&gt;0&lt;/co
             <title>UVa 10355 - Superman</title>
             <link>https://www.pinghenotes.com/UVa-10355-Superman/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>math</category>
             <category>CPE</category>
             <category>geometry</category>
@@ -2352,10 +2352,10 @@ Python 對正的&lt;code&gt;2&lt;/code&gt;取餘數已經是&lt;code&gt;0&lt;/co
             <title>UVa 10858 - Unique Factorization</title>
             <link>https://www.pinghenotes.com/UVa-10858-Unique-Factorization/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>math</category>
             <category>CPE</category>
             <category>DFS</category>
@@ -2535,10 +2535,10 @@ Python 對正的&lt;code&gt;2&lt;/code&gt;取餘數已經是&lt;code&gt;0&lt;/co
             <title>UVa 1118 - Binary Stirling Numbers</title>
             <link>https://www.pinghenotes.com/UVa-1118-Binary-Stirling-Numbers/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>math</category>
             <category>CPE</category>
             <category>combination</category>
@@ -2677,10 +2677,10 @@ Python 對正的&lt;code&gt;2&lt;/code&gt;取餘數已經是&lt;code&gt;0&lt;/co
             <title>UVa 10365 - Blocks</title>
             <link>https://www.pinghenotes.com/UVa-10365-Blocks/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>math</category>
             <category>CPE</category>
             <category>enumeration</category>
@@ -2824,10 +2824,10 @@ Python 對正的&lt;code&gt;2&lt;/code&gt;取餘數已經是&lt;code&gt;0&lt;/co
             <title>UVa 417 - Word Index</title>
             <link>https://www.pinghenotes.com/UVa-417-Word-Index/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>math</category>
             <category>CPE</category>
             <category>string</category>
@@ -3009,10 +3009,10 @@ Python 對正的&lt;code&gt;2&lt;/code&gt;取餘數已經是&lt;code&gt;0&lt;/co
             <title>UVa 476 - Points in Figures: Rectangles</title>
             <link>https://www.pinghenotes.com/UVa-476-Points-in-Figures-Rectangles/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>math</category>
             <category>CPE</category>
             <category>geometry</category>
@@ -3186,10 +3186,10 @@ Python 對正的&lt;code&gt;2&lt;/code&gt;取餘數已經是&lt;code&gt;0&lt;/co
             <title>UVa 11150 - Cola</title>
             <link>https://www.pinghenotes.com/UVa-11150-Cola/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>math</category>
             <category>CPE</category>
             <category>greedy</category>
@@ -3267,10 +3267,10 @@ Python 對正的&lt;code&gt;2&lt;/code&gt;取餘數已經是&lt;code&gt;0&lt;/co
             <title>UVa 10176 - Ocean Deep! - Make it shallow!!</title>
             <link>https://www.pinghenotes.com/UVa-10176-Ocean-Deep-Make-it-shallow/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>math</category>
             <category>CPE</category>
             <category>binary</category>
