@@ -8,29 +8,31 @@
         <pubDate>Fri, 18 Dec 2020 23:01:48 +0800</pubDate>
         <lastBuildDate>Fri, 18 Dec 2020 23:01:48 +0800</lastBuildDate>
         <category>C++</category>
+        <category>UVa</category>
+        <category>DP</category>
         <category>C</category>
         <category>Java</category>
         <category>Python 3</category>
-        <category>UVa</category>
         <category>math</category>
         <category>CPE</category>
-        <category>DP</category>
-        <category>string</category>
-        <category>sort</category>
         <category>simulation</category>
-        <category>vector</category>
+        <category>sort</category>
         <category>搜尋</category>
+        <category>string</category>
+        <category>vector</category>
+        <category>array</category>
+        <category>probability</category>
         <category>recursion</category>
-        <category>Floyd-Warshall</category>
         <category>stack</category>
         <category>queue</category>
+        <category>Floyd-Warshall</category>
         <category>geometry</category>
         <category>map</category>
         <category>dfs</category>
+        <category>topological sort</category>
         <category>Closest Pair</category>
         <category>DNC</category>
         <category>Coin Change</category>
-        <category>topological sort</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
@@ -39,14 +41,13 @@
         <category>LIS</category>
         <category>LDS</category>
         <category>greedy</category>
-        <category>knapsack</category>
         <category>Minimum cost</category>
+        <category>knapsack</category>
         <category>bfs</category>
         <category>Kadane&#39;s Algorithm</category>
         <category>articulation point</category>
         <category>bridge</category>
         <category>set</category>
-        <category>array</category>
         <category>priority queue</category>
         <category>dijkstra</category>
         <category>bcc</category>
@@ -63,16 +64,16 @@
         <category>search</category>
         <category>brute force</category>
         <category>DFS</category>
-        <category>LeetCode</category>
-        <category>tree</category>
         <category>Gobang</category>
-        <category>Paper Reading</category>
-        <category>VR</category>
         <category>A=B</category>
         <category>steam</category>
+        <category>LeetCode</category>
+        <category>tree</category>
+        <category>LARP</category>
+        <category>Paper Reading</category>
+        <category>VR</category>
         <category>Information Security</category>
         <category>Big Data</category>
-        <category>LARP</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/UVa-10765-Doves-and-Bombs/</guid>
             <title>UVa 10765 - Doves and Bombs</title>

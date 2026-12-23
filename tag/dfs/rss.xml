@@ -8,29 +8,31 @@
         <pubDate>Wed, 23 Dec 2026 01:26:06 +0800</pubDate>
         <lastBuildDate>Wed, 23 Dec 2026 01:26:06 +0800</lastBuildDate>
         <category>C++</category>
+        <category>UVa</category>
+        <category>DP</category>
         <category>C</category>
         <category>Java</category>
         <category>Python 3</category>
-        <category>UVa</category>
         <category>math</category>
         <category>CPE</category>
-        <category>DP</category>
-        <category>string</category>
-        <category>sort</category>
         <category>simulation</category>
-        <category>vector</category>
+        <category>sort</category>
         <category>搜尋</category>
+        <category>string</category>
+        <category>vector</category>
+        <category>array</category>
+        <category>probability</category>
         <category>recursion</category>
-        <category>Floyd-Warshall</category>
         <category>stack</category>
         <category>queue</category>
+        <category>Floyd-Warshall</category>
         <category>geometry</category>
         <category>map</category>
         <category>dfs</category>
+        <category>topological sort</category>
         <category>Closest Pair</category>
         <category>DNC</category>
         <category>Coin Change</category>
-        <category>topological sort</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
@@ -39,14 +41,13 @@
         <category>LIS</category>
         <category>LDS</category>
         <category>greedy</category>
-        <category>knapsack</category>
         <category>Minimum cost</category>
+        <category>knapsack</category>
         <category>bfs</category>
         <category>Kadane&#39;s Algorithm</category>
         <category>articulation point</category>
         <category>bridge</category>
         <category>set</category>
-        <category>array</category>
         <category>priority queue</category>
         <category>dijkstra</category>
         <category>bcc</category>
@@ -63,25 +64,25 @@
         <category>search</category>
         <category>brute force</category>
         <category>DFS</category>
-        <category>LeetCode</category>
-        <category>tree</category>
         <category>Gobang</category>
-        <category>Paper Reading</category>
-        <category>VR</category>
         <category>A=B</category>
         <category>steam</category>
+        <category>LeetCode</category>
+        <category>tree</category>
+        <category>LARP</category>
+        <category>Paper Reading</category>
+        <category>VR</category>
         <category>Information Security</category>
         <category>Big Data</category>
-        <category>LARP</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/UVa-441-Lotto/</guid>
             <title>UVa 441 - Lotto</title>
             <link>https://www.pinghenotes.com/UVa-441-Lotto/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>DFS</category>
             <pubDate>Wed, 23 Dec 2026 01:26:06 +0800</pubDate>
@@ -252,10 +253,10 @@
             <title>UVa 12627 - Erratic Expansion</title>
             <link>https://www.pinghenotes.com/UVa-12627-Erratic-Expansion/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>dfs</category>
             <pubDate>Fri, 01 Apr 2022 17:58:33 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-12627-erratic-expansion&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-12627-erratic-expansion&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/126/12627.pdf&#34;&gt;UVa 12627 - Erratic Expansion&lt;/a&gt;&lt;/h2&gt;
@@ -427,10 +428,10 @@
             <title>UVa 12218 - An Industrial Spy</title>
             <link>https://www.pinghenotes.com/UVa-12218-An-Industrial-Spy/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>vector</category>
             <category>dfs</category>
             <category>unordered set</category>
@@ -634,10 +635,10 @@
             <title>UVa 615 - Is It A Tree</title>
             <link>https://www.pinghenotes.com/UVa-615-Is-It-A-Tree/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>vector</category>
             <category>map</category>
             <category>dfs</category>
@@ -869,10 +870,10 @@
             <title>UVa 10267 - Graphical Editor</title>
             <link>https://www.pinghenotes.com/UVa-10267-Graphical-Editor/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>string</category>
             <category>dfs</category>
             <pubDate>Wed, 27 Jan 2021 14:41:34 +0800</pubDate>
@@ -1472,10 +1473,10 @@
             <title>UVa 315 - Network</title>
             <link>https://www.pinghenotes.com/UVa-315-Network/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>string</category>
             <category>vector</category>
             <category>dfs</category>
@@ -2134,10 +2135,10 @@
             <title>UVa 12442 - Forwarding Emails</title>
             <link>https://www.pinghenotes.com/UVa-12442-Forwarding-Emails/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>vector</category>
             <category>dfs</category>
             <pubDate>Mon, 14 Dec 2020 01:29:36 +0800</pubDate>

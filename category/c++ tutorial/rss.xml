@@ -8,29 +8,31 @@
         <pubDate>Thu, 05 Oct 2023 15:15:42 +0800</pubDate>
         <lastBuildDate>Thu, 05 Oct 2023 15:15:42 +0800</lastBuildDate>
         <category>C++</category>
+        <category>UVa</category>
+        <category>DP</category>
         <category>C</category>
         <category>Java</category>
         <category>Python 3</category>
-        <category>UVa</category>
         <category>math</category>
         <category>CPE</category>
-        <category>DP</category>
-        <category>string</category>
-        <category>sort</category>
         <category>simulation</category>
-        <category>vector</category>
+        <category>sort</category>
         <category>搜尋</category>
+        <category>string</category>
+        <category>vector</category>
+        <category>array</category>
+        <category>probability</category>
         <category>recursion</category>
-        <category>Floyd-Warshall</category>
         <category>stack</category>
         <category>queue</category>
+        <category>Floyd-Warshall</category>
         <category>geometry</category>
         <category>map</category>
         <category>dfs</category>
+        <category>topological sort</category>
         <category>Closest Pair</category>
         <category>DNC</category>
         <category>Coin Change</category>
-        <category>topological sort</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
@@ -39,14 +41,13 @@
         <category>LIS</category>
         <category>LDS</category>
         <category>greedy</category>
-        <category>knapsack</category>
         <category>Minimum cost</category>
+        <category>knapsack</category>
         <category>bfs</category>
         <category>Kadane&#39;s Algorithm</category>
         <category>articulation point</category>
         <category>bridge</category>
         <category>set</category>
-        <category>array</category>
         <category>priority queue</category>
         <category>dijkstra</category>
         <category>bcc</category>
@@ -63,16 +64,16 @@
         <category>search</category>
         <category>brute force</category>
         <category>DFS</category>
-        <category>LeetCode</category>
-        <category>tree</category>
         <category>Gobang</category>
-        <category>Paper Reading</category>
-        <category>VR</category>
         <category>A=B</category>
         <category>steam</category>
+        <category>LeetCode</category>
+        <category>tree</category>
+        <category>LARP</category>
+        <category>Paper Reading</category>
+        <category>VR</category>
         <category>Information Security</category>
         <category>Big Data</category>
-        <category>LARP</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/cpp-tutorial/Privacy-preserving-big-data-analytics-paper-reading/</guid>
             <title>【Privacy-preserving big data analytics - A comprehensive survey】 Paper Reading</title>
@@ -890,10 +891,30 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
+&lt;p&gt;&lt;strong&gt;2017/05/23&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;
+&lt;ol&gt;
+  &lt;li value=&#34;1&#34;&gt;&lt;a href=&#34;/UVa-1225-Digit-Counting/&#34;&gt;UVa 1225 - Digit Counting&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-12195-Jingle-Composing/&#34;&gt;UVa 12195 - Jingle Composing&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-10056-What-is-the-Probability/&#34;&gt;UVa 10056 - What is the Probability?&lt;/a&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;strong&gt;2017/03/28&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;
+&lt;ol&gt;
+  &lt;li value=&#34;1&#34;&gt;&lt;a href=&#34;/UVa-482-Permutation-Arrays/&#34;&gt;UVa 482 - Permutation Arrays&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-10038-Jolly-Jumpers/&#34;&gt;UVa 10038 - Jolly Jumpers&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-496-Simply-Subsets/&#34;&gt;UVa 496 - Simply Subsets&lt;/a&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/p&gt;
+&lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;2016/12/20&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;
 &lt;ol&gt;
+  &lt;li value=&#34;1&#34;&gt;&lt;a href=&#34;/UVa-11364-Parking/&#34;&gt;UVa 11364 - Parking&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-10242-Fourth-Point/&#34;&gt;UVa 10242 - Fourth Point!!&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-865-Substitution-Cypher/&#34;&gt;UVa 865 - Substitution Cypher&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-10721-Bar-Codes/&#34;&gt;UVa 10721 - Bar Codes&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
@@ -901,6 +922,8 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
 &lt;p&gt;&lt;strong&gt;2016/10/04&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;
 &lt;ol&gt;
+  &lt;li value=&#34;1&#34;&gt;&lt;a href=&#34;/UVa-11192-Group-Reverse/&#34;&gt;UVa 11192 - Group Reverse&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-1587-Box/&#34;&gt;UVa 1587 - Box&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-10415-Eb-Alto-Saxophone-Player/&#34;&gt;UVa 10415 - Eb Alto Saxophone Player&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
@@ -984,6 +1007,7 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
 &lt;p&gt;
 &lt;ol&gt;
   &lt;li value=&#34;1&#34;&gt;&lt;a href=&#34;/UVa-11332-Summing-Digits/&#34;&gt;UVa 11332 - Summing Digits&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-10038-Jolly-Jumpers/&#34;&gt;UVa 10038 - Jolly Jumpers&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-821-Page-Hopping/&#34;&gt;UVa 821 - Page Hopping&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
