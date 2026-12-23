@@ -16,8 +16,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "math",
+                "CPE",
                 "greedy"
             ]
         },
@@ -204,8 +204,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "math",
+                "CPE",
                 "greedy"
             ]
         },
@@ -221,8 +221,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "math",
+                "CPE",
                 "greedy"
             ]
         },
@@ -238,8 +238,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "math",
+                "CPE",
                 "greedy"
             ]
         },
@@ -272,8 +272,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "math",
+                "CPE",
                 "greedy"
             ]
         },
@@ -323,9 +323,9 @@
                 "Python 3",
                 "UVa",
                 "DP",
-                "greedy",
                 "LIS",
-                "LDS"
+                "LDS",
+                "greedy"
             ]
         },
         {
@@ -338,8 +338,8 @@
                 "C++",
                 "UVa",
                 "DP",
-                "greedy",
-                "LIS"
+                "LIS",
+                "greedy"
             ]
         }
     ]

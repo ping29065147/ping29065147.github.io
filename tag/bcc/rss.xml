@@ -12,64 +12,64 @@
         <category>Java</category>
         <category>Python 3</category>
         <category>UVa</category>
-        <category>graph</category>
-        <category>BFS</category>
-        <category>CPE</category>
         <category>math</category>
-        <category>搜尋</category>
+        <category>CPE</category>
         <category>string</category>
         <category>sort</category>
         <category>DP</category>
+        <category>graph</category>
+        <category>BFS</category>
+        <category>prime</category>
+        <category>Josephus</category>
+        <category>搜尋</category>
+        <category>array</category>
         <category>simulation</category>
         <category>DFS</category>
         <category>geometry</category>
-        <category>prime</category>
-        <category>Josephus</category>
         <category>bit manipulation</category>
-        <category>array</category>
         <category>vector</category>
-        <category>probability</category>
         <category>recursion</category>
+        <category>probability</category>
         <category>knapsack</category>
         <category>binary search</category>
+        <category>Floyd-Warshall</category>
         <category>stack</category>
         <category>queue</category>
         <category>binary</category>
-        <category>Floyd-Warshall</category>
         <category>map</category>
+        <category>topological sort</category>
         <category>Closest Pair</category>
         <category>DNC</category>
-        <category>topological sort</category>
         <category>Coin Change</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
-        <category>greedy</category>
-        <category>enumeration</category>
         <category>permutation</category>
+        <category>enumeration</category>
         <category>unordered set</category>
         <category>bellman</category>
         <category>two pointers</category>
         <category>LIS</category>
         <category>LDS</category>
+        <category>greedy</category>
         <category>Minimum cost</category>
-        <category>Kadane&#39;s Algorithm</category>
         <category>articulation point</category>
         <category>bridge</category>
+        <category>Kadane&#39;s Algorithm</category>
         <category>set</category>
         <category>priority queue</category>
-        <category>bcc</category>
         <category>dijkstra</category>
+        <category>bcc</category>
         <category>prefix sum</category>
+        <category>brute force</category>
         <category>Convex Hull</category>
         <category>Andrew&#39;s Monotone Chain</category>
         <category>combination</category>
         <category>bitwise</category>
         <category>union find</category>
         <category>kruskcal</category>
-        <category>scc</category>
-        <category>brute force</category>
         <category>merge sort</category>
+        <category>scc</category>
         <category>unordered_map</category>
         <category>list</category>
         <category>deque</category>
@@ -78,15 +78,15 @@
         <category>LCM</category>
         <category>bitmask</category>
         <category>tree</category>
-        <category>Paper Reading</category>
-        <category>VR</category>
-        <category>Information Security</category>
-        <category>Big Data</category>
-        <category>Gobang</category>
-        <category>LeetCode</category>
         <category>A=B</category>
         <category>steam</category>
         <category>LARP</category>
+        <category>Paper Reading</category>
+        <category>VR</category>
+        <category>LeetCode</category>
+        <category>Information Security</category>
+        <category>Big Data</category>
+        <category>Gobang</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/UVa-10972-RevolC-FaeLoN/</guid>
             <title>UVa 10972 - RevolC FaeLoN</title>

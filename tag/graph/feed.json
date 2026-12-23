@@ -16,9 +16,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "CPE",
                 "graph",
-                "BFS",
-                "CPE"
+                "BFS"
             ]
         },
         {
@@ -33,9 +33,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "graph",
                 "CPE",
-                "sort"
+                "sort",
+                "graph"
             ]
         },
         {
@@ -50,9 +50,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "CPE",
                 "graph",
                 "BFS",
-                "CPE",
                 "bitmask"
             ]
         },
@@ -68,8 +68,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "graph",
                 "CPE",
+                "graph",
                 "Floyd-Warshall"
             ]
         },
@@ -85,10 +85,10 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "graph",
-                "BFS",
                 "CPE",
-                "sort"
+                "sort",
+                "graph",
+                "BFS"
             ]
         },
         {
@@ -103,9 +103,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "CPE",
                 "graph",
-                "BFS",
-                "CPE"
+                "BFS"
             ]
         }
     ]
