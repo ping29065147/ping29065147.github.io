@@ -16,50 +16,51 @@
         <category>CPE</category>
         <category>string</category>
         <category>sort</category>
-        <category>DP</category>
         <category>搜尋</category>
-        <category>DFS</category>
-        <category>geometry</category>
+        <category>DP</category>
         <category>simulation</category>
         <category>prime</category>
         <category>Josephus</category>
         <category>bit manipulation</category>
         <category>array</category>
+        <category>DFS</category>
+        <category>geometry</category>
         <category>vector</category>
         <category>probability</category>
         <category>recursion</category>
+        <category>knapsack</category>
         <category>binary search</category>
         <category>Floyd-Warshall</category>
+        <category>binary</category>
         <category>stack</category>
         <category>queue</category>
-        <category>binary</category>
         <category>map</category>
-        <category>dfs</category>
         <category>Closest Pair</category>
         <category>DNC</category>
+        <category>dfs</category>
         <category>topological sort</category>
         <category>Coin Change</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
-        <category>knapsack</category>
-        <category>unordered set</category>
-        <category>bellman</category>
+        <category>permutation</category>
+        <category>enumeration</category>
         <category>LIS</category>
         <category>LDS</category>
         <category>greedy</category>
-        <category>two pointers</category>
+        <category>unordered set</category>
+        <category>bellman</category>
         <category>Minimum cost</category>
+        <category>two pointers</category>
         <category>bfs</category>
         <category>articulation point</category>
         <category>bridge</category>
         <category>Kadane&#39;s Algorithm</category>
         <category>set</category>
         <category>priority queue</category>
-        <category>prefix sum</category>
         <category>dijkstra</category>
         <category>bcc</category>
-        <category>enumeration</category>
+        <category>prefix sum</category>
         <category>brute force</category>
         <category>Convex Hull</category>
         <category>Andrew&#39;s Monotone Chain</category>
@@ -71,18 +72,19 @@
         <category>unordered_map</category>
         <category>list</category>
         <category>deque</category>
-        <category>date</category>
         <category>search</category>
+        <category>date</category>
+        <category>combination</category>
+        <category>Gobang</category>
+        <category>LARP</category>
+        <category>A=B</category>
+        <category>steam</category>
+        <category>LeetCode</category>
+        <category>tree</category>
         <category>Paper Reading</category>
         <category>VR</category>
         <category>Information Security</category>
         <category>Big Data</category>
-        <category>A=B</category>
-        <category>steam</category>
-        <category>Gobang</category>
-        <category>LeetCode</category>
-        <category>LARP</category>
-        <category>tree</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/cpp-tutorial/Privacy-preserving-big-data-analytics-paper-reading/</guid>
             <title>【Privacy-preserving big data analytics - A comprehensive survey】 Paper Reading</title>
@@ -562,6 +564,8 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
 &lt;li&gt;&lt;a href=&#34;https://www.pinghenotes.com/UVa-10922-2-the-9s/&#34;&gt;UVa 10922 - 2 the 9s&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href=&#34;https://www.pinghenotes.com/UVa-10878-Decode-the-tape/&#34;&gt;UVa 10878 - Decode the tape&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href=&#34;https://www.pinghenotes.com/UVa-10377-Maze-Traversal/&#34;&gt;UVa 10377 - Maze Traversal&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.pinghenotes.com/UVa-10344-23-Out-of-5/&#34;&gt;UVa 10344 - 23 Out of 5&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.pinghenotes.com/UVa-10130-SuperSale/&#34;&gt;UVa 10130 - SuperSale&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;2026/10/06&lt;/strong&gt;&lt;/p&gt;
@@ -569,6 +573,8 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
 &lt;li&gt;&lt;a href=&#34;https://www.pinghenotes.com/UVa-10696-f91/&#34;&gt;UVa 10696 - f91&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href=&#34;https://www.pinghenotes.com/UVa-10252-Common-Permutation/&#34;&gt;UVa 10252 - Common Permutation&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href=&#34;https://www.pinghenotes.com/UVa-10935-Throwing-cards-away-I/&#34;&gt;UVa 10935 - Throwing cards away I&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.pinghenotes.com/UVa-10665-Diatribe-against-Pigeonholes/&#34;&gt;UVa 10665 - Diatribe against Pigeonholes&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.pinghenotes.com/UVa-10125-Sumsets/&#34;&gt;UVa 10125 - Sumsets&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;2026/05/26&lt;/strong&gt;&lt;/p&gt;
@@ -577,6 +583,7 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;1&#34;&gt;&lt;a href=&#34;/UVa-11639-Guard-the-Land/&#34;&gt;UVa 11639 - Guard the Land&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-10189-Minesweeper/&#34;&gt;UVa 10189 - Minesweeper&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-11956-Brainfuck/&#34;&gt;UVa 11956 - Brainfuck&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-665-False-coin/&#34;&gt;UVa 665 - False coin&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-1062-Containers/&#34;&gt;UVa 1062 - Containers&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
@@ -587,6 +594,8 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;1&#34;&gt;&lt;a href=&#34;/UVa-10591-Happy-Number/&#34;&gt;UVa 10591 - Happy Number&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-10010-Where-s-Waldorf/&#34;&gt;UVa 10010 - Where&#39;s Waldorf?&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-10226-Hardwood-Species/&#34;&gt;UVa 10226 - Hardwood Species&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-10365-Blocks/&#34;&gt;UVa 10365 - Blocks&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-11039-Building-designing/&#34;&gt;UVa 11039 - Building designing&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -597,6 +606,7 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-11321-Sort-Sort-And-Sort/&#34;&gt;UVa 11321 - Sort! Sort!! And Sort!!!&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-706-LC-Display/&#34;&gt;UVa 706 - LC-Display&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-1203-Argus/&#34;&gt;UVa 1203 - Argus&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-10405-Longest-Common-Subsequence/&#34;&gt;UVa 10405 - Longest Common Subsequence&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -606,6 +616,8 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;1&#34;&gt;&lt;a href=&#34;/UVa-100-The-3n-1-problem/&#34;&gt;UVa 100 - The 3n + 1 problem&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-483-Word-Scramble/&#34;&gt;UVa 483 - Word Scramble&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-673-Parentheses-Balance/&#34;&gt;UVa 673 - Parentheses Balance&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-417-Word-Index/&#34;&gt;UVa 417 - Word Index&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-907-Winterim-Backpacking-Trip/&#34;&gt;UVa 907 - Winterim Backpacking Trip&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -791,11 +803,14 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
 &lt;/ol&gt;
 &lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;2020/06/09&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;
 &lt;ol&gt;
-&lt;li&gt;&lt;a href=&#34;https://www.pinghenotes.com/UVa-11498-Division-of-Nlogonia/&#34;&gt;UVa 11498 - Division of Nlogonia&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://www.pinghenotes.com/UVa-10189-Minesweeper/&#34;&gt;UVa 10189 - Minesweeper&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://www.pinghenotes.com/UVa-1368-DNA-Consensus-String/&#34;&gt;UVa 1368 - DNA Consensus String&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;1&#34;&gt;&lt;a href=&#34;/UVa-11498-Division-of-Nlogonia/&#34;&gt;UVa 11498 - Division of Nlogonia&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-10189-Minesweeper/&#34;&gt;UVa 10189 - Minesweeper&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-1368-DNA-Consensus-String/&#34;&gt;UVa 1368 - DNA Consensus String&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-10130-SuperSale/&#34;&gt;UVa 10130 - SuperSale&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
+&lt;/p&gt;
 &lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;2020/05/26&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;
@@ -1018,6 +1033,7 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;1&#34;&gt;&lt;a href=&#34;/UVa-10783-Odd-Sum/&#34;&gt;UVa 10783 - Odd Sum&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-141-The-Spot-Game/&#34;&gt;UVa 141 - The Spot Game&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-105-The-Skyline-Problem/&#34;&gt;UVa 105 - The Skyline Problem&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-11039-Building-designing/&#34;&gt;UVa 11039 - Building designing&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -1144,6 +1160,7 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-11150-Cola/&#34;&gt;UVa 11150 - Cola&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-10465-Homer-Simpson/&#34;&gt;UVa 10465 - Homer Simpson&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-10035-Primary-Arithmetic/&#34;&gt;UVa 10035 - Primary Arithmetic&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-10125-Sumsets/&#34;&gt;UVa 10125 - Sumsets&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
