@@ -14,38 +14,38 @@
         <category>UVa</category>
         <category>math</category>
         <category>CPE</category>
+        <category>DP</category>
+        <category>graph</category>
+        <category>BFS</category>
         <category>string</category>
         <category>sort</category>
-        <category>DP</category>
-        <category>搜尋</category>
-        <category>simulation</category>
-        <category>DFS</category>
-        <category>geometry</category>
         <category>prime</category>
         <category>Josephus</category>
+        <category>DFS</category>
+        <category>geometry</category>
+        <category>搜尋</category>
+        <category>simulation</category>
         <category>bit manipulation</category>
-        <category>vector</category>
         <category>array</category>
+        <category>vector</category>
         <category>probability</category>
         <category>recursion</category>
         <category>knapsack</category>
         <category>binary search</category>
-        <category>BFS</category>
         <category>Floyd-Warshall</category>
-        <category>binary</category>
         <category>stack</category>
         <category>queue</category>
+        <category>binary</category>
         <category>map</category>
         <category>Closest Pair</category>
         <category>DNC</category>
         <category>dfs</category>
         <category>topological sort</category>
-        <category>Coin Change</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
+        <category>Coin Change</category>
         <category>permutation</category>
-        <category>graph</category>
         <category>enumeration</category>
         <category>unordered set</category>
         <category>bellman</category>
@@ -55,21 +55,21 @@
         <category>greedy</category>
         <category>Minimum cost</category>
         <category>bfs</category>
+        <category>Kadane&#39;s Algorithm</category>
         <category>articulation point</category>
         <category>bridge</category>
-        <category>Kadane&#39;s Algorithm</category>
         <category>set</category>
         <category>priority queue</category>
+        <category>dijkstra</category>
         <category>bcc</category>
         <category>prefix sum</category>
-        <category>dijkstra</category>
         <category>brute force</category>
         <category>Convex Hull</category>
         <category>Andrew&#39;s Monotone Chain</category>
-        <category>combination</category>
-        <category>bitwise</category>
         <category>union find</category>
         <category>kruskcal</category>
+        <category>combination</category>
+        <category>bitwise</category>
         <category>merge sort</category>
         <category>scc</category>
         <category>unordered_map</category>
@@ -78,16 +78,17 @@
         <category>search</category>
         <category>date</category>
         <category>LCM</category>
+        <category>bitmask</category>
         <category>tree</category>
-        <category>LARP</category>
-        <category>A=B</category>
-        <category>steam</category>
-        <category>Gobang</category>
         <category>Paper Reading</category>
         <category>VR</category>
+        <category>Gobang</category>
         <category>Information Security</category>
         <category>Big Data</category>
+        <category>A=B</category>
+        <category>steam</category>
         <category>LeetCode</category>
+        <category>LARP</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/cpp-tutorial/Privacy-preserving-big-data-analytics-paper-reading/</guid>
             <title>【Privacy-preserving big data analytics - A comprehensive survey】 Paper Reading</title>
@@ -940,6 +941,7 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-10409-Die-Game/&#34;&gt;UVa 10409 - Die Game&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-145-Gondwanaland-Telecom/&#34;&gt;UVa 145 - Gondwanaland Telecom&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-11157-Dynamic-Frog/&#34;&gt;UVa 11157 - Dynamic Frog&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-13185-DPA-Numbers-I/&#34;&gt;UVa 13185 - DPA Numbers I&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -949,6 +951,7 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;1&#34;&gt;&lt;a href=&#34;/UVa-11455-Behold-My-Quadrangle/&#34;&gt;UVa 11455 - Behold My Quadrangle&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-913-Joana-and-the-Odd-Numbers/&#34;&gt;UVa 913 - Joana and the Odd Numbers&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-11321-Sort-Sort-And-Sort/&#34;&gt;UVa 11321 - Sort! Sort!! And Sort!!!&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-686-Goldbach-s-Conjecture-II/&#34;&gt;UVa 686 - Goldbach&#39;s Conjecture (II)&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-514-Rails/&#34;&gt;UVa 514 - Rails&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
@@ -959,6 +962,8 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;1&#34;&gt;&lt;a href=&#34;/UVa-488-Triangle-Wave/&#34;&gt;UVa 488 - Triangle Wave&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-10633-Rare-Easy-Problem/&#34;&gt;UVa 10633 - Rare Easy Problem&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-118-Mutant-Flatworld-Explorers/&#34;&gt;UVa 118 - Mutant Flatworld Explorers&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-1730-Sum-of-MSLCM/&#34;&gt;UVa 1730 - Sum of MSLCM&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-10004-Bicoloring/&#34;&gt;UVa 10004 - Bicoloring&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -968,6 +973,8 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;1&#34;&gt;&lt;a href=&#34;/UVa-10591-Happy-Number/&#34;&gt;UVa 10591 - Happy Number&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-10071-Back-to-High-School-Physics/&#34;&gt;UVa 10071 - Back to High School Physics&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-11233-Deli-Deli/&#34;&gt;UVa 11233 - Deli Deli&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-10142-Australian-Voting/&#34;&gt;UVa 10142 - Australian Voting&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-12382-Grid-of-Lamps/&#34;&gt;UVa 12382 - Grid of Lamps&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -977,6 +984,8 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;1&#34;&gt;&lt;a href=&#34;/UVa-11743-Credit-Check/&#34;&gt;UVa 11743 - Credit Check&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-299-Train-Swapping/&#34;&gt;UVa 299 - Train Swapping&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-13190-Rockabye-Tobby/&#34;&gt;UVa 13190 - Rockabye Tobby&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-696-How-Many-Knights/&#34;&gt;UVa 696 - How Many Knights&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-11264-Coin-Collector/&#34;&gt;UVa 11264 - Coin Collector&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -986,6 +995,8 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;1&#34;&gt;&lt;a href=&#34;/UVa-1225-Digit-Counting/&#34;&gt;UVa 1225 - Digit Counting&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-12195-Jingle-Composing/&#34;&gt;UVa 12195 - Jingle Composing&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-10056-What-is-the-Probability/&#34;&gt;UVa 10056 - What is the Probability?&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-1200-A-DP-Problem/&#34;&gt;UVa 1200 - A DP Problem&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-12797-Letters/&#34;&gt;UVa 12797 - Letters&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
