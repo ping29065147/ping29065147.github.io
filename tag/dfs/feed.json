@@ -16,8 +16,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "math",
                 "CPE",
+                "math",
                 "DFS"
             ]
         },
@@ -83,7 +83,7 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "dfs"
+                "DFS"
             ]
         },
         {
@@ -98,8 +98,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "DFS",
                 "vector",
-                "dfs",
                 "unordered set"
             ]
         },
@@ -115,9 +115,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "DFS",
                 "vector",
-                "map",
-                "dfs"
+                "map"
             ]
         },
         {
@@ -133,7 +133,7 @@
                 "Python 3",
                 "UVa",
                 "string",
-                "dfs"
+                "DFS"
             ]
         },
         {
@@ -145,8 +145,8 @@
             "tags": [
                 "C++",
                 "UVa",
+                "DFS",
                 "vector",
-                "dfs",
                 "articulation point",
                 "bridge"
             ]
@@ -160,9 +160,9 @@
             "tags": [
                 "C++",
                 "UVa",
+                "DFS",
                 "vector",
                 "queue",
-                "dfs",
                 "bridge"
             ]
         },
@@ -179,8 +179,8 @@
                 "Python 3",
                 "UVa",
                 "string",
+                "DFS",
                 "vector",
-                "dfs",
                 "articulation point"
             ]
         },
@@ -193,7 +193,7 @@
             "tags": [
                 "C++",
                 "UVa",
-                "dfs",
+                "DFS",
                 "topological sort"
             ]
         },
@@ -207,7 +207,7 @@
                 "C++",
                 "UVa",
                 "string",
-                "dfs",
+                "DFS",
                 "topological sort"
             ]
         },
@@ -220,8 +220,8 @@
             "tags": [
                 "C++",
                 "UVa",
+                "DFS",
                 "vector",
-                "dfs",
                 "unordered set",
                 "bellman"
             ]
@@ -235,9 +235,9 @@
             "tags": [
                 "C++",
                 "UVa",
+                "DFS",
                 "vector",
                 "stack",
-                "dfs",
                 "topological sort",
                 "unordered set"
             ]
@@ -254,8 +254,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "vector",
-                "dfs"
+                "DFS",
+                "vector"
             ]
         },
         {
@@ -267,8 +267,8 @@
             "tags": [
                 "C++",
                 "UVa",
-                "vector",
-                "dfs"
+                "DFS",
+                "vector"
             ]
         },
         {
@@ -280,8 +280,8 @@
             "tags": [
                 "C++",
                 "UVa",
-                "vector",
-                "dfs"
+                "DFS",
+                "vector"
             ]
         },
         {
@@ -293,8 +293,8 @@
             "tags": [
                 "C++",
                 "UVa",
-                "stack",
-                "dfs"
+                "DFS",
+                "stack"
             ]
         },
         {
@@ -306,7 +306,7 @@
             "tags": [
                 "C++",
                 "UVa",
-                "dfs",
+                "DFS",
                 "scc"
             ]
         }

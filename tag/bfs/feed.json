@@ -16,9 +16,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "graph",
-                "BFS"
+                "BFS",
+                "CPE"
             ]
         },
         {
@@ -33,9 +33,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "graph",
                 "BFS",
+                "CPE",
                 "bitmask"
             ]
         },
@@ -51,9 +51,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "graph",
                 "BFS",
+                "CPE",
                 "sort"
             ]
         },
@@ -69,9 +69,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "BFS",
                 "CPE",
-                "string",
-                "BFS"
+                "string"
             ]
         },
         {
@@ -86,9 +86,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "graph",
-                "BFS"
+                "BFS",
+                "CPE"
             ]
         },
         {
@@ -100,12 +100,12 @@
             "tags": [
                 "C++",
                 "UVa",
+                "BFS",
                 "Maximum flow",
                 "Ford Fulkerson",
                 "Edmonds-Karp",
                 "bellman",
-                "Minimum cost",
-                "bfs"
+                "Minimum cost"
             ]
         },
         {
@@ -117,8 +117,8 @@
             "tags": [
                 "C++",
                 "UVa",
+                "BFS",
                 "vector",
-                "bfs",
                 "priority queue",
                 "dijkstra"
             ]
@@ -132,8 +132,8 @@
             "tags": [
                 "C++",
                 "UVa",
+                "BFS",
                 "vector",
-                "bfs",
                 "priority queue",
                 "dijkstra"
             ]
@@ -150,7 +150,7 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "bfs",
+                "BFS",
                 "priority queue",
                 "dijkstra"
             ]
@@ -164,7 +164,7 @@
             "tags": [
                 "C++",
                 "UVa",
-                "bfs"
+                "BFS"
             ]
         },
         {
@@ -176,7 +176,7 @@
             "tags": [
                 "C++",
                 "UVa",
-                "bfs"
+                "BFS"
             ]
         },
         {
@@ -188,7 +188,7 @@
             "tags": [
                 "C++",
                 "UVa",
-                "bfs"
+                "BFS"
             ]
         }
     ]

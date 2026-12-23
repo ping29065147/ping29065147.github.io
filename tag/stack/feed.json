@@ -16,8 +16,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "math",
                 "CPE",
+                "math",
                 "stack"
             ]
         },
@@ -73,9 +73,9 @@
             "tags": [
                 "C++",
                 "UVa",
+                "DFS",
                 "vector",
                 "stack",
-                "dfs",
                 "topological sort",
                 "unordered set"
             ]
@@ -103,8 +103,8 @@
             "tags": [
                 "C++",
                 "UVa",
-                "stack",
-                "dfs"
+                "DFS",
+                "stack"
             ]
         },
         {

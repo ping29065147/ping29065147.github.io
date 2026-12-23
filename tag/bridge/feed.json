@@ -13,8 +13,8 @@
             "tags": [
                 "C++",
                 "UVa",
+                "DFS",
                 "vector",
-                "dfs",
                 "articulation point",
                 "bridge"
             ]
@@ -28,9 +28,9 @@
             "tags": [
                 "C++",
                 "UVa",
+                "DFS",
                 "vector",
                 "queue",
-                "dfs",
                 "bridge"
             ]
         }

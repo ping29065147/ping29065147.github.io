@@ -13,12 +13,12 @@
             "tags": [
                 "C++",
                 "UVa",
+                "BFS",
                 "Maximum flow",
                 "Ford Fulkerson",
                 "Edmonds-Karp",
                 "bellman",
-                "Minimum cost",
-                "bfs"
+                "Minimum cost"
             ]
         },
         {
@@ -62,8 +62,8 @@
             "tags": [
                 "C++",
                 "UVa",
+                "DFS",
                 "vector",
-                "dfs",
                 "unordered set",
                 "bellman"
             ]

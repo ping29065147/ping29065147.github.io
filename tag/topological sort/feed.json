@@ -13,7 +13,7 @@
             "tags": [
                 "C++",
                 "UVa",
-                "dfs",
+                "DFS",
                 "topological sort"
             ]
         },
@@ -27,7 +27,7 @@
                 "C++",
                 "UVa",
                 "string",
-                "dfs",
+                "DFS",
                 "topological sort"
             ]
         },
@@ -40,9 +40,9 @@
             "tags": [
                 "C++",
                 "UVa",
+                "DFS",
                 "vector",
                 "stack",
-                "dfs",
                 "topological sort",
                 "unordered set"
             ]

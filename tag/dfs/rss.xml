@@ -12,66 +12,64 @@
         <category>Java</category>
         <category>Python 3</category>
         <category>UVa</category>
-        <category>math</category>
-        <category>CPE</category>
-        <category>DP</category>
-        <category>搜尋</category>
-        <category>string</category>
         <category>graph</category>
         <category>BFS</category>
+        <category>CPE</category>
+        <category>math</category>
+        <category>搜尋</category>
+        <category>string</category>
         <category>sort</category>
-        <category>prime</category>
-        <category>Josephus</category>
+        <category>DP</category>
         <category>simulation</category>
         <category>DFS</category>
         <category>geometry</category>
+        <category>prime</category>
+        <category>Josephus</category>
         <category>bit manipulation</category>
         <category>array</category>
         <category>vector</category>
         <category>probability</category>
         <category>recursion</category>
-        <category>binary search</category>
         <category>knapsack</category>
-        <category>Floyd-Warshall</category>
+        <category>binary search</category>
         <category>stack</category>
         <category>queue</category>
         <category>binary</category>
+        <category>Floyd-Warshall</category>
         <category>map</category>
         <category>Closest Pair</category>
         <category>DNC</category>
-        <category>dfs</category>
-        <category>Coin Change</category>
         <category>topological sort</category>
+        <category>Coin Change</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
-        <category>permutation</category>
+        <category>greedy</category>
         <category>enumeration</category>
+        <category>permutation</category>
         <category>unordered set</category>
         <category>bellman</category>
-        <category>greedy</category>
         <category>two pointers</category>
         <category>LIS</category>
         <category>LDS</category>
         <category>Minimum cost</category>
-        <category>bfs</category>
         <category>Kadane&#39;s Algorithm</category>
         <category>articulation point</category>
         <category>bridge</category>
         <category>set</category>
-        <category>bcc</category>
         <category>priority queue</category>
+        <category>bcc</category>
         <category>dijkstra</category>
         <category>prefix sum</category>
-        <category>brute force</category>
         <category>Convex Hull</category>
         <category>Andrew&#39;s Monotone Chain</category>
         <category>combination</category>
         <category>bitwise</category>
         <category>union find</category>
         <category>kruskcal</category>
-        <category>merge sort</category>
         <category>scc</category>
+        <category>brute force</category>
+        <category>merge sort</category>
         <category>unordered_map</category>
         <category>list</category>
         <category>deque</category>
@@ -82,10 +80,10 @@
         <category>tree</category>
         <category>Paper Reading</category>
         <category>VR</category>
-        <category>LeetCode</category>
         <category>Information Security</category>
         <category>Big Data</category>
         <category>Gobang</category>
+        <category>LeetCode</category>
         <category>A=B</category>
         <category>steam</category>
         <category>LARP</category>
@@ -98,8 +96,8 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <category>DFS</category>
             <pubDate>Wed, 23 Dec 2026 20:54:03 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10858-unique-factorization&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10858-unique-factorization&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/108/10858.pdf&#34;&gt;UVa 10858 - Unique Factorization&lt;/a&gt;&lt;/h2&gt;
@@ -864,7 +862,7 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>dfs</category>
+            <category>DFS</category>
             <pubDate>Fri, 01 Apr 2022 17:58:33 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-12627-erratic-expansion&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-12627-erratic-expansion&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/126/12627.pdf&#34;&gt;UVa 12627 - Erratic Expansion&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
@@ -1039,8 +1037,8 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
+            <category>DFS</category>
             <category>vector</category>
-            <category>dfs</category>
             <category>unordered set</category>
             <pubDate>Fri, 26 Mar 2021 20:19:53 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-12218-an-industrial-spy&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-12218-an-industrial-spy&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/122/12218.pdf&#34;&gt;UVa 12218 - An Industrial Spy&lt;/a&gt;&lt;/h2&gt;
@@ -1246,9 +1244,9 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
+            <category>DFS</category>
             <category>vector</category>
             <category>map</category>
-            <category>dfs</category>
             <pubDate>Sun, 31 Jan 2021 18:33:52 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-615-is-it-a-tree&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-615-is-it-a-tree&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/6/615.pdf&#34;&gt;UVa 615 - Is It A Tree&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
@@ -1482,7 +1480,7 @@
             <category>Python 3</category>
             <category>UVa</category>
             <category>string</category>
-            <category>dfs</category>
+            <category>DFS</category>
             <pubDate>Wed, 27 Jan 2021 14:41:34 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10267-graphical-editor&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10267-graphical-editor&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/102/10267.pdf&#34;&gt;UVa 10267 - Graphical Editor&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
@@ -1873,8 +1871,8 @@
             <link>https://www.pinghenotes.com/UVa-10765-Doves-and-Bombs/</link>
             <category>C++</category>
             <category>UVa</category>
+            <category>DFS</category>
             <category>vector</category>
-            <category>dfs</category>
             <category>articulation point</category>
             <category>bridge</category>
             <pubDate>Fri, 18 Dec 2020 23:01:48 +0800</pubDate>
@@ -1983,9 +1981,9 @@
             <link>https://www.pinghenotes.com/UVa-796-Critical-Links/</link>
             <category>C++</category>
             <category>UVa</category>
+            <category>DFS</category>
             <category>vector</category>
             <category>queue</category>
-            <category>dfs</category>
             <category>bridge</category>
             <pubDate>Fri, 18 Dec 2020 22:41:15 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-796-critical-links&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-796-critical-links&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/7/796.pdf&#34;&gt;UVa 796 - Critical Links&lt;/a&gt;&lt;/h2&gt;
@@ -2085,8 +2083,8 @@
             <category>Python 3</category>
             <category>UVa</category>
             <category>string</category>
+            <category>DFS</category>
             <category>vector</category>
-            <category>dfs</category>
             <category>articulation point</category>
             <pubDate>Fri, 18 Dec 2020 22:11:02 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-315-network&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-315-network&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/3/315.pdf&#34;&gt;UVa 315 - Network&lt;/a&gt;&lt;/h2&gt;
@@ -2366,7 +2364,7 @@
             <link>https://www.pinghenotes.com/UVa-10305-Ordering-Tasks/</link>
             <category>C++</category>
             <category>UVa</category>
-            <category>dfs</category>
+            <category>DFS</category>
             <category>topological sort</category>
             <pubDate>Fri, 18 Dec 2020 17:05:28 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10305-ordering-tasks&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10305-ordering-tasks&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/103/10305.pdf&#34;&gt;UVa 10305 - Ordering Tasks&lt;/a&gt;&lt;/h2&gt;
@@ -2441,7 +2439,7 @@
             <category>C++</category>
             <category>UVa</category>
             <category>string</category>
-            <category>dfs</category>
+            <category>DFS</category>
             <category>topological sort</category>
             <pubDate>Fri, 18 Dec 2020 16:49:59 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-872-ordering&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-872-ordering&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/8/872.pdf&#34;&gt;UVa 872 - Ordering&lt;/a&gt;&lt;/h2&gt;
@@ -2544,8 +2542,8 @@
             <link>https://www.pinghenotes.com/UVa-10557-XYZZY/</link>
             <category>C++</category>
             <category>UVa</category>
+            <category>DFS</category>
             <category>vector</category>
-            <category>dfs</category>
             <category>unordered set</category>
             <category>bellman</category>
             <pubDate>Fri, 18 Dec 2020 02:23:09 +0800</pubDate>
@@ -2654,9 +2652,9 @@
             <link>https://www.pinghenotes.com/UVa-200-Rare-Order/</link>
             <category>C++</category>
             <category>UVa</category>
+            <category>DFS</category>
             <category>vector</category>
             <category>stack</category>
-            <category>dfs</category>
             <category>topological sort</category>
             <category>unordered set</category>
             <pubDate>Wed, 16 Dec 2020 18:08:06 +0800</pubDate>
@@ -2746,8 +2744,8 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
+            <category>DFS</category>
             <category>vector</category>
-            <category>dfs</category>
             <pubDate>Mon, 14 Dec 2020 01:29:36 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-12442-forwarding-emails&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-12442-forwarding-emails&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/124/12442.pdf&#34;&gt;UVa 12442 - Forwarding Emails&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
@@ -2958,8 +2956,8 @@
             <link>https://www.pinghenotes.com/UVa-11906-Knight-in-a-War-Grid/</link>
             <category>C++</category>
             <category>UVa</category>
+            <category>DFS</category>
             <category>vector</category>
-            <category>dfs</category>
             <pubDate>Mon, 14 Dec 2020 01:06:34 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11906-knight-in-a-war-grid&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11906-knight-in-a-war-grid&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/119/11906.pdf&#34;&gt;UVa 11906 - Knight in a War Grid&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
@@ -3070,8 +3068,8 @@
             <link>https://www.pinghenotes.com/UVa-168-Theseus-and-the-Minotaur/</link>
             <category>C++</category>
             <category>UVa</category>
+            <category>DFS</category>
             <category>vector</category>
-            <category>dfs</category>
             <pubDate>Fri, 11 Dec 2020 20:52:29 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-168-theseus-and-the-minotaur&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-168-theseus-and-the-minotaur&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/1/168.pdf&#34;&gt;UVa 168 - Theseus and the Minotaur&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
@@ -3159,8 +3157,8 @@
             <link>https://www.pinghenotes.com/UVa-732-Anagrams-by-Stack/</link>
             <category>C++</category>
             <category>UVa</category>
+            <category>DFS</category>
             <category>stack</category>
-            <category>dfs</category>
             <pubDate>Tue, 08 Dec 2020 21:48:47 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-732-anagrams-by-stack&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-732-anagrams-by-stack&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/7/732.pdf&#34;&gt;UVa 732 - Anagrams by Stack&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
@@ -3279,7 +3277,7 @@
             <link>https://www.pinghenotes.com/UVa-11838-Come-and-Go/</link>
             <category>C++</category>
             <category>UVa</category>
-            <category>dfs</category>
+            <category>DFS</category>
             <category>scc</category>
             <pubDate>Thu, 03 Dec 2020 21:31:19 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11838-come-and-go&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11838-come-and-go&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/118/11838.pdf&#34;&gt;UVa 11838 - Come and Go&lt;/a&gt;&lt;/h2&gt;

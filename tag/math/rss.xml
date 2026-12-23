@@ -12,66 +12,64 @@
         <category>Java</category>
         <category>Python 3</category>
         <category>UVa</category>
-        <category>math</category>
-        <category>CPE</category>
-        <category>DP</category>
-        <category>搜尋</category>
-        <category>string</category>
         <category>graph</category>
         <category>BFS</category>
+        <category>CPE</category>
+        <category>math</category>
+        <category>搜尋</category>
+        <category>string</category>
         <category>sort</category>
-        <category>prime</category>
-        <category>Josephus</category>
+        <category>DP</category>
         <category>simulation</category>
         <category>DFS</category>
         <category>geometry</category>
+        <category>prime</category>
+        <category>Josephus</category>
         <category>bit manipulation</category>
         <category>array</category>
         <category>vector</category>
         <category>probability</category>
         <category>recursion</category>
-        <category>binary search</category>
         <category>knapsack</category>
-        <category>Floyd-Warshall</category>
+        <category>binary search</category>
         <category>stack</category>
         <category>queue</category>
         <category>binary</category>
+        <category>Floyd-Warshall</category>
         <category>map</category>
         <category>Closest Pair</category>
         <category>DNC</category>
-        <category>dfs</category>
-        <category>Coin Change</category>
         <category>topological sort</category>
+        <category>Coin Change</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
-        <category>permutation</category>
+        <category>greedy</category>
         <category>enumeration</category>
+        <category>permutation</category>
         <category>unordered set</category>
         <category>bellman</category>
-        <category>greedy</category>
         <category>two pointers</category>
         <category>LIS</category>
         <category>LDS</category>
         <category>Minimum cost</category>
-        <category>bfs</category>
         <category>Kadane&#39;s Algorithm</category>
         <category>articulation point</category>
         <category>bridge</category>
         <category>set</category>
-        <category>bcc</category>
         <category>priority queue</category>
+        <category>bcc</category>
         <category>dijkstra</category>
         <category>prefix sum</category>
-        <category>brute force</category>
         <category>Convex Hull</category>
         <category>Andrew&#39;s Monotone Chain</category>
         <category>combination</category>
         <category>bitwise</category>
         <category>union find</category>
         <category>kruskcal</category>
-        <category>merge sort</category>
         <category>scc</category>
+        <category>brute force</category>
+        <category>merge sort</category>
         <category>unordered_map</category>
         <category>list</category>
         <category>deque</category>
@@ -82,10 +80,10 @@
         <category>tree</category>
         <category>Paper Reading</category>
         <category>VR</category>
-        <category>LeetCode</category>
         <category>Information Security</category>
         <category>Big Data</category>
         <category>Gobang</category>
+        <category>LeetCode</category>
         <category>A=B</category>
         <category>steam</category>
         <category>LARP</category>
@@ -98,8 +96,8 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <category>greedy</category>
             <pubDate>Wed, 23 Dec 2026 22:08:09 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-993-product-of-digits&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-993-product-of-digits&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/9/993.pdf&#34;&gt;UVa 993 - Product of Digits&lt;/a&gt;&lt;/h2&gt;
@@ -268,8 +266,8 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <category>prime</category>
             <pubDate>Wed, 23 Dec 2026 22:08:07 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-1644-prime-gap&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-1644-prime-gap&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/16/1644.pdf&#34;&gt;UVa 1644 - Prime Gap&lt;/a&gt;&lt;/h2&gt;
@@ -410,8 +408,8 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <category>string</category>
             <pubDate>Wed, 23 Dec 2026 22:08:05 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11344-the-huge-one&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11344-the-huge-one&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/113/11344.pdf&#34;&gt;UVa 11344 - The Huge One&lt;/a&gt;&lt;/h2&gt;
@@ -550,8 +548,8 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <category>prime</category>
             <pubDate>Wed, 23 Dec 2026 22:08:03 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10200-prime-time&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10200-prime-time&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/102/10200.pdf&#34;&gt;UVa 10200 - Prime Time&lt;/a&gt;&lt;/h2&gt;
@@ -697,8 +695,8 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <category>string</category>
             <pubDate>Wed, 23 Dec 2026 22:08:02 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10106-product&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10106-product&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/101/10106.pdf&#34;&gt;UVa 10106 - Product&lt;/a&gt;&lt;/h2&gt;
@@ -844,8 +842,8 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <category>string</category>
             <pubDate>Wed, 23 Dec 2026 22:08:00 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-748-exponentiation&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-748-exponentiation&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/7/748.pdf&#34;&gt;UVa 748 - Exponentiation&lt;/a&gt;&lt;/h2&gt;
@@ -1058,8 +1056,8 @@ Python 可以直接用整數算次方，再用字串把小數點放回去&lt;br 
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <pubDate>Wed, 23 Dec 2026 21:58:09 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-13185-dpa-numbers-i&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-13185-dpa-numbers-i&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/131/13185.pdf&#34;&gt;UVa 13185 - DPA Numbers I&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/problemPdf/13185.pdf&#34;&gt;CPE 2018/10/02 第五題&lt;/a&gt;&lt;/p&gt;
@@ -1185,8 +1183,8 @@ Python 可以直接用整數算次方，再用字串把小數點放回去&lt;br 
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <category>prime</category>
             <pubDate>Wed, 23 Dec 2026 21:58:08 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-686-goldbachs-conjecture-ii&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-686-goldbachs-conjecture-ii&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/6/686.pdf&#34;&gt;UVa 686 - Goldbach&#39;s Conjecture (II)&lt;/a&gt;&lt;/h2&gt;
@@ -1318,8 +1316,8 @@ Python 可以直接用整數算次方，再用字串把小數點放回去&lt;br 
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <pubDate>Wed, 23 Dec 2026 21:58:07 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-1730-sum-of-mslcm&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-1730-sum-of-mslcm&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/17/1730.pdf&#34;&gt;UVa 1730 - Sum of MSLCM&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/problemPdf/1730.pdf&#34;&gt;CPE 2018/03/27 第四題&lt;/a&gt;&lt;/p&gt;
@@ -1441,8 +1439,8 @@ Python 可以直接用整數算次方，再用字串把小數點放回去&lt;br 
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <pubDate>Wed, 23 Dec 2026 21:58:03 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-696-how-many-knights&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-696-how-many-knights&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/6/696.pdf&#34;&gt;UVa 696 - How Many Knights&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/problemPdf/696.pdf&#34;&gt;CPE 2017/09/26 第四題&lt;/a&gt;&lt;/p&gt;
@@ -1578,8 +1576,8 @@ Python 可以直接用整數算次方，再用字串把小數點放回去&lt;br 
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <category>string</category>
             <pubDate>Wed, 23 Dec 2026 21:58:01 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-1200-a-dp-problem&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-1200-a-dp-problem&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/12/1200.pdf&#34;&gt;UVa 1200 - A DP Problem&lt;/a&gt;&lt;/h2&gt;
@@ -1801,8 +1799,8 @@ Python 可以直接用整數算次方，再用字串把小數點放回去&lt;br 
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <pubDate>Wed, 23 Dec 2026 21:46:06 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-846-steps&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-846-steps&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/8/846.pdf&#34;&gt;UVa 846 - Steps&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/problemPdf/846.pdf&#34;&gt;CPE 2019/05/28 第四題&lt;/a&gt;&lt;/p&gt;
@@ -1937,8 +1935,8 @@ Python 可以直接用整數算次方，再用字串把小數點放回去&lt;br 
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <category>prime</category>
             <pubDate>Wed, 23 Dec 2026 21:46:02 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-294-divisors&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-294-divisors&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/2/294.pdf&#34;&gt;UVa 294 - Divisors&lt;/a&gt;&lt;/h2&gt;
@@ -2149,8 +2147,8 @@ Python 可以直接用整數算次方，再用字串把小數點放回去&lt;br 
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <category>string</category>
             <pubDate>Wed, 23 Dec 2026 21:46:01 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-1262-password&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-1262-password&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/12/1262.pdf&#34;&gt;UVa 1262 - Password&lt;/a&gt;&lt;/h2&gt;
@@ -2343,8 +2341,8 @@ Python 可以直接用整數算次方，再用字串把小數點放回去&lt;br 
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <pubDate>Wed, 23 Dec 2026 21:17:07 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-1640-the-counting-problem&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-1640-the-counting-problem&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/16/1640.pdf&#34;&gt;UVa 1640 - The Counting Problem&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/problemPdf/1640.pdf&#34;&gt;CPE 2022/05/24 第四題&lt;/a&gt;&lt;/p&gt;
@@ -2540,8 +2538,8 @@ Python 可以直接用整數算次方，再用字串把小數點放回去&lt;br 
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <pubDate>Wed, 23 Dec 2026 21:17:05 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-12869-zeroes&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-12869-zeroes&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/128/12869.pdf&#34;&gt;UVa 12869 - Zeroes&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/problemPdf/12869.pdf&#34;&gt;CPE 2021/10/19 第四題&lt;/a&gt;&lt;/p&gt;
@@ -2635,8 +2633,8 @@ Python 可以直接用整數算次方，再用字串把小數點放回去&lt;br 
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <category>sort</category>
             <pubDate>Wed, 23 Dec 2026 21:17:03 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-855-lunch-in-grid-city&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-855-lunch-in-grid-city&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/8/855.pdf&#34;&gt;UVa 855 - Lunch in Grid City&lt;/a&gt;&lt;/h2&gt;
@@ -2787,8 +2785,8 @@ Python 可以直接用整數算次方，再用字串把小數點放回去&lt;br 
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <pubDate>Wed, 23 Dec 2026 21:17:01 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-12918-lucky-thief&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-12918-lucky-thief&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/129/12918.pdf&#34;&gt;UVa 12918 - Lucky Thief&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/problemPdf/12918.pdf&#34;&gt;CPE 2020/05/26 第四題&lt;/a&gt;&lt;/p&gt;
@@ -2904,8 +2902,8 @@ Python 可以直接用整數算次方，再用字串把小數點放回去&lt;br 
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <category>LCM</category>
             <pubDate>Wed, 23 Dec 2026 21:06:09 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-12546-lcm-pair-sum&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-12546-lcm-pair-sum&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/125/12546.pdf&#34;&gt;UVa 12546 - LCM Pair Sum&lt;/a&gt;&lt;/h2&gt;
@@ -3059,8 +3057,8 @@ Python 可以直接用整數算次方，再用字串把小數點放回去&lt;br 
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <category>binary</category>
             <pubDate>Wed, 23 Dec 2026 21:06:08 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11121-base-2&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11121-base-2&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/111/11121.pdf&#34;&gt;UVa 11121 - Base -2&lt;/a&gt;&lt;/h2&gt;

@@ -12,66 +12,64 @@
         <category>Java</category>
         <category>Python 3</category>
         <category>UVa</category>
-        <category>math</category>
-        <category>CPE</category>
-        <category>DP</category>
-        <category>搜尋</category>
-        <category>string</category>
         <category>graph</category>
         <category>BFS</category>
+        <category>CPE</category>
+        <category>math</category>
+        <category>搜尋</category>
+        <category>string</category>
         <category>sort</category>
-        <category>prime</category>
-        <category>Josephus</category>
+        <category>DP</category>
         <category>simulation</category>
         <category>DFS</category>
         <category>geometry</category>
+        <category>prime</category>
+        <category>Josephus</category>
         <category>bit manipulation</category>
         <category>array</category>
         <category>vector</category>
         <category>probability</category>
         <category>recursion</category>
-        <category>binary search</category>
         <category>knapsack</category>
-        <category>Floyd-Warshall</category>
+        <category>binary search</category>
         <category>stack</category>
         <category>queue</category>
         <category>binary</category>
+        <category>Floyd-Warshall</category>
         <category>map</category>
         <category>Closest Pair</category>
         <category>DNC</category>
-        <category>dfs</category>
-        <category>Coin Change</category>
         <category>topological sort</category>
+        <category>Coin Change</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
-        <category>permutation</category>
+        <category>greedy</category>
         <category>enumeration</category>
+        <category>permutation</category>
         <category>unordered set</category>
         <category>bellman</category>
-        <category>greedy</category>
         <category>two pointers</category>
         <category>LIS</category>
         <category>LDS</category>
         <category>Minimum cost</category>
-        <category>bfs</category>
         <category>Kadane&#39;s Algorithm</category>
         <category>articulation point</category>
         <category>bridge</category>
         <category>set</category>
-        <category>bcc</category>
         <category>priority queue</category>
+        <category>bcc</category>
         <category>dijkstra</category>
         <category>prefix sum</category>
-        <category>brute force</category>
         <category>Convex Hull</category>
         <category>Andrew&#39;s Monotone Chain</category>
         <category>combination</category>
         <category>bitwise</category>
         <category>union find</category>
         <category>kruskcal</category>
-        <category>merge sort</category>
         <category>scc</category>
+        <category>brute force</category>
+        <category>merge sort</category>
         <category>unordered_map</category>
         <category>list</category>
         <category>deque</category>
@@ -82,10 +80,10 @@
         <category>tree</category>
         <category>Paper Reading</category>
         <category>VR</category>
-        <category>LeetCode</category>
         <category>Information Security</category>
         <category>Big Data</category>
         <category>Gobang</category>
+        <category>LeetCode</category>
         <category>A=B</category>
         <category>steam</category>
         <category>LARP</category>
@@ -432,8 +430,8 @@
             <category>Python 3</category>
             <category>UVa</category>
             <category>CPE</category>
-            <category>DP</category>
             <category>string</category>
+            <category>DP</category>
             <pubDate>Wed, 23 Dec 2026 21:46:03 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-1207-agtc&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-1207-agtc&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/12/1207.pdf&#34;&gt;UVa 1207 - AGTC&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/problemPdf/1207.pdf&#34;&gt;CPE 2019/03/26 第五題&lt;/a&gt;&lt;/p&gt;
@@ -1301,8 +1299,8 @@
             <category>Python 3</category>
             <category>UVa</category>
             <category>CPE</category>
-            <category>DP</category>
             <category>string</category>
+            <category>DP</category>
             <pubDate>Wed, 23 Dec 2026 20:41:02 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10405-longest-common-subsequence&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10405-longest-common-subsequence&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/104/10405.pdf&#34;&gt;UVa 10405 - Longest Common Subsequence&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/problems/CPE251209/CPE251209-P5.uva10405.pdf&#34;&gt;CPE 2025/12/09 第五題&lt;/a&gt;&lt;/p&gt;

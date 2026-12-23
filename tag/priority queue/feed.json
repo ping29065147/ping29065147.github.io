@@ -63,8 +63,8 @@
             "tags": [
                 "C++",
                 "UVa",
+                "BFS",
                 "vector",
-                "bfs",
                 "priority queue",
                 "dijkstra"
             ]
@@ -78,8 +78,8 @@
             "tags": [
                 "C++",
                 "UVa",
+                "BFS",
                 "vector",
-                "bfs",
                 "priority queue",
                 "dijkstra"
             ]
@@ -96,7 +96,7 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "bfs",
+                "BFS",
                 "priority queue",
                 "dijkstra"
             ]
