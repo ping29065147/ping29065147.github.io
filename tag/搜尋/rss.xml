@@ -12,17 +12,19 @@
         <category>Java</category>
         <category>Python 3</category>
         <category>UVa</category>
-        <category>math</category>
-        <category>CPE</category>
-        <category>DP</category>
-        <category>搜尋</category>
         <category>string</category>
         <category>sort</category>
+        <category>CPE</category>
+        <category>math</category>
+        <category>DP</category>
         <category>simulation</category>
         <category>vector</category>
+        <category>recursion</category>
+        <category>搜尋</category>
         <category>Floyd-Warshall</category>
         <category>stack</category>
         <category>queue</category>
+        <category>geometry</category>
         <category>map</category>
         <category>Closest Pair</category>
         <category>DNC</category>
@@ -32,13 +34,13 @@
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
-        <category>unordered set</category>
-        <category>bellman</category>
         <category>LIS</category>
         <category>LDS</category>
         <category>greedy</category>
-        <category>knapsack</category>
+        <category>unordered set</category>
+        <category>bellman</category>
         <category>Minimum cost</category>
+        <category>knapsack</category>
         <category>bfs</category>
         <category>Kadane&#39;s Algorithm</category>
         <category>articulation point</category>
@@ -52,25 +54,25 @@
         <category>Andrew&#39;s Monotone Chain</category>
         <category>union find</category>
         <category>kruskcal</category>
-        <category>merge sort</category>
         <category>scc</category>
-        <category>geometry</category>
+        <category>merge sort</category>
         <category>bitwise</category>
         <category>unordered_map</category>
         <category>list</category>
         <category>deque</category>
         <category>search</category>
+        <category>brute force</category>
         <category>DFS</category>
-        <category>LeetCode</category>
-        <category>tree</category>
         <category>A=B</category>
         <category>steam</category>
-        <category>LARP</category>
+        <category>LeetCode</category>
+        <category>tree</category>
         <category>Gobang</category>
+        <category>LARP</category>
         <category>Paper Reading</category>
+        <category>VR</category>
         <category>Information Security</category>
         <category>Big Data</category>
-        <category>VR</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/UVa-10010-Where-s-Waldorf/</guid>
             <title>UVa 10010 - Where&#39;s Waldorf?</title>
@@ -80,9 +82,9 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
+            <category>string</category>
             <category>CPE</category>
             <category>搜尋</category>
-            <category>string</category>
             <pubDate>Wed, 23 Dec 2026 00:50:04 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10010-wheres-waldorf&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10010-wheres-waldorf&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/100/10010.pdf&#34;&gt;UVa 10010 - Where&#39;s Waldorf?&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/problems/CPE260324/CPE260324-P2.uva10010.pdf&#34;&gt;CPE 2026/03/24 第二題&lt;/a&gt; · &lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/problemPdf/10010.pdf&#34;&gt;CPE 2019/12/17 第四題&lt;/a&gt;&lt;/p&gt;
