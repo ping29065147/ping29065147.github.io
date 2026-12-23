@@ -74,3 +74,23 @@
 /* Keep the official question numbers when only some solutions are available. */
 .md #cpe歷屆考題-參考解答 ~ ol > li[value]::before,
 .md .cp-original ol > li[value]::before { content:attr(value) }
+
+#cpe-db .cp-learn{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;margin:.85rem 0}
+#cpe-db .cp-learn label{flex:1 1 13rem;display:flex;align-items:center;gap:.55rem;white-space:nowrap}
+#cpe-db .cp-learn select{flex:1;min-height:42px}
+#cpe-db .cp-learn .cp-once{flex:0 0 auto;cursor:pointer;min-height:40px}
+#cpe-db .cp-guide{padding:.65rem .85rem;background:var(--tint);border-radius:.6rem;font-size:.86rem;margin:.6rem 0}
+#cpe-db .cp-guide strong{color:var(--rose);margin-right:.5rem}
+#cpe-db .cp-share{background:none;color:var(--rose);font-size:.8rem;border:none}
+#cpe-db .cp-copy{display:block;width:100%;font-size:16px}
+#cpe-db .cp-note{font-size:.8rem;color:var(--soft)}
+#cpe-db .cp-step{font-size:.8rem;color:var(--rose);font-weight:600;margin-right:.45rem}
+#cpe-db .cp-repeat{font-size:.78rem;color:var(--soft)}
+#cpe-db .cp-pills{margin:.65rem 0}
+@container(max-width:460px){
+ #cpe-db .cp-learn{gap:0}
+ #cpe-db .cp-learn label:first-child{flex-basis:100%}
+ #cpe-db .cp-tools label{margin-left:0}
+ #cpe-db .cp-tools button{min-height:42px;padding:.4rem}
+ #cpe-db .cp-positions label{min-height:42px}
+}

@@ -39,3 +39,14 @@
   .solution-options { display: flex; gap: .125rem; }
   .solution-options button { flex: 1 0 auto; padding: .45rem .3rem; font-size: .82rem; }
 }
+
+.cp-related{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:.8rem;margin:1.5rem 0;color:var(--grey-8)}
+.cp-related>div{grid-column:1/-1;font-size:1.05rem;font-weight:700}
+.cp-related a{display:flex;flex-direction:column;justify-content:space-between;gap:.4rem;border:1px solid var(--grey-3);border-radius:.75rem;padding:.9rem 1rem;overflow-wrap:anywhere;font-size:.92rem;background:var(--grey-1)}
+.cp-related a:is(:hover,:focus-visible){border-color:var(--primary-color);box-shadow:0 4px 14px var(--grey-9-a1)}
+.cp-related span{font-size:.84rem;color:#aa3454}
+[data-theme=dark] .cp-related span{color:#ffa5b9}
+
+.cp-related .cp-follow{display:flex;gap:.5rem;justify-content:space-between;flex-wrap:wrap;align-items:center}
+.cp-related .cp-follow a{padding:.65rem .8rem;font-size:.85rem;background:var(--grey-2);border-color:transparent}
+.cp-related .cp-follow a+a{color:var(--primary-color)}

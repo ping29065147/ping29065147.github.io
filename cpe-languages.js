@@ -48,3 +48,43 @@
     }
   })
 })()
+
+// Carry only the selected list, within this tab. Never mark a problem as solved.
+;(()=>{
+  const nav=document.querySelector('.cp-related')
+  if(!nav)return
+  const home='/cpp-tutorial/CPE-Collections/'
+  const key='cpe-list-context'
+  let context
+  try{
+    context=JSON.parse(sessionStorage.getItem(key))
+    const ref=new URL(document.referrer)
+    if(ref.origin!==location.origin||context.from!==ref.pathname||context.to!==location.pathname)return
+  }catch{return}
+  const back=home+'?'+new URLSearchParams(context.filters)+'#cpe-db'
+  for(const a of document.querySelectorAll('.ph-jump a, .md a')){
+    if(a.getAttribute('href')===home)a.href=back
+  }
+  const box=document.createElement('div')
+  box.className='cp-follow'
+  const ret=document.createElement('a')
+  ret.href=back
+  ret.textContent='← 回到篩選結果'
+  box.append(ret)
+  const index=context.steps.indexOf(location.pathname)
+  if(index>=0){
+    const next=context.steps[index+1]
+    const id=next?.match(/^\/UVa-(\d+)-[^/]+\/$/i)?.[1]
+    ret.textContent='← '+context.label+' · '+(index+1)+' / '+context.steps.length
+    if(id){
+      const a=document.createElement('a')
+      a.textContent='下一題 UVa '+id+' →'
+      a.href=next
+      a.addEventListener('click',()=>{
+        try{sessionStorage.setItem(key,JSON.stringify({...context,from:location.pathname,to:next}))}catch{}
+      })
+      box.append(a)
+    }
+  }
+  nav.prepend(box)
+})()

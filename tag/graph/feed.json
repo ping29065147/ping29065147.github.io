@@ -34,8 +34,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "sort",
-                "graph"
+                "graph",
+                "sort"
             ]
         },
         {
@@ -86,9 +86,9 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "sort",
                 "graph",
-                "BFS"
+                "BFS",
+                "sort"
             ]
         },
         {
