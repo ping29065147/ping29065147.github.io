@@ -12,25 +12,28 @@
         <category>Java</category>
         <category>Python 3</category>
         <category>UVa</category>
+        <category>math</category>
+        <category>CPE</category>
         <category>string</category>
         <category>sort</category>
-        <category>CPE</category>
-        <category>simulation</category>
-        <category>math</category>
         <category>DP</category>
         <category>搜尋</category>
+        <category>DFS</category>
+        <category>geometry</category>
+        <category>simulation</category>
+        <category>prime</category>
+        <category>Josephus</category>
         <category>bit manipulation</category>
         <category>array</category>
         <category>vector</category>
         <category>probability</category>
         <category>recursion</category>
         <category>binary search</category>
+        <category>Floyd-Warshall</category>
         <category>stack</category>
         <category>queue</category>
-        <category>geometry</category>
-        <category>Floyd-Warshall</category>
+        <category>binary</category>
         <category>map</category>
-        <category>prime</category>
         <category>dfs</category>
         <category>Closest Pair</category>
         <category>DNC</category>
@@ -39,48 +42,47 @@
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
+        <category>knapsack</category>
         <category>unordered set</category>
         <category>bellman</category>
-        <category>two pointers</category>
         <category>LIS</category>
         <category>LDS</category>
         <category>greedy</category>
+        <category>two pointers</category>
         <category>Minimum cost</category>
-        <category>knapsack</category>
         <category>bfs</category>
-        <category>Kadane&#39;s Algorithm</category>
         <category>articulation point</category>
         <category>bridge</category>
+        <category>Kadane&#39;s Algorithm</category>
         <category>set</category>
         <category>priority queue</category>
-        <category>bcc</category>
         <category>prefix sum</category>
         <category>dijkstra</category>
+        <category>bcc</category>
         <category>enumeration</category>
         <category>brute force</category>
         <category>Convex Hull</category>
         <category>Andrew&#39;s Monotone Chain</category>
         <category>union find</category>
         <category>kruskcal</category>
-        <category>merge sort</category>
         <category>scc</category>
+        <category>merge sort</category>
         <category>bitwise</category>
         <category>unordered_map</category>
         <category>list</category>
         <category>deque</category>
         <category>date</category>
         <category>search</category>
-        <category>DFS</category>
         <category>Paper Reading</category>
         <category>VR</category>
         <category>Information Security</category>
         <category>Big Data</category>
-        <category>Gobang</category>
-        <category>LeetCode</category>
         <category>A=B</category>
         <category>steam</category>
-        <category>tree</category>
+        <category>Gobang</category>
+        <category>LeetCode</category>
         <category>LARP</category>
+        <category>tree</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/UVa-12503-Robot-Instructions/</guid>
             <title>UVa 12503 - Robot Instructions</title>
@@ -628,9 +630,9 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
+            <category>math</category>
             <category>CPE</category>
             <category>simulation</category>
-            <category>math</category>
             <pubDate>Wed, 23 Dec 2026 20:11:02 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-264-count-on-cantor&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-264-count-on-cantor&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/2/264.pdf&#34;&gt;UVa 264 - Count on Cantor&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/problemPdf/264.pdf&#34;&gt;CPE 2013/10/01 第二題&lt;/a&gt;&lt;/p&gt;
@@ -764,9 +766,9 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
+            <category>math</category>
             <category>CPE</category>
             <category>simulation</category>
-            <category>math</category>
             <pubDate>Wed, 23 Dec 2026 20:11:01 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10018-reverse-and-add&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10018-reverse-and-add&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/100/10018.pdf&#34;&gt;UVa 10018 - Reverse and Add&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/problemPdf/10018.pdf&#34;&gt;CPE 2013/10/01 第三題&lt;/a&gt;&lt;/p&gt;
@@ -916,8 +918,8 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>string</category>
             <category>CPE</category>
+            <category>string</category>
             <category>simulation</category>
             <pubDate>Wed, 23 Dec 2026 20:00:09 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-1585-score&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-1585-score&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/15/1585.pdf&#34;&gt;UVa 1585 - Score&lt;/a&gt;&lt;/h2&gt;
@@ -1175,8 +1177,8 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>string</category>
             <category>CPE</category>
+            <category>string</category>
             <category>simulation</category>
             <pubDate>Wed, 23 Dec 2026 18:21:08 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-12195-jingle-composing&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-12195-jingle-composing&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/121/12195.pdf&#34;&gt;UVa 12195 - Jingle Composing&lt;/a&gt;&lt;/h2&gt;
@@ -1318,8 +1320,8 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>string</category>
             <category>CPE</category>
+            <category>string</category>
             <category>simulation</category>
             <pubDate>Wed, 23 Dec 2026 18:21:01 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11192-group-reverse&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11192-group-reverse&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/111/11192.pdf&#34;&gt;UVa 11192 - Group Reverse&lt;/a&gt;&lt;/h2&gt;
@@ -1936,8 +1938,8 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>string</category>
             <category>CPE</category>
+            <category>string</category>
             <category>simulation</category>
             <pubDate>Wed, 23 Dec 2026 17:46:02 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11743-credit-check&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11743-credit-check&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/117/11743.pdf&#34;&gt;UVa 11743 - Credit Check&lt;/a&gt;&lt;/h2&gt;
@@ -2521,8 +2523,8 @@ C++ 預設會先拿最大的，所以這邊用&lt;code&gt;greater&lt;/code&gt;�
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>sort</category>
             <category>CPE</category>
+            <category>sort</category>
             <category>simulation</category>
             <pubDate>Wed, 23 Dec 2026 16:19:06 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-263-number-chains&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-263-number-chains&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/2/263.pdf&#34;&gt;UVa 263 - Number Chains&lt;/a&gt;&lt;/h2&gt;

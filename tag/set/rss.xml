@@ -12,25 +12,28 @@
         <category>Java</category>
         <category>Python 3</category>
         <category>UVa</category>
+        <category>math</category>
+        <category>CPE</category>
         <category>string</category>
         <category>sort</category>
-        <category>CPE</category>
-        <category>simulation</category>
-        <category>math</category>
         <category>DP</category>
         <category>搜尋</category>
+        <category>DFS</category>
+        <category>geometry</category>
+        <category>simulation</category>
+        <category>prime</category>
+        <category>Josephus</category>
         <category>bit manipulation</category>
         <category>array</category>
         <category>vector</category>
         <category>probability</category>
         <category>recursion</category>
         <category>binary search</category>
+        <category>Floyd-Warshall</category>
         <category>stack</category>
         <category>queue</category>
-        <category>geometry</category>
-        <category>Floyd-Warshall</category>
+        <category>binary</category>
         <category>map</category>
-        <category>prime</category>
         <category>dfs</category>
         <category>Closest Pair</category>
         <category>DNC</category>
@@ -39,48 +42,47 @@
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
+        <category>knapsack</category>
         <category>unordered set</category>
         <category>bellman</category>
-        <category>two pointers</category>
         <category>LIS</category>
         <category>LDS</category>
         <category>greedy</category>
+        <category>two pointers</category>
         <category>Minimum cost</category>
-        <category>knapsack</category>
         <category>bfs</category>
-        <category>Kadane&#39;s Algorithm</category>
         <category>articulation point</category>
         <category>bridge</category>
+        <category>Kadane&#39;s Algorithm</category>
         <category>set</category>
         <category>priority queue</category>
-        <category>bcc</category>
         <category>prefix sum</category>
         <category>dijkstra</category>
+        <category>bcc</category>
         <category>enumeration</category>
         <category>brute force</category>
         <category>Convex Hull</category>
         <category>Andrew&#39;s Monotone Chain</category>
         <category>union find</category>
         <category>kruskcal</category>
-        <category>merge sort</category>
         <category>scc</category>
+        <category>merge sort</category>
         <category>bitwise</category>
         <category>unordered_map</category>
         <category>list</category>
         <category>deque</category>
         <category>date</category>
         <category>search</category>
-        <category>DFS</category>
         <category>Paper Reading</category>
         <category>VR</category>
         <category>Information Security</category>
         <category>Big Data</category>
-        <category>Gobang</category>
-        <category>LeetCode</category>
         <category>A=B</category>
         <category>steam</category>
-        <category>tree</category>
+        <category>Gobang</category>
+        <category>LeetCode</category>
         <category>LARP</category>
+        <category>tree</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/UVa-141-The-Spot-Game/</guid>
             <title>UVa 141 - The Spot Game</title>
@@ -323,8 +325,8 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>string</category>
             <category>CPE</category>
+            <category>string</category>
             <category>set</category>
             <pubDate>Wed, 23 Dec 2026 20:00:06 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-409-excuses-excuses&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-409-excuses-excuses&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/4/409.pdf&#34;&gt;UVa 409 - Excuses, Excuses!&lt;/a&gt;&lt;/h2&gt;
@@ -529,8 +531,8 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>string</category>
             <category>CPE</category>
+            <category>string</category>
             <category>set</category>
             <pubDate>Wed, 23 Dec 2026 18:21:04 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-496-simply-subsets&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-496-simply-subsets&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/4/496.pdf&#34;&gt;UVa 496 - Simply Subsets&lt;/a&gt;&lt;/h2&gt;
@@ -898,8 +900,8 @@ Alice 雖然有兩張&lt;code&gt;1&lt;/code&gt;，不過 Betty 只想要一張�
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>string</category>
             <category>CPE</category>
+            <category>string</category>
             <category>set</category>
             <pubDate>Wed, 23 Dec 2026 01:26:03 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10815-andys-first-dictionary&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10815-andys-first-dictionary&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/108/10815.pdf&#34;&gt;UVa 10815 - Andy&#39;s First Dictionary&lt;/a&gt;&lt;/h2&gt;

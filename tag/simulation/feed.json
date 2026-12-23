@@ -67,9 +67,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "math",
                 "CPE",
-                "simulation",
-                "math"
+                "simulation"
             ]
         },
         {
@@ -84,9 +84,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "math",
                 "CPE",
-                "simulation",
-                "math"
+                "simulation"
             ]
         },
         {
@@ -101,8 +101,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "string",
                 "CPE",
+                "string",
                 "simulation"
             ]
         },
@@ -134,8 +134,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "string",
                 "CPE",
+                "string",
                 "simulation"
             ]
         },
@@ -151,8 +151,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "string",
                 "CPE",
+                "string",
                 "simulation"
             ]
         },
@@ -216,8 +216,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "string",
                 "CPE",
+                "string",
                 "simulation"
             ]
         },
@@ -282,8 +282,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "sort",
                 "CPE",
+                "sort",
                 "simulation"
             ]
         },

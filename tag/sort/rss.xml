@@ -12,25 +12,28 @@
         <category>Java</category>
         <category>Python 3</category>
         <category>UVa</category>
+        <category>math</category>
+        <category>CPE</category>
         <category>string</category>
         <category>sort</category>
-        <category>CPE</category>
-        <category>simulation</category>
-        <category>math</category>
         <category>DP</category>
         <category>搜尋</category>
+        <category>DFS</category>
+        <category>geometry</category>
+        <category>simulation</category>
+        <category>prime</category>
+        <category>Josephus</category>
         <category>bit manipulation</category>
         <category>array</category>
         <category>vector</category>
         <category>probability</category>
         <category>recursion</category>
         <category>binary search</category>
+        <category>Floyd-Warshall</category>
         <category>stack</category>
         <category>queue</category>
-        <category>geometry</category>
-        <category>Floyd-Warshall</category>
+        <category>binary</category>
         <category>map</category>
-        <category>prime</category>
         <category>dfs</category>
         <category>Closest Pair</category>
         <category>DNC</category>
@@ -39,48 +42,47 @@
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
+        <category>knapsack</category>
         <category>unordered set</category>
         <category>bellman</category>
-        <category>two pointers</category>
         <category>LIS</category>
         <category>LDS</category>
         <category>greedy</category>
+        <category>two pointers</category>
         <category>Minimum cost</category>
-        <category>knapsack</category>
         <category>bfs</category>
-        <category>Kadane&#39;s Algorithm</category>
         <category>articulation point</category>
         <category>bridge</category>
+        <category>Kadane&#39;s Algorithm</category>
         <category>set</category>
         <category>priority queue</category>
-        <category>bcc</category>
         <category>prefix sum</category>
         <category>dijkstra</category>
+        <category>bcc</category>
         <category>enumeration</category>
         <category>brute force</category>
         <category>Convex Hull</category>
         <category>Andrew&#39;s Monotone Chain</category>
         <category>union find</category>
         <category>kruskcal</category>
-        <category>merge sort</category>
         <category>scc</category>
+        <category>merge sort</category>
         <category>bitwise</category>
         <category>unordered_map</category>
         <category>list</category>
         <category>deque</category>
         <category>date</category>
         <category>search</category>
-        <category>DFS</category>
         <category>Paper Reading</category>
         <category>VR</category>
         <category>Information Security</category>
         <category>Big Data</category>
-        <category>Gobang</category>
-        <category>LeetCode</category>
         <category>A=B</category>
         <category>steam</category>
-        <category>tree</category>
+        <category>Gobang</category>
+        <category>LeetCode</category>
         <category>LARP</category>
+        <category>tree</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/UVa-10474-Where-is-the-Marble/</guid>
             <title>UVa 10474 - Where is the Marble?</title>
@@ -90,8 +92,8 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>sort</category>
             <category>CPE</category>
+            <category>sort</category>
             <category>binary search</category>
             <pubDate>Wed, 23 Dec 2026 20:00:08 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10474-where-is-the-marble&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10474-where-is-the-marble&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/104/10474.pdf&#34;&gt;UVa 10474 - Where is the Marble?&lt;/a&gt;&lt;/h2&gt;
@@ -262,9 +264,9 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
+            <category>CPE</category>
             <category>string</category>
             <category>sort</category>
-            <category>CPE</category>
             <pubDate>Wed, 23 Dec 2026 20:00:01 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-630-anagrams-ii&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-630-anagrams-ii&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/6/630.pdf&#34;&gt;UVa 630 - Anagrams (II)&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/problemPdf/630.pdf&#34;&gt;CPE 2014/09/23 第三題&lt;/a&gt;&lt;/p&gt;
@@ -461,9 +463,9 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
+            <category>CPE</category>
             <category>string</category>
             <category>sort</category>
-            <category>CPE</category>
             <pubDate>Wed, 23 Dec 2026 19:50:04 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10062-tell-me-the-frequencies&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10062-tell-me-the-frequencies&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/100/10062.pdf&#34;&gt;UVa 10062 - Tell me the frequencies!&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/problemPdf/10062.pdf&#34;&gt;CPE 2016/03/22 第三題&lt;/a&gt;&lt;/p&gt;
@@ -618,8 +620,8 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>sort</category>
             <category>CPE</category>
+            <category>sort</category>
             <category>two pointers</category>
             <pubDate>Wed, 23 Dec 2026 19:50:03 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10487-closest-sums&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10487-closest-sums&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/104/10487.pdf&#34;&gt;UVa 10487 - Closest Sums&lt;/a&gt;&lt;/h2&gt;
@@ -815,8 +817,8 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>sort</category>
             <category>CPE</category>
+            <category>sort</category>
             <category>greedy</category>
             <pubDate>Wed, 23 Dec 2026 19:50:00 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11389-the-bus-driver-problem&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11389-the-bus-driver-problem&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/113/11389.pdf&#34;&gt;UVa 11389 - The Bus Driver Problem&lt;/a&gt;&lt;/h2&gt;
@@ -968,8 +970,8 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>sort</category>
             <category>CPE</category>
+            <category>sort</category>
             <category>geometry</category>
             <pubDate>Wed, 23 Dec 2026 18:21:00 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-1587-box&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-1587-box&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/15/1587.pdf&#34;&gt;UVa 1587 - Box&lt;/a&gt;&lt;/h2&gt;
@@ -1126,9 +1128,9 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>sort</category>
-            <category>CPE</category>
             <category>math</category>
+            <category>CPE</category>
+            <category>sort</category>
             <pubDate>Wed, 23 Dec 2026 17:46:07 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11455-behold-my-quadrangle&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11455-behold-my-quadrangle&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/114/11455.pdf&#34;&gt;UVa 11455 - Behold My Quadrangle&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/problemPdf/11455.pdf&#34;&gt;CPE 2018/05/29 第一題&lt;/a&gt;&lt;/p&gt;
@@ -1266,8 +1268,8 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>sort</category>
             <category>CPE</category>
+            <category>sort</category>
             <pubDate>Wed, 23 Dec 2026 17:46:01 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-299-train-swapping&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-299-train-swapping&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/2/299.pdf&#34;&gt;UVa 299 - Train Swapping&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/problemPdf/299.pdf&#34;&gt;CPE 2017/09/26 第二題&lt;/a&gt; · &lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/problemPdf/299.pdf&#34;&gt;CPE 2011/12/20 第四題&lt;/a&gt;&lt;/p&gt;
@@ -1394,8 +1396,8 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>sort</category>
             <category>CPE</category>
+            <category>sort</category>
             <category>simulation</category>
             <pubDate>Wed, 23 Dec 2026 16:19:06 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-263-number-chains&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-263-number-chains&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/2/263.pdf&#34;&gt;UVa 263 - Number Chains&lt;/a&gt;&lt;/h2&gt;
@@ -1561,8 +1563,8 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>sort</category>
             <category>CPE</category>
+            <category>sort</category>
             <category>greedy</category>
             <pubDate>Wed, 23 Dec 2026 13:12:00 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11824-a-minimum-land-price&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11824-a-minimum-land-price&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/118/11824.pdf&#34;&gt;UVa 11824 - A Minimum Land Price&lt;/a&gt;&lt;/h2&gt;
@@ -1743,9 +1745,9 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
+            <category>CPE</category>
             <category>string</category>
             <category>sort</category>
-            <category>CPE</category>
             <pubDate>Wed, 23 Dec 2026 12:15:09 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10008-whats-cryptanalysis&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10008-whats-cryptanalysis&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/100/10008.pdf&#34;&gt;UVa 10008 - What&#39;s Cryptanalysis?&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/test_data/2024-10-15&#34;&gt;CPE 2024/10/15 第一題&lt;/a&gt; · &lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/test_data/2011-09-27&#34;&gt;CPE 2011/09/27 第二題&lt;/a&gt;&lt;/p&gt;
@@ -1900,8 +1902,8 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>sort</category>
             <category>CPE</category>
+            <category>sort</category>
             <pubDate>Wed, 23 Dec 2026 12:15:08 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10107-what-is-the-median&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10107-what-is-the-median&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/101/10107.pdf&#34;&gt;UVa 10107 - What is the Median?&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/test_data/2024-10-15&#34;&gt;CPE 2024/10/15 第二題&lt;/a&gt; · &lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/test_data/2010-10-11&#34;&gt;CPE 2010/10/11 第二題&lt;/a&gt;&lt;/p&gt;
@@ -2017,9 +2019,9 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>sort</category>
-            <category>CPE</category>
             <category>math</category>
+            <category>CPE</category>
+            <category>sort</category>
             <pubDate>Wed, 23 Dec 2026 12:15:03 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10041-vitos-family&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10041-vitos-family&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/100/10041.pdf&#34;&gt;UVa 10041 - Vito&#39;s family&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/test_data/2024-04-23&#34;&gt;CPE 2024/04/23 第一題&lt;/a&gt;&lt;/p&gt;
@@ -2140,8 +2142,8 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>sort</category>
             <category>CPE</category>
+            <category>sort</category>
             <pubDate>Wed, 23 Dec 2026 01:26:04 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10327-flip-sort&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10327-flip-sort&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/103/10327.pdf&#34;&gt;UVa 10327 - Flip Sort&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/problemPdf/10327.pdf&#34;&gt;CPE 2025/03/25 第二題&lt;/a&gt;&lt;/p&gt;
@@ -2256,8 +2258,8 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>sort</category>
             <category>CPE</category>
+            <category>sort</category>
             <pubDate>Wed, 23 Dec 2026 00:50:02 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11321-sort-sort-and-sort&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11321-sort-sort-and-sort&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/113/11321.pdf&#34;&gt;UVa 11321 - Sort! Sort!! And Sort!!!&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/problems/CPE251209/CPE251209-P2.uva11321.pdf&#34;&gt;CPE 2025/12/09 第二題&lt;/a&gt; · &lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/problemPdf/11321.pdf&#34;&gt;CPE 2018/05/29 第三題&lt;/a&gt;&lt;/p&gt;
