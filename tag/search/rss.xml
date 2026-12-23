@@ -8,30 +8,30 @@
         <pubDate>Wed, 23 Dec 2026 16:19:05 +0800</pubDate>
         <lastBuildDate>Wed, 23 Dec 2026 16:19:05 +0800</lastBuildDate>
         <category>C++</category>
+        <category>UVa</category>
+        <category>DP</category>
         <category>C</category>
         <category>Java</category>
         <category>Python 3</category>
-        <category>UVa</category>
         <category>math</category>
         <category>CPE</category>
+        <category>string</category>
+        <category>sort</category>
+        <category>搜尋</category>
         <category>DFS</category>
         <category>geometry</category>
-        <category>搜尋</category>
-        <category>string</category>
-        <category>DP</category>
-        <category>sort</category>
         <category>simulation</category>
-        <category>array</category>
+        <category>bit manipulation</category>
         <category>prime</category>
         <category>Josephus</category>
-        <category>vector</category>
-        <category>bit manipulation</category>
+        <category>array</category>
         <category>probability</category>
+        <category>vector</category>
         <category>recursion</category>
-        <category>knapsack</category>
         <category>binary search</category>
-        <category>Floyd-Warshall</category>
+        <category>knapsack</category>
         <category>BFS</category>
+        <category>Floyd-Warshall</category>
         <category>stack</category>
         <category>queue</category>
         <category>binary</category>
@@ -39,30 +39,30 @@
         <category>Closest Pair</category>
         <category>DNC</category>
         <category>dfs</category>
+        <category>topological sort</category>
+        <category>Coin Change</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
-        <category>topological sort</category>
-        <category>graph</category>
-        <category>Coin Change</category>
         <category>permutation</category>
+        <category>graph</category>
         <category>enumeration</category>
         <category>unordered set</category>
         <category>bellman</category>
-        <category>two pointers</category>
         <category>LIS</category>
         <category>LDS</category>
         <category>greedy</category>
+        <category>two pointers</category>
         <category>Minimum cost</category>
         <category>bfs</category>
         <category>Kadane&#39;s Algorithm</category>
         <category>articulation point</category>
         <category>bridge</category>
         <category>set</category>
-        <category>priority queue</category>
         <category>bcc</category>
-        <category>dijkstra</category>
         <category>prefix sum</category>
+        <category>priority queue</category>
+        <category>dijkstra</category>
         <category>brute force</category>
         <category>Convex Hull</category>
         <category>Andrew&#39;s Monotone Chain</category>
@@ -75,28 +75,28 @@
         <category>unordered_map</category>
         <category>list</category>
         <category>deque</category>
-        <category>date</category>
         <category>search</category>
+        <category>date</category>
         <category>LCM</category>
-        <category>Paper Reading</category>
-        <category>VR</category>
+        <category>Gobang</category>
         <category>A=B</category>
         <category>steam</category>
-        <category>LARP</category>
         <category>LeetCode</category>
-        <category>Gobang</category>
+        <category>tree</category>
+        <category>LARP</category>
+        <category>Paper Reading</category>
         <category>Information Security</category>
         <category>Big Data</category>
-        <category>tree</category>
+        <category>VR</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/UVa-1237-Expert-Enough/</guid>
             <title>UVa 1237 - Expert Enough?</title>
             <link>https://www.pinghenotes.com/UVa-1237-Expert-Enough/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>search</category>
             <pubDate>Wed, 23 Dec 2026 16:19:05 +0800</pubDate>

@@ -8,30 +8,30 @@
         <pubDate>Wed, 23 Dec 2026 20:54:06 +0800</pubDate>
         <lastBuildDate>Wed, 23 Dec 2026 20:54:06 +0800</lastBuildDate>
         <category>C++</category>
+        <category>UVa</category>
+        <category>DP</category>
         <category>C</category>
         <category>Java</category>
         <category>Python 3</category>
-        <category>UVa</category>
         <category>math</category>
         <category>CPE</category>
+        <category>string</category>
+        <category>sort</category>
+        <category>搜尋</category>
         <category>DFS</category>
         <category>geometry</category>
-        <category>搜尋</category>
-        <category>string</category>
-        <category>DP</category>
-        <category>sort</category>
         <category>simulation</category>
-        <category>array</category>
+        <category>bit manipulation</category>
         <category>prime</category>
         <category>Josephus</category>
-        <category>vector</category>
-        <category>bit manipulation</category>
+        <category>array</category>
         <category>probability</category>
+        <category>vector</category>
         <category>recursion</category>
-        <category>knapsack</category>
         <category>binary search</category>
-        <category>Floyd-Warshall</category>
+        <category>knapsack</category>
         <category>BFS</category>
+        <category>Floyd-Warshall</category>
         <category>stack</category>
         <category>queue</category>
         <category>binary</category>
@@ -39,30 +39,30 @@
         <category>Closest Pair</category>
         <category>DNC</category>
         <category>dfs</category>
+        <category>topological sort</category>
+        <category>Coin Change</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
-        <category>topological sort</category>
-        <category>graph</category>
-        <category>Coin Change</category>
         <category>permutation</category>
+        <category>graph</category>
         <category>enumeration</category>
         <category>unordered set</category>
         <category>bellman</category>
-        <category>two pointers</category>
         <category>LIS</category>
         <category>LDS</category>
         <category>greedy</category>
+        <category>two pointers</category>
         <category>Minimum cost</category>
         <category>bfs</category>
         <category>Kadane&#39;s Algorithm</category>
         <category>articulation point</category>
         <category>bridge</category>
         <category>set</category>
-        <category>priority queue</category>
         <category>bcc</category>
-        <category>dijkstra</category>
         <category>prefix sum</category>
+        <category>priority queue</category>
+        <category>dijkstra</category>
         <category>brute force</category>
         <category>Convex Hull</category>
         <category>Andrew&#39;s Monotone Chain</category>
@@ -75,28 +75,28 @@
         <category>unordered_map</category>
         <category>list</category>
         <category>deque</category>
-        <category>date</category>
         <category>search</category>
+        <category>date</category>
         <category>LCM</category>
-        <category>Paper Reading</category>
-        <category>VR</category>
+        <category>Gobang</category>
         <category>A=B</category>
         <category>steam</category>
-        <category>LARP</category>
         <category>LeetCode</category>
-        <category>Gobang</category>
+        <category>tree</category>
+        <category>LARP</category>
+        <category>Paper Reading</category>
         <category>Information Security</category>
         <category>Big Data</category>
-        <category>tree</category>
+        <category>VR</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/UVa-10150-Doublets/</guid>
             <title>UVa 10150 - Doublets</title>
             <link>https://www.pinghenotes.com/UVa-10150-Doublets/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>string</category>
             <category>BFS</category>
@@ -411,13 +411,13 @@ C 的版本將字典排序後用二分搜尋來找&lt;/p&gt;
             <title>UVa 10405 - Longest Common Subsequence</title>
             <link>https://www.pinghenotes.com/UVa-10405-Longest-Common-Subsequence/</link>
             <category>C++</category>
+            <category>UVa</category>
+            <category>DP</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>string</category>
-            <category>DP</category>
             <pubDate>Wed, 23 Dec 2026 20:41:02 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10405-longest-common-subsequence&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10405-longest-common-subsequence&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/104/10405.pdf&#34;&gt;UVa 10405 - Longest Common Subsequence&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/problems/CPE251209/CPE251209-P5.uva10405.pdf&#34;&gt;CPE 2025/12/09 第五題&lt;/a&gt;&lt;/p&gt;
@@ -562,10 +562,10 @@ C 的版本將字典排序後用二分搜尋來找&lt;/p&gt;
             <title>UVa 417 - Word Index</title>
             <link>https://www.pinghenotes.com/UVa-417-Word-Index/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>math</category>
             <category>CPE</category>
             <category>string</category>
@@ -747,10 +747,10 @@ C 的版本將字典排序後用二分搜尋來找&lt;/p&gt;
             <title>UVa 272 - TeX Quotes</title>
             <link>https://www.pinghenotes.com/UVa-272-TeX-Quotes/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>string</category>
             <pubDate>Wed, 23 Dec 2026 20:30:06 +0800</pubDate>
@@ -861,10 +861,10 @@ C 的版本將字典排序後用二分搜尋來找&lt;/p&gt;
             <title>UVa 11713 - Abstract Names</title>
             <link>https://www.pinghenotes.com/UVa-11713-Abstract-Names/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>string</category>
             <pubDate>Wed, 23 Dec 2026 20:21:06 +0800</pubDate>
@@ -984,10 +984,10 @@ C 的版本將字典排序後用二分搜尋來找&lt;/p&gt;
             <title>UVa 10929 - You can say 11</title>
             <link>https://www.pinghenotes.com/UVa-10929-You-can-say-11/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>math</category>
             <category>CPE</category>
             <category>string</category>
@@ -1107,10 +1107,10 @@ C 的版本將字典排序後用二分搜尋來找&lt;/p&gt;
             <title>UVa 401 - Palindromes</title>
             <link>https://www.pinghenotes.com/UVa-401-Palindromes/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>string</category>
             <pubDate>Wed, 23 Dec 2026 20:11:06 +0800</pubDate>
@@ -1250,10 +1250,10 @@ C 的版本將字典排序後用二分搜尋來找&lt;/p&gt;
             <title>UVa 12602 - Nice Licence Plates</title>
             <link>https://www.pinghenotes.com/UVa-12602-Nice-Licence-Plates/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>math</category>
             <category>CPE</category>
             <category>string</category>
@@ -1363,10 +1363,10 @@ C 的版本將字典排序後用二分搜尋來找&lt;/p&gt;
             <title>UVa 11917 - Do Your Own Homework!</title>
             <link>https://www.pinghenotes.com/UVa-11917-Do-Your-Own-Homework/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>string</category>
             <category>map</category>
@@ -1520,10 +1520,10 @@ C 的版本將字典排序後用二分搜尋來找&lt;/p&gt;
             <title>UVa 1585 - Score</title>
             <link>https://www.pinghenotes.com/UVa-1585-Score/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>string</category>
             <category>simulation</category>
@@ -1647,10 +1647,10 @@ C 的版本將字典排序後用二分搜尋來找&lt;/p&gt;
             <title>UVa 409 - Excuses, Excuses!</title>
             <link>https://www.pinghenotes.com/UVa-409-Excuses-Excuses/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>string</category>
             <category>set</category>
@@ -1853,10 +1853,10 @@ C 的版本將字典排序後用二分搜尋來找&lt;/p&gt;
             <title>UVa 494 - Kindergarten Counting Game</title>
             <link>https://www.pinghenotes.com/UVa-494-Kindergarten-Counting-Game/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>string</category>
             <pubDate>Wed, 23 Dec 2026 20:00:05 +0800</pubDate>
@@ -1973,10 +1973,10 @@ C 的版本將字典排序後用二分搜尋來找&lt;/p&gt;
             <title>UVa 630 - Anagrams (II)</title>
             <link>https://www.pinghenotes.com/UVa-630-Anagrams-II/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>string</category>
             <category>sort</category>
@@ -2172,10 +2172,10 @@ C 的版本將字典排序後用二分搜尋來找&lt;/p&gt;
             <title>UVa 499 - What&#39;s The Frequency, Kenneth?</title>
             <link>https://www.pinghenotes.com/UVa-499-Whats-The-Frequency-Kenneth/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>string</category>
             <pubDate>Wed, 23 Dec 2026 19:50:08 +0800</pubDate>
@@ -2293,10 +2293,10 @@ C 的版本將字典排序後用二分搜尋來找&lt;/p&gt;
             <title>UVa 10082 - WERTYU</title>
             <link>https://www.pinghenotes.com/UVa-10082-WERTYU/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>string</category>
             <pubDate>Wed, 23 Dec 2026 19:50:05 +0800</pubDate>
@@ -2388,10 +2388,10 @@ C 的版本將字典排序後用二分搜尋來找&lt;/p&gt;
             <title>UVa 10062 - Tell me the frequencies!</title>
             <link>https://www.pinghenotes.com/UVa-10062-Tell-me-the-frequencies/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>string</category>
             <category>sort</category>
@@ -2545,10 +2545,10 @@ C 的版本將字典排序後用二分搜尋來找&lt;/p&gt;
             <title>UVa 455 - Periodic Strings</title>
             <link>https://www.pinghenotes.com/UVa-455-Periodic-Strings/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>string</category>
             <pubDate>Wed, 23 Dec 2026 19:50:02 +0800</pubDate>
@@ -2698,10 +2698,10 @@ C 的版本將字典排序後用二分搜尋來找&lt;/p&gt;
             <title>UVa 490 - Rotating Sentences</title>
             <link>https://www.pinghenotes.com/UVa-490-Rotating-Sentences/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>string</category>
             <category>array</category>
@@ -2828,10 +2828,10 @@ C 的版本將字典排序後用二分搜尋來找&lt;/p&gt;
             <title>UVa 12195 - Jingle Composing</title>
             <link>https://www.pinghenotes.com/UVa-12195-Jingle-Composing/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>string</category>
             <category>simulation</category>
@@ -2971,10 +2971,10 @@ C 的版本將字典排序後用二分搜尋來找&lt;/p&gt;
             <title>UVa 482 - Permutation Arrays</title>
             <link>https://www.pinghenotes.com/UVa-482-Permutation-Arrays/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>string</category>
             <category>array</category>
