@@ -8,67 +8,75 @@
         <pubDate>Thu, 05 Oct 2023 15:15:42 +0800</pubDate>
         <lastBuildDate>Thu, 05 Oct 2023 15:15:42 +0800</lastBuildDate>
         <category>C++</category>
-        <category>UVa</category>
-        <category>DP</category>
         <category>C</category>
         <category>Java</category>
         <category>Python 3</category>
+        <category>UVa</category>
+        <category>math</category>
+        <category>CPE</category>
         <category>graph</category>
         <category>BFS</category>
-        <category>CPE</category>
-        <category>math</category>
+        <category>DP</category>
         <category>搜尋</category>
         <category>string</category>
         <category>sort</category>
         <category>DFS</category>
         <category>geometry</category>
-        <category>simulation</category>
         <category>prime</category>
         <category>Josephus</category>
         <category>bit manipulation</category>
-        <category>array</category>
+        <category>simulation</category>
+        <category>greedy</category>
         <category>vector</category>
-        <category>probability</category>
-        <category>recursion</category>
-        <category>binary search</category>
         <category>knapsack</category>
-        <category>stack</category>
+        <category>bitwise</category>
+        <category>array</category>
+        <category>enumeration</category>
+        <category>probability</category>
         <category>queue</category>
+        <category>stack</category>
+        <category>gcd</category>
+        <category>recursion</category>
         <category>Floyd-Warshall</category>
+        <category>binary search</category>
+        <category>combinatorics</category>
         <category>binary</category>
         <category>map</category>
         <category>Closest Pair</category>
         <category>DNC</category>
+        <category>big number</category>
+        <category>Fibonacci</category>
         <category>topological sort</category>
         <category>Coin Change</category>
+        <category>tree</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
-        <category>enumeration</category>
-        <category>greedy</category>
         <category>permutation</category>
+        <category>MST</category>
+        <category>Prim</category>
+        <category>game theory</category>
         <category>unordered set</category>
         <category>bellman</category>
         <category>two pointers</category>
+        <category>prefix sum</category>
         <category>LIS</category>
         <category>LDS</category>
+        <category>union find</category>
         <category>Minimum cost</category>
+        <category>dijkstra</category>
+        <category>priority queue</category>
         <category>Kadane&#39;s Algorithm</category>
+        <category>merge sort</category>
         <category>articulation point</category>
         <category>bridge</category>
         <category>set</category>
-        <category>priority queue</category>
         <category>bcc</category>
-        <category>dijkstra</category>
-        <category>prefix sum</category>
         <category>brute force</category>
         <category>Convex Hull</category>
         <category>Andrew&#39;s Monotone Chain</category>
         <category>combination</category>
-        <category>bitwise</category>
-        <category>union find</category>
         <category>kruskcal</category>
-        <category>merge sort</category>
         <category>scc</category>
         <category>unordered_map</category>
         <category>list</category>
@@ -76,9 +84,9 @@
         <category>search</category>
         <category>date</category>
         <category>LCM</category>
+        <category>segment tree</category>
         <category>bitmask</category>
-        <category>tree</category>
-        <category>Gobang</category>
+        <category>BIT</category>
         <category>Paper Reading</category>
         <category>VR</category>
         <category>Information Security</category>
@@ -87,6 +95,7 @@
         <category>steam</category>
         <category>LeetCode</category>
         <category>LARP</category>
+        <category>Gobang</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/cpp-tutorial/Privacy-preserving-big-data-analytics-paper-reading/</guid>
             <title>【Privacy-preserving big data analytics - A comprehensive survey】 Paper Reading</title>
@@ -535,10 +544,10 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
             <title>CPE 歷屆試題與解答總整理｜UVa 題解、考古題搜尋與分類</title>
             <link>https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/</link>
             <category>C++</category>
-            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
+            <category>UVa</category>
             <category>CPE</category>
             <pubDate>Sun, 07 Feb 2021 20:56:50 +0800</pubDate>
             <description><![CDATA[ &lt;p&gt;這邊整理了我寫過的 CPE 歷屆考題跟 UVa 題解，原本只是想記錄一下自己解過哪些題目，結果越寫越多 XD&lt;/p&gt;
@@ -590,6 +599,8 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
 &lt;li&gt;&lt;a href=&#34;https://www.pinghenotes.com/UVa-10377-Maze-Traversal/&#34;&gt;UVa 10377 - Maze Traversal&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href=&#34;https://www.pinghenotes.com/UVa-10344-23-Out-of-5/&#34;&gt;UVa 10344 - 23 Out of 5&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href=&#34;https://www.pinghenotes.com/UVa-10130-SuperSale/&#34;&gt;UVa 10130 - SuperSale&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.pinghenotes.com/UVa-10104-Euclid-Problem/&#34;&gt;UVa 10104 - Euclid Problem&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.pinghenotes.com/UVa-10712-Count-the-Numbers/&#34;&gt;UVa 10712 - Count the Numbers&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;2026/10/06&lt;/strong&gt;&lt;/p&gt;
@@ -599,6 +610,8 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
 &lt;li&gt;&lt;a href=&#34;https://www.pinghenotes.com/UVa-10935-Throwing-cards-away-I/&#34;&gt;UVa 10935 - Throwing cards away I&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href=&#34;https://www.pinghenotes.com/UVa-10665-Diatribe-against-Pigeonholes/&#34;&gt;UVa 10665 - Diatribe against Pigeonholes&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href=&#34;https://www.pinghenotes.com/UVa-10125-Sumsets/&#34;&gt;UVa 10125 - Sumsets&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.pinghenotes.com/UVa-10436-Cheapest-way/&#34;&gt;UVa 10436 - Cheapest way&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.pinghenotes.com/UVa-10154-Weights-and-Measures/&#34;&gt;UVa 10154 - Weights and Measures&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;2026/05/26&lt;/strong&gt;&lt;/p&gt;
@@ -609,6 +622,8 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-11956-Brainfuck/&#34;&gt;UVa 11956 - Brainfuck&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-665-False-coin/&#34;&gt;UVa 665 - False coin&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-1062-Containers/&#34;&gt;UVa 1062 - Containers&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-297-Quadtrees/&#34;&gt;UVa 297 - Quadtrees&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-11481-Arrange-the-Numbers/&#34;&gt;UVa 11481 - Arrange the Numbers&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -620,6 +635,8 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-10226-Hardwood-Species/&#34;&gt;UVa 10226 - Hardwood Species&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-10365-Blocks/&#34;&gt;UVa 10365 - Blocks&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-11039-Building-designing/&#34;&gt;UVa 11039 - Building designing&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-11526-H-n/&#34;&gt;UVa 11526 - H(n)&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-12063-Zeros-and-Ones/&#34;&gt;UVa 12063 - Zeros and Ones&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -631,6 +648,8 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-706-LC-Display/&#34;&gt;UVa 706 - LC-Display&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-1203-Argus/&#34;&gt;UVa 1203 - Argus&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-10405-Longest-Common-Subsequence/&#34;&gt;UVa 10405 - Longest Common Subsequence&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-11806-Cheerleaders/&#34;&gt;UVa 11806 - Cheerleaders&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-1660-Cable-TV-Network/&#34;&gt;UVa 1660 - Cable TV Network&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -642,6 +661,8 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-673-Parentheses-Balance/&#34;&gt;UVa 673 - Parentheses Balance&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-417-Word-Index/&#34;&gt;UVa 417 - Word Index&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-907-Winterim-Backpacking-Trip/&#34;&gt;UVa 907 - Winterim Backpacking Trip&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-111-History-Grading/&#34;&gt;UVa 111 - History Grading&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-13211-Geonosis/&#34;&gt;UVa 13211 - Geonosis&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -653,6 +674,8 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-441-Lotto/&#34;&gt;UVa 441 - Lotto&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-543-Goldbachs-Conjecture/&#34;&gt;UVa 543 - Goldbach&#39;s Conjecture&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-357-Let-Me-Count-The-Ways/&#34;&gt;UVa 357 - Let Me Count The Ways&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-10740-Not-the-Best/&#34;&gt;UVa 10740 - Not the Best&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-1234-RACING/&#34;&gt;UVa 1234 - RACING&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -664,6 +687,8 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-10815-Andys-First-Dictionary/&#34;&gt;UVa 10815 - Andy&#39;s First Dictionary&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-13242-Pool-Filling/&#34;&gt;UVa 13242 - Pool Filling&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-12442-Forwarding-Emails/&#34;&gt;UVa 12442 - Forwarding Emails&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-10690-Expression-Again/&#34;&gt;UVa 10690 - Expression Again&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-13204-Count-these-Permutations/&#34;&gt;UVa 13204 - Count these Permutations&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -675,6 +700,8 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-10268-498-bis/&#34;&gt;UVa 10268 - 498-bis&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-10273-Eat-or-Not-to-Eat/&#34;&gt;UVa 10273 - Eat or Not to Eat?&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-10150-Doublets/&#34;&gt;UVa 10150 - Doublets&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-10626-Buying-Coke/&#34;&gt;UVa 10626 - Buying Coke&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-1657-Game/&#34;&gt;UVa 1657 - Game&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -686,6 +713,8 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-10110-Light-more-light/&#34;&gt;UVa 10110 - Light, more light&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-10539-Almost-Prime-Numbers/&#34;&gt;UVa 10539 - Almost Prime Numbers&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-10355-Superman/&#34;&gt;UVa 10355 - Superman&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-12882-City-Park/&#34;&gt;UVa 12882 - City Park&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-1371-Period/&#34;&gt;UVa 1371 - Period&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -697,6 +726,8 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-10908-Largest-Square/&#34;&gt;UVa 10908 - Largest Square&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-10858-Unique-Factorization/&#34;&gt;UVa 10858 - Unique Factorization&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-11518-Dominos-2/&#34;&gt;UVa 11518 - Dominos 2&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-941-Permutations/&#34;&gt;UVa 941 - Permutations&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-1292-Strategic-game/&#34;&gt;UVa 1292 - Strategic game&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -708,6 +739,8 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-11233-Deli-Deli/&#34;&gt;UVa 11233 - Deli Deli&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-1118-Binary-Stirling-Numbers/&#34;&gt;UVa 1118 - Binary Stirling Numbers&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-340-Master-Mind-Hints/&#34;&gt;UVa 340 - Master-Mind Hints&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-580-Critical-Mass/&#34;&gt;UVa 580 - Critical Mass&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-10229-Modular-Fibonacci/&#34;&gt;UVa 10229 - Modular Fibonacci&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -719,6 +752,7 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-10242-Fourth-Point/&#34;&gt;UVa 10242 - Fourth Point!!&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-12546-LCM-Pair-Sum/&#34;&gt;UVa 12546 - LCM Pair Sum&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-11121-Base-Negative-2/&#34;&gt;UVa 11121 - Base -2&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-12428-Enemy-At-The-Gates/&#34;&gt;UVa 12428 - Enemy At The Gates&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-10721-Bar-Codes/&#34;&gt;UVa 10721 - Bar Codes&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
@@ -731,6 +765,8 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-10161-Ant-on-a-Chessboard/&#34;&gt;UVa 10161 - Ant on a Chessboard&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-442-Matrix-Chain-Multiplication/&#34;&gt;UVa 442 - Matrix Chain Multiplication&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-1193-Radar-Installation/&#34;&gt;UVa 1193 - Radar Installation&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-10672-Marbles-on-a-tree/&#34;&gt;UVa 10672 - Marbles on a tree&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-11175-From-D-to-E-and-back/&#34;&gt;UVa 11175 - From D to E and back&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -742,6 +778,8 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-834-Continued-Fractions/&#34;&gt;UVa 834 - Continued Fractions&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-12455-Bars/&#34;&gt;UVa 12455 - Bars&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-512-Spreadsheet-Tracking/&#34;&gt;UVa 512 - Spreadsheet Tracking&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-828-Deciphering-Messages/&#34;&gt;UVa 828 - Deciphering Messages&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-1714-Keyboarding/&#34;&gt;UVa 1714 - Keyboarding&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -753,6 +791,8 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-13055-Inception/&#34;&gt;UVa 13055 - Inception&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-11240-Antimonotonicity/&#34;&gt;UVa 11240 - Antimonotonicity&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-160-Factors-and-Factorials/&#34;&gt;UVa 160 - Factors and Factorials&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-1366-Martian-Mining/&#34;&gt;UVa 1366 - Martian Mining&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-11624-Fire/&#34;&gt;UVa 11624 - Fire!&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -764,6 +804,8 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-10903-Rock-Paper-Scissors-Tournament/&#34;&gt;UVa 10903 - Rock-Paper-Scissors Tournament&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-10336-Rank-the-Languages/&#34;&gt;UVa 10336 - Rank the Languages&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-300-Maya-Calendar/&#34;&gt;UVa 300 - Maya Calendar&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-11584-Partitioning-by-Palindromes/&#34;&gt;UVa 11584 - Partitioning by Palindromes&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-10635-Prince-and-Princess/&#34;&gt;UVa 10635 - Prince and Princess&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -774,6 +816,8 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-11219-How-old-are-you/&#34;&gt;UVa 11219 - How old are you?&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-11957-Checkers/&#34;&gt;UVa 11957 - Checkers&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-815-Flooded/&#34;&gt;UVa 815 - Flooded!&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-10397-Connect-the-Campus/&#34;&gt;UVa 10397 - Connect the Campus&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-437-The-Tower-of-Babylon/&#34;&gt;UVa 437 - The Tower of Babylon&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -785,6 +829,8 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-12592-Slogan-Learning-of-Princess/&#34;&gt;UVa 12592 - Slogan Learning of Princess&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-1640-The-Counting-Problem/&#34;&gt;UVa 1640 - The Counting Problem&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-108-Maximum-Sum/&#34;&gt;UVa 108 - Maximum Sum&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-674-Coin-Change/&#34;&gt;UVa 674 - Coin Change&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-1101-To-Add-or-to-Multiply/&#34;&gt;UVa 1101 - To Add or to Multiply&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -807,6 +853,7 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
 &lt;li&gt;&lt;a href=&#34;https://www.pinghenotes.com/UVa-11078-Open-Credit-System/&#34;&gt;UVa 11078 - Open Credit System&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href=&#34;https://www.pinghenotes.com/UVa-10800-Not-That-Kind-of-Graph/&#34;&gt;UVa 10800 - Not That Kind of Graph&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href=&#34;https://www.pinghenotes.com/UVa-11792-Krochanska-is-Here/&#34;&gt;UVa 11792 - Krochanska is Here&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.pinghenotes.com/UVa-12911-Subset-sum/&#34;&gt;UVa 12911 - Subset sum&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;2021/10/19&lt;/strong&gt;&lt;/p&gt;
@@ -817,6 +864,8 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-12970-Alcoholic-Pilots/&#34;&gt;UVa 12970 - Alcoholic Pilots&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-12869-Zeroes/&#34;&gt;UVa 12869 - Zeroes&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-380-Call-Forwarding/&#34;&gt;UVa 380 - Call Forwarding&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-11258-String-Partition/&#34;&gt;UVa 11258 - String Partition&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-437-The-Tower-of-Babylon/&#34;&gt;UVa 437 - The Tower of Babylon&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -828,6 +877,7 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
 &lt;li&gt;&lt;a href=&#34;https://www.pinghenotes.com/UVa-11489-Integer-Game/&#34;&gt;UVa 11489 - Integer Game&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href=&#34;https://www.pinghenotes.com/UVa-12218-An-Industrial-Spy/&#34;&gt;UVa 12218 - An Industrial Spy&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href=&#34;https://www.pinghenotes.com/UVa-11495-Bubbles-and-Buckets/&#34;&gt;UVa 11495 - Bubbles and Buckets&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.pinghenotes.com/UVa-709-Formatting-Text/&#34;&gt;UVa 709 - Formatting Text&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;2020/12/22&lt;/strong&gt;&lt;/p&gt;
@@ -861,6 +911,7 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-855-Lunch-in-Grid-City/&#34;&gt;UVa 855 - Lunch in Grid City&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-10191-Longest-Nap/&#34;&gt;UVa 10191 - Longest Nap&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-10130-SuperSale/&#34;&gt;UVa 10130 - SuperSale&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-10583-Ubiquitous-Religions/&#34;&gt;UVa 10583 - Ubiquitous Religions&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -872,6 +923,8 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-1237-Expert-Enough/&#34;&gt;UVa 1237 - Expert Enough?&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-12918-Lucky-Thief/&#34;&gt;UVa 12918 - Lucky Thief&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-1316-Supermarket/&#34;&gt;UVa 1316 - Supermarket&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-11730-Number-Transformation/&#34;&gt;UVa 11730 - Number Transformation&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-11284-Shopping-Trip/&#34;&gt;UVa 11284 - Shopping Trip&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -883,6 +936,8 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-12820-Cool-Word/&#34;&gt;UVa 12820 - Cool Word&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-10010-Where-s-Waldorf/&#34;&gt;UVa 10010 - Where&#39;s Waldorf?&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-13257-License-Plates/&#34;&gt;UVa 13257 - License Plates&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-544-Heavy-Cargo/&#34;&gt;UVa 544 - Heavy Cargo&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-11987-Almost-Union-Find/&#34;&gt;UVa 11987 - Almost Union-Find&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -894,6 +949,7 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-10813-Traditional-BINGO/&#34;&gt;UVa 10813 - Traditional BINGO&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-255-Correct-Move/&#34;&gt;UVa 255 - Correct Move&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-679-Dropping-Balls/&#34;&gt;UVa 679 - Dropping Balls&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-10036-Divisibility/&#34;&gt;UVa 10036 - Divisibility&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-11456-Trainsorting/&#34;&gt;UVa 11456 - Trainsorting&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
@@ -906,6 +962,8 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-10221-Satellites/&#34;&gt;UVa 10221 - Satellites&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-846-Steps/&#34;&gt;UVa 846 - Steps&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-1056-Degrees-of-Separation/&#34;&gt;UVa 1056 - Degrees of Separation&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-10810-Ultra-QuickSort/&#34;&gt;UVa 10810 - Ultra-QuickSort&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-12096-The-SetStack-Computer/&#34;&gt;UVa 12096 - The SetStack Computer&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -918,6 +976,7 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-10530-Guessing-Game/&#34;&gt;UVa 10530 - Guessing Game&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-1207-AGTC/&#34;&gt;UVa 1207 - AGTC&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-11747-Heavy-Cycle-Edges/&#34;&gt;UVa 11747 - Heavy Cycle Edges&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-10603-Fill/&#34;&gt;UVa 10603 - Fill&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -929,6 +988,8 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-10101-Bangla-Numbers/&#34;&gt;UVa 10101 - Bangla Numbers&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-294-Divisors/&#34;&gt;UVa 294 - Divisors&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-1262-Password/&#34;&gt;UVa 1262 - Password&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-12385-Interesting-Sequences/&#34;&gt;UVa 12385 - Interesting Sequences&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-12041-BFS-Binary-Fibonacci-String/&#34;&gt;UVa 12041 - BFS (Binary Fibonacci String)&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -940,6 +1001,8 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-145-Gondwanaland-Telecom/&#34;&gt;UVa 145 - Gondwanaland Telecom&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-11157-Dynamic-Frog/&#34;&gt;UVa 11157 - Dynamic Frog&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-13185-DPA-Numbers-I/&#34;&gt;UVa 13185 - DPA Numbers I&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-12208-How-Many-Ones-Needed/&#34;&gt;UVa 12208 - How Many Ones Needed?&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-10364-Square/&#34;&gt;UVa 10364 - Square&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -951,6 +1014,8 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-11321-Sort-Sort-And-Sort/&#34;&gt;UVa 11321 - Sort! Sort!! And Sort!!!&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-686-Goldbach-s-Conjecture-II/&#34;&gt;UVa 686 - Goldbach&#39;s Conjecture (II)&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-514-Rails/&#34;&gt;UVa 514 - Rails&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-11908-Skyscraper/&#34;&gt;UVa 11908 - Skyscraper&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-12532-Interval-Product/&#34;&gt;UVa 12532 - Interval Product&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -962,6 +1027,8 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-118-Mutant-Flatworld-Explorers/&#34;&gt;UVa 118 - Mutant Flatworld Explorers&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-1730-Sum-of-MSLCM/&#34;&gt;UVa 1730 - Sum of MSLCM&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-10004-Bicoloring/&#34;&gt;UVa 10004 - Bicoloring&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-10664-Luggage/&#34;&gt;UVa 10664 - Luggage&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-11085-Back-to-the-8-Queens/&#34;&gt;UVa 11085 - Back to the 8-Queens&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -973,6 +1040,8 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-11233-Deli-Deli/&#34;&gt;UVa 11233 - Deli Deli&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-10142-Australian-Voting/&#34;&gt;UVa 10142 - Australian Voting&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-12382-Grid-of-Lamps/&#34;&gt;UVa 12382 - Grid of Lamps&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-10074-Take-the-Land/&#34;&gt;UVa 10074 - Take the Land&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-437-The-Tower-of-Babylon/&#34;&gt;UVa 437 - The Tower of Babylon&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -984,6 +1053,8 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-13190-Rockabye-Tobby/&#34;&gt;UVa 13190 - Rockabye Tobby&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-696-How-Many-Knights/&#34;&gt;UVa 696 - How Many Knights&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-11264-Coin-Collector/&#34;&gt;UVa 11264 - Coin Collector&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-532-Dungeon-Master/&#34;&gt;UVa 532 - Dungeon Master&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-12223-Moving-to-Nuremberg/&#34;&gt;UVa 12223 - Moving to Nuremberg&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -995,6 +1066,8 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-10056-What-is-the-Probability/&#34;&gt;UVa 10056 - What is the Probability?&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-1200-A-DP-Problem/&#34;&gt;UVa 1200 - A DP Problem&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-12797-Letters/&#34;&gt;UVa 12797 - Letters&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-1208-Oreon/&#34;&gt;UVa 1208 - Oreon&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-1513-Movie-collection/&#34;&gt;UVa 1513 - Movie collection&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -1006,6 +1079,8 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-496-Simply-Subsets/&#34;&gt;UVa 496 - Simply Subsets&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-993-Product-of-Digits/&#34;&gt;UVa 993 - Product of Digits&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-11067-Little-Red-Riding-Hood/&#34;&gt;UVa 11067 - Little Red Riding Hood&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-122-Trees-on-the-level/&#34;&gt;UVa 122 - Trees on the level&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-1650-Number-String/&#34;&gt;UVa 1650 - Number String&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -1018,6 +1093,7 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-1644-Prime-Gap/&#34;&gt;UVa 1644 - Prime Gap&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-10066-The-Twin-Towers/&#34;&gt;UVa 10066 - The Twin Towers&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-10721-Bar-Codes/&#34;&gt;UVa 10721 - Bar Codes&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-11401-Triangle-Counting/&#34;&gt;UVa 11401 - Triangle Counting&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -1029,6 +1105,8 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-10415-Eb-Alto-Saxophone-Player/&#34;&gt;UVa 10415 - Eb Alto Saxophone Player&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-11344-The-Huge-One/&#34;&gt;UVa 11344 - The Huge One&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-12694-Meeting-Room-Arrangement/&#34;&gt;UVa 12694 - Meeting Room Arrangement&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-439-Knight-Moves/&#34;&gt;UVa 439 - Knight Moves&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-11624-Fire/&#34;&gt;UVa 11624 - Fire!&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -1040,6 +1118,8 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-948-Fibonaccimal-Base/&#34;&gt;UVa 948 - Fibonaccimal Base&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-10200-Prime-Time/&#34;&gt;UVa 10200 - Prime Time&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-11995-I-Can-Guess-the-Data-Structure/&#34;&gt;UVa 11995 - I Can Guess the Data Structure!&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-10025-The-1-2-n-k-problem/&#34;&gt;UVa 10025 - The ? 1 ? 2 ? ... ? n = k problem&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-11472-Beautiful-Numbers/&#34;&gt;UVa 11472 - Beautiful Numbers&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -1051,6 +1131,8 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-10062-Tell-me-the-frequencies/&#34;&gt;UVa 10062 - Tell me the frequencies!&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-406-Prime-Cuts/&#34;&gt;UVa 406 - Prime Cuts&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-10106-Product/&#34;&gt;UVa 10106 - Product&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-10026-Shoemakers-Problem/&#34;&gt;UVa 10026 - Shoemaker&#39;s Problem&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-10032-Tug-of-War/&#34;&gt;UVa 10032 - Tug of War&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -1062,6 +1144,8 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-706-LC-Display/&#34;&gt;UVa 706 - LC-Display&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-10382-Watering-Grass/&#34;&gt;UVa 10382 - Watering Grass&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-748-Exponentiation/&#34;&gt;UVa 748 - Exponentiation&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-10533-Digit-Primes/&#34;&gt;UVa 10533 - Digit Primes&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-11003-Boxes/&#34;&gt;UVa 11003 - Boxes&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -1071,6 +1155,10 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;1&#34;&gt;&lt;a href=&#34;/UVa-455-Periodic-Strings/&#34;&gt;UVa 455 - Periodic Strings&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-490-Rotating-Sentences/&#34;&gt;UVa 490 - Rotating Sentences&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-11389-The-Bus-Driver-Problem/&#34;&gt;UVa 11389 - The Bus Driver Problem&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-967-Circular/&#34;&gt;UVa 967 - Circular&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-378-Intersecting-Lines/&#34;&gt;UVa 378 - Intersecting Lines&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-1632-Alibaba/&#34;&gt;UVa 1632 - Alibaba&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-240-Variable-Radix-Huffman-Encoding/&#34;&gt;UVa 240 - Variable Radix Huffman Encoding&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -1080,6 +1168,10 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;1&#34;&gt;&lt;a href=&#34;/UVa-1585-Score/&#34;&gt;UVa 1585 - Score&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-10474-Where-is-the-Marble/&#34;&gt;UVa 10474 - Where is the Marble?&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-10908-Largest-Square/&#34;&gt;UVa 10908 - Largest Square&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-540-Team-Queue/&#34;&gt;UVa 540 - Team Queue&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-536-Tree-Recovery/&#34;&gt;UVa 536 - Tree Recovery&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-10369-Arctic-Network/&#34;&gt;UVa 10369 - Arctic Network&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-714-Copying-Books/&#34;&gt;UVa 714 - Copying Books&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -1089,6 +1181,10 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;1&#34;&gt;&lt;a href=&#34;/UVa-591-Box-of-Bricks/&#34;&gt;UVa 591 - Box of Bricks&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-10922-2-the-9s/&#34;&gt;UVa 10922 - 2 the 9s&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-409-Excuses-Excuses/&#34;&gt;UVa 409 - Excuses, Excuses!&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-11538-Chess-Queen/&#34;&gt;UVa 11538 - Chess Queen&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-534-Frogger/&#34;&gt;UVa 534 - Frogger&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-242-Stamps-and-Envelope-Size/&#34;&gt;UVa 242 - Stamps and Envelope Size&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-302-Johns-trip/&#34;&gt;UVa 302 - John&#39;s trip&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -1098,6 +1194,9 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;1&#34;&gt;&lt;a href=&#34;/UVa-494-Kindergarten-Counting-Game/&#34;&gt;UVa 494 - Kindergarten Counting Game&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-11054-Wine-trading-in-Gergovia/&#34;&gt;UVa 11054 - Wine trading in Gergovia&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-11005-Cheapest-Base/&#34;&gt;UVa 11005 - Cheapest Base&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-337-Interpreting-Control-Sequences/&#34;&gt;UVa 337 - Interpreting Control Sequences&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-397-Equation-Elation/&#34;&gt;UVa 397 - Equation Elation&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-798-Tile-Puzzle/&#34;&gt;UVa 798 - Tile Puzzle&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/Uva-820-Internet-Bandwidth/&#34;&gt;UVa 820 - Internet Bandwidth&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
@@ -1108,6 +1207,10 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;1&#34;&gt;&lt;a href=&#34;/UVa-579-ClockHands/&#34;&gt;UVa 579 - ClockHands&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-10409-Die-Game/&#34;&gt;UVa 10409 - Die Game&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-630-Anagrams-II/&#34;&gt;UVa 630 - Anagrams (II)&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-10763-Foreign-Exchange/&#34;&gt;UVa 10763 - Foreign Exchange&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-10407-Simple-division/&#34;&gt;UVa 10407 - Simple division&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-501-Black-Box/&#34;&gt;UVa 501 - Black Box&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-753-A-Plug-for-UNIX/&#34;&gt;UVa 753 - A Plug for UNIX&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -1117,7 +1220,10 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;1&#34;&gt;&lt;a href=&#34;/UVa-10783-Odd-Sum/&#34;&gt;UVa 10783 - Odd Sum&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-141-The-Spot-Game/&#34;&gt;UVa 141 - The Spot Game&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-105-The-Skyline-Problem/&#34;&gt;UVa 105 - The Skyline Problem&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-516-Prime-Land/&#34;&gt;UVa 516 - Prime Land&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-11039-Building-designing/&#34;&gt;UVa 11039 - Building designing&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-10099-The-Tourist-Guide/&#34;&gt;UVa 10099 - The Tourist Guide&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-1101-To-Add-or-to-Multiply/&#34;&gt;UVa 1101 - To Add or to Multiply&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -1127,6 +1233,8 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;1&#34;&gt;&lt;a href=&#34;/UVa-10931-Parity/&#34;&gt;UVa 10931 - Parity&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-406-Prime-Cuts/&#34;&gt;UVa 406 - Prime Cuts&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-401-Palindromes/&#34;&gt;UVa 401 - Palindromes&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-11040-Add-bricks-in-the-wall/&#34;&gt;UVa 11040 - Add bricks in the wall&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-11094-Continents/&#34;&gt;UVa 11094 - Continents&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-929-Number-Maze/&#34;&gt;UVa 929 - Number Maze&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-315-Network/&#34;&gt;UVa 315 - Network&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
@@ -1138,6 +1246,10 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;1&#34;&gt;&lt;a href=&#34;/UVa-12602-Nice-Licence-Plates/&#34;&gt;UVa 12602 - Nice Licence Plates&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-10235-Simply-Emirp/&#34;&gt;UVa 10235 - Simply Emirp&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-11917-Do-Your-Own-Homework/&#34;&gt;UVa 11917 - Do Your Own Homework!&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-10666-The-Eurocup-is-Here/&#34;&gt;UVa 10666 - The Eurocup is Here!&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-657-The-Die-is-Cast/&#34;&gt;UVa 657 - The Die is Cast&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-12654-Patches/&#34;&gt;UVa 12654 - Patches&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-288-Arithmetic-Operations-With-Large-Integers/&#34;&gt;UVa 288 - Arithmetic Operations With Large Integers&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -1147,6 +1259,10 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;1&#34;&gt;&lt;a href=&#34;/UVa-10190-Divide-But-Not-Quite-Conquer/&#34;&gt;UVa 10190 - Divide, But Not Quite Conquer!&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-264-Count-on-Cantor/&#34;&gt;UVa 264 - Count on Cantor&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-10018-Reverse-and-Add/&#34;&gt;UVa 10018 - Reverse and Add&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-612-DNA-Sorting/&#34;&gt;UVa 612 - DNA Sorting&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-151-Power-Crisis/&#34;&gt;UVa 151 - Power Crisis&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-11336-DRM/&#34;&gt;UVa 11336 - DRM&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-10309-Turn-the-Lights-Off/&#34;&gt;UVa 10309 - Turn the Lights Off&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -1156,7 +1272,10 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;1&#34;&gt;&lt;a href=&#34;/UVa-10019-Funny-Encryption-Method/&#34;&gt;UVa 10019 - Funny Encryption Method&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-12503-Robot-Instructions/&#34;&gt;UVa 12503 - Robot Instructions&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-11639-Guard-the-Land/&#34;&gt;UVa 11639 - Guard the Land&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-11475-Extend-to-Palindrome/&#34;&gt;UVa 11475 - Extend to Palindrome&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-245-Uncompress/&#34;&gt;UVa 245 - Uncompress&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-10954-Add-All/&#34;&gt;UVa 10954 - Add All&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-10090-Marbles/&#34;&gt;UVa 10090 - Marbles&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -1167,6 +1286,9 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-494-Kindergarten-Counting-Game/&#34;&gt;UVa 494 - Kindergarten Counting Game&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-737-Gleaming-the-Cubes/&#34;&gt;UVa 737 - Gleaming the Cubes&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-10633-Rare-Easy-Problem/&#34;&gt;UVa 10633 - Rare Easy Problem&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-722-Lakes/&#34;&gt;UVa 722 - Lakes&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-10308-Roads-in-the-North/&#34;&gt;UVa 10308 - Roads in the North&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-10296-Jogging-Trails/&#34;&gt;UVa 10296 - Jogging Trails&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -1177,6 +1299,9 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-12439-February-29/&#34;&gt;UVa 12439 - February 29&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-10038-Jolly-Jumpers/&#34;&gt;UVa 10038 - Jolly Jumpers&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-821-Page-Hopping/&#34;&gt;UVa 821 - Page Hopping&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-1210-Sum-of-Consecutive-Prime-Numbers/&#34;&gt;UVa 1210 - Sum of Consecutive Prime Numbers&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-10905-Childrens-Game/&#34;&gt;UVa 10905 - Children&#39;s Game&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-10162-Last-Digit/&#34;&gt;UVa 10162 - Last Digit&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -1186,7 +1311,10 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;1&#34;&gt;&lt;a href=&#34;/UVa-11713-Abstract-Names/&#34;&gt;UVa 11713 - Abstract Names&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-10170-The-Hotel-with-Infinite-Rooms/&#34;&gt;UVa 10170 - The Hotel with Infinite Rooms&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-10050-Hartals/&#34;&gt;UVa 10050 - Hartals&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-10193-All-You-Need-Is-Love/&#34;&gt;UVa 10193 - All You Need Is Love&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-11286-Conformity/&#34;&gt;UVa 11286 - Conformity&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-12335-Lexicographic-Order/&#34;&gt;UVa 12335 - Lexicographic Order&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-166-Making-Change/&#34;&gt;UVa 166 - Making Change&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -1196,6 +1324,10 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;1&#34;&gt;&lt;a href=&#34;/UVa-11063-B2-Sequence/&#34;&gt;UVa 11063 - B2-Sequence&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-12149-Feynman/&#34;&gt;UVa 12149 - Feynman&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-118-Mutant-Flatworld-Explorers/&#34;&gt;UVa 118 - Mutant Flatworld Explorers&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-10684-The-jackpot/&#34;&gt;UVa 10684 - The jackpot&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-10718-Bit-Mask/&#34;&gt;UVa 10718 - Bit Mask&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-10700-Camel-trading/&#34;&gt;UVa 10700 - Camel trading&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-10404-Bachets-Game/&#34;&gt;UVa 10404 - Bachet&#39;s Game&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -1205,6 +1337,10 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;1&#34;&gt;&lt;a href=&#34;/UVa-11005-Cheapest-Base/&#34;&gt;UVa 11005 - Cheapest Base&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-11001-Necklace/&#34;&gt;UVa 11001 - Necklace&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-10908-Largest-Square/&#34;&gt;UVa 10908 - Largest Square&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-10020-Minimal-Coverage/&#34;&gt;UVa 10020 - Minimal Coverage&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-495-Fibonacci-Freeze/&#34;&gt;UVa 495 - Fibonacci Freeze&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-10042-Smith-Numbers/&#34;&gt;UVa 10042 - Smith Numbers&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-719-Glass-Beads/&#34;&gt;UVa 719 - Glass Beads&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -1215,6 +1351,9 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-10929-You-can-say-11/&#34;&gt;UVa 10929 - You can say 11&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-12019-Doom-s-Day-Algorithm/&#34;&gt;UVa 12019 - Doom&#39;s Day Algorithm&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-299-Train-Swapping/&#34;&gt;UVa 299 - Train Swapping&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-572-Oil-Deposits/&#34;&gt;UVa 572 - Oil Deposits&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-11030-Predator-II/&#34;&gt;UVa 11030 - Predator II&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-10254-The-Priest-Mathematician/&#34;&gt;UVa 10254 - The Priest Mathematician&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -1224,6 +1363,9 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;1&#34;&gt;&lt;a href=&#34;/UVa-10642-Can-You-Solve-It/&#34;&gt;UVa 10642 - Can You Solve It&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-10008-Whats-Cryptanalysis/&#34;&gt;UVa 10008 - What&#39;s Cryptanalysis?&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-256-Quirksome-Squares/&#34;&gt;UVa 256 - Quirksome Squares&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-151-Power-Crisis/&#34;&gt;UVa 151 - Power Crisis&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-10137-The-Trip/&#34;&gt;UVa 10137 - The Trip&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-10177-2-3-4-D-Sqr-Rects-Cubes-Boxes/&#34;&gt;UVa 10177 - (2/3/4)-D Sqr/Rects/Cubes/Boxes?&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-10534-Wavio-Sequence/&#34;&gt;UVa 10534 - Wavio Sequence&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
@@ -1234,6 +1376,10 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;1&#34;&gt;&lt;a href=&#34;/UVa-10035-Primary-Arithmetic/&#34;&gt;UVa 10035 - Primary Arithmetic&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-272-TeX-Quotes/&#34;&gt;UVa 272 - TeX Quotes&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-476-Points-in-Figures-Rectangles/&#34;&gt;UVa 476 - Points in Figures: Rectangles&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-374-Big-Mod/&#34;&gt;UVa 374 - Big Mod&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-10104-Euclid-Problem/&#34;&gt;UVa 10104 - Euclid Problem&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-532-Dungeon-Master/&#34;&gt;UVa 532 - Dungeon Master&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;7&#34;&gt;&lt;a href=&#34;/UVa-147-Dollars/&#34;&gt;UVa 147 - Dollars&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -1245,6 +1391,7 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-10465-Homer-Simpson/&#34;&gt;UVa 10465 - Homer Simpson&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-10035-Primary-Arithmetic/&#34;&gt;UVa 10035 - Primary Arithmetic&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-10125-Sumsets/&#34;&gt;UVa 10125 - Sumsets&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-10856-Recover-Factorial/&#34;&gt;UVa 10856 - Recover Factorial&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
 &lt;hr /&gt;
@@ -1254,6 +1401,7 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;1&#34;&gt;&lt;a href=&#34;/UVa-11286-Conformity/&#34;&gt;UVa 11286 - Conformity&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-10107-What-is-the-Median/&#34;&gt;UVa 10107 - What is the Median?&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-10176-Ocean-Deep-Make-it-shallow/&#34;&gt;UVa 10176 - Ocean Deep! - Make it shallow!!&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-10617-Again-Palindromes/&#34;&gt;UVa 10617 - Again Palindromes&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-10415-Eb-Alto-Saxophone-Player/&#34;&gt;UVa 10415 - Eb Alto Saxophone Player&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
@@ -1264,6 +1412,9 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
   &lt;li value=&#34;1&#34;&gt;&lt;a href=&#34;/UVa-100-The-3n-1-problem/&#34;&gt;UVa 100 - The 3n + 1 problem&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;2&#34;&gt;&lt;a href=&#34;/UVa-10012-How-Big-Is-It/&#34;&gt;UVa 10012 - How Big Is It?&lt;/a&gt;&lt;/li&gt;
   &lt;li value=&#34;3&#34;&gt;&lt;a href=&#34;/UVa-10015-Joseph-s-Cousin/&#34;&gt;UVa 10015 - Joseph&#39;s Cousin&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;4&#34;&gt;&lt;a href=&#34;/UVa-10664-Luggage/&#34;&gt;UVa 10664 - Luggage&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;5&#34;&gt;&lt;a href=&#34;/UVa-10085-The-Most-Distant-State/&#34;&gt;UVa 10085 - The Most Distant State&lt;/a&gt;&lt;/li&gt;
+  &lt;li value=&#34;6&#34;&gt;&lt;a href=&#34;/UVa-10579-Fibonacci-Numbers/&#34;&gt;UVa 10579 - Fibonacci Numbers&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/p&gt;
  ]]></description>
