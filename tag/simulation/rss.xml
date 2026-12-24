@@ -8,30 +8,30 @@
         <pubDate>Wed, 23 Dec 2026 21:58:05 +0800</pubDate>
         <lastBuildDate>Wed, 23 Dec 2026 21:58:05 +0800</lastBuildDate>
         <category>C++</category>
+        <category>UVa</category>
+        <category>DP</category>
         <category>C</category>
         <category>Java</category>
         <category>Python 3</category>
-        <category>UVa</category>
-        <category>math</category>
-        <category>CPE</category>
-        <category>DP</category>
         <category>graph</category>
         <category>BFS</category>
+        <category>CPE</category>
+        <category>math</category>
         <category>搜尋</category>
         <category>string</category>
+        <category>sort</category>
         <category>DFS</category>
         <category>geometry</category>
+        <category>simulation</category>
         <category>prime</category>
         <category>Josephus</category>
-        <category>sort</category>
         <category>bit manipulation</category>
-        <category>simulation</category>
         <category>array</category>
         <category>vector</category>
         <category>probability</category>
         <category>recursion</category>
-        <category>knapsack</category>
         <category>binary search</category>
+        <category>knapsack</category>
         <category>stack</category>
         <category>queue</category>
         <category>Floyd-Warshall</category>
@@ -39,14 +39,14 @@
         <category>map</category>
         <category>Closest Pair</category>
         <category>DNC</category>
-        <category>Coin Change</category>
         <category>topological sort</category>
+        <category>Coin Change</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
-        <category>permutation</category>
         <category>enumeration</category>
         <category>greedy</category>
+        <category>permutation</category>
         <category>unordered set</category>
         <category>bellman</category>
         <category>two pointers</category>
@@ -78,13 +78,13 @@
         <category>LCM</category>
         <category>bitmask</category>
         <category>tree</category>
+        <category>Gobang</category>
         <category>Paper Reading</category>
         <category>VR</category>
         <category>Information Security</category>
         <category>Big Data</category>
         <category>A=B</category>
         <category>steam</category>
-        <category>Gobang</category>
         <category>LeetCode</category>
         <category>LARP</category>
         <item>
@@ -92,10 +92,10 @@
             <title>UVa 10142 - Australian Voting</title>
             <link>https://www.pinghenotes.com/UVa-10142-Australian-Voting/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>string</category>
             <category>simulation</category>
@@ -378,10 +378,10 @@
             <title>UVa 255 - Correct Move</title>
             <link>https://www.pinghenotes.com/UVa-255-Correct-Move/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>simulation</category>
             <pubDate>Wed, 23 Dec 2026 21:46:08 +0800</pubDate>
@@ -553,10 +553,10 @@
             <title>UVa 679 - Dropping Balls</title>
             <link>https://www.pinghenotes.com/UVa-679-Dropping-Balls/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>simulation</category>
             <category>tree</category>
@@ -692,10 +692,10 @@
             <title>UVa 10530 - Guessing Game</title>
             <link>https://www.pinghenotes.com/UVa-10530-Guessing-Game/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>simulation</category>
             <pubDate>Wed, 23 Dec 2026 21:46:04 +0800</pubDate>
@@ -819,10 +819,10 @@
             <title>UVa 815 - Flooded!</title>
             <link>https://www.pinghenotes.com/UVa-815-Flooded/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>sort</category>
             <category>simulation</category>
@@ -995,10 +995,10 @@
             <title>UVa 380 - Call Forwarding</title>
             <link>https://www.pinghenotes.com/UVa-380-Call-Forwarding/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>simulation</category>
             <pubDate>Wed, 23 Dec 2026 21:17:04 +0800</pubDate>
@@ -1217,10 +1217,10 @@
             <title>UVa 10191 - Longest Nap</title>
             <link>https://www.pinghenotes.com/UVa-10191-Longest-Nap/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>simulation</category>
             <category>array</category>
@@ -1424,10 +1424,10 @@
             <title>UVa 512 - Spreadsheet Tracking</title>
             <link>https://www.pinghenotes.com/UVa-512-Spreadsheet-Tracking/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>simulation</category>
             <category>array</category>
@@ -1769,10 +1769,10 @@
             <title>UVa 300 - Maya Calendar</title>
             <link>https://www.pinghenotes.com/UVa-300-Maya-Calendar/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>simulation</category>
             <category>date</category>
@@ -1909,12 +1909,12 @@
             <title>UVa 10273 - Eat or Not to Eat?</title>
             <link>https://www.pinghenotes.com/UVa-10273-Eat-or-Not-to-Eat/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <category>simulation</category>
             <pubDate>Wed, 23 Dec 2026 20:54:07 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10273-eat-or-not-to-eat&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10273-eat-or-not-to-eat&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/102/10273.pdf&#34;&gt;UVa 10273 - Eat or Not to Eat?&lt;/a&gt;&lt;/h2&gt;
@@ -2163,10 +2163,10 @@
             <title>UVa 340 - Master-Mind Hints</title>
             <link>https://www.pinghenotes.com/UVa-340-Master-Mind-Hints/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>simulation</category>
             <category>array</category>
@@ -2361,10 +2361,10 @@
             <title>UVa 665 - False coin</title>
             <link>https://www.pinghenotes.com/UVa-665-False-coin/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>simulation</category>
             <category>enumeration</category>
@@ -2587,10 +2587,10 @@
             <title>UVa 12503 - Robot Instructions</title>
             <link>https://www.pinghenotes.com/UVa-12503-Robot-Instructions/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>simulation</category>
             <category>array</category>
@@ -2747,10 +2747,10 @@
             <title>UVa 141 - The Spot Game</title>
             <link>https://www.pinghenotes.com/UVa-141-The-Spot-Game/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>simulation</category>
             <category>set</category>
@@ -2980,10 +2980,10 @@
             <title>UVa 105 - The Skyline Problem</title>
             <link>https://www.pinghenotes.com/UVa-105-The-Skyline-Problem/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>simulation</category>
             <category>array</category>
@@ -3125,12 +3125,12 @@
             <title>UVa 264 - Count on Cantor</title>
             <link>https://www.pinghenotes.com/UVa-264-Count-on-Cantor/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <category>simulation</category>
             <pubDate>Wed, 23 Dec 2026 20:11:02 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-264-count-on-cantor&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-264-count-on-cantor&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/2/264.pdf&#34;&gt;UVa 264 - Count on Cantor&lt;/a&gt;&lt;/h2&gt;
@@ -3261,12 +3261,12 @@
             <title>UVa 10018 - Reverse and Add</title>
             <link>https://www.pinghenotes.com/UVa-10018-Reverse-and-Add/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <category>simulation</category>
             <pubDate>Wed, 23 Dec 2026 20:11:01 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10018-reverse-and-add&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10018-reverse-and-add&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/100/10018.pdf&#34;&gt;UVa 10018 - Reverse and Add&lt;/a&gt;&lt;/h2&gt;
@@ -3413,10 +3413,10 @@
             <title>UVa 1585 - Score</title>
             <link>https://www.pinghenotes.com/UVa-1585-Score/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>string</category>
             <category>simulation</category>
@@ -3540,10 +3540,10 @@
             <title>UVa 11764 - Jumping Mario</title>
             <link>https://www.pinghenotes.com/UVa-11764-Jumping-Mario/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>simulation</category>
             <pubDate>Wed, 23 Dec 2026 19:50:06 +0800</pubDate>
@@ -3672,10 +3672,10 @@
             <title>UVa 12195 - Jingle Composing</title>
             <link>https://www.pinghenotes.com/UVa-12195-Jingle-Composing/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>string</category>
             <category>simulation</category>

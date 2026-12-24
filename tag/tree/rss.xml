@@ -8,30 +8,30 @@
         <pubDate>Wed, 23 Dec 2026 21:46:07 +0800</pubDate>
         <lastBuildDate>Wed, 23 Dec 2026 21:46:07 +0800</lastBuildDate>
         <category>C++</category>
+        <category>UVa</category>
+        <category>DP</category>
         <category>C</category>
         <category>Java</category>
         <category>Python 3</category>
-        <category>UVa</category>
-        <category>math</category>
-        <category>CPE</category>
-        <category>DP</category>
         <category>graph</category>
         <category>BFS</category>
+        <category>CPE</category>
+        <category>math</category>
         <category>搜尋</category>
         <category>string</category>
+        <category>sort</category>
         <category>DFS</category>
         <category>geometry</category>
+        <category>simulation</category>
         <category>prime</category>
         <category>Josephus</category>
-        <category>sort</category>
         <category>bit manipulation</category>
-        <category>simulation</category>
         <category>array</category>
         <category>vector</category>
         <category>probability</category>
         <category>recursion</category>
-        <category>knapsack</category>
         <category>binary search</category>
+        <category>knapsack</category>
         <category>stack</category>
         <category>queue</category>
         <category>Floyd-Warshall</category>
@@ -39,14 +39,14 @@
         <category>map</category>
         <category>Closest Pair</category>
         <category>DNC</category>
-        <category>Coin Change</category>
         <category>topological sort</category>
+        <category>Coin Change</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
-        <category>permutation</category>
         <category>enumeration</category>
         <category>greedy</category>
+        <category>permutation</category>
         <category>unordered set</category>
         <category>bellman</category>
         <category>two pointers</category>
@@ -78,13 +78,13 @@
         <category>LCM</category>
         <category>bitmask</category>
         <category>tree</category>
+        <category>Gobang</category>
         <category>Paper Reading</category>
         <category>VR</category>
         <category>Information Security</category>
         <category>Big Data</category>
         <category>A=B</category>
         <category>steam</category>
-        <category>Gobang</category>
         <category>LeetCode</category>
         <category>LARP</category>
         <item>
@@ -92,10 +92,10 @@
             <title>UVa 679 - Dropping Balls</title>
             <link>https://www.pinghenotes.com/UVa-679-Dropping-Balls/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>simulation</category>
             <category>tree</category>

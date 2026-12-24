@@ -8,30 +8,30 @@
         <pubDate>Wed, 23 Dec 2026 22:08:07 +0800</pubDate>
         <lastBuildDate>Wed, 23 Dec 2026 22:08:07 +0800</lastBuildDate>
         <category>C++</category>
+        <category>UVa</category>
+        <category>DP</category>
         <category>C</category>
         <category>Java</category>
         <category>Python 3</category>
-        <category>UVa</category>
-        <category>math</category>
-        <category>CPE</category>
-        <category>DP</category>
         <category>graph</category>
         <category>BFS</category>
+        <category>CPE</category>
+        <category>math</category>
         <category>搜尋</category>
         <category>string</category>
+        <category>sort</category>
         <category>DFS</category>
         <category>geometry</category>
+        <category>simulation</category>
         <category>prime</category>
         <category>Josephus</category>
-        <category>sort</category>
         <category>bit manipulation</category>
-        <category>simulation</category>
         <category>array</category>
         <category>vector</category>
         <category>probability</category>
         <category>recursion</category>
-        <category>knapsack</category>
         <category>binary search</category>
+        <category>knapsack</category>
         <category>stack</category>
         <category>queue</category>
         <category>Floyd-Warshall</category>
@@ -39,14 +39,14 @@
         <category>map</category>
         <category>Closest Pair</category>
         <category>DNC</category>
-        <category>Coin Change</category>
         <category>topological sort</category>
+        <category>Coin Change</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
-        <category>permutation</category>
         <category>enumeration</category>
         <category>greedy</category>
+        <category>permutation</category>
         <category>unordered set</category>
         <category>bellman</category>
         <category>two pointers</category>
@@ -78,13 +78,13 @@
         <category>LCM</category>
         <category>bitmask</category>
         <category>tree</category>
+        <category>Gobang</category>
         <category>Paper Reading</category>
         <category>VR</category>
         <category>Information Security</category>
         <category>Big Data</category>
         <category>A=B</category>
         <category>steam</category>
-        <category>Gobang</category>
         <category>LeetCode</category>
         <category>LARP</category>
         <item>
@@ -92,12 +92,12 @@
             <title>UVa 1644 - Prime Gap</title>
             <link>https://www.pinghenotes.com/UVa-1644-Prime-Gap/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <category>prime</category>
             <pubDate>Wed, 23 Dec 2026 22:08:07 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-1644-prime-gap&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-1644-prime-gap&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/16/1644.pdf&#34;&gt;UVa 1644 - Prime Gap&lt;/a&gt;&lt;/h2&gt;
@@ -234,12 +234,12 @@
             <title>UVa 10200 - Prime Time</title>
             <link>https://www.pinghenotes.com/UVa-10200-Prime-Time/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <category>prime</category>
             <pubDate>Wed, 23 Dec 2026 22:08:03 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10200-prime-time&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10200-prime-time&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/102/10200.pdf&#34;&gt;UVa 10200 - Prime Time&lt;/a&gt;&lt;/h2&gt;
@@ -381,12 +381,12 @@
             <title>UVa 686 - Goldbach&#39;s Conjecture (II)</title>
             <link>https://www.pinghenotes.com/UVa-686-Goldbach-s-Conjecture-II/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <category>prime</category>
             <pubDate>Wed, 23 Dec 2026 21:58:08 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-686-goldbachs-conjecture-ii&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-686-goldbachs-conjecture-ii&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/6/686.pdf&#34;&gt;UVa 686 - Goldbach&#39;s Conjecture (II)&lt;/a&gt;&lt;/h2&gt;
@@ -514,12 +514,12 @@
             <title>UVa 294 - Divisors</title>
             <link>https://www.pinghenotes.com/UVa-294-Divisors/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <category>prime</category>
             <pubDate>Wed, 23 Dec 2026 21:46:02 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-294-divisors&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-294-divisors&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/2/294.pdf&#34;&gt;UVa 294 - Divisors&lt;/a&gt;&lt;/h2&gt;
@@ -726,12 +726,12 @@
             <title>UVa 160 - Factors and Factorials</title>
             <link>https://www.pinghenotes.com/UVa-160-Factors-and-Factorials/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <category>prime</category>
             <pubDate>Wed, 23 Dec 2026 21:06:02 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-160-factors-and-factorials&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-160-factors-and-factorials&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/1/160.pdf&#34;&gt;UVa 160 - Factors and Factorials&lt;/a&gt;&lt;/h2&gt;
@@ -886,12 +886,12 @@
             <title>UVa 543 - Goldbach&#39;s Conjecture</title>
             <link>https://www.pinghenotes.com/UVa-543-Goldbachs-Conjecture/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <category>prime</category>
             <pubDate>Wed, 23 Dec 2026 20:54:09 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-543-goldbachs-conjecture&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-543-goldbachs-conjecture&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/5/543.pdf&#34;&gt;UVa 543 - Goldbach&#39;s Conjecture&lt;/a&gt;&lt;/h2&gt;
@@ -1019,12 +1019,12 @@
             <title>UVa 10539 - Almost Prime Numbers</title>
             <link>https://www.pinghenotes.com/UVa-10539-Almost-Prime-Numbers/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <category>prime</category>
             <category>binary search</category>
             <pubDate>Wed, 23 Dec 2026 20:54:05 +0800</pubDate>
@@ -1221,12 +1221,12 @@
             <title>UVa 10015 - Joseph&#39;s Cousin</title>
             <link>https://www.pinghenotes.com/UVa-10015-Joseph-s-Cousin/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <category>prime</category>
             <category>Josephus</category>
             <pubDate>Wed, 23 Dec 2026 20:30:00 +0800</pubDate>
@@ -1373,12 +1373,12 @@
             <title>UVa 406 - Prime Cuts</title>
             <link>https://www.pinghenotes.com/UVa-406-Prime-Cuts/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <category>prime</category>
             <pubDate>Wed, 23 Dec 2026 20:11:07 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-406-prime-cuts&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-406-prime-cuts&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/4/406.pdf&#34;&gt;UVa 406 - Prime Cuts&lt;/a&gt;&lt;/h2&gt;
@@ -1521,12 +1521,12 @@
             <title>UVa 10235 - Simply Emirp</title>
             <link>https://www.pinghenotes.com/UVa-10235-Simply-Emirp/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <category>prime</category>
             <pubDate>Wed, 23 Dec 2026 20:11:04 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10235-simply-emirp&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10235-simply-emirp&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/102/10235.pdf&#34;&gt;UVa 10235 - Simply Emirp&lt;/a&gt;&lt;/h2&gt;

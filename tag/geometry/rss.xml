@@ -8,30 +8,30 @@
         <pubDate>Wed, 23 Dec 2026 22:08:01 +0800</pubDate>
         <lastBuildDate>Wed, 23 Dec 2026 22:08:01 +0800</lastBuildDate>
         <category>C++</category>
+        <category>UVa</category>
+        <category>DP</category>
         <category>C</category>
         <category>Java</category>
         <category>Python 3</category>
-        <category>UVa</category>
-        <category>math</category>
-        <category>CPE</category>
-        <category>DP</category>
         <category>graph</category>
         <category>BFS</category>
+        <category>CPE</category>
+        <category>math</category>
         <category>搜尋</category>
         <category>string</category>
+        <category>sort</category>
         <category>DFS</category>
         <category>geometry</category>
+        <category>simulation</category>
         <category>prime</category>
         <category>Josephus</category>
-        <category>sort</category>
         <category>bit manipulation</category>
-        <category>simulation</category>
         <category>array</category>
         <category>vector</category>
         <category>probability</category>
         <category>recursion</category>
-        <category>knapsack</category>
         <category>binary search</category>
+        <category>knapsack</category>
         <category>stack</category>
         <category>queue</category>
         <category>Floyd-Warshall</category>
@@ -39,14 +39,14 @@
         <category>map</category>
         <category>Closest Pair</category>
         <category>DNC</category>
-        <category>Coin Change</category>
         <category>topological sort</category>
+        <category>Coin Change</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
-        <category>permutation</category>
         <category>enumeration</category>
         <category>greedy</category>
+        <category>permutation</category>
         <category>unordered set</category>
         <category>bellman</category>
         <category>two pointers</category>
@@ -78,13 +78,13 @@
         <category>LCM</category>
         <category>bitmask</category>
         <category>tree</category>
+        <category>Gobang</category>
         <category>Paper Reading</category>
         <category>VR</category>
         <category>Information Security</category>
         <category>Big Data</category>
         <category>A=B</category>
         <category>steam</category>
-        <category>Gobang</category>
         <category>LeetCode</category>
         <category>LARP</category>
         <item>
@@ -92,13 +92,13 @@
             <title>UVa 10382 - Watering Grass</title>
             <link>https://www.pinghenotes.com/UVa-10382-Watering-Grass/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
-            <category>geometry</category>
             <category>sort</category>
+            <category>geometry</category>
             <category>greedy</category>
             <pubDate>Wed, 23 Dec 2026 22:08:01 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10382-watering-grass&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10382-watering-grass&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/103/10382.pdf&#34;&gt;UVa 10382 - Watering Grass&lt;/a&gt;&lt;/h2&gt;
@@ -330,13 +330,13 @@
             <title>UVa 1193 - Radar Installation</title>
             <link>https://www.pinghenotes.com/UVa-1193-Radar-Installation/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
-            <category>geometry</category>
             <category>sort</category>
+            <category>geometry</category>
             <category>greedy</category>
             <pubDate>Wed, 23 Dec 2026 21:06:06 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-1193-radar-installation&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-1193-radar-installation&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/11/1193.pdf&#34;&gt;UVa 1193 - Radar Installation&lt;/a&gt;&lt;/h2&gt;
@@ -539,12 +539,12 @@
             <title>UVa 10355 - Superman</title>
             <link>https://www.pinghenotes.com/UVa-10355-Superman/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <category>geometry</category>
             <pubDate>Wed, 23 Dec 2026 20:54:04 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10355-superman&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10355-superman&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/103/10355.pdf&#34;&gt;UVa 10355 - Superman&lt;/a&gt;&lt;/h2&gt;
@@ -728,12 +728,12 @@
             <title>UVa 476 - Points in Figures: Rectangles</title>
             <link>https://www.pinghenotes.com/UVa-476-Points-in-Figures-Rectangles/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <category>geometry</category>
             <pubDate>Wed, 23 Dec 2026 20:30:05 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-476-points-in-figures-rectangles&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-476-points-in-figures-rectangles&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/4/476.pdf&#34;&gt;UVa 476 - Points in Figures: Rectangles&lt;/a&gt;&lt;/h2&gt;
@@ -905,10 +905,10 @@
             <title>UVa 10012 - How Big Is It?</title>
             <link>https://www.pinghenotes.com/UVa-10012-How-Big-Is-It/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>DFS</category>
             <category>geometry</category>
@@ -1157,12 +1157,12 @@
             <title>UVa 737 - Gleaming the Cubes</title>
             <link>https://www.pinghenotes.com/UVa-737-Gleaming-the-Cubes/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <category>geometry</category>
             <pubDate>Wed, 23 Dec 2026 20:21:08 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-737-gleaming-the-cubes&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-737-gleaming-the-cubes&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/7/737.pdf&#34;&gt;UVa 737 - Gleaming the Cubes&lt;/a&gt;&lt;/h2&gt;
@@ -1307,13 +1307,13 @@
             <title>UVa 1587 - Box</title>
             <link>https://www.pinghenotes.com/UVa-1587-Box/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
-            <category>geometry</category>
             <category>sort</category>
+            <category>geometry</category>
             <pubDate>Wed, 23 Dec 2026 18:21:00 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-1587-box&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-1587-box&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/15/1587.pdf&#34;&gt;UVa 1587 - Box&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/problemPdf/1587.pdf&#34;&gt;CPE 2016/10/04 第二題&lt;/a&gt;&lt;/p&gt;
@@ -1465,12 +1465,12 @@
             <title>UVa 10221 - Satellites</title>
             <link>https://www.pinghenotes.com/UVa-10221-Satellites/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <category>geometry</category>
             <pubDate>Wed, 23 Dec 2026 16:33:07 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10221-satellites&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10221-satellites&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/102/10221.pdf&#34;&gt;UVa 10221 - Satellites&lt;/a&gt;&lt;/h2&gt;
@@ -1585,10 +1585,10 @@
             <title>UVa 11639 - Guard the Land</title>
             <link>https://www.pinghenotes.com/UVa-11639-Guard-the-Land/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>geometry</category>
             <pubDate>Wed, 23 Dec 2026 00:50:07 +0800</pubDate>

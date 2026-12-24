@@ -8,30 +8,30 @@
         <pubDate>Wed, 23 Dec 2026 22:08:09 +0800</pubDate>
         <lastBuildDate>Wed, 23 Dec 2026 22:08:09 +0800</lastBuildDate>
         <category>C++</category>
+        <category>UVa</category>
+        <category>DP</category>
         <category>C</category>
         <category>Java</category>
         <category>Python 3</category>
-        <category>UVa</category>
-        <category>math</category>
-        <category>CPE</category>
-        <category>DP</category>
         <category>graph</category>
         <category>BFS</category>
+        <category>CPE</category>
+        <category>math</category>
         <category>搜尋</category>
         <category>string</category>
+        <category>sort</category>
         <category>DFS</category>
         <category>geometry</category>
+        <category>simulation</category>
         <category>prime</category>
         <category>Josephus</category>
-        <category>sort</category>
         <category>bit manipulation</category>
-        <category>simulation</category>
         <category>array</category>
         <category>vector</category>
         <category>probability</category>
         <category>recursion</category>
-        <category>knapsack</category>
         <category>binary search</category>
+        <category>knapsack</category>
         <category>stack</category>
         <category>queue</category>
         <category>Floyd-Warshall</category>
@@ -39,14 +39,14 @@
         <category>map</category>
         <category>Closest Pair</category>
         <category>DNC</category>
-        <category>Coin Change</category>
         <category>topological sort</category>
+        <category>Coin Change</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
-        <category>permutation</category>
         <category>enumeration</category>
         <category>greedy</category>
+        <category>permutation</category>
         <category>unordered set</category>
         <category>bellman</category>
         <category>two pointers</category>
@@ -78,13 +78,13 @@
         <category>LCM</category>
         <category>bitmask</category>
         <category>tree</category>
+        <category>Gobang</category>
         <category>Paper Reading</category>
         <category>VR</category>
         <category>Information Security</category>
         <category>Big Data</category>
         <category>A=B</category>
         <category>steam</category>
-        <category>Gobang</category>
         <category>LeetCode</category>
         <category>LARP</category>
         <item>
@@ -92,12 +92,12 @@
             <title>UVa 993 - Product of Digits</title>
             <link>https://www.pinghenotes.com/UVa-993-Product-of-Digits/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <category>greedy</category>
             <pubDate>Wed, 23 Dec 2026 22:08:09 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-993-product-of-digits&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-993-product-of-digits&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/9/993.pdf&#34;&gt;UVa 993 - Product of Digits&lt;/a&gt;&lt;/h2&gt;
@@ -262,10 +262,10 @@
             <title>UVa 12694 - Meeting Room Arrangement</title>
             <link>https://www.pinghenotes.com/UVa-12694-Meeting-Room-Arrangement/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>array</category>
             <category>greedy</category>
@@ -402,13 +402,13 @@
             <title>UVa 10382 - Watering Grass</title>
             <link>https://www.pinghenotes.com/UVa-10382-Watering-Grass/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
-            <category>geometry</category>
             <category>sort</category>
+            <category>geometry</category>
             <category>greedy</category>
             <pubDate>Wed, 23 Dec 2026 22:08:01 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10382-watering-grass&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10382-watering-grass&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/103/10382.pdf&#34;&gt;UVa 10382 - Watering Grass&lt;/a&gt;&lt;/h2&gt;
@@ -640,10 +640,10 @@
             <title>UVa 11264 - Coin Collector</title>
             <link>https://www.pinghenotes.com/UVa-11264-Coin-Collector/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>array</category>
             <category>greedy</category>
@@ -779,10 +779,10 @@
             <title>UVa 11157 - Dynamic Frog</title>
             <link>https://www.pinghenotes.com/UVa-11157-Dynamic-Frog/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>array</category>
             <category>greedy</category>
@@ -929,10 +929,10 @@
             <title>UVa 1316 - Supermarket</title>
             <link>https://www.pinghenotes.com/UVa-1316-Supermarket/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>greedy</category>
             <category>priority queue</category>
@@ -1139,13 +1139,13 @@
             <title>UVa 1193 - Radar Installation</title>
             <link>https://www.pinghenotes.com/UVa-1193-Radar-Installation/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
-            <category>geometry</category>
             <category>sort</category>
+            <category>geometry</category>
             <category>greedy</category>
             <pubDate>Wed, 23 Dec 2026 21:06:06 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-1193-radar-installation&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-1193-radar-installation&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/11/1193.pdf&#34;&gt;UVa 1193 - Radar Installation&lt;/a&gt;&lt;/h2&gt;
@@ -1348,10 +1348,10 @@
             <title>UVa 11240 - Antimonotonicity</title>
             <link>https://www.pinghenotes.com/UVa-11240-Antimonotonicity/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>greedy</category>
             <pubDate>Wed, 23 Dec 2026 21:06:03 +0800</pubDate>
@@ -1497,10 +1497,10 @@
             <title>UVa 10665 - Diatribe against Pigeonholes</title>
             <link>https://www.pinghenotes.com/UVa-10665-Diatribe-against-Pigeonholes/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>sort</category>
             <category>greedy</category>
@@ -1740,10 +1740,10 @@
             <title>UVa 11039 - Building designing</title>
             <link>https://www.pinghenotes.com/UVa-11039-Building-designing/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>sort</category>
             <category>greedy</category>
@@ -1897,10 +1897,10 @@ Java 這邊將大小乘以&lt;code&gt;2&lt;/code&gt;，藍色再加&lt;code&gt;1
             <title>UVa 907 - Winterim Backpacking Trip</title>
             <link>https://www.pinghenotes.com/UVa-907-Winterim-Backpacking-Trip/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>binary search</category>
             <category>greedy</category>
@@ -2101,12 +2101,12 @@ Java 這邊將大小乘以&lt;code&gt;2&lt;/code&gt;，藍色再加&lt;code&gt;1
             <title>UVa 11150 - Cola</title>
             <link>https://www.pinghenotes.com/UVa-11150-Cola/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <category>greedy</category>
             <pubDate>Wed, 23 Dec 2026 20:30:04 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11150-cola&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11150-cola&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/111/11150.pdf&#34;&gt;UVa 11150 - Cola&lt;/a&gt;&lt;/h2&gt;
@@ -2182,12 +2182,12 @@ Java 這邊將大小乘以&lt;code&gt;2&lt;/code&gt;，藍色再加&lt;code&gt;1
             <title>UVa 11054 - Wine trading in Gergovia</title>
             <link>https://www.pinghenotes.com/UVa-11054-Wine-trading-in-Gergovia/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <category>greedy</category>
             <pubDate>Wed, 23 Dec 2026 20:00:04 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11054-wine-trading-in-gergovia&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11054-wine-trading-in-gergovia&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/110/11054.pdf&#34;&gt;UVa 11054 - Wine trading in Gergovia&lt;/a&gt;&lt;/h2&gt;
@@ -2316,12 +2316,12 @@ Java 這邊將大小乘以&lt;code&gt;2&lt;/code&gt;，藍色再加&lt;code&gt;1
             <title>UVa 948 - Fibonaccimal Base</title>
             <link>https://www.pinghenotes.com/UVa-948-Fibonaccimal-Base/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <category>greedy</category>
             <pubDate>Wed, 23 Dec 2026 19:50:07 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-948-fibonaccimal-base&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-948-fibonaccimal-base&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/9/948.pdf&#34;&gt;UVa 948 - Fibonaccimal Base&lt;/a&gt;&lt;/h2&gt;
@@ -2477,10 +2477,10 @@ Java 這邊將大小乘以&lt;code&gt;2&lt;/code&gt;，藍色再加&lt;code&gt;1
             <title>UVa 11389 - The Bus Driver Problem</title>
             <link>https://www.pinghenotes.com/UVa-11389-The-Bus-Driver-Problem/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>sort</category>
             <category>greedy</category>
@@ -2630,12 +2630,12 @@ Java 這邊將大小乘以&lt;code&gt;2&lt;/code&gt;，藍色再加&lt;code&gt;1
             <title>UVa 11364 - Parking</title>
             <link>https://www.pinghenotes.com/UVa-11364-Parking/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <category>greedy</category>
             <pubDate>Wed, 23 Dec 2026 18:21:03 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11364-parking&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11364-parking&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/113/11364.pdf&#34;&gt;UVa 11364 - Parking&lt;/a&gt;&lt;/h2&gt;
@@ -2752,10 +2752,10 @@ Java 這邊將大小乘以&lt;code&gt;2&lt;/code&gt;，藍色再加&lt;code&gt;1
             <title>UVa 11636 - Hello World!</title>
             <link>https://www.pinghenotes.com/UVa-11636-Hello-World/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>greedy</category>
             <pubDate>Wed, 23 Dec 2026 16:33:03 +0800</pubDate>
@@ -2867,10 +2867,10 @@ Java 這邊將大小乘以&lt;code&gt;2&lt;/code&gt;，藍色再加&lt;code&gt;1
             <title>UVa 11824 - A Minimum Land Price</title>
             <link>https://www.pinghenotes.com/UVa-11824-A-Minimum-Land-Price/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>sort</category>
             <category>greedy</category>
@@ -3049,11 +3049,11 @@ Java 這邊將大小乘以&lt;code&gt;2&lt;/code&gt;，藍色再加&lt;code&gt;1
             <title>UVa 10534 - Wavio Sequence</title>
             <link>https://www.pinghenotes.com/UVa-10534-Wavio-Sequence/</link>
             <category>C++</category>
+            <category>UVa</category>
+            <category>DP</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
-            <category>DP</category>
             <category>greedy</category>
             <category>LIS</category>
             <category>LDS</category>
