@@ -35,8 +35,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "graph",
                 "sort",
+                "graph",
                 "MST",
                 "Prim"
             ]
@@ -110,8 +110,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "graph",
                 "sort",
+                "graph",
                 "MST",
                 "union find"
             ]
@@ -167,8 +167,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "graph",
                 "sort",
+                "graph",
                 "union find"
             ]
         },
@@ -221,8 +221,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "DP",
                 "sort",
+                "DP",
                 "greedy"
             ]
         },
@@ -345,8 +345,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "graph",
-                "sort"
+                "sort",
+                "graph"
             ]
         },
         {

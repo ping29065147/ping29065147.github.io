@@ -14,38 +14,38 @@
         <category>UVa</category>
         <category>math</category>
         <category>CPE</category>
+        <category>string</category>
+        <category>sort</category>
         <category>graph</category>
         <category>BFS</category>
         <category>DP</category>
-        <category>搜尋</category>
-        <category>string</category>
-        <category>sort</category>
         <category>DFS</category>
         <category>geometry</category>
         <category>prime</category>
         <category>Josephus</category>
-        <category>bit manipulation</category>
-        <category>simulation</category>
+        <category>搜尋</category>
         <category>greedy</category>
         <category>vector</category>
+        <category>bit manipulation</category>
         <category>knapsack</category>
         <category>bitwise</category>
         <category>array</category>
+        <category>simulation</category>
         <category>enumeration</category>
         <category>probability</category>
-        <category>queue</category>
         <category>stack</category>
+        <category>queue</category>
         <category>gcd</category>
         <category>recursion</category>
         <category>Floyd-Warshall</category>
         <category>binary search</category>
-        <category>combinatorics</category>
         <category>binary</category>
+        <category>combinatorics</category>
         <category>map</category>
+        <category>Fibonacci</category>
         <category>Closest Pair</category>
         <category>DNC</category>
         <category>big number</category>
-        <category>Fibonacci</category>
         <category>topological sort</category>
         <category>Coin Change</category>
         <category>tree</category>
@@ -67,9 +67,9 @@
         <category>dijkstra</category>
         <category>priority queue</category>
         <category>Kadane&#39;s Algorithm</category>
-        <category>merge sort</category>
         <category>articulation point</category>
         <category>bridge</category>
+        <category>merge sort</category>
         <category>set</category>
         <category>bcc</category>
         <category>brute force</category>
@@ -83,8 +83,8 @@
         <category>deque</category>
         <category>search</category>
         <category>date</category>
-        <category>LCM</category>
         <category>segment tree</category>
+        <category>LCM</category>
         <category>bitmask</category>
         <category>BIT</category>
         <category>Paper Reading</category>
@@ -114,13 +114,15 @@
 上圖中，三個撞擊裝置會按照強度由高到低依次模擬切割的感覺。&lt;br /&gt;
 下圖中，正中心的撞擊裝置會受到更強的撞擊力。&lt;/p&gt;
 &lt;/div&gt;
+&lt;p&gt;假設今天在VR裡面被劍從左往右劃過去，背心上三個位置一起動，跟從左到右一個接著一個動，感覺應該差很多吧？&lt;br /&gt;
+那中間要隔多久，才會覺得是劃過去，而不是被打了三下呢？這篇論文的第5節就是在做這個實驗。&lt;/p&gt;
 &lt;h1 id=&#34;abstract-摘要&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#abstract-摘要&#34;&gt;#&lt;/a&gt; Abstract 摘要&lt;/h1&gt;
 &lt;p&gt;過去的研究強調了對頭部、四肢的觸覺衝擊反饋增強 VR 的真實感，但對於身體部位的衝擊反饋較少討論。&lt;br /&gt;
 本文提出了 ImpactVest，用於在身體上呈現時間空間多層次的衝擊反饋。作者使用彈力控制 9 個衝擊裝置，以不同的強度、位置和時間產生衝擊。&lt;br /&gt;
 進行了以下 3 種研究:&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;code&gt;JND 研究&lt;/code&gt;: 以了解使用者區分衝擊的強度&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;時間間隔閥值研究&lt;/code&gt;: 區分兩個衝擊波是同時衝擊、連續衝擊、或離散衝擊&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;時間間隔閾值研究&lt;/code&gt;: 區分兩個衝擊波是同時衝擊、連續衝擊、或離散衝擊&lt;/li&gt;
 &lt;li&gt;&lt;code&gt;VR 體驗研究&lt;/code&gt;: 驗證 ImpactVest 的衝擊反饋增強 VR 的真實感&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&lt;code&gt;Keywords: Haptics, force feedback, impact, wearable device, virtual reality&lt;/code&gt;&lt;/p&gt;
@@ -133,7 +135,7 @@
 &lt;ul&gt;
 &lt;li&gt;在身體呈現時空多層次的衝擊反饋，並提供瞬間且強烈的衝擊反饋&lt;/li&gt;
 &lt;li&gt;區分對身體的衝擊力&lt;/li&gt;
-&lt;li&gt;研究 3 種衝擊反饋的時間間隔閥值 (同時衝擊、連續衝擊、或離散衝擊)&lt;/li&gt;
+&lt;li&gt;研究 3 種衝擊反饋的時間間隔閾值 (同時衝擊、連續衝擊、或離散衝擊)&lt;/li&gt;
 &lt;li&gt;與震動觸覺模式相比，更能增強 VR 的真實感&lt;/li&gt;
 &lt;li&gt;提出 ImpactVest 幾個應用場景&lt;/li&gt;
 &lt;/ul&gt;
@@ -149,7 +151,7 @@
 &lt;li&gt;&lt;code&gt;真實感&lt;/code&gt;: 為了呈現真實的衝擊反饋，力的衝擊需要足夠快，因此使用彈力來呈現即時的衝擊反饋。&lt;/li&gt;
 &lt;li&gt;&lt;code&gt;多功能性&lt;/code&gt;: ImpactVest 呈現空間和時間的多層次衝擊反饋，甚至可以連續碰撞，以適用於多種VR應用。&lt;/li&gt;
 &lt;li&gt;&lt;code&gt;舒適與安全&lt;/code&gt;: 雖然更強的衝擊反饋可以實現更刺激與真實的 VR 體驗，但舒適和安全仍然是第一優先的考量&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;移動性&lt;/code&gt;: 可穿戴設備的能讓使用者在 VR 中自由移動和探索&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;移動性&lt;/code&gt;: 穿戴式裝置能讓使用者在 VR 中自由移動和探索&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/assets/post-images/ZoRdBlz.png&#34; alt=&#34;ImpactVest picture 2&#34; /&gt;&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
@@ -157,7 +159,7 @@
 &lt;/div&gt;
 &lt;h2 id=&#34;32-implementation-實行&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#32-implementation-實行&#34;&gt;#&lt;/a&gt; 3.2 Implementation 實行&lt;/h2&gt;
 &lt;p&gt;ImpactVest 由九個衝擊裝置組成，排列在一個3×3的背心上。&lt;br /&gt;
-每個衝擊裝置都由鬆緊帶、馬達、機械式制動器(mechanical brake)、砲身和影響代理(impact proxy)組成。&lt;/p&gt;
+每個衝擊裝置都由鬆緊帶、馬達、機械式制動器(mechanical brake)、砲身和撞擊頭(impact proxy)組成。&lt;/p&gt;
 &lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/assets/post-images/DqKloB1.png&#34; alt=&#34;ImpactVest picture 3&#34; /&gt;&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
 &lt;p&gt;衝擊裝置的位置。&lt;/p&gt;
@@ -174,7 +176,7 @@
 &lt;h1 id=&#34;4-just-noticeable-difference-study-jnd研究&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#4-just-noticeable-difference-study-jnd研究&#34;&gt;#&lt;/a&gt; 4 Just-Noticeable difference Study JND研究&lt;/h1&gt;
 &lt;p&gt;感知在身體的不同部位上可能是不同的，例如胸部、肋骨和腹部。&lt;br /&gt;
 此外，由於身體的前側不是一個平面，衝擊裝置可能以不同的緊密程度接觸身體部位。&lt;br /&gt;
-這種現象不僅存在於不同性別或個人之間，也存在於同一個使用者之間。&lt;br /&gt;
+這種現象不僅存在於不同性別或個人之間，同一個人身上的不同位置也會有差異。&lt;br /&gt;
 所以本文在不同部位分別進行了 JND 研究，得到了最好與最差的情況。&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
 &lt;p&gt;&lt;code&gt;JND&lt;/code&gt; 全名: Just-noticeable difference (最小可覺差)&lt;br /&gt;
@@ -199,8 +201,8 @@ c. 馬達轉速與衝擊力之間的關係。&lt;/p&gt;
 &lt;li&gt;&lt;code&gt;△S&lt;/code&gt;是一個自適應決定的正數，表示參考和測試刺激之間的力度差異。&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;受測者使用控制器選擇哪個刺激與其他不同，並依據受測者的反應決定下一輪試驗的&lt;code&gt;△S&lt;/code&gt;。&lt;br /&gt;
-初始&lt;code&gt;△S&lt;/code&gt;為0.2N。如果受測者連續兩次回答正確 (選擇&lt;code&gt;測試刺激(S ± △S)&lt;/code&gt;)，&lt;code&gt;△S&lt;/code&gt;會減少0.2N。如果他們每次回答錯誤，&lt;code&gt;△S&lt;/code&gt;會增加0.2N。&lt;/p&gt;
-&lt;p&gt;實驗總共會進行&lt;code&gt;8次反轉&lt;/code&gt;，前2次的&lt;code&gt;△S&lt;/code&gt;為0.2N，後6次為0.1N。&lt;br /&gt;
+受測者連續答對兩次就縮小&lt;code&gt;△S&lt;/code&gt;，答錯一次就把差距拉大。&lt;br /&gt;
+實驗總共記錄&lt;code&gt;8次反轉&lt;/code&gt;，前2次反轉用的調整步長是0.2N，後6次則是0.1N。步長指的是一次要調多少，跟兩次刺激實際差多少是兩回事。&lt;br /&gt;
 判斷為&lt;code&gt;反轉&lt;/code&gt;的條件如下:&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;當&lt;code&gt;△S&lt;/code&gt;由減少變成增加 (使用者回答正確變成回答錯誤)&lt;/li&gt;
@@ -212,12 +214,12 @@ c. 馬達轉速與衝擊力之間的關係。&lt;/p&gt;
 每次試驗的三個刺激的順序是隨機的。包括第一排左/右和中間衝擊裝置的兩個位置被平衡地排列。&lt;/p&gt;
 &lt;h2 id=&#34;44-results-and-discussion-結果與討論&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#44-results-and-discussion-結果與討論&#34;&gt;#&lt;/a&gt; 4.4 Results and Discussion 結果與討論&lt;/h2&gt;
 &lt;p&gt;在&lt;code&gt;最佳情況下的平均閾值為0.935N(JND=46.75%)&lt;/code&gt;和&lt;code&gt;最差情況下的0.942N(JND=47.1%)&lt;/code&gt;，兩者之間沒有顯著差異。&lt;br /&gt;
-這些結果顯示，衝擊力大小的變化必須高於或低於當前衝擊力至少&lt;code&gt;47.1%&lt;/code&gt;，使用者才能清楚地區分出差異。&lt;/p&gt;
+這邊的&lt;code&gt;47.1%&lt;/code&gt;是怎麼來的呢？拿第二組的0.942N除以參考刺激2N，剛好就是0.471。這是這組受測者在該位置的平均結果，每個人能分辨的差距還是會有點不同。&lt;/p&gt;
 &lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/assets/post-images/SykQp8l.png&#34; alt=&#34;ImpactVest picture 6&#34; /&gt;&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
 &lt;p&gt;左/右（最佳情況）和中間（最差情況）撞擊裝置位置的 JND 研究結果。&lt;/p&gt;
 &lt;/div&gt;
-&lt;h1 id=&#34;5-time-interval-threshold-study-時間間隔閥值研究&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#5-time-interval-threshold-study-時間間隔閥值研究&#34;&gt;#&lt;/a&gt; 5 Time Interval Threshold Study 時間間隔閥值研究&lt;/h1&gt;
+&lt;h1 id=&#34;5-time-interval-threshold-study-時間間隔閾值研究&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#5-time-interval-threshold-study-時間間隔閾值研究&#34;&gt;#&lt;/a&gt; 5 Time Interval Threshold Study 時間間隔閾值研究&lt;/h1&gt;
 &lt;p&gt;對於呈現不同的時空多層次衝擊力反饋，兩次衝擊刺激之間的時間間隔至關重要。本文在此定義兩個衝擊刺激之間的同時、連續和離散衝擊。&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;當兩個衝擊刺激開始的時間間隔太短，幾乎為0，並低於時間閾值&lt;code&gt;t1&lt;/code&gt;時，使用者會感知到在同一時間呈現的衝擊刺激，這被定義為&lt;code&gt;同時衝擊刺激(0 ≤ time interval &amp;lt; t1)&lt;/code&gt;。&lt;/li&gt;
@@ -242,6 +244,7 @@ c. 馬達轉速與衝擊力之間的關係。&lt;/p&gt;
 &lt;p&gt;&lt;code&gt;時間間隔下限閾值(t1)&lt;/code&gt;的平均值為 &lt;code&gt;29.79 毫秒&lt;/code&gt;。&lt;br /&gt;
 &lt;code&gt;時間間隔上限閾值(t2)&lt;/code&gt;的平均值為 &lt;code&gt;68.99 毫秒&lt;/code&gt;。&lt;br /&gt;
 基於這些結果，本文將&lt;code&gt;最高的下限值(25.2公分時的32.57毫秒)&lt;/code&gt;和&lt;code&gt;最低的上限值(10.5公分時的61.87毫秒)&lt;/code&gt;進行平均，得出了連續衝擊在 ImpactVest 中的刺激之間的時間間隔為&lt;code&gt;47.22毫秒&lt;/code&gt;。&lt;/p&gt;
+&lt;p&gt;咦？怎麼拿上面兩個平均值去算會不一樣？因為這邊想找一個各種間距都能用的數字，所以取的是&lt;code&gt;(32.57 + 61.87) / 2&lt;/code&gt;。&lt;/p&gt;
 &lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/assets/post-images/UikufwS.png&#34; alt=&#34;ImpactVest picture 8&#34; /&gt;&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
 &lt;p&gt;時間間隔閾值研究的結果。&lt;br /&gt;
@@ -277,7 +280,7 @@ ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性
 &lt;/div&gt;
 &lt;h1 id=&#34;7-limitations-and-future-work-限制與未來展望&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#7-limitations-and-future-work-限制與未來展望&#34;&gt;#&lt;/a&gt; 7 Limitations and Future Work 限制與未來展望&lt;/h1&gt;
 &lt;h2 id=&#34;目前限制&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#目前限制&#34;&gt;#&lt;/a&gt; 目前限制&lt;/h2&gt;
-&lt;p&gt;無法從同一個衝擊裝置產生連續的衝擊刺激。&lt;br /&gt;
+&lt;p&gt;前面的連續感是靠不同位置接力產生的，同一個衝擊裝置要恢復原狀才能再動一次，所以沒辦法馬上在同一個位置連打好幾下。&lt;br /&gt;
 &lt;code&gt;解決方法1&lt;/code&gt;: 採用更強力的馬達，雖然會增加衝擊裝置的重量，但是由整個身體支撐，所以在可接受的範圍。&lt;br /&gt;
 &lt;code&gt;解決方法2&lt;/code&gt;: 採用更強彈力帶或彈簧。&lt;/p&gt;
 &lt;h2 id=&#34;未來展望&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#未來展望&#34;&gt;#&lt;/a&gt; 未來展望&lt;/h2&gt;

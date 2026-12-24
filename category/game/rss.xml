@@ -14,38 +14,38 @@
         <category>UVa</category>
         <category>math</category>
         <category>CPE</category>
+        <category>string</category>
+        <category>sort</category>
         <category>graph</category>
         <category>BFS</category>
         <category>DP</category>
-        <category>搜尋</category>
-        <category>string</category>
-        <category>sort</category>
         <category>DFS</category>
         <category>geometry</category>
         <category>prime</category>
         <category>Josephus</category>
-        <category>bit manipulation</category>
-        <category>simulation</category>
+        <category>搜尋</category>
         <category>greedy</category>
         <category>vector</category>
+        <category>bit manipulation</category>
         <category>knapsack</category>
         <category>bitwise</category>
         <category>array</category>
+        <category>simulation</category>
         <category>enumeration</category>
         <category>probability</category>
-        <category>queue</category>
         <category>stack</category>
+        <category>queue</category>
         <category>gcd</category>
         <category>recursion</category>
         <category>Floyd-Warshall</category>
         <category>binary search</category>
-        <category>combinatorics</category>
         <category>binary</category>
+        <category>combinatorics</category>
         <category>map</category>
+        <category>Fibonacci</category>
         <category>Closest Pair</category>
         <category>DNC</category>
         <category>big number</category>
-        <category>Fibonacci</category>
         <category>topological sort</category>
         <category>Coin Change</category>
         <category>tree</category>
@@ -67,9 +67,9 @@
         <category>dijkstra</category>
         <category>priority queue</category>
         <category>Kadane&#39;s Algorithm</category>
-        <category>merge sort</category>
         <category>articulation point</category>
         <category>bridge</category>
+        <category>merge sort</category>
         <category>set</category>
         <category>bcc</category>
         <category>brute force</category>
@@ -83,8 +83,8 @@
         <category>deque</category>
         <category>search</category>
         <category>date</category>
-        <category>LCM</category>
         <category>segment tree</category>
+        <category>LCM</category>
         <category>bitmask</category>
         <category>BIT</category>
         <category>Paper Reading</category>
@@ -105,6 +105,8 @@
             <description><![CDATA[ &lt;p&gt;&lt;span class=&#34;rainbow&#34;&gt;&lt;strong&gt;【Ping 的劇本殺紀錄】&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;
 &lt;p&gt;不知不覺劇本殺也玩超過 200 本了，原本只是想記一下自己玩過哪些本，結果越寫越多 XD&lt;/p&gt;
 &lt;p&gt;想找推薦的劇本可以先看我的情感本、推理本、恐怖本跟機制本排名。排名很主觀，同一本換個角色重刷，感受也會差很多，所以僅供參考。&lt;/p&gt;
+&lt;p&gt;同一本玩了好幾次，下面會算成一本。想看我每次拿了什麼角色，可以點劇名旁邊的「共幾場」展開。如果剛好只篩到一場，先清除篩選再搜劇名就看得到其他場了~&lt;/p&gt;
+&lt;p&gt;想照遊玩順序看的話，最下面的&lt;a href=&#34;#%E5%8A%87%E6%9C%AC%E6%AE%BA%E8%A9%95%E5%88%86%E6%B8%85%E5%96%AE&#34;&gt;原始評分表&lt;/a&gt;還是一場一筆。心得裡有些地方會有劇透，還沒玩的話記得小心點開 XD&lt;/p&gt;
 &lt;h1 id=&#34;劇本殺資料庫&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#劇本殺資料庫&#34;&gt;#&lt;/a&gt; 劇本殺資料庫&lt;/h1&gt;
 &lt;h1 id=&#34;劇本排名與心得&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#劇本排名與心得&#34;&gt;#&lt;/a&gt; 劇本排名與心得&lt;/h1&gt;
 &lt;h2 id=&#34;情感本排名&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#情感本排名&#34;&gt;#&lt;/a&gt; 情感本排名：&lt;/h2&gt;
@@ -3256,65 +3258,76 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;p&gt;&lt;a href=&#34;/game/a-equals-b/&#34;&gt;點此查看中文版本&lt;/a&gt;&lt;/p&gt;
 &lt;/div&gt;
 &lt;div class=&#34;note info&#34;&gt;
-&lt;p&gt;2022.4.10 update chapter 6&lt;br /&gt;
-2022.4.8 update chapter 5&lt;br /&gt;
-2022.4.4 update chapter 4&lt;br /&gt;
-2022.4.2 update chapter 3&lt;br /&gt;
-2022.4.1 update chapter 1, 2&lt;/p&gt;
+&lt;p&gt;April 10, 2022 — Chapter 6&lt;br /&gt;
+April 8, 2022 — Chapter 5&lt;br /&gt;
+April 4, 2022 — Chapter 4&lt;br /&gt;
+April 2, 2022 — Chapter 3&lt;br /&gt;
+April 1, 2022 — Chapters 1 and 2&lt;/p&gt;
 &lt;/div&gt;
 &lt;h1 id=&#34;chapter-1-ab&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#chapter-1-ab&#34;&gt;#&lt;/a&gt; Chapter 1 A=B&lt;/h1&gt;
-&lt;p&gt;&lt;strong&gt;instruction explanation&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;string1 = string2&lt;/code&gt; replace &lt;code&gt;string2&lt;/code&gt; with &lt;code&gt;string1&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;The examples in this chapter use strings made up of &lt;code&gt;a&lt;/code&gt;, &lt;code&gt;b&lt;/code&gt; and &lt;code&gt;c&lt;/code&gt; unless otherwise noted.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;How it works&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;string1 = string2&lt;/code&gt; Replace the first occurrence of &lt;code&gt;string1&lt;/code&gt; with &lt;code&gt;string2&lt;/code&gt;, then start checking the rules from the top again.&lt;/p&gt;
+&lt;p&gt;For example, with &lt;code&gt;a = b&lt;/code&gt;, the input &lt;code&gt;aca&lt;/code&gt; becomes &lt;code&gt;bca&lt;/code&gt; and then &lt;code&gt;bcb&lt;/code&gt;. If the right side is empty, the matching text is deleted.&lt;/p&gt;
 &lt;h3 id=&#34;1-1-a-to-b&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#1-1-a-to-b&#34;&gt;#&lt;/a&gt; &lt;strong&gt;1-1 A to B&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given a string contains &lt;code&gt;a&lt;/code&gt;, &lt;code&gt;b&lt;/code&gt; and &lt;code&gt;c&lt;/code&gt;, replace all &lt;code&gt;b&lt;/code&gt; with &lt;code&gt;a&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;Replace every &lt;code&gt;a&lt;/code&gt; with &lt;code&gt;b&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;aca&lt;/code&gt; → &lt;code&gt;bcb&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;a = b&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;1-2-uppercase&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#1-2-uppercase&#34;&gt;#&lt;/a&gt; &lt;strong&gt;1-2 Uppercase&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given a string contains &lt;code&gt;a&lt;/code&gt;, &lt;code&gt;b&lt;/code&gt; and &lt;code&gt;c&lt;/code&gt;, replace them with uppercase&lt;/p&gt;
+&lt;p&gt;Convert the letters to uppercase.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;caa&lt;/code&gt; → &lt;code&gt;CAA&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;a = A&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;b = B&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;c = C&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;1-3-singleton&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#1-3-singleton&#34;&gt;#&lt;/a&gt; &lt;strong&gt;1-3 SingLeton&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given a string contains &lt;code&gt;a&lt;/code&gt;, &lt;code&gt;b&lt;/code&gt; and &lt;code&gt;c&lt;/code&gt;, replace all consecutive letters with single letter&lt;/p&gt;
+&lt;p&gt;Keep just one copy of each run of identical letters. For example, &lt;code&gt;aabba&lt;/code&gt; becomes &lt;code&gt;aba&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;abbcc&lt;/code&gt; → &lt;code&gt;abc&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;aa = a&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;bb = b&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;cc = c&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;1-4-singleton-2&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#1-4-singleton-2&#34;&gt;#&lt;/a&gt; &lt;strong&gt;1-4 SingLeton 2&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given a string contains &lt;code&gt;a&lt;/code&gt;, &lt;code&gt;b&lt;/code&gt; and &lt;code&gt;c&lt;/code&gt;, delete all consecutive &lt;code&gt;a&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;Delete every run of two or more consecutive &lt;code&gt;a&lt;/code&gt;s. Keep single &lt;code&gt;a&lt;/code&gt;s.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;baac&lt;/code&gt; → &lt;code&gt;bc&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;aaa = aa&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;aa = &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;1-5-sort&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#1-5-sort&#34;&gt;#&lt;/a&gt; &lt;strong&gt;1-5 Sort&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given a string contains &lt;code&gt;a&lt;/code&gt;, &lt;code&gt;b&lt;/code&gt; and &lt;code&gt;c&lt;/code&gt;, sort them in alphabetical order&lt;/p&gt;
+&lt;p&gt;Sort the letters alphabetically.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;cbaba&lt;/code&gt; → &lt;code&gt;aabbc&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;ba = ab&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;ca = ac&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;cb = bc&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;1-6-compare&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#1-6-compare&#34;&gt;#&lt;/a&gt; &lt;strong&gt;1-6 Compare&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given a string contains &lt;code&gt;a&lt;/code&gt;, &lt;code&gt;b&lt;/code&gt;, output the most letter&lt;/p&gt;
+&lt;p&gt;Given a string of &lt;code&gt;a&lt;/code&gt;s and &lt;code&gt;b&lt;/code&gt;s, output the more frequent letter.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;aab&lt;/code&gt; → &lt;code&gt;a&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;ab = &lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;ba = &lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;aa = a&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;bb = b&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h1 id=&#34;chapter-2-keyword&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#chapter-2-keyword&#34;&gt;#&lt;/a&gt; Chapter 2 Keyword&lt;/h1&gt;
-&lt;p&gt;&lt;strong&gt;instruction explanation&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;string1 = (return)string2&lt;/code&gt; if &lt;code&gt;string1&lt;/code&gt; exist, output &lt;code&gt;string2&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;How it works&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;string1 = (return)string2&lt;/code&gt; If &lt;code&gt;string1&lt;/code&gt; occurs in the input, return &lt;code&gt;string2&lt;/code&gt; and stop. Put the fallback rule last. An empty left side matches even when the input is empty.&lt;/p&gt;
 &lt;h3 id=&#34;2-1-hello-world&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#2-1-hello-world&#34;&gt;#&lt;/a&gt; &lt;strong&gt;2-1 Hello World&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given a string contains &lt;code&gt;a&lt;/code&gt;, &lt;code&gt;b&lt;/code&gt; and &lt;code&gt;c&lt;/code&gt;, output &lt;code&gt;helloworld&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;Output &lt;code&gt;helloworld&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;abc&lt;/code&gt; → &lt;code&gt;helloworld&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;= (return)helloworld&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;2-2-aaa&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#2-2-aaa&#34;&gt;#&lt;/a&gt; &lt;strong&gt;2-2 AAA&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given a string contains &lt;code&gt;a&lt;/code&gt;, &lt;code&gt;b&lt;/code&gt; and &lt;code&gt;c&lt;/code&gt;, output &lt;code&gt;true&lt;/code&gt; if there exist at least 3 &lt;code&gt;a&lt;/code&gt;, otherwise output &lt;code&gt;false&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;Return &lt;code&gt;true&lt;/code&gt; if there are at least three &lt;code&gt;a&lt;/code&gt;s, even if they are not consecutive. Otherwise return &lt;code&gt;false&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;abaca&lt;/code&gt; → &lt;code&gt;true&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;b = &lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;c = &lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;aaa = (return)true&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;= (return)false&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;2-3-exactly-three&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#2-3-exactly-three&#34;&gt;#&lt;/a&gt; &lt;strong&gt;2-3 Exactly Three&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given a string contains &lt;code&gt;a&lt;/code&gt;, &lt;code&gt;b&lt;/code&gt; and &lt;code&gt;c&lt;/code&gt;, output &lt;code&gt;true&lt;/code&gt; if there exist exactly three letters, otherwise output &lt;code&gt;false&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;Return &lt;code&gt;true&lt;/code&gt; if the string has exactly three letters. Otherwise return &lt;code&gt;false&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;abc&lt;/code&gt; → &lt;code&gt;true&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;b = a&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;c = a&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;aaaa = (return)false&lt;/span&gt;&lt;/span&gt;
@@ -3322,7 +3335,8 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;= (return)false&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;2-4-remainder&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#2-4-remainder&#34;&gt;#&lt;/a&gt; &lt;strong&gt;2-4 Remainder&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given a string contains &lt;code&gt;a&lt;/code&gt;, &lt;code&gt;b&lt;/code&gt; and &lt;code&gt;c&lt;/code&gt;, output the remainder of the string length divided by 3&lt;/p&gt;
+&lt;p&gt;Output the remainder when the length of the string is divided by 3.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;abca&lt;/code&gt; → &lt;code&gt;1&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;b = a&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;c = a&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;aaaa = a&lt;/span&gt;&lt;/span&gt;
@@ -3331,7 +3345,8 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;a = 1&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;2-5-odd&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#2-5-odd&#34;&gt;#&lt;/a&gt; &lt;strong&gt;2-5 Odd&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given a string contains &lt;code&gt;a&lt;/code&gt;, &lt;code&gt;b&lt;/code&gt; and &lt;code&gt;c&lt;/code&gt;, output &lt;code&gt;true&lt;/code&gt; if all the amounts of the letters are 0 or odd, otherwise output &lt;code&gt;false&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;Return &lt;code&gt;true&lt;/code&gt; if each letter occurs either zero times or an odd number of times. Otherwise return &lt;code&gt;false&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;aaa&lt;/code&gt; → &lt;code&gt;true&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;ba = ab&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;cb = bc&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;ca = ac&lt;/span&gt;&lt;/span&gt;
@@ -3344,7 +3359,8 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt; = (return)true&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;2-6-the-only&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#2-6-the-only&#34;&gt;#&lt;/a&gt; &lt;strong&gt;2-6 The Only&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given a string contains &lt;code&gt;a&lt;/code&gt;, &lt;code&gt;b&lt;/code&gt; and &lt;code&gt;c&lt;/code&gt;, output &lt;code&gt;true&lt;/code&gt; if only 1 letter is not consecutive, otherwise output &lt;code&gt;false&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;Return &lt;code&gt;true&lt;/code&gt; if exactly one letter stands alone. For example, in &lt;code&gt;aabcc&lt;/code&gt; only &lt;code&gt;b&lt;/code&gt; stands alone. Otherwise return &lt;code&gt;false&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;cbaaa&lt;/code&gt; → &lt;code&gt;false&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;aaa = aa&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;bbb = bb&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;ccc = cc&lt;/span&gt;&lt;/span&gt;
@@ -3360,7 +3376,8 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;= (return)false&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;2-7-ascend&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#2-7-ascend&#34;&gt;#&lt;/a&gt; &lt;strong&gt;2-7 Ascend&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given a string contains &lt;code&gt;a&lt;/code&gt;, &lt;code&gt;b&lt;/code&gt; and &lt;code&gt;c&lt;/code&gt;, output &lt;code&gt;true&lt;/code&gt; if the amount of &lt;code&gt;c &amp;gt; b &amp;gt; a&lt;/code&gt;, otherwise output &lt;code&gt;false&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;Return &lt;code&gt;true&lt;/code&gt; if there are more &lt;code&gt;c&lt;/code&gt;s than &lt;code&gt;b&lt;/code&gt;s and more &lt;code&gt;b&lt;/code&gt;s than &lt;code&gt;a&lt;/code&gt;s. Otherwise return &lt;code&gt;false&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;abbccc&lt;/code&gt; → &lt;code&gt;true&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;ca = ac&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;ba = ab&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;cb = bc&lt;/span&gt;&lt;/span&gt;
@@ -3371,7 +3388,8 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;= (return)false&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;2-8-most&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#2-8-most&#34;&gt;#&lt;/a&gt; &lt;strong&gt;2-8 Most&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given a string contains &lt;code&gt;a&lt;/code&gt;, &lt;code&gt;b&lt;/code&gt; and &lt;code&gt;c&lt;/code&gt;, output the most common letter&lt;/p&gt;
+&lt;p&gt;Output the most frequent letter.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;aaabbc&lt;/code&gt; → &lt;code&gt;a&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;cb = bc&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;ca = ac&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;ba = ab&lt;/span&gt;&lt;/span&gt;
@@ -3385,7 +3403,8 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;c = (return)c&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;2-9-least&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#2-9-least&#34;&gt;#&lt;/a&gt; &lt;strong&gt;2-9 Least&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given a string contains &lt;code&gt;a&lt;/code&gt;, &lt;code&gt;b&lt;/code&gt; and &lt;code&gt;c&lt;/code&gt;, output the least common letter&lt;/p&gt;
+&lt;p&gt;Output the least frequent letter.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;aaabbc&lt;/code&gt; → &lt;code&gt;c&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;cb = bc&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;ca = ac&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;ba = ab&lt;/span&gt;&lt;/span&gt;
@@ -3397,37 +3416,42 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;bc = (return)a&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h1 id=&#34;chapter-3-start-and-end&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#chapter-3-start-and-end&#34;&gt;#&lt;/a&gt; Chapter 3 Start and End&lt;/h1&gt;
-&lt;p&gt;&lt;strong&gt;instruction explanation&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;How it works&lt;/strong&gt;&lt;/p&gt;
 &lt;ol&gt;
-&lt;li&gt;&lt;code&gt;(start)string1 = string2&lt;/code&gt;、&lt;code&gt;(end)string1 = string2&lt;/code&gt; if &lt;code&gt;string1&lt;/code&gt; is at the start / end of string, replace &lt;code&gt;string1&lt;/code&gt; with &lt;code&gt;string2&lt;/code&gt;&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;string1 = (start)string2&lt;/code&gt;、&lt;code&gt;string1 = (end)string2&lt;/code&gt; find the left most &lt;code&gt;string1&lt;/code&gt;, delete it, and add &lt;code&gt;string2&lt;/code&gt; at the start / end of string&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;(start)a = b&lt;/code&gt; only matches an &lt;code&gt;a&lt;/code&gt; at the beginning. Use &lt;code&gt;(end)a = b&lt;/code&gt; for the end.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;a = (start)b&lt;/code&gt; removes the first &lt;code&gt;a&lt;/code&gt; and puts a &lt;code&gt;b&lt;/code&gt; at the beginning. With &lt;code&gt;a = (end)b&lt;/code&gt;, the &lt;code&gt;b&lt;/code&gt; goes at the end.&lt;/li&gt;
 &lt;/ol&gt;
 &lt;h3 id=&#34;3-1-remove&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#3-1-remove&#34;&gt;#&lt;/a&gt; &lt;strong&gt;3-1 Remove&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given a string contains &lt;code&gt;a&lt;/code&gt;, &lt;code&gt;b&lt;/code&gt; and &lt;code&gt;c&lt;/code&gt;, remove all &lt;code&gt;a&lt;/code&gt; at the start and end of the string&lt;/p&gt;
+&lt;p&gt;Remove all leading and trailing &lt;code&gt;a&lt;/code&gt;s.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;aabaca&lt;/code&gt; → &lt;code&gt;bac&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(start)a=&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;(end)a=&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;3-2-spin&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#3-2-spin&#34;&gt;#&lt;/a&gt; &lt;strong&gt;3-2 Spin&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given a string contains &lt;code&gt;a&lt;/code&gt;, &lt;code&gt;b&lt;/code&gt; and &lt;code&gt;c&lt;/code&gt;, move every letters before &lt;code&gt;a&lt;/code&gt; to the end of the string&lt;/p&gt;
+&lt;p&gt;Move the letters before the first &lt;code&gt;a&lt;/code&gt; to the end, keeping them in order. This solution assumes there is an &lt;code&gt;a&lt;/code&gt;. Otherwise the rules keep rotating the string.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;bca&lt;/code&gt; → &lt;code&gt;abc&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(start)b = (end)b&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;(start)c = (end)c&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;3-3-a-to-b-2&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#3-3-a-to-b-2&#34;&gt;#&lt;/a&gt; &lt;strong&gt;3-3 A to B 2&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given a string contains &lt;code&gt;a&lt;/code&gt;, &lt;code&gt;b&lt;/code&gt; and &lt;code&gt;c&lt;/code&gt;, replace all &lt;code&gt;a&lt;/code&gt; with &lt;code&gt;b&lt;/code&gt; at the start and and of the string&lt;/p&gt;
+&lt;p&gt;Replace all leading and trailing &lt;code&gt;a&lt;/code&gt;s with &lt;code&gt;b&lt;/code&gt;s.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;aaca&lt;/code&gt; → &lt;code&gt;bbcb&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(start)a = (end)-&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;- = (start)b&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;(end)a = (start)+&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;+ = (end)b&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;3-4-swap&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#3-4-swap&#34;&gt;#&lt;/a&gt; &lt;strong&gt;3-4 Swap&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given a string contains &lt;code&gt;a&lt;/code&gt;, &lt;code&gt;b&lt;/code&gt; and &lt;code&gt;c&lt;/code&gt;, swap all &lt;code&gt;a&lt;/code&gt; at the start and all &lt;code&gt;b&lt;/code&gt; at the end of the string&lt;/p&gt;
+&lt;p&gt;Swap the leading run of &lt;code&gt;a&lt;/code&gt;s with the trailing run of &lt;code&gt;b&lt;/code&gt;s.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;aacb&lt;/code&gt; → &lt;code&gt;bcaa&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(start)a = +&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;+a = a+&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;(end)b = (start)b&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;+ = (end)a&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;3-5-match&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#3-5-match&#34;&gt;#&lt;/a&gt; &lt;strong&gt;3-5 Match&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given a string contains &lt;code&gt;a&lt;/code&gt;, &lt;code&gt;b&lt;/code&gt; and &lt;code&gt;c&lt;/code&gt;, output &lt;code&gt;true&lt;/code&gt; if the start and end of the string is the same letter&lt;/p&gt;
+&lt;p&gt;Return &lt;code&gt;true&lt;/code&gt; if the first and last letters match. Otherwise return &lt;code&gt;false&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;aba&lt;/code&gt; → &lt;code&gt;true&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;a+ = (return)true&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;b- = (return)true&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;c. = (return)true&lt;/span&gt;&lt;/span&gt;
@@ -3437,7 +3461,8 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;= (return)false&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;3-6-most-2&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#3-6-most-2&#34;&gt;#&lt;/a&gt; &lt;strong&gt;3-6 Most 2&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given a string contains &lt;code&gt;a&lt;/code&gt;, &lt;code&gt;b&lt;/code&gt; and &lt;code&gt;c&lt;/code&gt;, output the most common letter and delete the rest&lt;/p&gt;
+&lt;p&gt;Keep all copies of the most frequent letter and delete the rest.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;aaabbc&lt;/code&gt; → &lt;code&gt;aaa&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;ba = ab&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;ca = ac&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;cb = bc&lt;/span&gt;&lt;/span&gt;
@@ -3451,7 +3476,8 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;yb = bb&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;3-7-palindrome&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#3-7-palindrome&#34;&gt;#&lt;/a&gt; &lt;strong&gt;3-7 Palindrome&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given a string contains &lt;code&gt;a&lt;/code&gt;, &lt;code&gt;b&lt;/code&gt; and &lt;code&gt;c&lt;/code&gt;, output &lt;code&gt;true&lt;/code&gt; if the string is a palindrome, otherwise output &lt;code&gt;false&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;Return &lt;code&gt;true&lt;/code&gt; if the string reads the same forwards and backwards. Otherwise return &lt;code&gt;false&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;abcba&lt;/code&gt; → &lt;code&gt;true&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;a+A- = &lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;b+B- = &lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;c+C- =&lt;/span&gt;&lt;/span&gt;
@@ -3462,27 +3488,31 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;= (return)true&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h1 id=&#34;chapter-4-once-upon-a-time&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#chapter-4-once-upon-a-time&#34;&gt;#&lt;/a&gt; Chapter 4 Once Upon A Time&lt;/h1&gt;
-&lt;p&gt;&lt;strong&gt;instruction explanation&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;(once)string1 = string2&lt;/code&gt; this instruction only execute one time&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;How it works&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;(once)string1 = string2&lt;/code&gt; This rule can run only once per input. It stays available until it matches.&lt;/p&gt;
 &lt;h3 id=&#34;4-1-hello-2&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#4-1-hello-2&#34;&gt;#&lt;/a&gt; &lt;strong&gt;4-1 Hello 2&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given a string contains &lt;code&gt;a&lt;/code&gt;, &lt;code&gt;b&lt;/code&gt; and &lt;code&gt;c&lt;/code&gt;, add hello to the start of the string&lt;/p&gt;
+&lt;p&gt;Add &lt;code&gt;hello&lt;/code&gt; to the beginning of the string.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;abc&lt;/code&gt; → &lt;code&gt;helloabc&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once)=(start)hello&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;4-2-remove-2&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#4-2-remove-2&#34;&gt;#&lt;/a&gt; &lt;strong&gt;4-2 Remove 2&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given a string contains &lt;code&gt;a&lt;/code&gt;, &lt;code&gt;b&lt;/code&gt; and &lt;code&gt;c&lt;/code&gt;, remove the first 3 &lt;code&gt;a&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;Remove the first three occurrences of &lt;code&gt;a&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;abaaac&lt;/code&gt; → &lt;code&gt;bac&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once)a = &lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once)a =&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once)a =&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;4-3-cut&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#4-3-cut&#34;&gt;#&lt;/a&gt; &lt;strong&gt;4-3 Cut&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given a string contains &lt;code&gt;a&lt;/code&gt;, &lt;code&gt;b&lt;/code&gt; and &lt;code&gt;c&lt;/code&gt;, remove the first 3 letters&lt;/p&gt;
+&lt;p&gt;Remove the first three letters.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;abcba&lt;/code&gt; → &lt;code&gt;ba&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once) = ---&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;-a = &lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;-b = &lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;-c = &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;4-4-remove-3&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#4-4-remove-3&#34;&gt;#&lt;/a&gt; &lt;strong&gt;4-4 Remove 3&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given a string contains &lt;code&gt;a&lt;/code&gt;, &lt;code&gt;b&lt;/code&gt; and &lt;code&gt;c&lt;/code&gt;, remove the last 3 &lt;code&gt;a&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;Remove the last three occurrences of &lt;code&gt;a&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;abaaac&lt;/code&gt; → &lt;code&gt;abc&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once) = (end)---&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;a- = &lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;b- = -b&lt;/span&gt;&lt;/span&gt;
@@ -3490,7 +3520,8 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;- = &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;4-5-reverse&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#4-5-reverse&#34;&gt;#&lt;/a&gt; &lt;strong&gt;4-5 Reverse&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given a string contains &lt;code&gt;a&lt;/code&gt;, &lt;code&gt;b&lt;/code&gt; and &lt;code&gt;c&lt;/code&gt;, swap the first and the last letter in the string&lt;/p&gt;
+&lt;p&gt;Swap the first and last letters.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;abc&lt;/code&gt; → &lt;code&gt;cba&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once) = (start)-&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;-a = (end)+a&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;-b = (end)+b&lt;/span&gt;&lt;/span&gt;
@@ -3500,15 +3531,20 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;c+ = (start)c&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;4-6-reverse-2&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#4-6-reverse-2&#34;&gt;#&lt;/a&gt; &lt;strong&gt;4-6 Reverse 2&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given a string contains &lt;code&gt;a&lt;/code&gt;, &lt;code&gt;b&lt;/code&gt; and &lt;code&gt;c&lt;/code&gt;, reverse the string&lt;/p&gt;
-&lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once) = (start).......&lt;/span&gt;&lt;/span&gt;
-&lt;span class=&#34;line&#34;&gt;&lt;span&gt;.a = (start)a&lt;/span&gt;&lt;/span&gt;
-&lt;span class=&#34;line&#34;&gt;&lt;span&gt;.b = (start)b&lt;/span&gt;&lt;/span&gt;
-&lt;span class=&#34;line&#34;&gt;&lt;span&gt;.c = (start)c&lt;/span&gt;&lt;/span&gt;
-&lt;span class=&#34;line&#34;&gt;&lt;span&gt;. = &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Reverse the string. I used seven dots in the original solution, which only works for up to seven letters. One moving marker does the trick for longer strings too. Each time a letter moves to the front, it goes before the ones already moved.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;abcab&lt;/code&gt; → &lt;code&gt;bacba&lt;/code&gt;&lt;/p&gt;
+&lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once) = (start)-&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&#34;line&#34;&gt;&lt;span&gt;A = (start)a&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&#34;line&#34;&gt;&lt;span&gt;B = (start)b&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&#34;line&#34;&gt;&lt;span&gt;C = (start)c&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&#34;line&#34;&gt;&lt;span&gt;-a = A-&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&#34;line&#34;&gt;&lt;span&gt;-b = B-&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&#34;line&#34;&gt;&lt;span&gt;-c = C-&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&#34;line&#34;&gt;&lt;span&gt;- =&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;4-7-cut-2&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#4-7-cut-2&#34;&gt;#&lt;/a&gt; &lt;strong&gt;4-7 Cut 2&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given a string contains &lt;code&gt;a&lt;/code&gt;, &lt;code&gt;b&lt;/code&gt; and &lt;code&gt;c&lt;/code&gt;, remove the thrid letter&lt;/p&gt;
+&lt;p&gt;Remove the third letter.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;abcba&lt;/code&gt; → &lt;code&gt;abba&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once) = (start)-..&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;.a = (start)a&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;.b = (start)b&lt;/span&gt;&lt;/span&gt;
@@ -3518,7 +3554,8 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;-c = (start).. &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;4-8-clone&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#4-8-clone&#34;&gt;#&lt;/a&gt; &lt;strong&gt;4-8 Clone&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given a string contains &lt;code&gt;a&lt;/code&gt;, &lt;code&gt;b&lt;/code&gt; and &lt;code&gt;c&lt;/code&gt;, clone the first 3 letters and add them at the end of the string&lt;/p&gt;
+&lt;p&gt;Copy the first three letters to the end of the string.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;abcba&lt;/code&gt; → &lt;code&gt;abcbaabc&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once) = (start)...&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;+a = (start)a&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;+b = (start)b&lt;/span&gt;&lt;/span&gt;
@@ -3529,7 +3566,8 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once) = (start)+++&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;4-9-a-to-b-3&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#4-9-a-to-b-3&#34;&gt;#&lt;/a&gt; &lt;strong&gt;4-9 A to B 3&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given a string contains &lt;code&gt;a&lt;/code&gt;, &lt;code&gt;b&lt;/code&gt; and &lt;code&gt;c&lt;/code&gt;, replace &lt;code&gt;a&lt;/code&gt; with &lt;code&gt;b&lt;/code&gt;, replace &lt;code&gt;b&lt;/code&gt; with &lt;code&gt;a&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;Change every &lt;code&gt;a&lt;/code&gt; to &lt;code&gt;b&lt;/code&gt; and every original &lt;code&gt;b&lt;/code&gt; to &lt;code&gt;a&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;abc&lt;/code&gt; → &lt;code&gt;bac&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once) = .&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;.a = b.&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;.b = a.&lt;/span&gt;&lt;/span&gt;
@@ -3537,7 +3575,8 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;. = &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;4-10-half&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#4-10-half&#34;&gt;#&lt;/a&gt; &lt;strong&gt;4-10 Half&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given a string contains &lt;code&gt;a&lt;/code&gt;, &lt;code&gt;b&lt;/code&gt; and &lt;code&gt;c&lt;/code&gt;, remove letters in odd position&lt;/p&gt;
+&lt;p&gt;Remove the letters in odd positions, counting from 1.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;abcba&lt;/code&gt; → &lt;code&gt;bb&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once) = .&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;..a = a.&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;..b = b.&lt;/span&gt;&lt;/span&gt;
@@ -3548,7 +3587,8 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;. =&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;4-11-clone-2&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#4-11-clone-2&#34;&gt;#&lt;/a&gt; &lt;strong&gt;4-11 Clone 2&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given a string contains &lt;code&gt;a&lt;/code&gt;, &lt;code&gt;b&lt;/code&gt; and &lt;code&gt;c&lt;/code&gt;, clone the string&lt;/p&gt;
+&lt;p&gt;Output two copies of the string, one after the other.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;abc&lt;/code&gt; → &lt;code&gt;abcabc&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once) = .&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;A = (end)+a&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;B = (end)+b&lt;/span&gt;&lt;/span&gt;
@@ -3560,7 +3600,8 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;+ =  &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;4-12-to-b-or-not-to-b&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#4-12-to-b-or-not-to-b&#34;&gt;#&lt;/a&gt; &lt;strong&gt;4-12 To B or not to B&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given a string contains &lt;code&gt;a&lt;/code&gt;, &lt;code&gt;b&lt;/code&gt; and &lt;code&gt;c&lt;/code&gt;, replace &lt;code&gt;a&lt;/code&gt; with &lt;code&gt;b&lt;/code&gt; if ant &lt;code&gt;b&lt;/code&gt; exist, otherwise replace &lt;code&gt;a&lt;/code&gt; with &lt;code&gt;c&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;If the input contains a &lt;code&gt;b&lt;/code&gt;, replace every &lt;code&gt;a&lt;/code&gt; with &lt;code&gt;b&lt;/code&gt;. Otherwise replace every &lt;code&gt;a&lt;/code&gt; with &lt;code&gt;c&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;aba&lt;/code&gt; → &lt;code&gt;bbb&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once)b = b- &lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once)- = (start)-&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;-a = b-&lt;/span&gt;&lt;/span&gt;
@@ -3570,7 +3611,8 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;a = c &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;4-13-center&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#4-13-center&#34;&gt;#&lt;/a&gt; &lt;strong&gt;4-13 Center&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given a string contains &lt;code&gt;a&lt;/code&gt;, &lt;code&gt;b&lt;/code&gt; and &lt;code&gt;c&lt;/code&gt;, output the middle letter of the string&lt;/p&gt;
+&lt;p&gt;Output the middle letter.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;abcba&lt;/code&gt; → &lt;code&gt;c&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once) = -&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;(end)-a = a&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;(end)-b = b&lt;/span&gt;&lt;/span&gt;
@@ -3583,7 +3625,8 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;c- = (start)-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;4-14-center-2&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#4-14-center-2&#34;&gt;#&lt;/a&gt; &lt;strong&gt;4-14 Center 2&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given a string contains &lt;code&gt;a&lt;/code&gt;, &lt;code&gt;b&lt;/code&gt; and &lt;code&gt;c&lt;/code&gt;, remove the middle letter of the string&lt;/p&gt;
+&lt;p&gt;Remove the middle letter.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;abcba&lt;/code&gt; → &lt;code&gt;abba&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once) = -&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once) = (end).&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;-a. = &lt;/span&gt;&lt;/span&gt;
@@ -3601,7 +3644,8 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;-c = tc-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;4-15-expansion&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#4-15-expansion&#34;&gt;#&lt;/a&gt; &lt;strong&gt;4-15 Expansion&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given a string contains &lt;code&gt;a&lt;/code&gt;, &lt;code&gt;b&lt;/code&gt; and &lt;code&gt;c&lt;/code&gt;, repeat the &lt;code&gt;i&lt;/code&gt;th letter &lt;code&gt;i&lt;/code&gt; times&lt;/p&gt;
+&lt;p&gt;Repeat the letter at position &lt;code&gt;i&lt;/code&gt; exactly &lt;code&gt;i&lt;/code&gt; times, counting from 1. For example, &lt;code&gt;abc&lt;/code&gt; becomes &lt;code&gt;abbccc&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;abc&lt;/code&gt; → &lt;code&gt;abbccc&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once) = -&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;-a = a-x&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;-b = b-x&lt;/span&gt;&lt;/span&gt;
@@ -3617,7 +3661,8 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;- =&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;4-16-merge&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#4-16-merge&#34;&gt;#&lt;/a&gt; &lt;strong&gt;4-16 Merge&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given 2 string contains &lt;code&gt;a&lt;/code&gt; and &lt;code&gt;b&lt;/code&gt;, merge 2 strings&lt;/p&gt;
+&lt;p&gt;Interleave the two comma-separated strings of &lt;code&gt;a&lt;/code&gt;s and &lt;code&gt;b&lt;/code&gt;s.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;ab,ba&lt;/code&gt; → &lt;code&gt;abba&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once) = |&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;|, = &lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;- = (end)y&lt;/span&gt;&lt;/span&gt;
@@ -3629,7 +3674,8 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;hr /&gt;
 &lt;h1 id=&#34;chapter-5-math&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#chapter-5-math&#34;&gt;#&lt;/a&gt; Chapter 5 Math&lt;/h1&gt;
 &lt;h3 id=&#34;5-1-count&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#5-1-count&#34;&gt;#&lt;/a&gt; &lt;strong&gt;5-1 Count&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given a binary number, output that many &lt;code&gt;a&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;Read a binary number and output that many copies of &lt;code&gt;a&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;101&lt;/code&gt; → &lt;code&gt;aaaaa&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once) = (end)+&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;(start)0 = &lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;(start)+ = &lt;/span&gt;&lt;/span&gt;
@@ -3638,14 +3684,16 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;+ = -+a&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;5-2-a1&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#5-2-a1&#34;&gt;#&lt;/a&gt; &lt;strong&gt;5-2 A+1&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given a binary number, output it +1&lt;/p&gt;
+&lt;p&gt;Add one to the binary number.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;11&lt;/code&gt; → &lt;code&gt;100&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once) = (end)+&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;(start)+ = 1&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;0+ = 1&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;1+ = +0&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;5-3-ab&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#5-3-ab&#34;&gt;#&lt;/a&gt; &lt;strong&gt;5-3 A+B&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given 2 binary number, output their sum&lt;/p&gt;
+&lt;p&gt;Add the two binary numbers.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;10+11&lt;/code&gt; → &lt;code&gt;101&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;+1 = -x+&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;+0 = -+&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;x- = -xx&lt;/span&gt;&lt;/span&gt;
@@ -3656,7 +3704,8 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;+ =&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;5-4-a-b&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#5-4-a-b&#34;&gt;#&lt;/a&gt; &lt;strong&gt;5-4 A-B&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given 2 binary number, output their different&lt;/p&gt;
+&lt;p&gt;Subtract the second binary number from the first.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;101-10&lt;/code&gt; → &lt;code&gt;11&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;-1 = Tx-&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;-0 = T-&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;xT = Txx&lt;/span&gt;&lt;/span&gt;
@@ -3667,9 +3716,10 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;(start)0 = &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;5-5-ab&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#5-5-ab&#34;&gt;#&lt;/a&gt; &lt;strong&gt;5-5 A*B&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given 2 binary number, output their product&lt;/p&gt;
+&lt;p&gt;Multiply the two binary numbers.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;10*11&lt;/code&gt; → &lt;code&gt;110&lt;/code&gt;&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
-&lt;p&gt;reference : &lt;a href=&#34;https://www.bilibili.com/video/BV1Y34y1d7dR/&#34;&gt;A=B 全關卡解析 - 攻略&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Reference &lt;a href=&#34;https://www.bilibili.com/video/BV1Y34y1d7dR/&#34;&gt;A=B 全關卡解析 - 攻略&lt;/a&gt;&lt;/p&gt;
 &lt;/div&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once) = (start)P&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;&amp;#x3C; = (start)Q&lt;/span&gt;&lt;/span&gt;
@@ -3694,9 +3744,10 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;P = &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;5-6-ab&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#5-6-ab&#34;&gt;#&lt;/a&gt; &lt;strong&gt;5-6 A/B&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given 2 binary number, output their quotient and remainder&lt;/p&gt;
+&lt;p&gt;Divide the first binary number by the second and output the quotient and remainder.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;101/10&lt;/code&gt; → &lt;code&gt;10,1&lt;/code&gt;&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
-&lt;p&gt;reference : &lt;a href=&#34;https://www.bilibili.com/video/BV1Y34y1d7dR/&#34;&gt;A=B 全關卡解析 - 攻略&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Reference &lt;a href=&#34;https://www.bilibili.com/video/BV1Y34y1d7dR/&#34;&gt;A=B 全關卡解析 - 攻略&lt;/a&gt;&lt;/p&gt;
 &lt;/div&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once) = /*&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;/0 = /&lt;/span&gt;&lt;/span&gt;
@@ -3716,19 +3767,21 @@ cp真的表現很好，過程中我們還一直傳紙條聊天、互動&lt;br /&
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;+ = 1&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h1 id=&#34;chapter-6-aftermath&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#chapter-6-aftermath&#34;&gt;#&lt;/a&gt; Chapter 6 Aftermath&lt;/h1&gt;
-&lt;p&gt;&lt;strong&gt;instruction explanation&lt;/strong&gt;&lt;br /&gt;
-can not use any ketword&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;How it works&lt;/strong&gt;&lt;br /&gt;
+No keywords allowed in this chapter. Even &lt;code&gt;(return)&lt;/code&gt; is off limits!&lt;/p&gt;
 &lt;h3 id=&#34;6-1-hello-again&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#6-1-hello-again&#34;&gt;#&lt;/a&gt; &lt;strong&gt;6-1 Hello Again&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given a string contains &lt;code&gt;a&lt;/code&gt;, &lt;code&gt;b&lt;/code&gt; and &lt;code&gt;c&lt;/code&gt;, output &lt;code&gt;helloworld&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;Output &lt;code&gt;helloworld&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;abc&lt;/code&gt; → &lt;code&gt;helloworld&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;b = a &lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;c = a&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;aa = a&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;a = helloworld&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;6-2-palindrome-2&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#6-2-palindrome-2&#34;&gt;#&lt;/a&gt; &lt;strong&gt;6-2 Palindrome 2&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given a string contains &lt;code&gt;a&lt;/code&gt;, &lt;code&gt;b&lt;/code&gt; and &lt;code&gt;c&lt;/code&gt;, output &lt;code&gt;true&lt;/code&gt; if the string is a palindrome, otherwise output &lt;code&gt;false&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;Return &lt;code&gt;true&lt;/code&gt; if the string is a palindrome. Otherwise return &lt;code&gt;false&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;abcba&lt;/code&gt; → &lt;code&gt;true&lt;/code&gt;&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
-&lt;p&gt;參考 : &lt;a href=&#34;https://www.bilibili.com/video/BV1Y34y1d7dR/&#34;&gt;A=B 全關卡解析 - 攻略&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Reference &lt;a href=&#34;https://www.bilibili.com/video/BV1Y34y1d7dR/&#34;&gt;A=B 全關卡解析 - 攻略&lt;/a&gt;&lt;/p&gt;
 &lt;/div&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;aa = ononnoa&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;ab = ononnob&lt;/span&gt;&lt;/span&gt;
@@ -3747,9 +3800,10 @@ can not use any ketword&lt;/p&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;no = false&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;6-3-to-b-or-not-to-b-2&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#6-3-to-b-or-not-to-b-2&#34;&gt;#&lt;/a&gt; &lt;strong&gt;6-3 To B or not to B 2&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;given a string contains &lt;code&gt;a&lt;/code&gt;, &lt;code&gt;b&lt;/code&gt; and &lt;code&gt;c&lt;/code&gt;, replace &lt;code&gt;a&lt;/code&gt; with &lt;code&gt;b&lt;/code&gt; if ant &lt;code&gt;b&lt;/code&gt; exist, otherwise replace &lt;code&gt;a&lt;/code&gt; with &lt;code&gt;c&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;If the input contains a &lt;code&gt;b&lt;/code&gt;, replace every &lt;code&gt;a&lt;/code&gt; with &lt;code&gt;b&lt;/code&gt;. Otherwise replace every &lt;code&gt;a&lt;/code&gt; with &lt;code&gt;c&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Example &lt;code&gt;aba&lt;/code&gt; → &lt;code&gt;bbb&lt;/code&gt;&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
-&lt;p&gt;參考 : &lt;a href=&#34;https://www.bilibili.com/video/BV1Y34y1d7dR/&#34;&gt;A=B 全關卡解析 - 攻略&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Reference &lt;a href=&#34;https://www.bilibili.com/video/BV1Y34y1d7dR/&#34;&gt;A=B 全關卡解析 - 攻略&lt;/a&gt;&lt;/p&gt;
 &lt;/div&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;%*cccccccc = b&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;cccccccc*@ = b&lt;/span&gt;&lt;/span&gt;
@@ -3773,7 +3827,7 @@ can not use any ketword&lt;/p&gt;
             <description><![CDATA[ &lt;h1 id=&#34;ab-是一款只有一條指令的編碼遊戲&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#ab-是一款只有一條指令的編碼遊戲&#34;&gt;#&lt;/a&gt; A=B 是一款只有一條指令的編碼遊戲&lt;/h1&gt;
 &lt;p&gt;&lt;a href=&#34;https://store.steampowered.com/app/1720850/AB/?&#34;&gt;A=B Steam 遊戲連結&lt;/a&gt;&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
-&lt;p&gt;&lt;a href=&#34;/game/a-equals-b-en/&#34;&gt;Click here to see english version&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;/game/a-equals-b-en/&#34;&gt;Read the English walkthrough&lt;/a&gt;&lt;/p&gt;
 &lt;/div&gt;
 &lt;div class=&#34;note info&#34;&gt;
 &lt;p&gt;2022.4.10 更新 第六章&lt;br /&gt;
@@ -3784,36 +3838,43 @@ can not use any ketword&lt;/p&gt;
 &lt;/div&gt;
 &lt;h1 id=&#34;第一章-ab&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#第一章-ab&#34;&gt;#&lt;/a&gt; 第一章 A=B&lt;/h1&gt;
 &lt;p&gt;&lt;strong&gt;指令說明&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;string1 = string2&lt;/code&gt; 將&lt;code&gt;string1&lt;/code&gt;替換成&lt;code&gt;string2&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;string1 = string2&lt;/code&gt; 把最左邊第一個符合的&lt;code&gt;string1&lt;/code&gt;換成&lt;code&gt;string2&lt;/code&gt;，換完再從第一行開始找，直到沒有指令可以執行為止。&lt;/p&gt;
+&lt;p&gt;拿第一關來說，輸入&lt;code&gt;aca&lt;/code&gt;，執行一次&lt;code&gt;a = b&lt;/code&gt;會變成&lt;code&gt;bca&lt;/code&gt;，再執行一次才是&lt;code&gt;bcb&lt;/code&gt;。右邊留空的話，就是把找到的部分刪掉。&lt;/p&gt;
 &lt;h3 id=&#34;1-1-a-to-b&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#1-1-a-to-b&#34;&gt;#&lt;/a&gt; &lt;strong&gt;1-1 A to B&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;給一個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;、&lt;code&gt;c&lt;/code&gt;的字串，將字串中的&lt;code&gt;a&lt;/code&gt;改成&lt;code&gt;b&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;例如 &lt;code&gt;aca&lt;/code&gt; → &lt;code&gt;bcb&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;a = b&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;1-2-uppercase&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#1-2-uppercase&#34;&gt;#&lt;/a&gt; &lt;strong&gt;1-2 Uppercase&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;給一個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;、&lt;code&gt;c&lt;/code&gt;的字串，將字串中的字母改成大寫&lt;/p&gt;
+&lt;p&gt;例如 &lt;code&gt;caa&lt;/code&gt; → &lt;code&gt;CAA&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;a = A&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;b = B&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;c = C&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;1-3-singleton&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#1-3-singleton&#34;&gt;#&lt;/a&gt; &lt;strong&gt;1-3 SingLeton&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;給一個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;、&lt;code&gt;c&lt;/code&gt;的字串，將所有連續字母改成單個字母&lt;/p&gt;
+&lt;p&gt;給一個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;、&lt;code&gt;c&lt;/code&gt;的字串，連在一起的相同字母只留一個，例如&lt;code&gt;aabba&lt;/code&gt;會變成&lt;code&gt;aba&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;例如 &lt;code&gt;abbcc&lt;/code&gt; → &lt;code&gt;abc&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;aa = a&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;bb = b&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;cc = c&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;1-4-singleton-2&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#1-4-singleton-2&#34;&gt;#&lt;/a&gt; &lt;strong&gt;1-4 SingLeton 2&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;給一個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;、&lt;code&gt;c&lt;/code&gt;的字串，將所有連續的&lt;code&gt;a&lt;/code&gt;刪除&lt;/p&gt;
+&lt;p&gt;給一個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;、&lt;code&gt;c&lt;/code&gt;的字串，把連續兩個以上的&lt;code&gt;a&lt;/code&gt;整段刪除，單獨一個&lt;code&gt;a&lt;/code&gt;要留下來&lt;/p&gt;
+&lt;p&gt;例如 &lt;code&gt;baac&lt;/code&gt; → &lt;code&gt;bc&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;aaa = aa&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;aa = &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;1-5-sort&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#1-5-sort&#34;&gt;#&lt;/a&gt; &lt;strong&gt;1-5 Sort&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;給一個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;、&lt;code&gt;c&lt;/code&gt;的字串，以字母表順序進行排序&lt;/p&gt;
+&lt;p&gt;例如 &lt;code&gt;cbaba&lt;/code&gt; → &lt;code&gt;aabbc&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;ba = ab&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;ca = ac&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;cb = bc&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;1-6-compare&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#1-6-compare&#34;&gt;#&lt;/a&gt; &lt;strong&gt;1-6 Compare&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;給一個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;的字串，輸出最多的字母&lt;/p&gt;
+&lt;p&gt;例如 &lt;code&gt;aab&lt;/code&gt; → &lt;code&gt;a&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;ab = &lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;ba = &lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;aa = a&lt;/span&gt;&lt;/span&gt;
@@ -3821,13 +3882,15 @@ can not use any ketword&lt;/p&gt;
 &lt;hr /&gt;
 &lt;h1 id=&#34;第二章-keyword&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#第二章-keyword&#34;&gt;#&lt;/a&gt; 第二章 Keyword&lt;/h1&gt;
 &lt;p&gt;&lt;strong&gt;指令說明&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;string1 = (return)string2&lt;/code&gt; 若存在&lt;code&gt;string1&lt;/code&gt;，則輸出&lt;code&gt;string2&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;string1 = (return)string2&lt;/code&gt; 若存在&lt;code&gt;string1&lt;/code&gt;，就直接輸出&lt;code&gt;string2&lt;/code&gt;並結束。左邊留空的話連空字串都會符合，所以像2-2最後那行要放在判斷&lt;code&gt;aaa&lt;/code&gt;的後面，不然每一筆都直接回傳false了 XD&lt;/p&gt;
 &lt;h3 id=&#34;2-1-hello-world&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#2-1-hello-world&#34;&gt;#&lt;/a&gt; &lt;strong&gt;2-1 Hello World&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;給一個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;、&lt;code&gt;c&lt;/code&gt;的字串，輸出&lt;code&gt;helloworld&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;例如 &lt;code&gt;abc&lt;/code&gt; → &lt;code&gt;helloworld&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;= (return)helloworld&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;2-2-aaa&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#2-2-aaa&#34;&gt;#&lt;/a&gt; &lt;strong&gt;2-2 AAA&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;給一個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;、&lt;code&gt;c&lt;/code&gt;的字串，如果包含至少3個&lt;code&gt;a&lt;/code&gt;輸出&lt;code&gt;true&lt;/code&gt;，否則輸出&lt;code&gt;false&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;例如 &lt;code&gt;abaca&lt;/code&gt; → &lt;code&gt;true&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;b = &lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;c = &lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;aaa = (return)true&lt;/span&gt;&lt;/span&gt;
@@ -3835,6 +3898,7 @@ can not use any ketword&lt;/p&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;2-3-exactly-three&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#2-3-exactly-three&#34;&gt;#&lt;/a&gt; &lt;strong&gt;2-3 Exactly Three&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;給一個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;、&lt;code&gt;c&lt;/code&gt;的字串，如果字串長度為3輸出&lt;code&gt;true&lt;/code&gt;，否則輸出&lt;code&gt;false&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;例如 &lt;code&gt;abc&lt;/code&gt; → &lt;code&gt;true&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;b = a&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;c = a&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;aaaa = (return)false&lt;/span&gt;&lt;/span&gt;
@@ -3843,6 +3907,7 @@ can not use any ketword&lt;/p&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;2-4-remainder&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#2-4-remainder&#34;&gt;#&lt;/a&gt; &lt;strong&gt;2-4 Remainder&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;給一個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;、&lt;code&gt;c&lt;/code&gt;的字串，輸出字串長度除以3的餘數&lt;/p&gt;
+&lt;p&gt;例如 &lt;code&gt;abca&lt;/code&gt; → &lt;code&gt;1&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;b = a&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;c = a&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;aaaa = a&lt;/span&gt;&lt;/span&gt;
@@ -3852,6 +3917,7 @@ can not use any ketword&lt;/p&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;2-5-odd&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#2-5-odd&#34;&gt;#&lt;/a&gt; &lt;strong&gt;2-5 Odd&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;給一個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;、&lt;code&gt;c&lt;/code&gt;的字串，如果每個字母的數量為0或奇數輸出&lt;code&gt;true&lt;/code&gt;，否則輸出&lt;code&gt;false&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;例如 &lt;code&gt;aaa&lt;/code&gt; → &lt;code&gt;true&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;ba = ab&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;cb = bc&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;ca = ac&lt;/span&gt;&lt;/span&gt;
@@ -3864,7 +3930,8 @@ can not use any ketword&lt;/p&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt; = (return)true&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;2-6-the-only&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#2-6-the-only&#34;&gt;#&lt;/a&gt; &lt;strong&gt;2-6 The Only&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;給一個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;、&lt;code&gt;c&lt;/code&gt;的字串，如果只有一個字母是單獨存在的輸出&lt;code&gt;true&lt;/code&gt;，否則輸出&lt;code&gt;false&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;給一個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;、&lt;code&gt;c&lt;/code&gt;的字串，例如&lt;code&gt;aabcc&lt;/code&gt;只有中間的&lt;code&gt;b&lt;/code&gt;沒有跟相同字母相鄰。剛好只有一個這樣的字母就輸出&lt;code&gt;true&lt;/code&gt;，否則輸出&lt;code&gt;false&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;例如 &lt;code&gt;cbaaa&lt;/code&gt; → &lt;code&gt;false&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;aaa = aa&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;bbb = bb&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;ccc = cc&lt;/span&gt;&lt;/span&gt;
@@ -3881,6 +3948,7 @@ can not use any ketword&lt;/p&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;2-7-ascend&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#2-7-ascend&#34;&gt;#&lt;/a&gt; &lt;strong&gt;2-7 Ascend&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;給一個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;、&lt;code&gt;c&lt;/code&gt;的字串，如果數量&lt;code&gt;c &amp;gt; b &amp;gt; a&lt;/code&gt;輸出&lt;code&gt;true&lt;/code&gt;，否則輸出&lt;code&gt;false&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;例如 &lt;code&gt;abbccc&lt;/code&gt; → &lt;code&gt;true&lt;/code&gt;&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
 &lt;p&gt;&lt;strong&gt;解題思路&lt;/strong&gt;&lt;br /&gt;
 前三行先排序&lt;br /&gt;
@@ -3898,6 +3966,7 @@ can not use any ketword&lt;/p&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;2-8-most&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#2-8-most&#34;&gt;#&lt;/a&gt; &lt;strong&gt;2-8 Most&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;給一個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;、&lt;code&gt;c&lt;/code&gt;的字串，輸出最多的字母&lt;/p&gt;
+&lt;p&gt;例如 &lt;code&gt;aaabbc&lt;/code&gt; → &lt;code&gt;a&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;cb = bc&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;ca = ac&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;ba = ab&lt;/span&gt;&lt;/span&gt;
@@ -3912,6 +3981,7 @@ can not use any ketword&lt;/p&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;2-9-least&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#2-9-least&#34;&gt;#&lt;/a&gt; &lt;strong&gt;2-9 Least&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;給一個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;、&lt;code&gt;c&lt;/code&gt;的字串，輸出最少的字母&lt;/p&gt;
+&lt;p&gt;例如 &lt;code&gt;aaabbc&lt;/code&gt; → &lt;code&gt;c&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;cb = bc&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;ca = ac&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;ba = ab&lt;/span&gt;&lt;/span&gt;
@@ -3925,21 +3995,25 @@ can not use any ketword&lt;/p&gt;
 &lt;h1 id=&#34;第三章-start-and-end&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#第三章-start-and-end&#34;&gt;#&lt;/a&gt; 第三章 Start and End&lt;/h1&gt;
 &lt;p&gt;&lt;strong&gt;指令說明&lt;/strong&gt;&lt;/p&gt;
 &lt;ol&gt;
-&lt;li&gt;&lt;code&gt;(start)string1 = string2&lt;/code&gt;、&lt;code&gt;(end)string1 = string2&lt;/code&gt; 若&lt;code&gt;string1&lt;/code&gt;在字串的開頭、結尾，將&lt;code&gt;string1&lt;/code&gt;替換成&lt;code&gt;string2&lt;/code&gt;&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;string1 = (start)string2&lt;/code&gt;、&lt;code&gt;string1 = (end)string2&lt;/code&gt; 找到最左方的&lt;code&gt;string1&lt;/code&gt;，將之刪除，並在字串的開頭、結尾加入&lt;code&gt;string2&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;(start)string1 = string2&lt;/code&gt;、&lt;code&gt;(end)string1 = string2&lt;/code&gt; 若&lt;code&gt;string1&lt;/code&gt;在字串的開頭、結尾，把最左邊第一個符合的&lt;code&gt;string1&lt;/code&gt;換成&lt;code&gt;string2&lt;/code&gt;，換完再從第一行開始找，直到沒有指令可以執行為止。&lt;/li&gt;
 &lt;/ol&gt;
+&lt;p&gt;拿第一關來說，輸入&lt;code&gt;aca&lt;/code&gt;，執行一次&lt;code&gt;a = b&lt;/code&gt;會變成&lt;code&gt;bca&lt;/code&gt;，再執行一次才是&lt;code&gt;bcb&lt;/code&gt;。右邊留空的話，就是把找到的部分刪掉。&lt;br /&gt;
+2. &lt;code&gt;string1 = (start)string2&lt;/code&gt;、&lt;code&gt;string1 = (end)string2&lt;/code&gt; 找到最左方的&lt;code&gt;string1&lt;/code&gt;，將之刪除，並在字串的開頭、結尾加入&lt;code&gt;string2&lt;/code&gt;&lt;/p&gt;
 &lt;h3 id=&#34;3-1-remove&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#3-1-remove&#34;&gt;#&lt;/a&gt; &lt;strong&gt;3-1 Remove&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;給一個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;、&lt;code&gt;c&lt;/code&gt;的字串，將所有在字串開頭與結尾的&lt;code&gt;a&lt;/code&gt;刪除&lt;/p&gt;
+&lt;p&gt;例如 &lt;code&gt;aabaca&lt;/code&gt; → &lt;code&gt;bac&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(start)a=&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;(end)a=&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;3-2-spin&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#3-2-spin&#34;&gt;#&lt;/a&gt; &lt;strong&gt;3-2 Spin&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;給一個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;、&lt;code&gt;c&lt;/code&gt;的字串，將所有在&lt;code&gt;a&lt;/code&gt;前方的字母移到字串最後&lt;/p&gt;
+&lt;p&gt;給一個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;、&lt;code&gt;c&lt;/code&gt;的字串，把第一個&lt;code&gt;a&lt;/code&gt;前面的字母依序移到字串最後。這個寫法假設輸入裡有&lt;code&gt;a&lt;/code&gt;，如果整串只有b跟c，就會一直轉下去&lt;/p&gt;
+&lt;p&gt;例如 &lt;code&gt;bca&lt;/code&gt; → &lt;code&gt;abc&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(start)b = (end)b&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;(start)c = (end)c&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;3-3-a-to-b-2&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#3-3-a-to-b-2&#34;&gt;#&lt;/a&gt; &lt;strong&gt;3-3 A to B 2&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;給一個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;、&lt;code&gt;c&lt;/code&gt;的字串，將所有在開頭與結尾的&lt;code&gt;a&lt;/code&gt;替換成&lt;code&gt;b&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;給一個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;、&lt;code&gt;c&lt;/code&gt;的字串，將開頭跟結尾連續的&lt;code&gt;a&lt;/code&gt;都換成&lt;code&gt;b&lt;/code&gt;，夾在中間的&lt;code&gt;a&lt;/code&gt;就不用動&lt;/p&gt;
+&lt;p&gt;例如 &lt;code&gt;aaca&lt;/code&gt; → &lt;code&gt;bbcb&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(start)a = (end)-&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;- = (start)b&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;(end)a = (start)+&lt;/span&gt;&lt;/span&gt;
@@ -3947,6 +4021,7 @@ can not use any ketword&lt;/p&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;3-4-swap&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#3-4-swap&#34;&gt;#&lt;/a&gt; &lt;strong&gt;3-4 Swap&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;給一個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;、&lt;code&gt;c&lt;/code&gt;的字串，將所有在開頭的&lt;code&gt;a&lt;/code&gt;與所有在結尾的&lt;code&gt;b&lt;/code&gt;交換&lt;/p&gt;
+&lt;p&gt;例如 &lt;code&gt;aacb&lt;/code&gt; → &lt;code&gt;bcaa&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(start)a = +&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;+a = a+&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;(end)b = (start)b&lt;/span&gt;&lt;/span&gt;
@@ -3954,6 +4029,7 @@ can not use any ketword&lt;/p&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;3-5-match&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#3-5-match&#34;&gt;#&lt;/a&gt; &lt;strong&gt;3-5 Match&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;給一個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;、&lt;code&gt;c&lt;/code&gt;的字串，若字串開頭與結尾相同輸出&lt;code&gt;true&lt;/code&gt;，否則輸出&lt;code&gt;false&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;例如 &lt;code&gt;aba&lt;/code&gt; → &lt;code&gt;true&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;a+ = (return)true&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;b- = (return)true&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;c. = (return)true&lt;/span&gt;&lt;/span&gt;
@@ -3964,6 +4040,7 @@ can not use any ketword&lt;/p&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;3-6-most-2&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#3-6-most-2&#34;&gt;#&lt;/a&gt; &lt;strong&gt;3-6 Most 2&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;給一個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;、&lt;code&gt;c&lt;/code&gt;的字串，保留並輸出最多的字母，刪除其餘字母&lt;/p&gt;
+&lt;p&gt;例如 &lt;code&gt;aaabbc&lt;/code&gt; → &lt;code&gt;aaa&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;ba = ab&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;ca = ac&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;cb = bc&lt;/span&gt;&lt;/span&gt;
@@ -3978,6 +4055,7 @@ can not use any ketword&lt;/p&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;3-7-palindrome&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#3-7-palindrome&#34;&gt;#&lt;/a&gt; &lt;strong&gt;3-7 Palindrome&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;給一個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;、&lt;code&gt;c&lt;/code&gt;的字串，若字串是回文輸出&lt;code&gt;true&lt;/code&gt;，否則輸出&lt;code&gt;false&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;例如 &lt;code&gt;abcba&lt;/code&gt; → &lt;code&gt;true&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;a+A- = &lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;b+B- = &lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;c+C- =&lt;/span&gt;&lt;/span&gt;
@@ -3992,16 +4070,19 @@ can not use any ketword&lt;/p&gt;
 &lt;p&gt;&lt;code&gt;(once)string1 = string2&lt;/code&gt; 執行過一次就不再執行&lt;/p&gt;
 &lt;h3 id=&#34;4-1-hello-2&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#4-1-hello-2&#34;&gt;#&lt;/a&gt; &lt;strong&gt;4-1 Hello 2&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;給一個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;、&lt;code&gt;c&lt;/code&gt;的字串，將&lt;code&gt;hello&lt;/code&gt;加到字串的開頭&lt;/p&gt;
+&lt;p&gt;例如 &lt;code&gt;abc&lt;/code&gt; → &lt;code&gt;helloabc&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once)=(start)hello&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;4-2-remove-2&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#4-2-remove-2&#34;&gt;#&lt;/a&gt; &lt;strong&gt;4-2 Remove 2&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;給一個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;、&lt;code&gt;c&lt;/code&gt;的字串，將最先出現的三個&lt;code&gt;a&lt;/code&gt;移除&lt;/p&gt;
+&lt;p&gt;例如 &lt;code&gt;abaaac&lt;/code&gt; → &lt;code&gt;bac&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once)a = &lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once)a =&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once)a =&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;4-3-cut&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#4-3-cut&#34;&gt;#&lt;/a&gt; &lt;strong&gt;4-3 Cut&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;給一個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;、&lt;code&gt;c&lt;/code&gt;的字串，移除前三個字母&lt;/p&gt;
+&lt;p&gt;例如 &lt;code&gt;abcba&lt;/code&gt; → &lt;code&gt;ba&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once) = ---&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;-a = &lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;-b = &lt;/span&gt;&lt;/span&gt;
@@ -4009,6 +4090,7 @@ can not use any ketword&lt;/p&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;4-4-remove-3&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#4-4-remove-3&#34;&gt;#&lt;/a&gt; &lt;strong&gt;4-4 Remove 3&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;給一個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;、&lt;code&gt;c&lt;/code&gt;的字串，將最後出現的三個&lt;code&gt;a&lt;/code&gt;移除&lt;/p&gt;
+&lt;p&gt;例如 &lt;code&gt;abaaac&lt;/code&gt; → &lt;code&gt;abc&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once) = (end)---&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;a- = &lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;b- = -b&lt;/span&gt;&lt;/span&gt;
@@ -4017,6 +4099,7 @@ can not use any ketword&lt;/p&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;4-5-reverse&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#4-5-reverse&#34;&gt;#&lt;/a&gt; &lt;strong&gt;4-5 Reverse&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;給一個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;、&lt;code&gt;c&lt;/code&gt;的字串，將字串頭尾兩個字母交換&lt;/p&gt;
+&lt;p&gt;例如 &lt;code&gt;abc&lt;/code&gt; → &lt;code&gt;cba&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once) = (start)-&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;-a = (end)+a&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;-b = (end)+b&lt;/span&gt;&lt;/span&gt;
@@ -4027,14 +4110,20 @@ can not use any ketword&lt;/p&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;4-6-reverse-2&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#4-6-reverse-2&#34;&gt;#&lt;/a&gt; &lt;strong&gt;4-6 Reverse 2&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;給一個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;、&lt;code&gt;c&lt;/code&gt;的字串，倒轉字串&lt;/p&gt;
-&lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once) = (start).......&lt;/span&gt;&lt;/span&gt;
-&lt;span class=&#34;line&#34;&gt;&lt;span&gt;.a = (start)a&lt;/span&gt;&lt;/span&gt;
-&lt;span class=&#34;line&#34;&gt;&lt;span&gt;.b = (start)b&lt;/span&gt;&lt;/span&gt;
-&lt;span class=&#34;line&#34;&gt;&lt;span&gt;.c = (start)c&lt;/span&gt;&lt;/span&gt;
-&lt;span class=&#34;line&#34;&gt;&lt;span&gt;. = &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;例如 &lt;code&gt;abcab&lt;/code&gt; → &lt;code&gt;bacba&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;原本我在前面放了7個點，超過7個字母就不夠用了。後來想想只要放一個記號就好，每次把記號後面的字母搬到最前面，記號留在原地。先把要搬的字母改成大寫，下一輪再搬到最前面並改回小寫。像&lt;code&gt;-abc&lt;/code&gt;就會變成&lt;code&gt;A-bc&lt;/code&gt;、&lt;code&gt;a-bc&lt;/code&gt;、&lt;code&gt;ba-c&lt;/code&gt;、&lt;code&gt;cba-&lt;/code&gt;，最後再把記號拿掉。&lt;/p&gt;
+&lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once) = (start)-&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&#34;line&#34;&gt;&lt;span&gt;A = (start)a&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&#34;line&#34;&gt;&lt;span&gt;B = (start)b&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&#34;line&#34;&gt;&lt;span&gt;C = (start)c&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&#34;line&#34;&gt;&lt;span&gt;-a = A-&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&#34;line&#34;&gt;&lt;span&gt;-b = B-&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&#34;line&#34;&gt;&lt;span&gt;-c = C-&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&#34;line&#34;&gt;&lt;span&gt;- =&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;4-7-cut-2&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#4-7-cut-2&#34;&gt;#&lt;/a&gt; &lt;strong&gt;4-7 Cut 2&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;給一個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;、&lt;code&gt;c&lt;/code&gt;的字串，移除第三個字母&lt;/p&gt;
+&lt;p&gt;例如 &lt;code&gt;abcba&lt;/code&gt; → &lt;code&gt;abba&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once) = (start)-..&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;.a = (start)a&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;.b = (start)b&lt;/span&gt;&lt;/span&gt;
@@ -4045,6 +4134,7 @@ can not use any ketword&lt;/p&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;4-8-clone&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#4-8-clone&#34;&gt;#&lt;/a&gt; &lt;strong&gt;4-8 Clone&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;給一個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;、&lt;code&gt;c&lt;/code&gt;的字串，複製前三個字母，將之加至字串最後&lt;/p&gt;
+&lt;p&gt;例如 &lt;code&gt;abcba&lt;/code&gt; → &lt;code&gt;abcbaabc&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once) = (start)...&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;+a = (start)a&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;+b = (start)b&lt;/span&gt;&lt;/span&gt;
@@ -4056,6 +4146,7 @@ can not use any ketword&lt;/p&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;4-9-a-to-b-3&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#4-9-a-to-b-3&#34;&gt;#&lt;/a&gt; &lt;strong&gt;4-9 A to B 3&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;給一個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;、&lt;code&gt;c&lt;/code&gt;的字串，將&lt;code&gt;a&lt;/code&gt;替換成&lt;code&gt;b&lt;/code&gt;、將&lt;code&gt;b&lt;/code&gt;替換成&lt;code&gt;a&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;例如 &lt;code&gt;abc&lt;/code&gt; → &lt;code&gt;bac&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once) = .&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;.a = b.&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;.b = a.&lt;/span&gt;&lt;/span&gt;
@@ -4064,6 +4155,7 @@ can not use any ketword&lt;/p&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;4-10-half&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#4-10-half&#34;&gt;#&lt;/a&gt; &lt;strong&gt;4-10 Half&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;給一個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;、&lt;code&gt;c&lt;/code&gt;的字串，移除奇數位的字母&lt;/p&gt;
+&lt;p&gt;例如 &lt;code&gt;abcba&lt;/code&gt; → &lt;code&gt;bb&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once) = .&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;..a = a.&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;..b = b.&lt;/span&gt;&lt;/span&gt;
@@ -4075,6 +4167,7 @@ can not use any ketword&lt;/p&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;4-11-clone-2&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#4-11-clone-2&#34;&gt;#&lt;/a&gt; &lt;strong&gt;4-11 Clone 2&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;給一個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;、&lt;code&gt;c&lt;/code&gt;的字串，複製字串&lt;/p&gt;
+&lt;p&gt;例如 &lt;code&gt;abc&lt;/code&gt; → &lt;code&gt;abcabc&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once) = .&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;A = (end)+a&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;B = (end)+b&lt;/span&gt;&lt;/span&gt;
@@ -4087,6 +4180,7 @@ can not use any ketword&lt;/p&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;4-12-to-b-or-not-to-b&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#4-12-to-b-or-not-to-b&#34;&gt;#&lt;/a&gt; &lt;strong&gt;4-12 To B or not to B&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;給一個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;、&lt;code&gt;c&lt;/code&gt;的字串，若&lt;code&gt;b&lt;/code&gt;存在，將&lt;code&gt;a&lt;/code&gt;替換成&lt;code&gt;b&lt;/code&gt;，否則將&lt;code&gt;a&lt;/code&gt;替換成&lt;code&gt;c&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;例如 &lt;code&gt;aba&lt;/code&gt; → &lt;code&gt;bbb&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once)b = b- &lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once)- = (start)-&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;-a = b-&lt;/span&gt;&lt;/span&gt;
@@ -4097,6 +4191,7 @@ can not use any ketword&lt;/p&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;4-13-center&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#4-13-center&#34;&gt;#&lt;/a&gt; &lt;strong&gt;4-13 Center&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;給一個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;、&lt;code&gt;c&lt;/code&gt;的字串，輸出最中間的字母&lt;/p&gt;
+&lt;p&gt;例如 &lt;code&gt;abcba&lt;/code&gt; → &lt;code&gt;c&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once) = -&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;(end)-a = a&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;(end)-b = b&lt;/span&gt;&lt;/span&gt;
@@ -4110,6 +4205,7 @@ can not use any ketword&lt;/p&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;4-14-center-2&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#4-14-center-2&#34;&gt;#&lt;/a&gt; &lt;strong&gt;4-14 Center 2&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;給一個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;、&lt;code&gt;c&lt;/code&gt;的字串，刪除最中間的字母&lt;/p&gt;
+&lt;p&gt;例如 &lt;code&gt;abcba&lt;/code&gt; → &lt;code&gt;abba&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once) = -&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once) = (end).&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;-a. = &lt;/span&gt;&lt;/span&gt;
@@ -4127,7 +4223,8 @@ can not use any ketword&lt;/p&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;-c = tc-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;4-15-expansion&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#4-15-expansion&#34;&gt;#&lt;/a&gt; &lt;strong&gt;4-15 Expansion&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;給一個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;、&lt;code&gt;c&lt;/code&gt;的字串，將第&lt;code&gt;i&lt;/code&gt;位字母增值&lt;code&gt;i&lt;/code&gt;倍&lt;/p&gt;
+&lt;p&gt;給一個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;、&lt;code&gt;c&lt;/code&gt;的字串，從第1個開始算，第&lt;code&gt;i&lt;/code&gt;個字母就印&lt;code&gt;i&lt;/code&gt;次，例如&lt;code&gt;abc&lt;/code&gt;變成&lt;code&gt;abbccc&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;例如 &lt;code&gt;abc&lt;/code&gt; → &lt;code&gt;abbccc&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once) = -&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;-a = a-x&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;-b = b-x&lt;/span&gt;&lt;/span&gt;
@@ -4143,7 +4240,8 @@ can not use any ketword&lt;/p&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;- =&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;4-16-merge&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#4-16-merge&#34;&gt;#&lt;/a&gt; &lt;strong&gt;4-16 Merge&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;給兩個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;的字串 (以&lt;code&gt;,&lt;/code&gt;連接)，將兩字串合併&lt;/p&gt;
+&lt;p&gt;給兩個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;的字串 (以&lt;code&gt;,&lt;/code&gt;連接)，從兩個字串輪流各拿一個字母合併&lt;/p&gt;
+&lt;p&gt;例如 &lt;code&gt;ab,ba&lt;/code&gt; → &lt;code&gt;abba&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once) = |&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;|, = &lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;- = (end)y&lt;/span&gt;&lt;/span&gt;
@@ -4156,6 +4254,7 @@ can not use any ketword&lt;/p&gt;
 &lt;h1 id=&#34;第五章-math&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#第五章-math&#34;&gt;#&lt;/a&gt; 第五章 Math&lt;/h1&gt;
 &lt;h3 id=&#34;5-1-count&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#5-1-count&#34;&gt;#&lt;/a&gt; &lt;strong&gt;5-1 Count&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;給一個二進位數，求此數量的&lt;code&gt;a&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;例如 &lt;code&gt;101&lt;/code&gt; → &lt;code&gt;aaaaa&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once) = (end)+&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;(start)0 = &lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;(start)+ = &lt;/span&gt;&lt;/span&gt;
@@ -4165,6 +4264,7 @@ can not use any ketword&lt;/p&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;5-2-a1&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#5-2-a1&#34;&gt;#&lt;/a&gt; &lt;strong&gt;5-2 A+1&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;給一個二進位數，求此數+1&lt;/p&gt;
+&lt;p&gt;例如 &lt;code&gt;11&lt;/code&gt; → &lt;code&gt;100&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once) = (end)+&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;(start)+ = 1&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;0+ = 1&lt;/span&gt;&lt;/span&gt;
@@ -4172,6 +4272,7 @@ can not use any ketword&lt;/p&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;5-3-ab&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#5-3-ab&#34;&gt;#&lt;/a&gt; &lt;strong&gt;5-3 A+B&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;給兩個二進位數，求兩數相加&lt;/p&gt;
+&lt;p&gt;例如 &lt;code&gt;10+11&lt;/code&gt; → &lt;code&gt;101&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;+1 = -x+&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;+0 = -+&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;x- = -xx&lt;/span&gt;&lt;/span&gt;
@@ -4183,6 +4284,7 @@ can not use any ketword&lt;/p&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;5-4-a-b&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#5-4-a-b&#34;&gt;#&lt;/a&gt; &lt;strong&gt;5-4 A-B&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;給兩個二進位數，求兩數相減&lt;/p&gt;
+&lt;p&gt;例如 &lt;code&gt;101-10&lt;/code&gt; → &lt;code&gt;11&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;-1 = Tx-&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;-0 = T-&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;xT = Txx&lt;/span&gt;&lt;/span&gt;
@@ -4194,6 +4296,7 @@ can not use any ketword&lt;/p&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;5-5-ab&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#5-5-ab&#34;&gt;#&lt;/a&gt; &lt;strong&gt;5-5 A*B&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;給兩個二進位數，求兩數相乘&lt;/p&gt;
+&lt;p&gt;例如 &lt;code&gt;10*11&lt;/code&gt; → &lt;code&gt;110&lt;/code&gt;&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
 &lt;p&gt;參考 : &lt;a href=&#34;https://www.bilibili.com/video/BV1Y34y1d7dR/&#34;&gt;A=B 全關卡解析 - 攻略&lt;/a&gt;&lt;/p&gt;
 &lt;/div&gt;
@@ -4220,7 +4323,8 @@ can not use any ketword&lt;/p&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;P = &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;5-6-ab&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#5-6-ab&#34;&gt;#&lt;/a&gt; &lt;strong&gt;5-6 A/B&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;給兩個二進位數，求兩數相除&lt;/p&gt;
+&lt;p&gt;給兩個二進位數，求兩數相除的商跟餘數&lt;/p&gt;
+&lt;p&gt;例如 &lt;code&gt;101/10&lt;/code&gt; → &lt;code&gt;10,1&lt;/code&gt;&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
 &lt;p&gt;參考 : &lt;a href=&#34;https://www.bilibili.com/video/BV1Y34y1d7dR/&#34;&gt;A=B 全關卡解析 - 攻略&lt;/a&gt;&lt;/p&gt;
 &lt;/div&gt;
@@ -4246,6 +4350,7 @@ can not use any ketword&lt;/p&gt;
 不能使用任何關鍵字&lt;/p&gt;
 &lt;h3 id=&#34;6-1-hello-again&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#6-1-hello-again&#34;&gt;#&lt;/a&gt; &lt;strong&gt;6-1 Hello Again&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;給一個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;、&lt;code&gt;c&lt;/code&gt;的字串，輸出&lt;code&gt;helloworld&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;例如 &lt;code&gt;abc&lt;/code&gt; → &lt;code&gt;helloworld&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;b = a &lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;c = a&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;aa = a&lt;/span&gt;&lt;/span&gt;
@@ -4253,6 +4358,7 @@ can not use any ketword&lt;/p&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;6-2-palindrome-2&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#6-2-palindrome-2&#34;&gt;#&lt;/a&gt; &lt;strong&gt;6-2 Palindrome 2&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;給一個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;、&lt;code&gt;c&lt;/code&gt;的字串，若字串是回文輸出&lt;code&gt;true&lt;/code&gt;，否則輸出&lt;code&gt;false&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;例如 &lt;code&gt;abcba&lt;/code&gt; → &lt;code&gt;true&lt;/code&gt;&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
 &lt;p&gt;參考 : &lt;a href=&#34;https://www.bilibili.com/video/BV1Y34y1d7dR/&#34;&gt;A=B 全關卡解析 - 攻略&lt;/a&gt;&lt;/p&gt;
 &lt;/div&gt;
@@ -4274,6 +4380,7 @@ can not use any ketword&lt;/p&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;6-3-to-b-or-not-to-b-2&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#6-3-to-b-or-not-to-b-2&#34;&gt;#&lt;/a&gt; &lt;strong&gt;6-3 To B or not to B 2&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;給一個包含&lt;code&gt;a&lt;/code&gt;、&lt;code&gt;b&lt;/code&gt;、&lt;code&gt;c&lt;/code&gt;的字串，若&lt;code&gt;b&lt;/code&gt;存在，將&lt;code&gt;a&lt;/code&gt;替換成&lt;code&gt;b&lt;/code&gt;，否則將&lt;code&gt;a&lt;/code&gt;替換成&lt;code&gt;c&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;例如 &lt;code&gt;aba&lt;/code&gt; → &lt;code&gt;bbb&lt;/code&gt;&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
 &lt;p&gt;參考 : &lt;a href=&#34;https://www.bilibili.com/video/BV1Y34y1d7dR/&#34;&gt;A=B 全關卡解析 - 攻略&lt;/a&gt;&lt;/p&gt;
 &lt;/div&gt;

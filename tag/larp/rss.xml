@@ -14,38 +14,38 @@
         <category>UVa</category>
         <category>math</category>
         <category>CPE</category>
+        <category>string</category>
+        <category>sort</category>
         <category>graph</category>
         <category>BFS</category>
         <category>DP</category>
-        <category>搜尋</category>
-        <category>string</category>
-        <category>sort</category>
         <category>DFS</category>
         <category>geometry</category>
         <category>prime</category>
         <category>Josephus</category>
-        <category>bit manipulation</category>
-        <category>simulation</category>
+        <category>搜尋</category>
         <category>greedy</category>
         <category>vector</category>
+        <category>bit manipulation</category>
         <category>knapsack</category>
         <category>bitwise</category>
         <category>array</category>
+        <category>simulation</category>
         <category>enumeration</category>
         <category>probability</category>
-        <category>queue</category>
         <category>stack</category>
+        <category>queue</category>
         <category>gcd</category>
         <category>recursion</category>
         <category>Floyd-Warshall</category>
         <category>binary search</category>
-        <category>combinatorics</category>
         <category>binary</category>
+        <category>combinatorics</category>
         <category>map</category>
+        <category>Fibonacci</category>
         <category>Closest Pair</category>
         <category>DNC</category>
         <category>big number</category>
-        <category>Fibonacci</category>
         <category>topological sort</category>
         <category>Coin Change</category>
         <category>tree</category>
@@ -67,9 +67,9 @@
         <category>dijkstra</category>
         <category>priority queue</category>
         <category>Kadane&#39;s Algorithm</category>
-        <category>merge sort</category>
         <category>articulation point</category>
         <category>bridge</category>
+        <category>merge sort</category>
         <category>set</category>
         <category>bcc</category>
         <category>brute force</category>
@@ -83,8 +83,8 @@
         <category>deque</category>
         <category>search</category>
         <category>date</category>
-        <category>LCM</category>
         <category>segment tree</category>
+        <category>LCM</category>
         <category>bitmask</category>
         <category>BIT</category>
         <category>Paper Reading</category>
@@ -105,6 +105,8 @@
             <description><![CDATA[ &lt;p&gt;&lt;span class=&#34;rainbow&#34;&gt;&lt;strong&gt;【Ping 的劇本殺紀錄】&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;
 &lt;p&gt;不知不覺劇本殺也玩超過 200 本了，原本只是想記一下自己玩過哪些本，結果越寫越多 XD&lt;/p&gt;
 &lt;p&gt;想找推薦的劇本可以先看我的情感本、推理本、恐怖本跟機制本排名。排名很主觀，同一本換個角色重刷，感受也會差很多，所以僅供參考。&lt;/p&gt;
+&lt;p&gt;同一本玩了好幾次，下面會算成一本。想看我每次拿了什麼角色，可以點劇名旁邊的「共幾場」展開。如果剛好只篩到一場，先清除篩選再搜劇名就看得到其他場了~&lt;/p&gt;
+&lt;p&gt;想照遊玩順序看的話，最下面的&lt;a href=&#34;#%E5%8A%87%E6%9C%AC%E6%AE%BA%E8%A9%95%E5%88%86%E6%B8%85%E5%96%AE&#34;&gt;原始評分表&lt;/a&gt;還是一場一筆。心得裡有些地方會有劇透，還沒玩的話記得小心點開 XD&lt;/p&gt;
 &lt;h1 id=&#34;劇本殺資料庫&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#劇本殺資料庫&#34;&gt;#&lt;/a&gt; 劇本殺資料庫&lt;/h1&gt;
 &lt;h1 id=&#34;劇本排名與心得&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#劇本排名與心得&#34;&gt;#&lt;/a&gt; 劇本排名與心得&lt;/h1&gt;
 &lt;h2 id=&#34;情感本排名&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#情感本排名&#34;&gt;#&lt;/a&gt; 情感本排名：&lt;/h2&gt;

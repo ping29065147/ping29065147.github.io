@@ -14,38 +14,38 @@
         <category>UVa</category>
         <category>math</category>
         <category>CPE</category>
+        <category>string</category>
+        <category>sort</category>
         <category>graph</category>
         <category>BFS</category>
         <category>DP</category>
-        <category>搜尋</category>
-        <category>string</category>
-        <category>sort</category>
         <category>DFS</category>
         <category>geometry</category>
         <category>prime</category>
         <category>Josephus</category>
-        <category>bit manipulation</category>
-        <category>simulation</category>
+        <category>搜尋</category>
         <category>greedy</category>
         <category>vector</category>
+        <category>bit manipulation</category>
         <category>knapsack</category>
         <category>bitwise</category>
         <category>array</category>
+        <category>simulation</category>
         <category>enumeration</category>
         <category>probability</category>
-        <category>queue</category>
         <category>stack</category>
+        <category>queue</category>
         <category>gcd</category>
         <category>recursion</category>
         <category>Floyd-Warshall</category>
         <category>binary search</category>
-        <category>combinatorics</category>
         <category>binary</category>
+        <category>combinatorics</category>
         <category>map</category>
+        <category>Fibonacci</category>
         <category>Closest Pair</category>
         <category>DNC</category>
         <category>big number</category>
-        <category>Fibonacci</category>
         <category>topological sort</category>
         <category>Coin Change</category>
         <category>tree</category>
@@ -67,9 +67,9 @@
         <category>dijkstra</category>
         <category>priority queue</category>
         <category>Kadane&#39;s Algorithm</category>
-        <category>merge sort</category>
         <category>articulation point</category>
         <category>bridge</category>
+        <category>merge sort</category>
         <category>set</category>
         <category>bcc</category>
         <category>brute force</category>
@@ -83,8 +83,8 @@
         <category>deque</category>
         <category>search</category>
         <category>date</category>
-        <category>LCM</category>
         <category>segment tree</category>
+        <category>LCM</category>
         <category>bitmask</category>
         <category>BIT</category>
         <category>Paper Reading</category>
@@ -910,9 +910,9 @@
             <category>Python 3</category>
             <category>UVa</category>
             <category>CPE</category>
+            <category>string</category>
             <category>graph</category>
             <category>BFS</category>
-            <category>string</category>
             <pubDate>Thu, 24 Dec 2026 09:38:07 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11336-drm&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11336-drm&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/113/11336.pdf&#34;&gt;UVa 11336 - DRM&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/problemPdf/11336.pdf&#34;&gt;CPE 2013/10/01 第六題&lt;/a&gt;&lt;/p&gt;
@@ -1991,9 +1991,9 @@
             <category>Python 3</category>
             <category>UVa</category>
             <category>CPE</category>
+            <category>string</category>
             <category>graph</category>
             <category>BFS</category>
-            <category>string</category>
             <category>DFS</category>
             <pubDate>Thu, 24 Dec 2026 00:27:01 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-753-a-plug-for-unix&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-753-a-plug-for-unix&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/7/753.pdf&#34;&gt;UVa 753 - A Plug for UNIX&lt;/a&gt;&lt;/h2&gt;
@@ -2352,8 +2352,8 @@
             <category>Python 3</category>
             <category>UVa</category>
             <category>CPE</category>
-            <category>BFS</category>
             <category>string</category>
+            <category>BFS</category>
             <category>array</category>
             <category>tree</category>
             <pubDate>Thu, 24 Dec 2026 00:15:09 +0800</pubDate>
@@ -2622,8 +2622,8 @@
             <category>Python 3</category>
             <category>UVa</category>
             <category>CPE</category>
-            <category>graph</category>
             <category>string</category>
+            <category>graph</category>
             <category>array</category>
             <category>dijkstra</category>
             <pubDate>Wed, 23 Dec 2026 23:55:07 +0800</pubDate>
@@ -3024,8 +3024,8 @@
             <category>Python 3</category>
             <category>UVa</category>
             <category>CPE</category>
-            <category>DP</category>
             <category>string</category>
+            <category>DP</category>
             <category>array</category>
             <pubDate>Wed, 23 Dec 2026 23:46:09 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11584-partitioning-by-palindromes&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11584-partitioning-by-palindromes&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/115/11584.pdf&#34;&gt;UVa 11584 - Partitioning by Palindromes&lt;/a&gt;&lt;/h2&gt;
@@ -3183,8 +3183,8 @@
             <category>Python 3</category>
             <category>UVa</category>
             <category>CPE</category>
-            <category>DP</category>
             <category>string</category>
+            <category>DP</category>
             <category>array</category>
             <pubDate>Wed, 23 Dec 2026 23:46:02 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11258-string-partition&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11258-string-partition&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/112/11258.pdf&#34;&gt;UVa 11258 - String Partition&lt;/a&gt;&lt;/h2&gt;
@@ -3335,8 +3335,8 @@
             <category>Python 3</category>
             <category>UVa</category>
             <category>CPE</category>
-            <category>DP</category>
             <category>string</category>
+            <category>DP</category>
             <category>array</category>
             <pubDate>Wed, 23 Dec 2026 23:46:01 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-709-formatting-text&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-709-formatting-text&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/7/709.pdf&#34;&gt;UVa 709 - Formatting Text&lt;/a&gt;&lt;/h2&gt;
@@ -3662,8 +3662,8 @@
             <category>UVa</category>
             <category>CPE</category>
             <category>string</category>
-            <category>simulation</category>
             <category>array</category>
+            <category>simulation</category>
             <pubDate>Wed, 23 Dec 2026 23:33:03 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-828-deciphering-messages&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-828-deciphering-messages&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/8/828.pdf&#34;&gt;UVa 828 - Deciphering Messages&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/problemPdf/828.pdf&#34;&gt;CPE 2023/05/23 第六題&lt;/a&gt;&lt;/p&gt;
@@ -3935,9 +3935,9 @@
             <category>Python 3</category>
             <category>UVa</category>
             <category>CPE</category>
+            <category>string</category>
             <category>graph</category>
             <category>BFS</category>
-            <category>string</category>
             <category>greedy</category>
             <pubDate>Wed, 23 Dec 2026 23:33:02 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-1714-keyboarding&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-1714-keyboarding&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/17/1714.pdf&#34;&gt;UVa 1714 - Keyboarding&lt;/a&gt;&lt;/h2&gt;
@@ -4261,8 +4261,8 @@
             <category>Python 3</category>
             <category>UVa</category>
             <category>CPE</category>
-            <category>DP</category>
             <category>string</category>
+            <category>DP</category>
             <category>binary search</category>
             <pubDate>Wed, 23 Dec 2026 23:18:01 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-1371-period&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-1371-period&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/13/1371.pdf&#34;&gt;UVa 1371 - Period&lt;/a&gt;&lt;/h2&gt;
@@ -4684,8 +4684,8 @@
             <category>UVa</category>
             <category>math</category>
             <category>CPE</category>
-            <category>DP</category>
             <category>string</category>
+            <category>DP</category>
             <pubDate>Wed, 23 Dec 2026 23:08:09 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10712-count-the-numbers&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10712-count-the-numbers&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/107/10712.pdf&#34;&gt;UVa 10712 - Count the Numbers&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/problems/CPE261208/CPE261208-P7.uva10712.pdf&#34;&gt;CPE 2026/12/08 第七題&lt;/a&gt;&lt;/p&gt;

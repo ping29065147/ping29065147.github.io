@@ -36,8 +36,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "simulation",
                 "array",
+                "simulation",
                 "BIT"
             ]
         },
@@ -74,8 +74,8 @@
                 "UVa",
                 "CPE",
                 "string",
-                "simulation",
-                "array"
+                "array",
+                "simulation"
             ]
         },
         {
@@ -91,8 +91,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "simulation",
                 "array",
+                "simulation",
                 "enumeration"
             ]
         },
@@ -277,8 +277,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "simulation",
-                "array"
+                "array",
+                "simulation"
             ]
         },
         {
@@ -294,8 +294,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "simulation",
-                "array"
+                "array",
+                "simulation"
             ]
         },
         {
@@ -345,8 +345,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "simulation",
-                "array"
+                "array",
+                "simulation"
             ]
         }
     ]

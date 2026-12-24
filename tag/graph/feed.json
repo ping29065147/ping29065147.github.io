@@ -17,9 +17,9 @@
                 "Python 3",
                 "UVa",
                 "CPE",
+                "string",
                 "graph",
-                "BFS",
-                "string"
+                "BFS"
             ]
         },
         {
@@ -72,8 +72,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "graph",
                 "sort",
+                "graph",
                 "MST",
                 "Prim"
             ]
@@ -109,9 +109,9 @@
                 "Python 3",
                 "UVa",
                 "CPE",
+                "string",
                 "graph",
                 "BFS",
-                "string",
                 "DFS"
             ]
         },
@@ -201,8 +201,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "graph",
                 "sort",
+                "graph",
                 "MST",
                 "union find"
             ]
@@ -258,8 +258,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "graph",
                 "string",
+                "graph",
                 "array",
                 "dijkstra"
             ]

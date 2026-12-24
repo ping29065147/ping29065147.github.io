@@ -14,38 +14,38 @@
         <category>UVa</category>
         <category>math</category>
         <category>CPE</category>
+        <category>string</category>
+        <category>sort</category>
         <category>graph</category>
         <category>BFS</category>
         <category>DP</category>
-        <category>搜尋</category>
-        <category>string</category>
-        <category>sort</category>
         <category>DFS</category>
         <category>geometry</category>
         <category>prime</category>
         <category>Josephus</category>
-        <category>bit manipulation</category>
-        <category>simulation</category>
+        <category>搜尋</category>
         <category>greedy</category>
         <category>vector</category>
+        <category>bit manipulation</category>
         <category>knapsack</category>
         <category>bitwise</category>
         <category>array</category>
+        <category>simulation</category>
         <category>enumeration</category>
         <category>probability</category>
-        <category>queue</category>
         <category>stack</category>
+        <category>queue</category>
         <category>gcd</category>
         <category>recursion</category>
         <category>Floyd-Warshall</category>
         <category>binary search</category>
-        <category>combinatorics</category>
         <category>binary</category>
+        <category>combinatorics</category>
         <category>map</category>
+        <category>Fibonacci</category>
         <category>Closest Pair</category>
         <category>DNC</category>
         <category>big number</category>
-        <category>Fibonacci</category>
         <category>topological sort</category>
         <category>Coin Change</category>
         <category>tree</category>
@@ -67,9 +67,9 @@
         <category>dijkstra</category>
         <category>priority queue</category>
         <category>Kadane&#39;s Algorithm</category>
-        <category>merge sort</category>
         <category>articulation point</category>
         <category>bridge</category>
+        <category>merge sort</category>
         <category>set</category>
         <category>bcc</category>
         <category>brute force</category>
@@ -83,8 +83,8 @@
         <category>deque</category>
         <category>search</category>
         <category>date</category>
-        <category>LCM</category>
         <category>segment tree</category>
+        <category>LCM</category>
         <category>bitmask</category>
         <category>BIT</category>
         <category>Paper Reading</category>
@@ -258,8 +258,8 @@
             <category>Python 3</category>
             <category>UVa</category>
             <category>CPE</category>
-            <category>graph</category>
             <category>sort</category>
+            <category>graph</category>
             <category>MST</category>
             <category>Prim</category>
             <pubDate>Thu, 24 Dec 2026 00:27:07 +0800</pubDate>
@@ -1139,8 +1139,8 @@
             <category>Python 3</category>
             <category>UVa</category>
             <category>CPE</category>
-            <category>graph</category>
             <category>sort</category>
+            <category>graph</category>
             <category>MST</category>
             <category>union find</category>
             <pubDate>Thu, 24 Dec 2026 00:07:01 +0800</pubDate>
@@ -1826,8 +1826,8 @@
             <category>Python 3</category>
             <category>UVa</category>
             <category>CPE</category>
-            <category>graph</category>
             <category>sort</category>
+            <category>graph</category>
             <category>union find</category>
             <pubDate>Wed, 23 Dec 2026 23:18:07 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-1234-racing&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-1234-racing&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/12/1234.pdf&#34;&gt;UVa 1234 - RACING&lt;/a&gt;&lt;/h2&gt;
@@ -2588,8 +2588,8 @@
             <category>Python 3</category>
             <category>UVa</category>
             <category>CPE</category>
-            <category>DP</category>
             <category>sort</category>
+            <category>DP</category>
             <category>greedy</category>
             <pubDate>Wed, 23 Dec 2026 23:08:07 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10154-weights-and-measures&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10154-weights-and-measures&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/101/10154.pdf&#34;&gt;UVa 10154 - Weights and Measures&lt;/a&gt;&lt;/h2&gt;
@@ -4019,8 +4019,8 @@ Java 把兩個地點分別放在&lt;code&gt;long&lt;/code&gt;的前後&lt;code&g
             <category>Python 3</category>
             <category>UVa</category>
             <category>CPE</category>
-            <category>graph</category>
             <category>sort</category>
+            <category>graph</category>
             <pubDate>Wed, 23 Dec 2026 21:58:04 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-12382-grid-of-lamps&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-12382-grid-of-lamps&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/123/12382.pdf&#34;&gt;UVa 12382 - Grid of Lamps&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/problemPdf/12382.pdf&#34;&gt;CPE 2017/12/19 第五題&lt;/a&gt;&lt;/p&gt;

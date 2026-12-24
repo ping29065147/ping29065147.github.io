@@ -17,9 +17,9 @@
                 "Python 3",
                 "UVa",
                 "CPE",
+                "string",
                 "graph",
-                "BFS",
-                "string"
+                "BFS"
             ]
         },
         {
@@ -53,9 +53,9 @@
                 "Python 3",
                 "UVa",
                 "CPE",
+                "string",
                 "graph",
                 "BFS",
-                "string",
                 "DFS"
             ]
         },
@@ -72,8 +72,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "BFS",
                 "string",
+                "BFS",
                 "array",
                 "tree"
             ]
@@ -146,9 +146,9 @@
                 "Python 3",
                 "UVa",
                 "CPE",
+                "string",
                 "graph",
                 "BFS",
-                "string",
                 "greedy"
             ]
         },
@@ -254,9 +254,9 @@
                 "Python 3",
                 "UVa",
                 "CPE",
+                "sort",
                 "graph",
-                "BFS",
-                "sort"
+                "BFS"
             ]
         },
         {
@@ -272,8 +272,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "BFS",
-                "string"
+                "string",
+                "BFS"
             ]
         },
         {

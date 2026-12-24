@@ -215,9 +215,9 @@
                 "Python 3",
                 "UVa",
                 "CPE",
+                "string",
                 "graph",
                 "BFS",
-                "string",
                 "greedy"
             ]
         },
@@ -234,8 +234,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "DP",
                 "sort",
+                "DP",
                 "greedy"
             ]
         },
