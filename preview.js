@@ -142,6 +142,7 @@ if(trigger){
     }
   }
   const problem=path=>path.match(/^\/uva-(\d+)-/i)?.[1]
+    || path.match(/^\/leetcode\/(LeetCode-\d+)-/i)?.[1]
   // Count the language actually visible on first reaching the switcher.
   // Initial selection and saved preferences are not manual switches.
   document.addEventListener('DOMContentLoaded',()=>{
