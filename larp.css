@@ -53,16 +53,6 @@
 #larp-db .lr-search {display:block;position:relative}
 #larp-db .lr-search svg {position:absolute;left:.9rem;top:50%;transform:translateY(-50%)}
 #larp-db input {display:block;width:100%;font-size:1rem;padding:.72rem .6rem .72rem 2.7rem;cursor:text}
-#larp-db .lr-presets {display:grid;grid-template-columns:auto 1fr;align-items:center;gap:.4rem .8rem;margin-top:.85rem}
-#larp-db .lr-picks {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.4rem}
-#larp-db .lr-picks button {min-height:44px;padding:.35rem .2rem;font-size:.84rem;font-weight:600;
-  color:var(--rose);background:var(--tint);border-color:transparent;overflow-wrap:anywhere;text-wrap:balance}
-#larp-db .lr-picks button[aria-pressed=true] {background:var(--rose);color:var(--paper)}
-#larp-db #lr-picks-guide {grid-column:1/-1;font-size:.8rem;color:var(--soft);line-height:1.55}
-@container (max-width:660px) {
-  #larp-db .lr-presets {grid-template-columns:minmax(0,1fr)}
-  #larp-db .lr-picks {gap:.3rem}
-}
 #larp-db .lr-types {margin:.95rem 0;gap:.42rem}
 #larp-db .lr-types button {border-radius:2em;border-color:transparent;background:var(--grey-2);font-size:.83rem;padding:.38rem .67rem}
 #larp-db .lr-types button[aria-pressed=true] {background:var(--rose);color:var(--paper)}

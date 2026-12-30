@@ -94,11 +94,6 @@
   <div class="lr-bar">
     <label class="lr-search"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
     <input type="search" placeholder="${searchLabel}" aria-label="${searchLabel}" autocomplete="off"></label>
-    <div class="lr-presets" role="group" aria-labelledby="lr-picks-title" aria-describedby="lr-picks-guide">
-      <strong id="lr-picks-title">${ui('無雷快選')}</strong>
-      <div class="lr-picks"></div>
-      <div id="lr-picks-guide">${ui('快選只收錄我評為「必玩」或「大推」的場次。重刷指同一劇本玩過至少兩次。')}</div>
-    </div>
     <div class="lr-types" role="group" aria-label="${ui('劇本類型')}"></div>
     <div class="lr-filters"></div>
   </div>
@@ -376,25 +371,6 @@
   const venue = menu(filters,ui('地點'),choices('place').sort((a,b)=>a.localeCompare(b,'zh-TW')),ui('全部地點'))
   const note = menu(filters,ui('紀錄篩選'),['有心得','有售後','有重刷'],ui('全部紀錄'))
   const order = menu('.lr-tools',ui('排序'),['編號由大到小','編號由小到大','劇本評分高到低','角色評分高到低'])
-  // Shortcuts drive the same visible controls as a manual selection. Keep the
-  // query, role, venue, current review and sorting; never inspect review prose.
-  const picks = [
-    ['top',high,'',''],
-    ['mystery','推理精選','推理本',''],
-    ['replay','我重刷過','','有重刷']
-  ].map(([key,label,type,record])=>{
-    const active = ()=>score.value===high && genre===type && note.value===record
-    const control = button(ui(label),()=>{
-      const off = active()
-      score.value = off ? '' : high
-      genre = off ? '' : type
-      note.value = off ? '' : record
-      resetPage()
-    })
-    control.dataset.preset = key
-    $('.lr-picks').append(control)
-    return ()=>control.setAttribute('aria-pressed',String(active()))
-  })
   const types = ['', ...Object.values(genres)]
   if (choices('genre').includes('未分類')) types.push('未分類')
   for (const value of types) {
@@ -465,7 +441,6 @@
     return row
   }
   function draw() {
-    for (const sync of picks) sync()
     for (const chip of $('.lr-types').children)
       chip.setAttribute('aria-pressed',String(chip.dataset.genre===genre))
     const words = query.value.trim().split(/\s+/).map(normalize)
