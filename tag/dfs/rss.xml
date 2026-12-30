@@ -12,32 +12,32 @@
         <category>Java</category>
         <category>Python 3</category>
         <category>UVa</category>
-        <category>math</category>
-        <category>CPE</category>
-        <category>string</category>
-        <category>sort</category>
         <category>graph</category>
         <category>BFS</category>
+        <category>CPE</category>
+        <category>math</category>
         <category>DP</category>
         <category>DFS</category>
         <category>geometry</category>
+        <category>string</category>
+        <category>sort</category>
         <category>prime</category>
         <category>Josephus</category>
+        <category>simulation</category>
         <category>搜尋</category>
-        <category>greedy</category>
-        <category>vector</category>
-        <category>bit manipulation</category>
         <category>knapsack</category>
         <category>bitwise</category>
         <category>array</category>
-        <category>simulation</category>
+        <category>greedy</category>
+        <category>vector</category>
+        <category>bit manipulation</category>
         <category>enumeration</category>
         <category>probability</category>
         <category>stack</category>
-        <category>queue</category>
         <category>gcd</category>
         <category>recursion</category>
         <category>Floyd-Warshall</category>
+        <category>queue</category>
         <category>binary search</category>
         <category>binary</category>
         <category>combinatorics</category>
@@ -83,10 +83,11 @@
         <category>deque</category>
         <category>search</category>
         <category>date</category>
-        <category>segment tree</category>
         <category>LCM</category>
+        <category>segment tree</category>
         <category>bitmask</category>
         <category>BIT</category>
+        <category>Gobang</category>
         <category>Paper Reading</category>
         <category>VR</category>
         <category>Information Security</category>
@@ -95,7 +96,6 @@
         <category>steam</category>
         <category>LeetCode</category>
         <category>LARP</category>
-        <category>Gobang</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/UVa-798-Tile-Puzzle/</guid>
             <title>UVa 798 - Tile Puzzle</title>
@@ -404,11 +404,11 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>CPE</category>
-            <category>string</category>
             <category>graph</category>
             <category>BFS</category>
+            <category>CPE</category>
             <category>DFS</category>
+            <category>string</category>
             <pubDate>Thu, 24 Dec 2026 00:27:01 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-753-a-plug-for-unix&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-753-a-plug-for-unix&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/7/753.pdf&#34;&gt;UVa 753 - A Plug for UNIX&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/problemPdf/753.pdf&#34;&gt;CPE 2014/09/23 第七題&lt;/a&gt;&lt;/p&gt;
@@ -766,8 +766,8 @@
             <category>Python 3</category>
             <category>UVa</category>
             <category>CPE</category>
-            <category>sort</category>
             <category>DFS</category>
+            <category>sort</category>
             <category>bitwise</category>
             <category>recursion</category>
             <pubDate>Thu, 24 Dec 2026 00:07:08 +0800</pubDate>
@@ -1775,8 +1775,8 @@
             <category>Python 3</category>
             <category>UVa</category>
             <category>CPE</category>
-            <category>sort</category>
             <category>DFS</category>
+            <category>sort</category>
             <category>array</category>
             <pubDate>Wed, 23 Dec 2026 22:41:05 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-657-the-die-is-cast&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-657-the-die-is-cast&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/6/657.pdf&#34;&gt;UVa 657 - The Die is Cast&lt;/a&gt;&lt;/h2&gt;
@@ -2051,8 +2051,8 @@
             <category>Python 3</category>
             <category>UVa</category>
             <category>CPE</category>
-            <category>string</category>
             <category>DFS</category>
+            <category>string</category>
             <pubDate>Wed, 23 Dec 2026 22:35:06 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-536-tree-recovery&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-536-tree-recovery&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/5/536.pdf&#34;&gt;UVa 536 - Tree Recovery&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/problemPdf/536.pdf&#34;&gt;CPE 2015/05/26 第五題&lt;/a&gt;&lt;/p&gt;
@@ -2184,8 +2184,8 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <category>DFS</category>
             <pubDate>Wed, 23 Dec 2026 20:54:03 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10858-unique-factorization&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10858-unique-factorization&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/108/10858.pdf&#34;&gt;UVa 10858 - Unique Factorization&lt;/a&gt;&lt;/h2&gt;
@@ -3567,8 +3567,8 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>string</category>
             <category>DFS</category>
+            <category>string</category>
             <pubDate>Wed, 27 Jan 2021 14:41:34 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10267-graphical-editor&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10267-graphical-editor&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/102/10267.pdf&#34;&gt;UVa 10267 - Graphical Editor&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
@@ -4183,8 +4183,8 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>string</category>
             <category>DFS</category>
+            <category>string</category>
             <category>vector</category>
             <category>articulation point</category>
             <pubDate>Fri, 18 Dec 2020 22:11:02 +0800</pubDate>

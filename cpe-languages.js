@@ -1,6 +1,7 @@
 (() => {
   const group = document.querySelector('.solution-switch')
   if (!group) return
+  if (document.documentElement?.lang === 'en') group.lang = 'en'
   const bar = group.querySelector('.solution-options')
   const buttons = [...bar.querySelectorAll('button')]
   const panels = [...group.querySelectorAll('.solution-panel')]
@@ -26,7 +27,10 @@
     b.addEventListener('click', () => {
       show(b.dataset.lang)
       try { localStorage.setItem(key, b.dataset.lang) } catch {}
-      if (fromHash()) history.replaceState(null, '', '#參考程式碼')
+      if (fromHash()) {
+        history.replaceState(null, '', '#參考程式碼')
+        window.dispatchEvent(new Event('ph:state'))
+      }
     })
   }
   bar.addEventListener('keydown', e => {
@@ -51,25 +55,40 @@
 
 // Carry only the selected list, within this tab. Never mark a problem as solved.
 ;(()=>{
-  const nav=document.querySelector('.cp-related')
-  if(!nav)return
-  const home='/cpp-tutorial/CPE-Collections/'
+  const en=document.documentElement?.lang==='en'
+  const home=(en?'/en':'')+'/cpp-tutorial/CPE-Collections/'
   const key='cpe-list-context'
   let context
   try{
     context=JSON.parse(sessionStorage.getItem(key))
     const ref=new URL(document.referrer)
     if(ref.origin!==location.origin||context.from!==ref.pathname||context.to!==location.pathname)return
+    const counterpart=en?location.pathname.slice(3):'/en'+location.pathname
+    if(context.from!==home && !(context.switched && context.from===counterpart))return
+    // Pass filters only to this same solution's other locale, on an explicit switch.
+    document.addEventListener?.('click',e=>{
+      const link=e.target.closest('.ph-language a[data-lang]')
+      if(!link || link.pathname!==counterpart || link.origin!==location.origin ||
+         e.ctrlKey || e.metaKey || e.shiftKey || e.altKey)return
+      try{
+        sessionStorage.setItem(key,JSON.stringify({
+          from:location.pathname,to:counterpart,filters:context.filters,switched:true
+        }))
+      }catch{}
+    },true)
   }catch{return}
   const back=home+'?'+new URLSearchParams(context.filters)+'#cpe-db'
   for(const a of document.querySelectorAll('.ph-jump a, .md a')){
     if(a.getAttribute('href')===home)a.href=back
   }
+  // All solutions have return links, but only some have related exercises.
+  const nav=document.querySelector('.cp-related')
+  if(!nav)return
   const box=document.createElement('div')
   box.className='cp-follow'
   const ret=document.createElement('a')
   ret.href=back
-  ret.textContent='← 回到篩選結果'
+  ret.textContent=en?'← Back to filtered results':'← 回到篩選結果'
   box.append(ret)
   nav.prepend(box)
 })()

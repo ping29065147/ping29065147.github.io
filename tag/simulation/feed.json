@@ -16,8 +16,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "math",
                 "CPE",
+                "math",
                 "string",
                 "simulation",
                 "recursion"
@@ -36,8 +36,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "array",
                 "simulation",
+                "array",
                 "BIT"
             ]
         },
@@ -74,8 +74,8 @@
                 "UVa",
                 "CPE",
                 "string",
-                "array",
-                "simulation"
+                "simulation",
+                "array"
             ]
         },
         {
@@ -91,8 +91,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "array",
                 "simulation",
+                "array",
                 "enumeration"
             ]
         },
@@ -277,8 +277,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "array",
-                "simulation"
+                "simulation",
+                "array"
             ]
         },
         {
@@ -294,8 +294,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "array",
-                "simulation"
+                "simulation",
+                "array"
             ]
         },
         {
@@ -327,8 +327,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "math",
                 "CPE",
+                "math",
                 "simulation"
             ]
         },
@@ -345,8 +345,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "array",
-                "simulation"
+                "simulation",
+                "array"
             ]
         }
     ]

@@ -16,9 +16,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "graph",
                 "CPE",
                 "sort",
-                "graph",
                 "MST",
                 "Prim"
             ]
@@ -35,9 +35,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "graph",
                 "CPE",
                 "sort",
-                "graph",
                 "MST",
                 "union find"
             ]
@@ -54,9 +54,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "math",
-                "CPE",
                 "graph",
+                "CPE",
+                "math",
                 "MST",
                 "Prim"
             ]

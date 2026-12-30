@@ -35,11 +35,11 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
-                "string",
                 "graph",
                 "BFS",
-                "DFS"
+                "CPE",
+                "DFS",
+                "string"
             ]
         },
         {
@@ -55,8 +55,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "sort",
                 "DFS",
+                "sort",
                 "bitwise",
                 "recursion"
             ]
@@ -146,8 +146,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "sort",
                 "DFS",
+                "sort",
                 "array"
             ]
         },
@@ -164,8 +164,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "string",
-                "DFS"
+                "DFS",
+                "string"
             ]
         },
         {
@@ -180,8 +180,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "math",
                 "CPE",
+                "math",
                 "DFS"
             ]
         },
@@ -296,8 +296,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "string",
-                "DFS"
+                "DFS",
+                "string"
             ]
         },
         {
@@ -342,8 +342,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "string",
                 "DFS",
+                "string",
                 "vector",
                 "articulation point"
             ]

@@ -192,3 +192,12 @@
 .md .lr-review h4.lr-heading::before,.md .lr-review h4.lr-heading::after {display:none}
 .md .lr-facts {display:flex;flex-wrap:wrap;gap:.25rem 0;margin:0 0 1rem;padding-bottom:.75rem;border-bottom:1px dashed var(--grey-3);color:var(--grey-6);font-size:.88rem;line-height:1.65}
 .md .lr-facts span {margin-right:.85rem;overflow-wrap:anywhere}
+/* English rating labels need extra room, particularly on narrow phones. */
+html[lang=en] #larp-db .lr-badge {text-align:center;overflow-wrap:anywhere;max-width:100%}
+html[lang=en] #larp-db .lr-rating {min-width:0;letter-spacing:normal}
+html[lang=en] .md .lr-score {max-width:37%;overflow-wrap:anywhere}
+@container (max-width:580px) {
+  html[lang=en] #larp-db .lr-row {grid-template-columns:repeat(2,minmax(0,1fr))}
+  html[lang=en] #larp-db .lr-links {grid-column:1/-1;display:flex;gap:.85rem}
+  html[lang=en] #larp-db .lr-links:empty {display:none}
+}

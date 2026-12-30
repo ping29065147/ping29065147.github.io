@@ -34,9 +34,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "graph",
                 "CPE",
                 "sort",
-                "graph",
                 "MST",
                 "Prim"
             ]
@@ -72,8 +72,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "math",
                 "CPE",
+                "math",
                 "sort",
                 "greedy"
             ]
@@ -91,8 +91,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "sort",
                 "DFS",
+                "sort",
                 "bitwise",
                 "recursion"
             ]
@@ -109,9 +109,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "graph",
                 "CPE",
                 "sort",
-                "graph",
                 "MST",
                 "union find"
             ]
@@ -166,9 +166,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "graph",
                 "CPE",
                 "sort",
-                "graph",
                 "union find"
             ]
         },
@@ -185,8 +185,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "sort",
                 "geometry",
+                "sort",
                 "union find"
             ]
         },
@@ -202,8 +202,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "math",
                 "CPE",
+                "math",
                 "string",
                 "sort"
             ]
@@ -221,8 +221,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "sort",
                 "DP",
+                "sort",
                 "greedy"
             ]
         },
@@ -256,8 +256,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "math",
                 "CPE",
+                "math",
                 "sort",
                 "greedy"
             ]
@@ -275,8 +275,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "sort",
                 "DFS",
+                "sort",
                 "array"
             ]
         },
@@ -327,8 +327,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "sort",
                 "geometry",
+                "sort",
                 "greedy"
             ]
         },
@@ -344,9 +344,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "graph",
                 "CPE",
-                "sort",
-                "graph"
+                "sort"
             ]
         },
         {

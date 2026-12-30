@@ -371,6 +371,19 @@
   }
 
   const norm = text => text.normalize('NFKC').toLowerCase().replace(/[\s_./-]+/g,'')
+  const en = document.documentElement.lang === 'en'
+  if (en) root.lang='en'
+  const ui = (zh,english) => en ? english : zh
+  const searchLabel = ui('搜尋題號、題名、日期或解法','ID, title, date or method')
+  // Keep category keys stable in shared URLs, saved filters and analytics.
+  const categories = {
+    數學:'Math', 陣列:'Arrays', 動態規劃:'Dynamic programming', 模擬:'Simulation',
+    資料結構:'Data structures', 遞迴與搜尋:'Recursion and search', 貪心:'Greedy',
+    字串:'Strings', 枚舉:'Enumeration', 排序:'Sorting', 圖論:'Graph theory',
+    幾何:'Geometry', 遞迴:'Recursion', 搜尋:'Search', 未分類:'Uncategorized'
+  }
+  const categoryName = value => en && categories[value] || value
+  const position = n => ui('第 '+n+' 題','Q'+n)
   const records = []
   const original = []
   let date = ''
@@ -387,13 +400,15 @@
       const a = li.querySelector('a[href]')
       if (!a) continue
       const path = new URL(a.href).pathname
-      const id = path.match(/^\/UVa-(\d+)-/i)?.[1]
+      const id = path.match(/^\/(?:en\/)?UVa-(\d+)-/i)?.[1]
       if (!id) continue
       const title = a.textContent.trim().replace(/^UVa\s*\d+\s*[-–—]\s*/i,'')
       const topic = topics[id] || '未分類'
       const category = topic.split(' ')[0]
-      records.push({date,number,id,title,path,topic,category,
-        search:norm([date,'UVa',id,title,topic,'第'+number+'題'].join(' '))})
+      const tags = topic.split(' ').slice(1).filter(s=>/^[A-Za-z0-9_+-]+$/.test(s))
+      const display = en ? [categoryName(category),tags.join(' ')].filter(Boolean).join(' · ') : topic
+      records.push({date,number,id,title,path,topic:display,category,
+        search:norm([date,'UVa',id,title,topic,'第'+number+'題',categories[category]||'','Q'+number].join(' '))})
     }
   }
   if (!records.length) return
@@ -401,26 +416,27 @@
   const dates = unique('date').sort().reverse()
   root.innerHTML = `
     <div class="cp-head">
-      <div><div class="cp-title"><svg viewBox="0 0 24 24" width="25" height="25" aria-hidden="true"><path d="M5 3h14v18H5zM8 8l1 1 2-2m2 1h3M8 13l1 1 2-2m2 1h3M8 17h8"/></svg>CPE 歷屆考題資料庫</div>
-        <div class="cp-sub">${dates.length} 場考試 · ${records.length} 筆紀錄 · ${unique('id').length} 篇題解 · ${dates.at(-1).slice(0,7)} – ${dates[0].slice(0,7)}</div></div>
-      <a href="#cpe介紹">看考試介紹 ↓</a>
+      <div><div class="cp-title"><svg viewBox="0 0 24 24" width="25" height="25" aria-hidden="true"><path d="M5 3h14v18H5zM8 8l1 1 2-2m2 1h3M8 13l1 1 2-2m2 1h3M8 17h8"/></svg>${ui('CPE 歷屆考題資料庫','CPE problem archive')}</div>
+        <div class="cp-sub">${dates.length} ${ui('場考試','exams')} · ${records.length} ${ui('筆紀錄','entries')} · ${unique('id').length} ${ui('篇題解','solutions')} · ${dates.at(-1).slice(0,7)} – ${dates[0].slice(0,7)}</div></div>
+      <a href="#cpe介紹">${ui('看考試介紹','About the exam')} ↓</a>
     </div>
     <div class="cp-bar">
       <label class="cp-search"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
-        <input type="search" aria-label="搜尋題號、題名、日期或解法" placeholder="搜尋題號、題名、日期或解法" autocomplete="off"></label>
-      <div class="cp-pills" role="group" aria-label="年份篩選"></div>
-      <div class="cp-options"><span>題序（可複選，未勾選時顯示全部）</span><label class="cp-once"><input type="checkbox">相同題目只列一次</label></div>
-      <div class="cp-positions" role="group" aria-label="題序（可複選）"></div>
+        <input type="search" aria-label="${searchLabel}" aria-describedby="cp-search-help" placeholder="${searchLabel}" autocomplete="off"></label>
+      <div class="cp-sub" id="cp-search-help">${ui('輸入 #100 可只看 UVa 100。','Type #100 to see only UVa 100.')}</div>
+      <div class="cp-pills" role="group" aria-label="${ui('年份篩選','Filter by year')}"></div>
+      <div class="cp-options"><span>${ui('題序（可複選，未勾選時顯示全部）','Exam position · Select any, or leave blank for all.')}</span><label class="cp-once"><input type="checkbox">${ui('相同題目只列一次','Hide duplicate problems')}</label></div>
+      <div class="cp-positions" role="group" aria-label="${ui('題序（可複選）','Exam positions')}"></div>
       <div class="cp-fields"></div>
-      <div class="cp-tools"><strong role="status"></strong><button class="cp-reset" type="button">清除篩選</button>
-        <button class="cp-share" type="button">複製篩選連結</button>
-        <label>排序<select aria-label="排序"><option>最新場次</option><option>最早場次</option><option>題號由小到大</option></select></label>
+      <div class="cp-tools"><strong role="status"></strong><button class="cp-reset" type="button">${ui('清除篩選','Clear filters')}</button>
+        <button class="cp-share" type="button">${ui('複製篩選連結','Copy filtered link')}</button>
+        <label>${ui('排序','Sort')}<select aria-label="${ui('排序','Sort')}"><option>${ui('最新場次','Newest first')}</option><option>${ui('最早場次','Oldest first')}</option><option>${ui('題號由小到大','Lowest ID first')}</option></select></label>
       </div>
     </div>
     <div class="cp-note" role="status"></div>
-    <input type="text" readonly hidden class="cp-copy" aria-label="篩選連結">
+    <input type="text" readonly hidden class="cp-copy" aria-label="${ui('篩選連結','Filtered link')}">
     <div class="cp-results"></div>
-    <div class="cp-pages"><button type="button">上一頁</button><select aria-label="選擇頁碼"></select><button type="button">下一頁</button></div>`
+    <div class="cp-pages"><button type="button">${ui('上一頁','Previous')}</button><select aria-label="${ui('選擇頁碼','Select page')}"></select><button type="button">${ui('下一頁','Next')}</button></div>`
   const $ = s => root.querySelector(s)
   const make = (name,text,cls) => {
     const e=document.createElement(name)
@@ -435,20 +451,21 @@
     const l=make('label',label)
     const s=document.createElement('select')
     s.add(new Option(all,''))
-    for(const v of options) s.add(new Option(v,v))
+    for(const v of options) s.add(new Option(categoryName(v),v))
     l.append(s)
     $('.cp-fields').append(l)
     return s
   }
-  const session=field('考試場次','全部場次',dates)
-  const kind=field('解題類型','全部類型',unique('category').sort((a,b)=>a.localeCompare(b,'zh-TW')))
+  const session=field(ui('考試場次','Exam date'),ui('全部場次','All dates'),dates)
+  const kind=field(ui('解題類型','Method'),ui('全部類型','All methods'),unique('category').sort((a,b)=>
+    categoryName(a).localeCompare(categoryName(b),en?'en':'zh-TW')))
   const boxes=unique('number').sort((a,b)=>a-b).map(n=>{
     const label=make('label','')
     const box=document.createElement('input')
     box.type='checkbox'
     box.value=n
     box.onchange=refresh
-    label.append(box,'第 '+n+' 題')
+    label.append(box,position(n))
     $('.cp-positions').append(label)
     return box
   })
@@ -490,7 +507,10 @@
     url.searchParams.delete('cp_path')
     for(const key of keys)url.searchParams.delete('cp_'+key)
     for(const [k,v] of state())url.searchParams.set(k,v)
-    if(url.href!==location.href)history.replaceState(history.state,'',url)
+    if(url.href!==location.href){
+      history.replaceState(history.state,'',url)
+      window.dispatchEvent(new Event('ph:state'))
+    }
     resetCopy()
   }
   function load(){
@@ -528,13 +548,13 @@
     try{
       await navigator.clipboard.writeText(url.href)
       if(attempt!==copyAttempt)return
-      note.textContent='已複製目前的篩選連結'
+      note.textContent=ui('已複製目前的篩選連結','Filtered link copied.')
     }catch{
       if(attempt!==copyAttempt)return
       copy.value=url.href
       copy.hidden=false
       copy.select()
-      note.textContent='請複製下方連結'
+      note.textContent=ui('請複製下方連結','Copy the link below.')
     }
   }
   function clear(){
@@ -551,14 +571,14 @@
     const info=make('div','','cp-info')
     const title=make('a',r.title,'cp-name')
     title.href=r.path
-    const meta=make('div',r.date+' · 第 '+r.number+' 題','cp-meta')
+    const meta=make('div',r.date+' · '+position(r.number),'cp-meta')
     meta.prepend(make('span','UVa '+r.id,'cp-id'))
     const times=appearances.get(r.id)
-    if(times>1)meta.append(make('span','歷年考過 '+times+' 次','cp-repeat'))
+    if(times>1)meta.append(make('span',ui('歷年考過 '+times+' 次','On '+times+' exams'),'cp-repeat'))
     info.append(title,meta)
-    const link=make('a','看題解 →','cp-link')
+    const link=make('a',ui('看題解','Solution')+' →','cp-link')
     link.href=r.path
-    link.setAttribute('aria-label','查看 UVa '+r.id+' 題解')
+    link.setAttribute('aria-label',ui('查看 UVa '+r.id+' 題解','View UVa '+r.id+' solution'))
     line.append(info,make('span',r.topic,'cp-topic'),link)
     return line
   }
@@ -566,14 +586,23 @@
     const selected=boxes.filter(box=>box.checked).map(box=>Number(box.value))
     const single=once.checked
     for(const b of pills.children)b.setAttribute('aria-pressed',String(year===b.dataset.filter))
-    const terms=query.value.trim().split(/\s+/).map(norm)
-    const exact=query.value.trim().normalize('NFKC').match(/^(?:uva\s*|#)(\d+)$/i)?.[1]
+    const text=query.value.trim().normalize('NFKC')
+    const terms=text.split(/\s+/).map(norm)
+    const exact=text.match(/^(?:uva|#)\s*(\d+)$/i)?.[1]
+    const preferred=/^\d+$/.test(text)?text:null
     let matches=records.filter(r=>r.date.startsWith(year) && (!session.value||session.value===r.date)
       && (!selected.length||selected.includes(r.number))
       && (!kind.value||r.category===kind.value)
       && (exact?r.id===exact:terms.every(t=>r.search.includes(t))))
-    matches.sort((a,b)=>order.selectedIndex===2?a.id-b.id||b.date.localeCompare(a.date):
-      (order.selectedIndex===1?1:-1)*a.date.localeCompare(b.date)||a.number-b.number)
+    matches.sort((a,b)=>{
+      // Bare numbers may also be years or parts of titles. Keep those hits.
+      if(preferred && a.id!==b.id){
+        if(a.id===preferred)return -1
+        if(b.id===preferred)return 1
+      }
+      if(order.selectedIndex===2)return a.id-b.id||b.date.localeCompare(a.date)
+      return (order.selectedIndex===1?1:-1)*a.date.localeCompare(b.date)||a.number-b.number
+    })
     const total=matches.length
     if(single){
       const seen=new Set()
@@ -581,9 +610,11 @@
     }
     const count=Math.ceil(matches.length/limit)
     page=Math.max(0,Math.min(page,count-1))
-    $('.cp-tools strong').textContent=single?matches.length+' 題 · '+total+' 筆':matches.length+' / '+records.length+' 筆'
+    $('.cp-tools strong').textContent=single?
+      matches.length+ui(' 題 · ',' unique · ')+total+ui(' 筆',' entries'):
+      matches.length+' / '+records.length+ui(' 筆',' entries')
     $('.cp-results').replaceChildren(...matches.slice(page*limit,(page+1)*limit).map(row))
-    if (!matches.length) $('.cp-results').append(make('div','找不到符合的題目，試試其他關鍵字或清除篩選。','cp-empty'))
+    if (!matches.length) $('.cp-results').append(make('div',ui('找不到符合的題目，試試其他關鍵字或清除篩選。','No matching problems. Try a different search or clear the filters.'),'cp-empty'))
     pager.hidden=count<2
     pager.firstElementChild.disabled=page===0
     pager.lastElementChild.disabled=page>=count-1
@@ -612,7 +643,8 @@
   }
   load()
   const archive=make('details','','cp-original')
-  archive.append(make('summary','展開原始歷屆考題清單（'+records.length+' 筆）'))
+  archive.append(make('summary',ui('展開原始歷屆考題清單（'+records.length+' 筆）','Original problem list ('+records.length+' entries)')))
+  if(en)archive.firstElementChild.lang='en'
   original[0].before(archive)
   archive.append(...original)
   root.hidden=false

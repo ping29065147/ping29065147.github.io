@@ -5,10 +5,13 @@ async function initWaline(){
   const recent=document.querySelector('.rpost')
   if(!box&&!recent)return
   const serverURL=live?'https://pinghe-waline.pinghe-waline-preview.workers.dev':'http://127.0.0.1:8360'
-  const lang='zh-TW'
+  const en=document.documentElement.lang==='en'
+  const lang=en?'en-US':'zh-TW'
+  const ui=(zh,english)=>en?english:zh
   const note=document.createElement('p')
   note.className='waline-preview'
-  note.textContent=live?'留言將公開顯示，請勿填寫私人資料。':'正在連接測試留言服務…'
+  note.textContent=live?ui('留言將公開顯示，請勿填寫私人資料。','Comments are public. Please omit personal details.'):
+    ui('正在連接測試留言服務…','Connecting to the comment preview…')
   if(box)box.prepend(note)
   try{
     let cloud=false
@@ -16,7 +19,9 @@ async function initWaline(){
       const status=await fetch(serverURL+'/preview-status',{cache:'no-store',signal:AbortSignal.timeout(5000)})
       if(!status.ok)throw Error('Preview proxy unavailable')
       cloud=(await status.json()).mode==='cloud'
-      note.textContent=cloud?'雲端留言測試 · 暱稱及留言會儲存在測試用 Cloudflare D1，不會發布到正式網站。':'本機留言測試 · 留言只儲存在這台電腦，不會發布到正式網站。'
+      note.textContent=cloud?
+        ui('雲端留言測試 · 暱稱及留言會儲存在測試用 Cloudflare D1，不會發布到正式網站。','Cloud preview · Your name and comment will be saved in the test Cloudflare D1 database only.'):
+        ui('本機留言測試 · 留言只儲存在這台電腦，不會發布到正式網站。','Local preview · Comments are saved on this computer only.')
     }
     const {init,getRecentComment}=await import('/vendor/waline.js')
     async function recentComments(){
@@ -24,10 +29,16 @@ async function initWaline(){
       if(recent&&latest.length){
         const section=document.createElement('div')
         section.className='rpost'
-        section.innerHTML=live?'<h2>最新留言</h2><ul></ul>':cloud?'<h2>最新留言（雲端測試）</h2><ul></ul>':'<h2>最新留言（本機）</h2><ul></ul>'
+        const heading=document.createElement('h2')
+        heading.textContent=ui('最新留言','Recent comments')+
+          (live?'':cloud?ui('（雲端測試）',' (cloud preview)'):ui('（本機）',' (local preview)'))
+        section.append(heading,document.createElement('ul'))
         for(const item of latest){
           const url=new URL(item.url,location.origin)
           if(url.origin!==location.origin)continue
+          if(en && !/^\/(?:en\/|game\/a-equals-b(?:-en)?\/)/.test(url.pathname)){
+            url.pathname='/en'+url.pathname
+          }
           const li=document.createElement('li'),a=document.createElement('a')
           li.className='item'
           url.hash=String(item.objectId)
@@ -43,13 +54,17 @@ async function initWaline(){
     if(!box)return
     const el=document.createElement('div')
     box.append(el)
-    init({el,serverURL,lang,path:location.pathname.replace(/index\.html$/,''),
+    // An English interface over a Chinese post shares its discussion. A=B keeps both threads.
+    init({el,serverURL,lang,path:location.pathname.replace(/^\/en\//,'/').replace(/index\.html$/,''),
       login:'disable',meta:['nick'],requiredMeta:['nick'],emoji:false,
       imageUploader:false,search:false,pageview:false,comment:false,reaction:false,like:false,noRss:true,
       wordLimit:1500,pageSize:10,dark:'html[data-theme="dark"]',
-      locale:{placeholder:'寫下想法或提問…',submit:live?'送出留言':cloud?'送出測試留言':'送出本機留言',nick:'暱稱'}})
+      locale:{placeholder:ui('寫下想法或提問…','Share a thought or ask a question…'),
+        submit:live?ui('送出留言','Post comment'):cloud?ui('送出測試留言','Post test comment'):ui('送出本機留言','Save locally'),
+        nick:ui('暱稱','Name')}})
   }catch(e){
-    note.textContent=live?'留言服務暫時無法連線，請稍後再試。':'測試留言服務尚未就緒。請啟動 preview.cmd，稍後重新整理。'
+    note.textContent=live?ui('留言服務暫時無法連線，請稍後再試。','Comments are temporarily unavailable. Please try again later.'):
+      ui('測試留言服務尚未就緒。請啟動 preview.cmd，稍後重新整理。','Comment preview unavailable. Start preview.cmd, then refresh the page.')
     console.warn('Waline unavailable',e.message)
   }
 }
@@ -85,13 +100,9 @@ scheduleComments()
 const trigger=document.querySelector('#rightNav .search')
 if(trigger){
   trigger.setAttribute('role','button')
-  trigger.setAttribute('aria-label','搜尋文章')
+  trigger.setAttribute('aria-label',document.documentElement.lang==='en'?'Search articles':'搜尋文章')
   trigger.tabIndex=0
   trigger.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();trigger.click()}})
-  trigger.addEventListener('click',()=>requestAnimationFrame(()=>document.querySelector('#pagefind input')?.focus()))
-  document.addEventListener('keydown',e=>{
-    if(e.key==='Escape'&&document.querySelector('.pagefind')?.offsetHeight){trigger.click();trigger.focus()}
-  })
 }
 
 // One delegated listener per interaction, across dynamically created CPE/LARP controls.
@@ -100,10 +111,11 @@ if(trigger){
   const debug=['localhost','127.0.0.1'].includes(location.hostname)&&new URLSearchParams(location.search).get('ga_debug')==='1'
   if((!production&&!debug)||window.__pingEvents)return
   window.__pingEvents=true
+  const en=document.documentElement?.lang==='en'
   let output,log=[]
   const logKey='ping-event-preview'
   const renderLog=()=>{
-    output.textContent=log.join('\n')||'操作頁面後，事件會顯示在這裡。'
+    output.textContent=log.join('\n')||(en?'Interact with the page to see events.':'操作頁面後，事件會顯示在這裡。')
     output.scrollTop=0
   }
   if(debug){
@@ -111,7 +123,7 @@ if(trigger){
     panel.id='ping-event-preview'
     panel.style.cssText='position:fixed;left:8px;bottom:8px;z-index:99999;background:#222734;color:white;padding:10px 14px;border-radius:10px;max-width:calc(100vw - 20px);font:13px/1.6 system-ui;box-sizing:border-box'
     const title=document.createElement('summary')
-    title.textContent='事件預覽 · 僅限本機'
+    title.textContent=en?'Event preview · Local only':'事件預覽 · 僅限本機'
     title.style.cursor='pointer'
     output=document.createElement('div')
     output.style.cssText='max-height:30vh;overflow:auto;overflow-wrap:anywhere;width:min(380px,80vw);white-space:pre-wrap'
@@ -119,7 +131,7 @@ if(trigger){
     if(!Array.isArray(log))log=[]
     const clear=document.createElement('button')
     clear.type='button'
-    clear.textContent='清除紀錄'
+    clear.textContent=en?'Clear history':'清除紀錄'
     clear.style.cssText='font:inherit;background:none;border:none;cursor:pointer;color:#ffd2df;padding:6px 0'
     clear.onclick=()=>{
       log=[]
@@ -141,8 +153,8 @@ if(trigger){
       window.gtag('event',name,params)
     }
   }
-  const problem=path=>path.match(/^\/uva-(\d+)-/i)?.[1]
-    || path.match(/^\/leetcode\/(LeetCode-\d+)-/i)?.[1]
+  const problem=path=>path.match(/^\/(?:en\/)?uva-(\d+)-/i)?.[1]
+    || path.match(/^\/(?:en\/)?leetcode\/(LeetCode-\d+)-/i)?.[1]
   // Count the language actually visible on first reaching the switcher.
   // Initial selection and saved preferences are not manual switches.
   document.addEventListener('DOMContentLoaded',()=>{

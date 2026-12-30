@@ -11,7 +11,8 @@
   }
   function setView(button,compact){
     document.getElementById('recent-cards').classList.toggle('ph-list',compact)
-    button.textContent=compact?'切換卡片':'精簡清單'
+    button.textContent=document.documentElement.lang==='en'?
+      (compact?'Card view':'List view'):(compact?'切換卡片':'精簡清單')
     button.hidden=false
   }
   document.addEventListener('click',e=>{

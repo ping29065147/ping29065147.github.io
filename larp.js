@@ -6,6 +6,24 @@
     || article.querySelector('#劇本殺評分清單 ~ * table')
   if (!table || !table.tBodies.length) return
 
+  const en = document.documentElement.lang === 'en'
+  if (en) root.lang='en'
+  const ui = (zh,english) => en ? english : zh
+  const searchLabel = ui('搜尋劇本、角色、地點或編號','Title, role, venue or ID')
+  // Display localized labels while matching the original rating table's values.
+  const labels = {
+    情感本:'Drama', 推理本:'Mystery', 恐怖本:'Horror', 機制陣營本:'Strategy', '還原&其他本':'Other',
+    其他本:'Other', 未分類:'Uncategorized', 全部:'All', 必玩:'Must-play', 大推:'Excellent',
+    推薦:'Good', 普通:'Average', 不推:'Pass', 燒掉:'Avoid', 人生角色:'Favorite', 很喜歡:'Loved',
+    喜歡:'Liked', 不喜歡:'Disliked', 未評分:'Unrated', 有心得:'Reviewed', 有售後:'Afterwords',
+    有重刷:'Replayed', 編號由大到小:'Newest first', 編號由小到大:'Oldest first',
+    劇本評分高到低:'Top games', 角色評分高到低:'Top roles', 劇本:'Game', 角色:'Role',
+    看心得:'Review', '售後・有雷':'Spoilers', 角色與羈絆:'Roles & bonds', CP:'Pairings',
+    售後:'Afterwords', 評分表:'Ratings'
+  }
+  const localized = value => en && labels[value] || value
+  const playsText = n => n + ui(' 場',n===1?' play':' plays')
+
   const genres = {blue:'情感本', green:'推理本', yellow:'恐怖本', orange:'機制陣營本', red:'還原&其他本'}
   const ratings = ['必玩','大推','推薦','普通','不推','燒掉']
   const roleColors = ['blue','green','yellow','orange','red']
@@ -29,7 +47,7 @@
         if (!titles.length) continue
         span.id ||= prefix + (++n)
         span.classList.add('lr-target')
-        const back = make('a','lr-back','↑ 回資料庫')
+        const back = make('a','lr-back',ui('↑ 回資料庫','↑ Database'))
         back.href = '#larp-search'
         span.after(back)
         for (const [,title] of titles) map.set(title, span.id)
@@ -58,26 +76,27 @@
   }
   const games = byTitle(records)
   const total = records.length
+  const reviewCount = new Set(reviews.values()).size
   const size = 8
   let page = 0, genre = ''
   root.innerHTML = `
   <div class="lr-top">
-    <div><div class="lr-title"><svg viewBox="0 0 32 32" width="30" height="30" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true"><path d="M3 7h26v6a3 3 0 0 0 0 6v6H3v-6a3 3 0 0 0 0-6Z"/><path d="M21 7v18" stroke-dasharray="3 3"/><path d="m12 11 1.6 3.2 3.6.5-2.6 2.5.6 3.5-3.2-1.6-3.2 1.6.6-3.5-2.6-2.5 3.6-.5Z" fill="currentColor" stroke="none"/></svg>劇本殺資料庫</div>
-    <div class="lr-stats">累計遊玩 ${total} 場 · ${games.size} 個劇名 · ${new Set(reviews.values()).size} 篇排名心得</div></div>
-    <a href="#劇本排名與心得">看排名與心得 ↓</a>
+    <div><div class="lr-title"><svg viewBox="0 0 32 32" width="30" height="30" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true"><path d="M3 7h26v6a3 3 0 0 0 0 6v6H3v-6a3 3 0 0 0 0-6Z"/><path d="M21 7v18" stroke-dasharray="3 3"/><path d="m12 11 1.6 3.2 3.6.5-2.6 2.5.6 3.5-3.2-1.6-3.2 1.6.6-3.5-2.6-2.5 3.6-.5Z" fill="currentColor" stroke="none"/></svg>${ui('劇本殺資料庫','LARP database')}</div>
+    <div class="lr-stats">${ui('累計遊玩 ','')}${playsText(total)} · ${games.size} ${ui('個劇名','titles')} · ${reviewCount} ${ui('篇排名心得','reviews')}</div></div>
+    <a href="#劇本排名與心得">${ui('看排名與心得','Rankings &amp; reviews')} ↓</a>
   </div>
   <div class="lr-bar">
     <label class="lr-search"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
-    <input type="search" placeholder="搜尋劇本、角色、地點或編號" aria-label="搜尋劇本、角色、地點或編號" autocomplete="off"></label>
-    <div class="lr-types" role="group" aria-label="劇本類型"></div>
+    <input type="search" placeholder="${searchLabel}" aria-label="${searchLabel}" autocomplete="off"></label>
+    <div class="lr-types" role="group" aria-label="${ui('劇本類型','Genres')}"></div>
     <div class="lr-filters"></div>
   </div>
   <div class="lr-tools">
     <strong role="status" aria-live="polite"></strong>
-    <button type="button" class="lr-clear">清除篩選</button>
+    <button type="button" class="lr-clear">${ui('清除篩選','Clear filters')}</button>
   </div>
   <div class="lr-list"></div>
-  <div class="lr-foot"><a href="#劇本殺評分清單">原始評分表</a><div class="lr-pager"></div></div>`
+  <div class="lr-foot"><a href="#劇本殺評分清單">${ui('原始評分表','Original ratings table')}</a><div class="lr-pager"></div></div>`
   const $ = selector => root.querySelector(selector)
   document.getElementById('劇本殺資料庫')?.classList.add('lr-db-heading')
   const query = $('input')
@@ -96,7 +115,8 @@
     const heading = document.getElementById('劇本排名與心得')
     if (!heading) return
     const nav = make('nav','lr-jumps')
-    nav.setAttribute('aria-label','劇本排名分類')
+    if (en) nav.lang='en'
+    nav.setAttribute('aria-label',ui('劇本排名分類','Rankings by genre'))
     const groups = []
     for (let el=heading.nextElementSibling; el && el.tagName!=='H2'; el=el.nextElementSibling) {
       if (el.tagName==='H3') groups.push({label:el,blocks:[]})
@@ -114,7 +134,7 @@
       }
       if (!entries.length || entries.some(e=>!e.title.parentElement.matches('h4.lr-heading')) ||
           blocks.some(b=>b.tagName==='OL' && !entries.some(e=>e.item.parentElement===b))) continue
-      const shortcut = make('a','',label.id.replace(/排名$/,''))
+      const shortcut = make('a','',localized(label.id.replace(/排名$/,'')))
       shortcut.href = '#'+label.id
       shortcut.append(make('small','',entries.length))
       nav.append(shortcut)
@@ -125,10 +145,10 @@
         const summary = make('summary','')
         const number = item.parentElement.start + Array.from(item.parentElement.children).indexOf(item)
         const badge = make('span','lr-number',String(number).padStart(2,'0'))
-        badge.setAttribute('aria-label','第'+number+'名')
+        badge.setAttribute('aria-label',ui('第'+number+'名','Rank '+number))
         const back = title.nextElementSibling
         const reviewHeading = title.parentElement
-        const headingText = title.textContent+' 劇本殺心得'
+        const headingText = title.textContent+ui(' 劇本殺心得',' review')
         detail.id = title.id
         title.removeAttribute('id')
         title.className = 'lr-book'
@@ -136,43 +156,41 @@
         const scores = [...new Set(plays.map(r=>r.score).filter(Boolean))]
         summary.append(badge,title)
         reviewHeading.textContent = headingText
-        if (scores.length) summary.append(make('span','lr-score',scores.join('／')))
-        const toggle = make('span','lr-toggle','心得')
+        if (scores.length) summary.append(make('span','lr-score',scores.map(localized).join(ui('／',' / '))))
+        const toggle = make('span','lr-toggle',ui('心得','Review'))
         summary.append(toggle)
-        detail.addEventListener('toggle',()=>{toggle.textContent=detail.open?'收合':'心得'})
+        detail.addEventListener('toggle',()=>{toggle.textContent=detail.open?ui('收合','Close'):ui('心得','Review')})
         const body = make('div','lr-body')
         const footer = make('div','lr-end')
-        const close = button('收合心得 ↑',()=>{
+        const close = button(ui('收合心得 ↑','Close review ↑'),()=>{
           detail.open = false
           summary.focus({preventScroll:true})
           detail.scrollIntoView({block:'start'})
         })
         footer.append(back)
-        if (plays.length) footer.append(button('查看遊玩紀錄',()=>{
+        if (plays.length) footer.append(button(ui('查看遊玩紀錄','View plays'),()=>{
           clearFilters()
-          reviewFilter = detail.id
-          scope.replaceChildren(make('span','',title.textContent),button('顯示全部 ×',clearFilters))
-          scope.hidden = false
+          selectReview(detail.id)
           resetPage()
           location.hash = 'larp-search'
           root.scrollIntoView({block:'start'})
         }))
         const extra = extras.get(title.textContent.slice(1,-1))
         if (extra) {
-          const link = make('a','lr-back','查看售後・有雷')
+          const link = make('a','lr-back',ui('查看售後・有雷','Afterwords · Spoilers'))
           link.href = '#'+extra
           footer.append(link)
         }
         footer.append(close)
         body.append(...item.childNodes,...rest,footer)
-        if (body.querySelector('.bulr')) body.querySelector('.lr-facts').after(make('div','lr-note','模糊處含劇透，請斟酌閱讀。'))
+        if (body.querySelector('.bulr')) body.querySelector('.lr-facts').after(make('div','lr-note',ui('模糊處含劇透，請斟酌閱讀。','Blurred text contains spoilers.')))
         detail.append(summary,body)
         list.append(detail)
       }
       for (const block of blocks) if (block.parentElement===article) block.remove()
     }
     for (const [id,text] of [['劇本角色排名','角色與羈絆'],['cp排名','CP'],['售後記錄','售後'],['劇本殺評分清單','評分表']]) {
-      const link = make('a','',text)
+      const link = make('a','',localized(text))
       link.href = '#'+id
       nav.append(link)
     }
@@ -192,7 +210,7 @@
   }
   // Keep the original list items (including spoiler spans and player notes).
   function foldCast() {
-    const tiers = {rainbow:'S',red:'A',yellow:'B',green:'C',blue:'D',other:'未標級'}
+    const tiers = {rainbow:'S',red:'A',yellow:'B',green:'C',blue:'D',other:ui('未標級','Unrated')}
     for (const id of ['角色排名','親人','類親其他','cp排名']) {
       const heading = document.getElementById(id)
       const list = heading?.nextElementSibling
@@ -220,7 +238,7 @@
           function display(expanded) {
             for (const item of group.slice(2)) item.hidden = !expanded
             more.setAttribute('aria-expanded',String(expanded))
-            more.textContent = expanded?'收合名單':'顯示更多（+'+(group.length-2)+'）'
+            more.textContent = expanded?ui('收合名單','Show less'):ui('顯示更多（+','Show more (+')+(group.length-2)+ui('）',')')
           }
           display(false)
           row.append(more)
@@ -242,7 +260,7 @@
     }
     if (!groups.length || groups.some(g=>!g.letters.length || g.block.children.length!==1)) return
     const panel = make('div','lr-ranking lr-extras')
-    groups[0].block.before(make('div','lr-note','以下內容包含劇透，建議遊玩後閱讀。'),panel)
+    groups[0].block.before(make('div','lr-note',ui('以下內容包含劇透，建議遊玩後閱讀。','Spoilers ahead. Read these after playing.')),panel)
     for (const {title,block,letters} of groups) {
       const detail = make('details','lr-review')
       detail.id = title.id
@@ -250,7 +268,7 @@
       title.className = 'lr-book'
       const back = title.nextElementSibling
       const summary = make('summary','')
-      summary.append(title,make('span','lr-toggle',letters.length+' 篇 · 有雷'))
+      summary.append(title,make('span','lr-toggle',letters.length+ui(' 篇 · 有雷',letters.length===1?' letter · Spoilers':' letters · Spoilers')))
       const body = make('div','lr-body')
       const footer = make('div','lr-end')
       footer.append(back)
@@ -266,7 +284,7 @@
     if (!heading) return
     const section = make('details','lr-review lr-table')
     const summary = make('summary','')
-    summary.append(make('span','lr-book','原始評分表'),make('span','lr-toggle',total+' 筆'))
+    summary.append(make('span','lr-book',ui('原始評分表','Original ratings table')),make('span','lr-toggle',total+ui(' 筆',' entries')))
     const body = make('div','lr-body')
     const legend = heading.nextElementSibling
     if (legend?.matches('.note.info')) body.append(legend)
@@ -291,7 +309,7 @@
     const box = make('label','lr-field',label)
     const select = make('select','')
     if (all) select.add(new Option(all,''))
-    for (const value of choices) select.add(new Option(value,value))
+    for (const value of choices) select.add(new Option(localized(value),value))
     select.addEventListener('change',resetPage)
     box.append(select)
     $(parent).append(box)
@@ -299,15 +317,15 @@
   }
   const choices = field => [...new Set(records.map(r => r[field]))]
   const filters = '.lr-filters'
-  const score = menu(filters,'劇本評分',ratings.filter(v=>choices('score').includes(v)),'全部評分')
-  const role = menu(filters,'角色評分',roles,'全部評分')
-  const venue = menu(filters,'地點',choices('place').sort((a,b)=>a.localeCompare(b,'zh-TW')),'全部地點')
-  const note = menu(filters,'紀錄篩選',['有心得','有售後','有重刷'],'全部紀錄')
-  const order = menu('.lr-tools','排序',['編號由大到小','編號由小到大','劇本評分高到低','角色評分高到低'])
+  const score = menu(filters,ui('劇本評分','Game rating'),ratings.filter(v=>choices('score').includes(v)),ui('全部評分','All ratings'))
+  const role = menu(filters,ui('角色評分','Role rating'),roles,ui('全部評分','All ratings'))
+  const venue = menu(filters,ui('地點','Venue'),choices('place').sort((a,b)=>a.localeCompare(b,'zh-TW')),ui('全部地點','All venues'))
+  const note = menu(filters,ui('紀錄篩選','Plays'),['有心得','有售後','有重刷'],ui('全部紀錄','All plays'))
+  const order = menu('.lr-tools',ui('排序','Sort'),['編號由大到小','編號由小到大','劇本評分高到低','角色評分高到低'])
   const types = ['', ...Object.values(genres)]
   if (choices('genre').includes('未分類')) types.push('未分類')
   for (const value of types) {
-    const chip = button(value || '全部',()=>{genre=value; resetPage()})
+    const chip = button(localized(value || '全部'),()=>{genre=value; resetPage()})
     chip.dataset.genre = value
     chip.append(make('small','',value ? byTitle(records.filter(r=>r.genre===value)).size : games.size))
     $('.lr-types').append(chip)
@@ -319,26 +337,26 @@
     title.append(make('small','','#'+r.id))
     if (primary) title.append(make('b','',r.title))
     const meta = make('div','lr-meta')
-    const kind = make('span','lr-kind',r.genre)
+    const kind = make('span','lr-kind',localized(r.genre))
     kind.dataset.color = r.color
     meta.append(kind,make('span','',r.role),make('span','',r.place))
     info.append(title,meta)
     row.append(info)
     for (const [label,value] of [['劇本',r.score],['角色',r.feeling]]) {
       const cell = make('div','lr-rating')
-      const badge = make('span','lr-badge',value)
+      const badge = make('span','lr-badge',localized(value))
       badge.dataset.color = (label==='劇本'?scoreColors:roleColors)[
         (label==='劇本'?ratings:roles).indexOf(value)] || 'none'
-      cell.append(make('small','',label),badge)
+      cell.append(make('small','',localized(label)),badge)
       row.append(cell)
     }
     if (!primary) return row
     const actions = make('div','lr-links')
     for (const [id,text] of [[r.review,'看心得'],[r.extra,'售後・有雷']]) {
       if (!id) continue
-      const link = make('a','',text)
+      const link = make('a','',localized(text))
       link.href = '#'+id
-      link.setAttribute('aria-label',r.title+' '+text)
+      link.setAttribute('aria-label',r.title+' '+localized(text))
       actions.append(link)
     }
     row.append(actions)
@@ -349,7 +367,8 @@
     const row = playRow(first,true)
     const count = games.get(first.title).length
     if (count===1) return row
-    const label = '共 '+count+' 場'+(plays.length<count?' · 符合 '+plays.length+' 場':'')
+    const label = ui('共 ','')+playsText(count)+(plays.length<count?
+      ui(' · 符合 '+plays.length+' 場',' · '+plays.length+' matching'):'')
     const title = row.querySelector('.lr-name')
     if (plays.length===1) {
       title.append(make('small','',label))
@@ -363,7 +382,7 @@
     function sync() {
       toggle.textContent = label+(more.hidden?' ▾':' ▴')
       toggle.setAttribute('aria-expanded',String(!more.hidden))
-      toggle.setAttribute('aria-label', (more.hidden?'展開':'收合')+first.title+'遊玩紀錄，'+label)
+      toggle.setAttribute('aria-label', (more.hidden?ui('展開','Expand '):ui('收合','Collapse '))+first.title+ui('遊玩紀錄，',', ')+label)
     }
     toggle.className = 'lr-plays'
     toggle.setAttribute('aria-controls',more.id)
@@ -388,10 +407,12 @@
     if(order.selectedIndex===3) rows.sort((a,b)=>roles.indexOf(a.feeling)-roles.indexOf(b.feeling))
     // The first matching play in the selected order represents each title.
     const groups = [...byTitle(rows).values()]
-    const start = size*page, pages = Math.ceil(groups.length/size)
-    $('.lr-tools strong').textContent = groups.length+' / '+games.size+' 本 · '+rows.length+' 場'
+    const pages = Math.ceil(groups.length/size)
+    page = Math.max(0,Math.min(page,pages-1))
+    const start = size*page
+    $('.lr-tools strong').textContent = groups.length+' / '+games.size+ui(' 本 · ',' titles · ')+playsText(rows.length)
     $('.lr-list').replaceChildren(...groups.slice(start,start+size).map(result))
-    if (!rows.length) $('.lr-list').append(make('div','lr-empty','沒有符合的紀錄，試試其他關鍵字或清除篩選。'))
+    if (!rows.length) $('.lr-list').append(make('div','lr-empty',ui('沒有符合的紀錄，試試其他關鍵字或清除篩選。','No matches. Try a different search or clear the filters.')))
     const pager = $('.lr-pager')
     pager.replaceChildren()
     if (pages<2) return
@@ -401,11 +422,11 @@
       $('.lr-tools').scrollIntoView({block:'start'})
       $('.lr-pager select')?.focus({preventScroll:true})
     }
-    const prev = button('上一頁',()=>jump(page-1)), next = button('下一頁',()=>jump(page+1))
+    const prev = button(ui('上一頁','Previous'),()=>jump(page-1)), next = button(ui('下一頁','Next'),()=>jump(page+1))
     prev.disabled = page===0
     next.disabled = page===pages-1
     const select = make('select','')
-    select.setAttribute('aria-label','選擇頁碼')
+    select.setAttribute('aria-label',ui('選擇頁碼','Select page'))
     for (let i=0;i<pages;i++) select.add(new Option((i+1)+' / '+pages,i))
     select.selectedIndex = page
     select.onchange = ()=>jump(select.selectedIndex)
@@ -414,6 +435,13 @@
   function resetPage(){page=0;draw()}
   query.addEventListener('input',resetPage)
   $('.lr-clear').onclick=clearFilters
+  function selectReview(id){
+    const title = document.getElementById(id)?.querySelector('summary .lr-book')
+    if (!title || !records.some(r=>r.review===id)) return
+    reviewFilter = id
+    scope.replaceChildren(make('span','',title.textContent),button(ui('顯示全部 ×','Show all ×'),clearFilters))
+    scope.hidden = false
+  }
   function clearFilters(){
     reviewFilter = ''
     scope.hidden = true
@@ -422,5 +450,47 @@
     resetPage()
     query.focus()
   }
+  // A one-use handoff only for explicit switches on this page. Keep queries
+  // out of URLs, analytics and persistent storage. A venue is just an index.
+  const other = en ? '/game/LARP/' : '/en/game/LARP/'
+  const transfer = 'larp-switch-filters'
+  const controls = [score,role,venue,note,order]
+  document.addEventListener('click',e=>{
+    const link = e.target.closest('.ph-language a[data-lang]')
+    if (!link || link.origin!==location.origin || link.pathname!==other || link.target ||
+        e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey || e.shiftKey || e.button>0) return
+    const state = {
+      when:Date.now(), to:other, q:query.value, page, genre, reviewFilter,
+      choices:controls.map(s=>s.selectedIndex)
+    }
+    try {
+      const data = JSON.stringify(state)
+      sessionStorage.setItem(transfer,data)
+      // If navigation is cancelled, the original document clears the handoff.
+      setTimeout(()=>{
+        try { if (sessionStorage.getItem(transfer)===data) sessionStorage.removeItem(transfer) } catch {}
+      },30000)
+    } catch {}
+  },true)
+  try {
+    const data = sessionStorage.getItem(transfer)
+    if (data) {
+      sessionStorage.removeItem(transfer)
+      const state = JSON.parse(data)
+      const from = new URL(document.referrer)
+      const age=Date.now()-state.when
+      if (from.origin===location.origin && from.pathname===other && state.to===location.pathname &&
+          age>=0 && age<30000 && Array.isArray(state.choices)) {
+        if (typeof state.q==='string') query.value=state.q
+        if (types.includes(state.genre)) genre=state.genre
+        if (state.reviewFilter) selectReview(state.reviewFilter)
+        controls.forEach((field,i)=>{
+          const index=state.choices[i]
+          if (Number.isInteger(index) && index>=0 && index<field.length) field.selectedIndex=index
+        })
+        if (Number.isInteger(state.page) && state.page>=0) page=state.page
+      }
+    }
+  } catch {}
   draw()
 })()

@@ -16,9 +16,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "graph",
                 "CPE",
                 "string",
-                "graph",
                 "array",
                 "dijkstra"
             ]
@@ -35,8 +35,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "graph",
+                "CPE",
                 "array",
                 "dijkstra",
                 "priority queue"
@@ -54,8 +54,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "graph",
+                "CPE",
                 "dijkstra",
                 "priority queue"
             ]
@@ -72,8 +72,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "graph",
+                "CPE",
                 "geometry",
                 "dijkstra"
             ]
