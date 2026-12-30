@@ -16,9 +16,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "string",
                 "sort",
+                "CPE",
                 "greedy"
             ]
         },
@@ -34,9 +34,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "sort",
                 "CPE",
                 "graph",
-                "sort",
                 "MST",
                 "Prim"
             ]
@@ -53,8 +53,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "sort",
+                "CPE",
                 "array",
                 "binary search",
                 "BIT"
@@ -72,9 +72,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "math",
-                "CPE",
                 "sort",
+                "CPE",
+                "math",
                 "greedy"
             ]
         },
@@ -90,8 +90,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "sort",
+                "CPE",
                 "DFS",
                 "bitwise",
                 "recursion"
@@ -109,9 +109,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "sort",
                 "CPE",
                 "graph",
-                "sort",
                 "MST",
                 "union find"
             ]
@@ -128,8 +128,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "sort",
+                "CPE",
                 "array",
                 "recursion",
                 "merge sort"
@@ -147,8 +147,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "sort",
+                "CPE",
                 "array",
                 "enumeration",
                 "two pointers"
@@ -166,9 +166,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "sort",
                 "CPE",
                 "graph",
-                "sort",
                 "union find"
             ]
         },
@@ -184,8 +184,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "sort",
+                "CPE",
                 "geometry",
                 "union find"
             ]
@@ -202,10 +202,10 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "math",
-                "CPE",
                 "string",
-                "sort"
+                "sort",
+                "CPE",
+                "math"
             ]
         },
         {
@@ -220,9 +220,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "sort",
                 "CPE",
                 "DP",
-                "sort",
                 "greedy"
             ]
         },
@@ -238,8 +238,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "sort",
+                "CPE",
                 "greedy",
                 "vector"
             ]
@@ -256,9 +256,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "math",
-                "CPE",
                 "sort",
+                "CPE",
+                "math",
                 "greedy"
             ]
         },
@@ -274,8 +274,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "sort",
+                "CPE",
                 "DFS",
                 "array"
             ]
@@ -292,9 +292,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "string",
-                "sort"
+                "sort",
+                "CPE"
             ]
         },
         {
@@ -309,8 +309,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "sort",
+                "CPE",
                 "array"
             ]
         },
@@ -326,8 +326,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "sort",
+                "CPE",
                 "geometry",
                 "greedy"
             ]
@@ -344,9 +344,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "sort",
                 "CPE",
-                "graph",
-                "sort"
+                "graph"
             ]
         },
         {
@@ -361,8 +361,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "sort",
+                "CPE",
                 "simulation"
             ]
         }

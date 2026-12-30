@@ -12,42 +12,42 @@
         <category>Java</category>
         <category>Python 3</category>
         <category>UVa</category>
-        <category>math</category>
-        <category>CPE</category>
-        <category>DP</category>
-        <category>graph</category>
-        <category>BFS</category>
         <category>string</category>
         <category>sort</category>
-        <category>DFS</category>
-        <category>geometry</category>
+        <category>CPE</category>
+        <category>DP</category>
+        <category>math</category>
+        <category>搜尋</category>
+        <category>graph</category>
+        <category>BFS</category>
+        <category>simulation</category>
         <category>prime</category>
         <category>Josephus</category>
-        <category>simulation</category>
         <category>bit manipulation</category>
+        <category>DFS</category>
+        <category>geometry</category>
         <category>greedy</category>
         <category>vector</category>
-        <category>搜尋</category>
         <category>array</category>
         <category>knapsack</category>
         <category>bitwise</category>
-        <category>enumeration</category>
         <category>probability</category>
+        <category>enumeration</category>
         <category>stack</category>
+        <category>queue</category>
         <category>gcd</category>
         <category>recursion</category>
-        <category>queue</category>
         <category>Floyd-Warshall</category>
         <category>binary search</category>
-        <category>combinatorics</category>
         <category>binary</category>
+        <category>combinatorics</category>
         <category>map</category>
         <category>Fibonacci</category>
-        <category>big number</category>
         <category>Closest Pair</category>
         <category>DNC</category>
-        <category>tree</category>
+        <category>big number</category>
         <category>Coin Change</category>
+        <category>tree</category>
         <category>topological sort</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
@@ -56,21 +56,21 @@
         <category>MST</category>
         <category>Prim</category>
         <category>game theory</category>
-        <category>two pointers</category>
         <category>unordered set</category>
         <category>bellman</category>
+        <category>two pointers</category>
         <category>prefix sum</category>
         <category>LIS</category>
         <category>LDS</category>
         <category>union find</category>
-        <category>Minimum cost</category>
         <category>dijkstra</category>
         <category>priority queue</category>
+        <category>Minimum cost</category>
         <category>Kadane&#39;s Algorithm</category>
-        <category>articulation point</category>
-        <category>bridge</category>
         <category>merge sort</category>
         <category>set</category>
+        <category>articulation point</category>
+        <category>bridge</category>
         <category>bcc</category>
         <category>brute force</category>
         <category>Convex Hull</category>
@@ -87,14 +87,14 @@
         <category>LCM</category>
         <category>bitmask</category>
         <category>BIT</category>
+        <category>Gobang</category>
         <category>Paper Reading</category>
+        <category>VR</category>
         <category>Information Security</category>
         <category>Big Data</category>
-        <category>Gobang</category>
-        <category>VR</category>
+        <category>LeetCode</category>
         <category>A=B</category>
         <category>steam</category>
-        <category>LeetCode</category>
         <category>LARP</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/UVa-10905-Childrens-Game/</guid>
@@ -105,9 +105,9 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>CPE</category>
             <category>string</category>
             <category>sort</category>
+            <category>CPE</category>
             <category>greedy</category>
             <pubDate>Thu, 24 Dec 2026 09:38:02 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10905-childrens-game&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10905-childrens-game&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/109/10905.pdf&#34;&gt;UVa 10905 - Children&#39;s Game&lt;/a&gt;&lt;/h2&gt;
@@ -257,9 +257,9 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
+            <category>sort</category>
             <category>CPE</category>
             <category>graph</category>
-            <category>sort</category>
             <category>MST</category>
             <category>Prim</category>
             <pubDate>Thu, 24 Dec 2026 00:27:07 +0800</pubDate>
@@ -444,8 +444,8 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>CPE</category>
             <category>sort</category>
+            <category>CPE</category>
             <category>array</category>
             <category>binary search</category>
             <category>BIT</category>
@@ -721,9 +721,9 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>math</category>
-            <category>CPE</category>
             <category>sort</category>
+            <category>CPE</category>
+            <category>math</category>
             <category>greedy</category>
             <pubDate>Thu, 24 Dec 2026 00:15:03 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10026-shoemakers-problem&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10026-shoemakers-problem&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/100/10026.pdf&#34;&gt;UVa 10026 - Shoemaker&#39;s Problem&lt;/a&gt;&lt;/h2&gt;
@@ -911,8 +911,8 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>CPE</category>
             <category>sort</category>
+            <category>CPE</category>
             <category>DFS</category>
             <category>bitwise</category>
             <category>recursion</category>
@@ -1138,9 +1138,9 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
+            <category>sort</category>
             <category>CPE</category>
             <category>graph</category>
-            <category>sort</category>
             <category>MST</category>
             <category>union find</category>
             <pubDate>Thu, 24 Dec 2026 00:07:01 +0800</pubDate>
@@ -1362,8 +1362,8 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>CPE</category>
             <category>sort</category>
+            <category>CPE</category>
             <category>array</category>
             <category>recursion</category>
             <category>merge sort</category>
@@ -1570,8 +1570,8 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>CPE</category>
             <category>sort</category>
+            <category>CPE</category>
             <category>array</category>
             <category>enumeration</category>
             <category>two pointers</category>
@@ -1825,9 +1825,9 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
+            <category>sort</category>
             <category>CPE</category>
             <category>graph</category>
-            <category>sort</category>
             <category>union find</category>
             <pubDate>Wed, 23 Dec 2026 23:18:07 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-1234-racing&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-1234-racing&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/12/1234.pdf&#34;&gt;UVa 1234 - RACING&lt;/a&gt;&lt;/h2&gt;
@@ -2078,8 +2078,8 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>CPE</category>
             <category>sort</category>
+            <category>CPE</category>
             <category>geometry</category>
             <category>union find</category>
             <pubDate>Wed, 23 Dec 2026 23:18:02 +0800</pubDate>
@@ -2411,10 +2411,10 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>math</category>
-            <category>CPE</category>
             <category>string</category>
             <category>sort</category>
+            <category>CPE</category>
+            <category>math</category>
             <pubDate>Wed, 23 Dec 2026 23:18:00 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-941-permutations&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-941-permutations&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/9/941.pdf&#34;&gt;UVa 941 - Permutations&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/test_data/2024-05-21&#34;&gt;CPE 2024/05/21 第六題&lt;/a&gt;&lt;/p&gt;
@@ -2587,9 +2587,9 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
+            <category>sort</category>
             <category>CPE</category>
             <category>DP</category>
-            <category>sort</category>
             <category>greedy</category>
             <pubDate>Wed, 23 Dec 2026 23:08:07 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10154-weights-and-measures&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10154-weights-and-measures&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/101/10154.pdf&#34;&gt;UVa 10154 - Weights and Measures&lt;/a&gt;&lt;/h2&gt;
@@ -2762,8 +2762,8 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>CPE</category>
             <category>sort</category>
+            <category>CPE</category>
             <category>greedy</category>
             <category>vector</category>
             <pubDate>Wed, 23 Dec 2026 22:50:05 +0800</pubDate>
@@ -3027,9 +3027,9 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>math</category>
-            <category>CPE</category>
             <category>sort</category>
+            <category>CPE</category>
+            <category>math</category>
             <category>greedy</category>
             <pubDate>Wed, 23 Dec 2026 22:50:02 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10137-the-trip&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10137-the-trip&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/101/10137.pdf&#34;&gt;UVa 10137 - The Trip&lt;/a&gt;&lt;/h2&gt;
@@ -3188,8 +3188,8 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>CPE</category>
             <category>sort</category>
+            <category>CPE</category>
             <category>DFS</category>
             <category>array</category>
             <pubDate>Wed, 23 Dec 2026 22:41:05 +0800</pubDate>
@@ -3464,9 +3464,9 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>CPE</category>
             <category>string</category>
             <category>sort</category>
+            <category>CPE</category>
             <pubDate>Wed, 23 Dec 2026 22:41:04 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-612-dna-sorting&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-612-dna-sorting&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/6/612.pdf&#34;&gt;UVa 612 - DNA Sorting&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/problemPdf/612.pdf&#34;&gt;CPE 2013/10/01 第四題&lt;/a&gt;&lt;/p&gt;
@@ -3638,8 +3638,8 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>CPE</category>
             <category>sort</category>
+            <category>CPE</category>
             <category>array</category>
             <pubDate>Wed, 23 Dec 2026 22:35:01 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10763-foreign-exchange&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10763-foreign-exchange&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/107/10763.pdf&#34;&gt;UVa 10763 - Foreign Exchange&lt;/a&gt;&lt;/h2&gt;
@@ -3780,8 +3780,8 @@ Java 把兩個地點分別放在&lt;code&gt;long&lt;/code&gt;的前後&lt;code&g
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>CPE</category>
             <category>sort</category>
+            <category>CPE</category>
             <category>geometry</category>
             <category>greedy</category>
             <pubDate>Wed, 23 Dec 2026 22:08:01 +0800</pubDate>
@@ -4018,9 +4018,9 @@ Java 把兩個地點分別放在&lt;code&gt;long&lt;/code&gt;的前後&lt;code&g
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
+            <category>sort</category>
             <category>CPE</category>
             <category>graph</category>
-            <category>sort</category>
             <pubDate>Wed, 23 Dec 2026 21:58:04 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-12382-grid-of-lamps&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-12382-grid-of-lamps&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/123/12382.pdf&#34;&gt;UVa 12382 - Grid of Lamps&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/problemPdf/12382.pdf&#34;&gt;CPE 2017/12/19 第五題&lt;/a&gt;&lt;/p&gt;
@@ -4197,8 +4197,8 @@ Java 把兩個地點分別放在&lt;code&gt;long&lt;/code&gt;的前後&lt;code&g
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>CPE</category>
             <category>sort</category>
+            <category>CPE</category>
             <category>simulation</category>
             <pubDate>Wed, 23 Dec 2026 21:17:08 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-815-flooded&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-815-flooded&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/8/815.pdf&#34;&gt;UVa 815 - Flooded!&lt;/a&gt;&lt;/h2&gt;

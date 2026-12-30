@@ -4,6 +4,10 @@
 .status .ph-feeds a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:.2em}
 .ph-feeds a:focus-visible,.ph-intro a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
 #main .ph-intro{max-width:62ch;line-height:1.7;margin:.75rem 1rem 1.25rem}
+#main .ph-next{margin:1.6rem 0 1.1rem;padding:1rem 1.2rem;border-inline-start:3px solid var(--primary-color);background:var(--grey-2);line-height:1.6;color:var(--grey-7);text-align:start;overflow-wrap:anywhere}
+#main .ph-next>span{display:block;font-size:.9rem}
+#main .ph-next a{display:inline-block;padding:.6rem 0;min-height:44px;color:var(--grey-8);font-weight:600;font-size:1rem;text-decoration:underline;text-underline-offset:.2em}
+#main .ph-next a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
 #main .collapse .item.header.ph-category{font-size:1.22rem}
 #main .ph-intro a{display:flex;width:fit-content;align-items:center;min-height:44px;font-weight:600;text-decoration:underline;text-underline-offset:.18em}
 #nav .right{flex-shrink:0;margin:0;padding:0}

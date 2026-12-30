@@ -19,6 +19,7 @@
     ['上一頁','Previous','上一页','前へ','이전','Anterior'],
     ['下一頁','Next','下一页','次へ','다음','Siguiente'],
     ['選擇頁碼','Select page','选择页码','ページを選択','페이지 선택','Elegir página'],
+    ['第 {n} 頁','Page {n}','第 {n} 页','{n} ページ','{n}페이지','Página {n}'],
     ['{n} 筆',['{n} entry','{n} entries'],'{n} 条','{n}件','{n}건',['{n} registro','{n} registros']],
     ['未分類','Uncategorized','未分类','未分類','미분류','Sin categoría'],
 

@@ -16,8 +16,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "math",
                 "CPE",
+                "math",
                 "prime",
                 "array",
                 "binary search"
@@ -53,8 +53,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "sort",
+                "CPE",
                 "array",
                 "binary search",
                 "BIT"
@@ -91,9 +91,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "string",
                 "CPE",
                 "DP",
-                "string",
                 "binary search"
             ]
         },
@@ -109,8 +109,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "math",
                 "CPE",
+                "math",
                 "prime",
                 "binary search"
             ]
@@ -127,8 +127,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "sort",
+                "CPE",
                 "binary search"
             ]
         },
@@ -161,8 +161,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "math",
                 "CPE",
+                "math",
                 "binary search"
             ]
         },
@@ -178,8 +178,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "sort",
+                "CPE",
                 "binary search"
             ]
         }

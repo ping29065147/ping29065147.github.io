@@ -52,6 +52,8 @@
 #larp-db .lr-list {border-block:1px solid var(--edge)}
 #larp-db .lr-row {display:grid;grid-template-columns:minmax(0,1fr) 4.6rem 5rem 5.2rem;align-items:center;gap:.45rem;padding:.85rem 3.5%}
 #larp-db .lr-row+.lr-row {border-top:1px solid var(--edge)}
+#larp-db .lr-list>.lr-row {scroll-margin-top:5rem}
+#larp-db .lr-list>.lr-row:focus-visible {outline:2px solid var(--rose);outline-offset:-2px}
 #larp-db .lr-row:hover {background:var(--tint)}
 #larp-db .lr-more {grid-column:1/-1}
 #larp-db .lr-more[hidden] {display:none}
@@ -197,6 +199,9 @@
 @media(max-width:580px){
   .md .lr-review>summary {padding-inline:.6rem}
   .md .lr-extras .lr-book {font-size:.88rem}
+  .md .lr-review summary {flex-wrap:wrap}
+  .md .lr-review .lr-book {flex:1 1 7rem;min-width:0}
+  .md .lr-review :is(.lr-score,.lr-toggle) {white-space:normal;max-width:100%;overflow-wrap:anywhere}
 }
 
 /* Review metadata stays inside the native disclosure. */
@@ -204,12 +209,12 @@
 .md .lr-review h4.lr-heading::before,.md .lr-review h4.lr-heading::after {display:none}
 .md .lr-facts {display:flex;flex-wrap:wrap;gap:.25rem 0;margin:0 0 1rem;padding-bottom:.75rem;border-bottom:1px dashed var(--grey-3);color:var(--grey-6);font-size:.88rem;line-height:1.65}
 .md .lr-facts span {margin-right:.85rem;overflow-wrap:anywhere}
-/* English rating labels need extra room, particularly on narrow phones. */
-html[lang=en] #larp-db .lr-badge {text-align:center;overflow-wrap:anywhere;max-width:100%}
-html[lang=en] #larp-db .lr-rating {min-width:0;letter-spacing:normal}
-html[lang=en] .md .lr-score {max-width:37%;overflow-wrap:anywhere}
+/* Longer labels need extra room, particularly on narrow phones. */
+html:is([lang=en],[lang=es]) #larp-db .lr-badge {text-align:center;overflow-wrap:anywhere;max-width:100%}
+html:is([lang=en],[lang=es]) #larp-db .lr-rating {min-width:0;letter-spacing:normal}
+html:is([lang=en],[lang=es]) .md .lr-score {max-width:37%;overflow-wrap:anywhere}
 @container (max-width:580px) {
-  html[lang=en] #larp-db .lr-row {grid-template-columns:repeat(2,minmax(0,1fr))}
-  html[lang=en] #larp-db .lr-links {grid-column:1/-1;display:flex;gap:.85rem}
-  html[lang=en] #larp-db .lr-links:empty {display:none}
+  html:is([lang=en],[lang=es]) #larp-db .lr-row {grid-template-columns:repeat(2,minmax(0,1fr))}
+  html:is([lang=en],[lang=es]) #larp-db .lr-links {grid-column:1/-1;display:flex;flex-wrap:wrap;gap:.85rem}
+  html:is([lang=en],[lang=es]) #larp-db .lr-links:empty {display:none}
 }

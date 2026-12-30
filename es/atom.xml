@@ -335,7 +335,7 @@ for line in sys.stdin:
     <id>https://www.pinghenotes.com/es/UVa-166-Making-Change/</id>
     <link href="https://www.pinghenotes.com/es/UVa-166-Making-Change/" rel="alternate"/>
     <published>2026-12-24T02:21:09.000Z</published>
-    <summary>Cuando compras algo, tu dinero disponible es limitado. En cambio, el dueño del negocio tiene un dinero ilimitado. ¿Cuántos monedas necesitas pagar, además de las mone…</summary>
+    <summary>Cuando compras algo, tu dinero disponible es limitado. En cambio, el dueño del negocio tiene un dinero ilimitado.</summary>
     <title>UVa 166 - Making Change</title>
     <updated>2026-12-24T07:54:55.000Z</updated>
   </entry>
@@ -499,7 +499,7 @@ for _ in range(t):
     <id>https://www.pinghenotes.com/es/UVa-10700-Camel-trading/</id>
     <link href="https://www.pinghenotes.com/es/UVa-10700-Camel-trading/" rel="alternate"/>
     <published>2026-12-24T02:21:08.000Z</published>
-    <summary>Te presento una expresión matemática que consiste únicamente en operaciones de suma y multiplicación. Puedes elegir los paréntesis para determinar el orden de las ope…</summary>
+    <summary>Te presento una expresión matemática que consiste únicamente en operaciones de suma y multiplicación.</summary>
     <title>UVa 10700 - Camel trading</title>
     <updated>2026-12-24T07:54:55.000Z</updated>
   </entry>
@@ -622,7 +622,7 @@ for line in sys.stdin:
     <id>https://www.pinghenotes.com/es/UVa-10404-Bachets-Game/</id>
     <link href="https://www.pinghenotes.com/es/UVa-10404-Bachets-Game/" rel="alternate"/>
     <published>2026-12-24T02:21:07.000Z</published>
-    <summary>En la mesa hay n piedras. Stan y Ollie se turnan para tomarlas. Stan es el primero en tomarlas. Cada persona solo puede tomar la cantidad establecida por el problema.…</summary>
+    <summary>En la mesa hay n piedras. Stan y Ollie se turnan para tomarlas. Stan es el primero en tomarlas. Cada persona solo puede tomar la cantidad establecida por el problema.</summary>
     <title>UVa 10404 - Bachet's Game</title>
     <updated>2026-12-24T07:54:55.000Z</updated>
   </entry>
@@ -805,7 +805,7 @@ for _ in range(int(input())):
     <id>https://www.pinghenotes.com/es/UVa-10042-Smith-Numbers/</id>
     <link href="https://www.pinghenotes.com/es/UVa-10042-Smith-Numbers/" rel="alternate"/>
     <published>2026-12-24T02:21:06.000Z</published>
-    <summary>Un número compuesto, si la suma de sus dígitos es exactamente igual a la suma de los dígitos de sus factores primos, entonces se le llama Smith Number. Te dan un ente…</summary>
+    <summary>Un número compuesto, si la suma de sus dígitos es exactamente igual a la suma de los dígitos de sus factores primos, entonces se le llama Smith Number.</summary>
     <title>UVa 10042 - Smith Numbers</title>
     <updated>2026-12-24T07:54:55.000Z</updated>
   </entry>
@@ -980,7 +980,7 @@ public class Main
     <id>https://www.pinghenotes.com/es/UVa-719-Glass-Beads/</id>
     <link href="https://www.pinghenotes.com/es/UVa-719-Glass-Beads/" rel="alternate"/>
     <published>2026-12-24T02:21:05.000Z</published>
-    <summary>Cada cuenta de un collar se representa mediante una letra minúscula. Elige una cuenta inicial y da una vuelta completa en el sentido original. ¿Desde qué posición se…</summary>
+    <summary>Cada cuenta de un collar se representa mediante una letra minúscula. Elige una cuenta inicial y da una vuelta completa en el sentido original.</summary>
     <title>UVa 719 - Glass Beads</title>
     <updated>2026-12-24T07:54:55.000Z</updated>
   </entry>
@@ -1200,7 +1200,7 @@ for tc in range(1, next(data) + 1):
     <id>https://www.pinghenotes.com/es/UVa-11030-Predator-II/</id>
     <link href="https://www.pinghenotes.com/es/UVa-11030-Predator-II/" rel="alternate"/>
     <published>2026-12-24T02:21:04.000Z</published>
-    <summary>En la habitación hay varios espacios triangulares. Las paredes de los diferentes espacios no se cruzan entre sí, pero uno de los espacios puede contener al otro. Cada…</summary>
+    <summary>En la habitación hay varios espacios triangulares. Las paredes de los diferentes espacios no se cruzan entre sí, pero uno de los espacios puede contener al otro.</summary>
     <title>UVa 11030 - Predator II</title>
     <updated>2026-12-24T07:54:55.000Z</updated>
   </entry>
@@ -1366,7 +1366,7 @@ for line in sys.stdin:
     <id>https://www.pinghenotes.com/es/UVa-10254-The-Priest-Mathematician/</id>
     <link href="https://www.pinghenotes.com/es/UVa-10254-The-Priest-Mathematician/" rel="alternate"/>
     <published>2026-12-24T02:21:03.000Z</published>
-    <summary>Normalmente, en Hanoi solo hay tres columnas. Ahora te daremos una columna más. Primero, usaremos cuatro columnas para mover los platos hacia un lado. Luego, usaremos…</summary>
+    <summary>Normalmente, en Hanoi solo hay tres columnas. Ahora te daremos una columna más. Primero, usaremos cuatro columnas para mover los platos hacia un lado.</summary>
     <title>UVa 10254 - The Priest Mathematician</title>
     <updated>2026-12-24T07:54:55.000Z</updated>
   </entry>
@@ -1472,7 +1472,7 @@ for line in sys.stdin:
     <id>https://www.pinghenotes.com/es/UVa-10177-2-3-4-D-Sqr-Rects-Cubes-Boxes/</id>
     <link href="https://www.pinghenotes.com/es/UVa-10177-2-3-4-D-Sqr-Rects-Cubes-Boxes/" rel="alternate"/>
     <published>2026-12-24T02:21:02.000Z</published>
-    <summary>Se nos da un cuadro con n casillas por lado. ¿Cuántos cuadrados y rectángulos existen en el espacio bidimensional? ¿Y en el espacio tridimensional, cuántos sólidos cu…</summary>
+    <summary>Se nos da un cuadro con n casillas por lado. ¿Cuántos cuadrados y rectángulos existen en el espacio bidimensional?</summary>
     <title>UVa 10177 - (2/3/4)-D Sqr/Rects/Cubes/Boxes?</title>
     <updated>2026-12-24T07:54:55.000Z</updated>
   </entry>
@@ -1579,7 +1579,7 @@ for line in sys.stdin:
     <id>https://www.pinghenotes.com/es/UVa-147-Dollars/</id>
     <link href="https://www.pinghenotes.com/es/UVa-147-Dollars/" rel="alternate"/>
     <published>2026-12-24T02:21:01.000Z</published>
-    <summary>En Nueva Zelanda, existen monedas con 5、10、20、50 puntos de valor, además de monedas o billetes de 1、2、5、10、20、50、100 dólares. Se pueden utilizar ambos tipos de moneda…</summary>
+    <summary>En Nueva Zelanda, existen monedas con 5、10、20、50 puntos de valor, además de monedas o billetes de 1、2、5、10、20、50、100 dólares.</summary>
     <title>UVa 147 - Dollars</title>
     <updated>2026-12-24T07:54:55.000Z</updated>
   </entry>
@@ -1748,7 +1748,7 @@ for tc, n in enumerate(map(int, sys.stdin.read().split()), 1):
     <id>https://www.pinghenotes.com/es/UVa-10856-Recover-Factorial/</id>
     <link href="https://www.pinghenotes.com/es/UVa-10856-Recover-Factorial/" rel="alternate"/>
     <published>2026-12-24T02:21:00.000Z</published>
-    <summary>¿Cómo es posible que haya solo cinco preguntas en Las preguntas de este examen? Abra la lista de preguntas anteriores y busque la fecha 2010/12/23. Esa pregunta está…</summary>
+    <summary>¿Cuál es el menor valor de x tal que x! tiene exactamente n factores primos, contando las repeticiones?</summary>
     <title>UVa 10856 - Recover Factorial</title>
     <updated>2026-12-24T07:54:55.000Z</updated>
   </entry>
@@ -1952,7 +1952,7 @@ for n in data:
     <id>https://www.pinghenotes.com/es/UVa-12654-Patches/</id>
     <link href="https://www.pinghenotes.com/es/UVa-12654-Patches/" rel="alternate"/>
     <published>2026-12-24T01:38:09.000Z</published>
-    <summary>La rueda de la bicicleta tiene varios agujeros causados por clavos. Se pueden utilizar dos tipos de piezas de reparación para rellenar esos agujeros; cada tipo cuenta…</summary>
+    <summary>Cubre todos los pinchazos de una rueda de bicicleta con parches de dos tamaños fijos y minimiza la longitud total de los parches.</summary>
     <title>UVa 12654 - Patches</title>
     <updated>2026-12-24T07:54:55.000Z</updated>
   </entry>
@@ -2389,7 +2389,7 @@ for line in sys.stdin:
     <id>https://www.pinghenotes.com/es/UVa-288-Arithmetic-Operations-With-Large-Integers/</id>
     <link href="https://www.pinghenotes.com/es/UVa-288-Arithmetic-Operations-With-Large-Integers/" rel="alternate"/>
     <published>2026-12-24T01:38:08.000Z</published>
-    <summary>Les presento una serie de expresiones matemáticas, que incluyen operaciones de suma, resta, multiplicación y exponenciación. No hay paréntesis en las expresiones. Por…</summary>
+    <summary>Les presento una serie de expresiones matemáticas, que incluyen operaciones de suma, resta, multiplicación y exponenciación. No hay paréntesis en las expresiones.</summary>
     <title>UVa 288 - Arithmetic Operations With Large Integers</title>
     <updated>2026-12-24T07:54:55.000Z</updated>
   </entry>
@@ -2746,7 +2746,7 @@ for a in data:
     <id>https://www.pinghenotes.com/es/UVa-11336-DRM/</id>
     <link href="https://www.pinghenotes.com/es/UVa-11336-DRM/" rel="alternate"/>
     <published>2026-12-24T01:38:07.000Z</published>
-    <summary>Una empresa necesita actualizar sus mapas. Los puntos ubicados en los mapas antiguos deben permanecer en ellos. Cada calle puede dividirse en varios segmentos en el n…</summary>
+    <summary>Una empresa necesita actualizar sus mapas. Los puntos ubicados en los mapas antiguos deben permanecer en ellos.</summary>
     <title>UVa 11336 - DRM</title>
     <updated>2026-12-24T07:54:55.000Z</updated>
   </entry>
@@ -2933,7 +2933,7 @@ public class Main
     <id>https://www.pinghenotes.com/es/UVa-10309-Turn-the-Lights-Off/</id>
     <link href="https://www.pinghenotes.com/es/UVa-10309-Turn-the-Lights-Off/" rel="alternate"/>
     <published>2026-12-24T01:38:06.000Z</published>
-    <summary>Hay 10 × 10 luces. Al presionar un interruptor, se pueden cambiar los estados de las luces tanto en dirección vertical como horizontal. Las luces que están encendidas…</summary>
+    <summary>Hay 10 × 10 luces. Al presionar un interruptor, se pueden cambiar los estados de las luces tanto en dirección vertical como horizontal.</summary>
     <title>UVa 10309 - Turn the Lights Off</title>
     <updated>2026-12-24T07:54:55.000Z</updated>
   </entry>
@@ -3134,7 +3134,7 @@ for n in data:
     <id>https://www.pinghenotes.com/es/UVa-10090-Marbles/</id>
     <link href="https://www.pinghenotes.com/es/UVa-10090-Marbles/" rel="alternate"/>
     <published>2026-12-24T01:38:05.000Z</published>
-    <summary>Hay n pelotas y dos tipos de cajas. Cada tipo de caja tiene su propio precio y capacidad. Es necesario comprar tantas cajas como sea posible, de modo que cada caja es…</summary>
+    <summary>Hay n pelotas y dos tipos de cajas. Cada tipo de caja tiene su propio precio y capacidad.</summary>
     <title>UVa 10090 - Marbles</title>
     <updated>2026-12-24T07:54:55.000Z</updated>
   </entry>
@@ -3389,7 +3389,7 @@ if graph:
     <id>https://www.pinghenotes.com/es/UVa-10308-Roads-in-the-North/</id>
     <link href="https://www.pinghenotes.com/es/UVa-10308-Roads-in-the-North/" rel="alternate"/>
     <published>2026-12-24T01:38:04.000Z</published>
-    <summary>En el norte hay muchos pueblos. Entre dos pueblos, solo existe una única carretera que no pasa por ninguno de los pueblos. ¿Cuántos kilómetros separan los dos pueblos…</summary>
+    <summary>En el norte hay muchos pueblos. Entre dos pueblos, solo existe una única carretera que no pasa por ninguno de los pueblos.</summary>
     <title>UVa 10308 - Roads in the North</title>
     <updated>2026-12-24T07:54:55.000Z</updated>
   </entry>
@@ -3639,7 +3639,7 @@ for n in data:
     <id>https://www.pinghenotes.com/es/UVa-10296-Jogging-Trails/</id>
     <link href="https://www.pinghenotes.com/es/UVa-10296-Jogging-Trails/" rel="alternate"/>
     <published>2026-12-24T01:38:03.000Z</published>
-    <summary>En el parque, hay muchas rutas para correr que conectan las diferentes estaciones de suministro de agua. Desde cualquiera de estas estaciones, es necesario recorrer a…</summary>
+    <summary>En el parque, hay muchas rutas para correr que conectan las diferentes estaciones de suministro de agua.</summary>
     <title>UVa 10296 - Jogging Trails</title>
     <updated>2026-12-24T07:54:55.000Z</updated>
   </entry>
@@ -3901,9 +3901,7 @@ for line in sys.stdin:
     <id>https://www.pinghenotes.com/es/UVa-10162-Last-Digit/</id>
     <link href="https://www.pinghenotes.com/es/UVa-10162-Last-Digit/" rel="alternate"/>
     <published>2026-12-24T01:38:01.000Z</published>
-    <summary>
-      <![CDATA[Damos el entero n. ¿Cuál es el dígito de la posición decimal de 1^1 + 2^2 + 3^3 + ... + n^n? Entrada: Introduzca un entero para cada línea: n, 1 <= n <= 2 × 10^100. P…]]>
-    </summary>
+    <summary>Calcula la última cifra de la suma de las potencias de la forma iⁱ, desde i = 1 hasta n, aprovechando la periodicidad de las unidades.</summary>
     <title>UVa 10162 - Last Digit</title>
     <updated>2026-12-24T07:54:55.000Z</updated>
   </entry>

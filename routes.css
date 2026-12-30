@@ -5,10 +5,23 @@
 .ph-topics a,.ph-heading a,.ph-heading button,.ph-jump a,.ph-jump summary{display:flex;align-items:center;justify-content:center;gap:.5rem;min-height:44px;cursor:pointer;background:none;border:0;font:inherit;line-height:1.4;color:inherit;border-radius:.6rem;transition:background-color .18s,color .18s}
 .ph-topics a{border:1px solid var(--grey-3);font-weight:600;min-height:56px;box-shadow:0 4px 12px var(--grey-9-a1);background:var(--grey-1)}
 .ph-topics svg{width:1.35rem;height:1.35rem;color:var(--primary-color);flex:none}
-.ph-heading{display:flex;align-items:center;margin:0 1rem;gap:.6rem;scroll-margin-top:5rem}
-.ph-heading h2.divider{flex:1;min-width:0;font-size:1.45rem}
+.ph-heading{display:flex;align-items:center;flex-wrap:wrap;margin:0 1rem;gap:.6rem;scroll-margin-top:5rem}
+.ph-heading h2.divider{display:flex;align-items:center;flex:1 0 auto;min-width:0;max-width:100%;font-size:1.45rem;color:var(--grey-7)}
+/* The table-cell rules otherwise squeeze the caption to a single letter. */
+.ph-heading h2.divider::before,.ph-heading h2.divider::after{display:block;flex:1 1 0;width:auto;top:auto;height:2px}
+.ph-heading :is(a,button){margin-left:auto;max-width:100%;overflow-wrap:anywhere}
 .ph-heading a,.ph-heading button{font-size:.84rem;color:var(--accent);padding:0 .6rem}
 .ph-heading button[hidden]{display:none}
+/* Preserve ShokaX's click targets, sizes and icon font. */
+#nav button.lines,#nav .theme button.ic{appearance:none;color:inherit;background:none;border:0;cursor:pointer;margin:0}
+#nav .right .item.theme{padding:0}
+#nav .theme button.ic{padding:.625rem .5rem;line-height:1.4;min-height:44px;width:calc(1.25em + 1rem)}
+#nav :is(button.lines,.theme button):focus-visible{outline:2px solid currentColor;outline-offset:-3px}
+/* Keep the same reading behaviour before enhancement and without JS. */
+#main .md code-block{display:block;min-width:0;max-width:100%}
+#main .md pre.shiki{overflow-x:auto;max-width:100%;min-width:0}
+#main .md pre.shiki,#main .md pre.shiki *{white-space:pre;line-break:auto;overflow-wrap:normal;word-break:normal}
+#main .md pre.shiki:focus-visible{outline:2px solid currentColor;outline-offset:-2px}
 .ph-jump{display:flex;flex-wrap:wrap;gap:.35rem;position:relative;margin:0 0 1rem;align-items:flex-start}
 .ph-jump>a,.ph-jump summary{padding:0 .85rem;background:var(--grey-2);font-size:.88rem}
 .ph-jump>a:first-child{color:var(--accent);background:var(--wash);font-weight:600}
@@ -38,7 +51,8 @@ body:not(.loaded) :is(.cards .item,.segments>.item){opacity:1}
   .ph-topics{grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem;margin:.75rem .5rem}
   .ph-topics a{min-height:48px}
   .ph-heading{margin:0 .5rem}
-  .ph-heading h2.divider{font-size:1.18rem}
+  .ph-heading h2.divider{font-size:1.18rem;white-space:normal;line-height:1.3;overflow-wrap:anywhere}
+  #nav .theme button.ic{padding-inline:.45rem;width:calc(1.25em + .9rem)}
   .ph-jump{gap:.3rem;margin-bottom:.6rem}
   .ph-jump>a,.ph-jump summary{flex:auto;padding:0 .45rem;font-size:.84rem}
   .ph-jump details{flex:auto}

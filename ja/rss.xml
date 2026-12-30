@@ -10,7 +10,7 @@
     <item>
       <title>UVa 10579 - Fibonacci Numbers</title>
       <link>https://www.pinghenotes.com/ja/UVa-10579-Fibonacci-Numbers/</link>
-      <description>整数nを与えました。次に、第n項目のフェイス数を出力してください。第一項と第二項は共に1です。第三項から各項は、前の二項を足し合わせたものになります。 入力： 各行に整数 n が 1 つずつ与えられます。答えは 1000 桁以内であることが保証されています。入力の終端はEOF</description>
+      <description>整数nを与えました。次に、第n項目のフェイス数を出力してください。第一項と第二項は共に1です。第三項から各項は、前の二項を足し合わせたものになります。</description>
       <guid isPermaLink="true">https://www.pinghenotes.com/ja/UVa-10579-Fibonacci-Numbers/</guid>
       <pubDate>Thu, 24 Dec 2026 03:30:00 GMT</pubDate>
       <content:encoded>
@@ -146,7 +146,7 @@ for line in sys.stdin:
     <item>
       <title>UVa 166 - Making Change</title>
       <link>https://www.pinghenotes.com/ja/UVa-166-Making-Change/</link>
-      <description>物を買うとき、あなたの持っているお金は限られています。一方、店員のお金は無限にあります。支払った硬貨と返ってきた硬貨を合計して、少なくとも何個必要でしょうか？ 入力： 各行にまず 5、10、20、50 セントと 1、2 ドルの各硬貨の枚数が並び、その後に支払額が与えられます。支払額は 5 ドル未満で 5 セントの倍数です。所持金は…</description>
+      <description>物を買うとき、あなたの持っているお金は限られています。一方、店員のお金は無限にあります。支払った硬貨と返ってきた硬貨を合計して、少なくとも何個必要でしょうか？</description>
       <guid isPermaLink="true">https://www.pinghenotes.com/ja/UVa-166-Making-Change/</guid>
       <pubDate>Thu, 24 Dec 2026 02:21:09 GMT</pubDate>
       <content:encoded>
@@ -338,7 +338,7 @@ for line in sys.stdin:
     <item>
       <title>UVa 10700 - Camel trading</title>
       <link>https://www.pinghenotes.com/ja/UVa-10700-Camel-trading/</link>
-      <description>ここに、加法と乗法のみを用いた式があります。括弧を使って計算の順序を自分で決めてみてください。そして、得られた結果の中で最大値と最小値はどれくらいになるでしょうか？ 入力： 最初の行には「T本のテストケース」とあります。その後に、各行に一つの式が続きます。最大で「12個の数字」を使用でき、各数字は「1から20の間の数値です。」</description>
+      <description>ここに、加法と乗法のみを用いた式があります。括弧を使って計算の順序を自分で決めてみてください。そして、得られた結果の中で最大値と最小値はどれくらいになるでしょうか？</description>
       <guid isPermaLink="true">https://www.pinghenotes.com/ja/UVa-10700-Camel-trading/</guid>
       <pubDate>Thu, 24 Dec 2026 02:21:08 GMT</pubDate>
       <content:encoded>
@@ -501,9 +501,7 @@ for _ in range(t):
     <item>
       <title>UVa 10404 - Bachet's Game</title>
       <link>https://www.pinghenotes.com/ja/UVa-10404-Bachets-Game/</link>
-      <description>
-        <![CDATA[テーブルの上にはn個の石があります。StanとOllieが交互にそれを取っていきます。Stanが最初に取ることができ、一度に取れるのは指定された数だけです。最後に石を取った人が勝ちです。二人とも賢いので、誰が勝つでしょうか？ 入力： 各行にまず石の数 n <= 1000000 と、1 回に取れる個数が何通りあるかを表す m <=…]]>
-      </description>
+      <description>テーブルの上にはn個の石があります。StanとOllieが交互にそれを取っていきます。Stanが最初に取ることができ、一度に取れるのは指定された数だけです。最後に石を取った人が勝ちです。二人とも賢いので、誰が勝つでしょうか？</description>
       <guid isPermaLink="true">https://www.pinghenotes.com/ja/UVa-10404-Bachets-Game/</guid>
       <pubDate>Thu, 24 Dec 2026 02:21:07 GMT</pubDate>
       <content:encoded>
@@ -625,7 +623,7 @@ for line in sys.stdin:
     <item>
       <title>UVa 10042 - Smith Numbers</title>
       <link>https://www.pinghenotes.com/ja/UVa-10042-Smith-Numbers/</link>
-      <description>一つの合数の各桁の和が、その合数のすべての素因数の各桁の和にちょうど等しい場合、その合数をSmith Numberと呼びます。正の整数を与えられました。その数より大きい最初の合数を見つけてください。Smith Number 入力： 1 行目にテストケース数 T が与えられます。各テストケースには 10^9 未満の正の整数が 1 つ…</description>
+      <description>一つの合数の各桁の和が、その合数のすべての素因数の各桁の和にちょうど等しい場合、その合数をSmith Numberと呼びます。正の整数を与えられました。その数より大きい最初の合数を見つけてください。</description>
       <guid isPermaLink="true">https://www.pinghenotes.com/ja/UVa-10042-Smith-Numbers/</guid>
       <pubDate>Thu, 24 Dec 2026 02:21:06 GMT</pubDate>
       <content:encoded>
@@ -807,7 +805,7 @@ for _ in range(int(input())):
     <item>
       <title>UVa 719 - Glass Beads</title>
       <link>https://www.pinghenotes.com/ja/UVa-719-Glass-Beads/</link>
-      <description>ネックレスの各ビーズは英小文字 1 文字で表されます。あるビーズから決められた向きに 1 周して文字を読むとき、辞書順で最小の文字列が得られる開始位置を求めてください。 入力： 1 行目にテストケース数 T が与えられます。各テストケースは英小文字のみからなる 1 行です。長さの上限は10000</description>
+      <description>ネックレスの各ビーズは英小文字 1 文字で表されます。あるビーズから決められた向きに 1 周して文字を読むとき、辞書順で最小の文字列が得られる開始位置を求めてください。</description>
       <guid isPermaLink="true">https://www.pinghenotes.com/ja/UVa-719-Glass-Beads/</guid>
       <pubDate>Thu, 24 Dec 2026 02:21:05 GMT</pubDate>
       <content:encoded>
@@ -981,9 +979,7 @@ public class Main
     <item>
       <title>UVa 11030 - Predator II</title>
       <link>https://www.pinghenotes.com/ja/UVa-11030-Predator-II/</link>
-      <description>
-        <![CDATA[部屋の中にはいくつかの多角形のスペースがあり、壁同士は交わりません。しかし、一つのスペースは別のスペースを囲むことができます。一度に一つの壁を越えることができます。出発点から終点まで到達するには、最低で何回飛び越える必要がありますか？ 入力： 1 行目はテストケース数 T <= 20 です。各ケースの最初に区画数 n <= 20…]]>
-      </description>
+      <description>部屋の中にはいくつかの多角形のスペースがあり、壁同士は交わりません。しかし、一つのスペースは別のスペースを囲むことができます。一度に一つの壁を越えることができます。出発点から終点まで到達するには、最低で何回飛び越える必要がありますか？</description>
       <guid isPermaLink="true">https://www.pinghenotes.com/ja/UVa-11030-Predator-II/</guid>
       <pubDate>Thu, 24 Dec 2026 02:21:04 GMT</pubDate>
       <content:encoded>
@@ -1367,9 +1363,7 @@ for line in sys.stdin:
     <item>
       <title>UVa 10177 - (2/3/4)-D Sqr/Rects/Cubes/Boxes?</title>
       <link>https://www.pinghenotes.com/ja/UVa-10177-2-3-4-D-Sqr-Rects-Cubes-Boxes/</link>
-      <description>
-        <![CDATA[1辺が n マスの格子があります。2次元なら正方形と長方形、3次元なら立方体と直方体がそれぞれいくつできるかを求めます。4次元でも同様です。すべての辺の長さが等しいものは別に数え、重複して数えないようにします。 入力： 各行に、整数n、0 <= n <= 100を入力してください。EOFを読み取ります。また、0も一つの記号です。テ…]]>
-      </description>
+      <description>1辺が n マスの格子があります。2次元なら正方形と長方形、3次元なら立方体と直方体がそれぞれいくつできるかを求めます。4次元でも同様です。すべての辺の長さが等しいものは別に数え、重複して数えないようにします。</description>
       <guid isPermaLink="true">https://www.pinghenotes.com/ja/UVa-10177-2-3-4-D-Sqr-Rects-Cubes-Boxes/</guid>
       <pubDate>Thu, 24 Dec 2026 02:21:02 GMT</pubDate>
       <content:encoded>
@@ -1580,7 +1574,7 @@ for line in sys.stdin:
     <item>
       <title>UVa 10856 - Recover Factorial</title>
       <link>https://www.pinghenotes.com/ja/UVa-10856-Recover-Factorial/</link>
-      <description>「この試験の問題内容は」を開いても、5問しか見当たりませんよね。上にある過去問一覧から 2010/12/23 の回を探してみてください。Sumsets のすぐ後にこの問題が載っていますよ。 x!を素因数分解のように処理し、繰り返し出現するものも含めて計算します。現在、合計でn個の素因数があることがわかります。最小のxはいくらでしょうか？</description>
+      <description>階乗 x! を素因数分解し、重複も含めて素因数の個数がちょうど n になる最小の x を求めます。</description>
       <guid isPermaLink="true">https://www.pinghenotes.com/ja/UVa-10856-Recover-Factorial/</guid>
       <pubDate>Thu, 24 Dec 2026 02:21:00 GMT</pubDate>
       <content:encoded>
@@ -1748,7 +1742,7 @@ for tc, n in enumerate(map(int, sys.stdin.read().split()), 1):
     <item>
       <title>UVa 12654 - Patches</title>
       <link>https://www.pinghenotes.com/ja/UVa-12654-Patches/</link>
-      <description>自転車のタイヤには、いくつかの穴が開いています。2種類の長さのタイヤパーツがあり、それぞれ無限に多くのパーツがあります。ただし、これらを切り分けることはできません。すべての穴を埋めるには、最低でもどれくらいの長さのタイヤパーツが必要でしょうか？ 入力： 各テストケースでは、まず穴の数 n、タイヤの円周 c、パッチの長さ t1、t2…</description>
+      <description>自転車のタイヤには、いくつかの穴が開いています。2種類の長さのタイヤパーツがあり、それぞれ無限に多くのパーツがあります。ただし、これらを切り分けることはできません。すべての穴を埋めるには、最低でもどれくらいの長さのタイヤパーツが必要でしょうか？</description>
       <guid isPermaLink="true">https://www.pinghenotes.com/ja/UVa-12654-Patches/</guid>
       <pubDate>Thu, 24 Dec 2026 01:38:09 GMT</pubDate>
       <content:encoded>
@@ -1951,7 +1945,7 @@ for n in data:
     <item>
       <title>UVa 288 - Arithmetic Operations With Large Integers</title>
       <link>https://www.pinghenotes.com/ja/UVa-288-Arithmetic-Operations-With-Large-Integers/</link>
-      <description>ここに一連の算数式があります。その中には加算、減算、乗算、および指数関数が含まれています。括弧はありません。どうか、正しい答えを計算してください。 入力： 各行に空白を含まない式が 1 つずつあり、長さは最大 3000、演算子は最大 100 個、正の整数は最大 1000 桁です。** は累乗を表し、底は 1 から 9 まで、指数は…</description>
+      <description>ここに一連の算数式があります。その中には加算、減算、乗算、および指数関数が含まれています。括弧はありません。どうか、正しい答えを計算してください。</description>
       <guid isPermaLink="true">https://www.pinghenotes.com/ja/UVa-288-Arithmetic-Operations-With-Large-Integers/</guid>
       <pubDate>Thu, 24 Dec 2026 01:38:08 GMT</pubDate>
       <content:encoded>
@@ -2743,7 +2737,7 @@ for a in data:
     <item>
       <title>UVa 10309 - Turn the Lights Off</title>
       <link>https://www.pinghenotes.com/ja/UVa-10309-Turn-the-Lights-Off/</link>
-      <description>10 × 10個のライトがあります。スイッチを押すと、上下左右のライトの状態が変わります。明るいライトは暗くなり、暗いライトは明るくなります。すべてのライトを消すには、最低でも何回スイッチを押す必要がありますか？ 入力： 各ファイルの場合、まずテストケースという名前を入力してください。その後、10行分のテキストを入力します。各行に…</description>
+      <description>10 × 10個のライトがあります。スイッチを押すと、上下左右のライトの状態が変わります。明るいライトは暗くなり、暗いライトは明るくなります。すべてのライトを消すには、最低でも何回スイッチを押す必要がありますか？</description>
       <guid isPermaLink="true">https://www.pinghenotes.com/ja/UVa-10309-Turn-the-Lights-Off/</guid>
       <pubDate>Thu, 24 Dec 2026 01:38:06 GMT</pubDate>
       <content:encoded>
@@ -2929,9 +2923,7 @@ public class Main
     <item>
       <title>UVa 10090 - Marbles</title>
       <link>https://www.pinghenotes.com/ja/UVa-10090-Marbles/</link>
-      <description>
-        <![CDATA[n個のビー玉と2種類の箱があります。各箱にはそれぞれ独自の価格と容量があります。購入した各箱は、ちょうどいっぱいになるようにしなければなりません。では、2種類の箱をいくつ買えば最も安くなるでしょうか？ 入力： 各テストケースでは、まず n、1 <= n <= 2000000000 が与えられます。続く 2 行には 2 種類の箱の価…]]>
-      </description>
+      <description>n個のビー玉と2種類の箱があります。各箱にはそれぞれ独自の価格と容量があります。購入した各箱は、ちょうどいっぱいになるようにしなければなりません。では、2種類の箱をいくつ買えば最も安くなるでしょうか？</description>
       <guid isPermaLink="true">https://www.pinghenotes.com/ja/UVa-10090-Marbles/</guid>
       <pubDate>Thu, 24 Dec 2026 01:38:05 GMT</pubDate>
       <content:encoded>
@@ -3131,7 +3123,7 @@ for n in data:
     <item>
       <title>UVa 10308 - Roads in the North</title>
       <link>https://www.pinghenotes.com/ja/UVa-10308-Roads-in-the-North/</link>
-      <description>北部には多くの村があり、二つの村の間には、二度も通らない一本の道しかありません。最も遠い二つの村の距離は、いくキロメートルですか？ 入力： 各行の 3 つの正整数 a、b、c は、村 a と村 b の間に長さ c の双方向の道路があることを表します。村の番号は 1 から始まり、村は最大 10000 個です。ケース間には空行がありま…</description>
+      <description>北部には多くの村があり、二つの村の間には、二度も通らない一本の道しかありません。最も遠い二つの村の距離は、いくキロメートルですか？</description>
       <guid isPermaLink="true">https://www.pinghenotes.com/ja/UVa-10308-Roads-in-the-North/</guid>
       <pubDate>Thu, 24 Dec 2026 01:38:04 GMT</pubDate>
       <content:encoded>
@@ -3634,9 +3626,7 @@ for n in data:
     <item>
       <title>UVa 10905 - Children's Game</title>
       <link>https://www.pinghenotes.com/ja/UVa-10905-Childrens-Game/</link>
-      <description>
-        <![CDATA[いくつかの整数を与えられます。これらの数値の順序は自分で決めてよいです。それらをすべて連結して、最も大きな数値は何かを答えてください。 入力： 各ケースでは、まずnと1 <= n <= 50を入力し、その後n個の正の整数を入力します。入力が終わったらn = 0を入力してください。]]>
-      </description>
+      <description>いくつかの整数を与えられます。これらの数値の順序は自分で決めてよいです。それらをすべて連結して、最も大きな数値は何かを答えてください。</description>
       <guid isPermaLink="true">https://www.pinghenotes.com/ja/UVa-10905-Childrens-Game/</guid>
       <pubDate>Thu, 24 Dec 2026 01:38:02 GMT</pubDate>
       <content:encoded>
@@ -3778,9 +3768,7 @@ for token in data:
     <item>
       <title>UVa 10162 - Last Digit</title>
       <link>https://www.pinghenotes.com/ja/UVa-10162-Last-Digit/</link>
-      <description>
-        <![CDATA[整数 n が与えられます。1^1 + 2^2 + 3^3 + ... + n^n の一の位を求めてください。 入力： 各行に1つの整数n、1 <= n <= 2 × 10^100を入力し、0を入力して終了します。 出力： 各ケースで合計の一の位を出力します。]]>
-      </description>
+      <description>整数 n が与えられます。1^1 + 2^2 + 3^3 + ... + n^n の一の位を求めてください。</description>
       <guid isPermaLink="true">https://www.pinghenotes.com/ja/UVa-10162-Last-Digit/</guid>
       <pubDate>Thu, 24 Dec 2026 01:38:01 GMT</pubDate>
       <content:encoded>

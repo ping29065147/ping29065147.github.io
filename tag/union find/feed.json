@@ -16,9 +16,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "sort",
                 "CPE",
                 "graph",
-                "sort",
                 "MST",
                 "union find"
             ]
@@ -71,9 +71,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "sort",
                 "CPE",
                 "graph",
-                "sort",
                 "union find"
             ]
         },
@@ -89,8 +89,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "sort",
+                "CPE",
                 "geometry",
                 "union find"
             ]

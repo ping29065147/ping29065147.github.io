@@ -450,6 +450,7 @@
     page = Math.max(0,Math.min(page,pages-1))
     const start = size*page
     $('.lr-tools strong').textContent = groups.length+' / '+games.size+ui(' 本 · ')+playsText(rows.length)
+      +(pages>1?' · '+ui('第 {n} 頁',(page+1)+' / '+pages):'')
     $('.lr-list').replaceChildren(...groups.slice(start,start+size).map(result))
     if (!rows.length) $('.lr-list').append(make('div','lr-empty',ui('沒有符合的紀錄，試試其他關鍵字或清除篩選。')))
     const pager = $('.lr-pager')
@@ -458,8 +459,10 @@
     function jump(target) {
       page = target
       draw()
-      $('.lr-tools').scrollIntoView({block:'start'})
-      $('.lr-pager select')?.focus({preventScroll:true})
+      const first = $('.lr-list > .lr-row')
+      first.tabIndex = -1
+      first.focus({preventScroll:true})
+      first.scrollIntoView({block:'start'})
     }
     const prev = button(ui('上一頁'),()=>jump(page-1)), next = button(ui('下一頁'),()=>jump(page+1))
     prev.disabled = page===0

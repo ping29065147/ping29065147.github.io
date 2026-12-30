@@ -2,6 +2,60 @@
   if(window.pingRoutes)return
   window.pingRoutes=true
   const key='ping-notes-list'
+  // The highlighter replaces each pre with a custom element, including on
+  // PJAX navigation. Page styles cannot reach the tokens in its shadow root.
+  window.customElements?.whenDefined('code-block').then(()=>{
+    function styleCode(block){
+      const root=block.shadowRoot
+      if(!root||root.querySelector('style[data-code-scroll]'))return
+      const style=document.createElement('style')
+      style.dataset.codeScroll=''
+      style.textContent=`
+        .codeblock pre{box-sizing:border-box;max-width:100%;overflow-x:auto}
+        .codeblock pre,.codeblock pre *{white-space:pre;line-break:auto;overflow-wrap:normal;word-break:normal}
+        .codeblock pre code{width:max-content;min-width:100%}
+        .codeblock pre:focus-visible{outline:2px solid currentColor;outline-offset:-2px}
+      `
+      root.append(style)
+    }
+    document.querySelectorAll('code-block').forEach(styleCode)
+    // ShokaX mounts one replacement directly for each source code block.
+    new MutationObserver(changes=>{
+      for(const change of changes)for(const node of change.addedNodes)
+        if(node.localName==='code-block')styleCode(node)
+    }).observe(document.body,{childList:true,subtree:true})
+  })
+  const toggle=document.querySelector('#nav button.lines')
+  const sidebar=document.getElementById('sidebar')
+  const theme=document.querySelector('#rightNav .theme button')
+  // ShokaX also changes these states after transitions, on resize and when
+  // the OS changes its colour scheme. Mirror the real state, not the click.
+  if(theme){
+    const syncTheme=()=>theme.setAttribute('aria-pressed',String(document.documentElement.dataset.theme==='dark'))
+    new MutationObserver(syncTheme).observe(document.documentElement,{attributeFilter:['data-theme']})
+    syncTheme()
+  }
+  if(toggle&&sidebar){
+    const syncDrawer=()=>{
+      const open=sidebar.classList.contains('on')
+      if(toggle.getAttribute('aria-expanded')===String(open))return
+      toggle.setAttribute('aria-expanded',String(open))
+      if(open){
+        const first=[...sidebar.querySelectorAll('.panel.active a[href],.panel.active button')].find(el=>el.getClientRects().length)
+        if(first)first.focus({preventScroll:true})
+      }else if(sidebar.contains(document.activeElement)||document.activeElement===document.body){
+        toggle.focus({preventScroll:true})
+      }
+    }
+    new MutationObserver(syncDrawer).observe(sidebar,{attributeFilter:['class']})
+    syncDrawer()
+    document.addEventListener('keydown',event=>{
+      if(event.key!=='Escape'||!sidebar.classList.contains('on')||document.querySelector('dialog[open],.ph-language details[open]'))return
+      event.preventDefault()
+      toggle.click()
+      toggle.focus({preventScroll:true})
+    })
+  }
   function refresh(){
     const button=document.querySelector('.ph-heading [data-view]')
     if(!button)return

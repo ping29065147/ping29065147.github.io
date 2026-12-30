@@ -34,8 +34,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "string",
+                "CPE",
                 "greedy",
                 "tree"
             ]
@@ -52,9 +52,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "string",
                 "CPE",
                 "BFS",
-                "string",
                 "array",
                 "tree"
             ]
