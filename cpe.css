@@ -1,10 +1,19 @@
 #cpe-db {
   --rose:#ac3859;--soft:var(--grey-6);--ink:var(--grey-8);--paper:var(--grey-1);--edge:var(--grey-3);
   --tint:color-mix(in srgb,var(--rose) 8%,var(--paper));
-  container-type:inline-size;margin:1.5rem 0 2rem;border:1px solid var(--edge);border-radius:16px;
+  container-type:inline-size;margin:0 0 2rem;border:1px solid var(--edge);border-radius:16px;
   background:var(--paper);color:var(--ink);font-size:.9rem;line-height:1.55;box-shadow:0 5px 22px var(--grey-9-a1)
 }
 [data-theme=dark] #cpe-db {--rose:#ffa9bd;--ink:#ececf1;--soft:#bdc4ce;--edge:#424951}
+/* Reserve room while the deferred archive reads the inline exam lists.
+   The original article stays in place without scripting or on failure. */
+@media (scripting:enabled) {
+  body:not(.loaded) .article.wrap:has(#cpe-db[hidden]) .ph-jump a[href="#cpe-db"] {display:flex;visibility:hidden}
+  body:not(.loaded) .body.md:has(>#cpe-db[hidden])::before {
+    content:"";display:block;height:75svh;border-radius:16px;
+    background:linear-gradient(var(--nav-bg),transparent 10rem)
+  }
+}
 #cpe-db * {box-sizing:border-box;letter-spacing:normal}
 #cpe-db :is(button,select,input) {font:inherit;min-width:0;max-width:100%;padding:.45rem .6rem;border:1px solid var(--grey-4);background:var(--paper);color:var(--ink);border-radius:8px;cursor:pointer;line-height:1.45;margin:0;box-shadow:none}
 #cpe-db a {background:none;border:none;text-decoration:none;color:var(--rose);font-size:.84rem}
@@ -16,6 +25,8 @@
 #cpe-db .cp-head {justify-content:space-between;padding:1rem 3.5%}
 #cpe-db .cp-head {background:var(--nav-bg);border-radius:16px 16px 0 0}
 #cpe-db .cp-title {font-size:1.16rem;font-weight:700;letter-spacing:.04em}
+#cpe-db .cp-latest {color:var(--rose);font-weight:600;margin-top:.25rem}
+#cpe-db .cp-latest time {font-variant-numeric:tabular-nums;white-space:nowrap}
 #cpe-db svg {fill:none;stroke:var(--rose);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 #cpe-db :is(.cp-sub,.cp-meta) {color:var(--soft);font-size:.8rem;margin-top:.3rem}
 #cpe-db .cp-range {white-space:nowrap}
@@ -58,6 +69,11 @@
 #cpe-db .cp-site-search:not([hidden]) {display:block;max-width:100%;min-height:44px;margin:.8rem auto 0;padding:.45rem .85rem;white-space:normal}
 .md details.cp-original summary {cursor:pointer;padding:.8rem;color:var(--primary-color);background:var(--grey-2);border-radius:8px}
 @container (max-width:600px) {
+  #cpe-db .cp-head {padding-block:.65rem}
+  #cpe-db .cp-head .cp-title {display:grid;grid-template-columns:auto 1fr;line-height:1.35}
+  #cpe-db .cp-bar {padding-top:.65rem}
+  /* The article shortcuts above the archive already include this link. */
+  #cpe-db .cp-head>a,#cpe-db .cp-range {display:none}
   #cpe-db .cp-fields {grid-template-columns:repeat(2,minmax(0,1fr))}
   #cpe-db .cp-row {grid-template-columns:minmax(0,1fr) auto;gap:.45rem .65rem}
   #cpe-db .cp-info {grid-column:1/-1}
@@ -72,6 +88,11 @@
   #cpe-db .cp-pages {gap:.25rem;justify-content:center}
   #cpe-db .cp-pages button {padding:.45rem}
   #cpe-db .cp-title {font-size:1.02rem}
+}
+@container (max-width:335px) {
+  #cpe-db .cp-head .cp-title {display:block;font-size:1rem}
+  #cpe-db .cp-title svg {display:none}
+  #cpe-db .cp-latest {font-size:.84rem}
 }
 
 /* Keep the official question numbers when only some solutions are available. */
@@ -105,8 +126,6 @@ html:not([lang="zh-TW"]) #cpe-db .cp-topic {max-width:15rem;overflow-wrap:anywhe
   #cpe-db .cp-link {display:inline-flex;align-items:center}
 }
 @container (max-width:460px) {
-  #cpe-db .cp-range {display:block}
-  #cpe-db .cp-range::before {content:none}
   /* A native select's longest option must not squeeze the count or share button. */
   #cpe-db .cp-bar .cp-tools {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 .4rem}
   #cpe-db .cp-tools :is(strong,label) {grid-column:1/-1}

@@ -72,9 +72,9 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "string",
                 "graph",
-                "BFS"
+                "BFS",
+                "string"
             ]
         },
         {
@@ -162,9 +162,9 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "string",
                 "graph",
                 "BFS",
+                "string",
                 "DFS"
             ]
         },
@@ -181,8 +181,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "string",
                 "BFS",
+                "string",
                 "array",
                 "tree"
             ]
@@ -200,8 +200,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "string",
                 "graph",
+                "string",
                 "array",
                 "dijkstra"
             ]
@@ -238,8 +238,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "string",
                 "DP",
+                "string",
                 "array"
             ]
         },
@@ -256,8 +256,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "string",
                 "DP",
+                "string",
                 "array"
             ]
         },
@@ -274,8 +274,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "string",
                 "DP",
+                "string",
                 "array"
             ]
         },
@@ -310,9 +310,9 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "string",
                 "graph",
                 "BFS",
+                "string",
                 "greedy"
             ]
         },
@@ -329,8 +329,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "string",
                 "DP",
+                "string",
                 "binary search"
             ]
         },
@@ -366,8 +366,8 @@
                 "UVa",
                 "math",
                 "CPE",
-                "string",
-                "DP"
+                "DP",
+                "string"
             ]
         }
     ]

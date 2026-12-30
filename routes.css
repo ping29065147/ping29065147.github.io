@@ -84,6 +84,47 @@ body:not(.loaded) :is(.cards .item,.segments>.item){opacity:1}
 .article.wrap:not(:has(#larp-db input)) .ph-jump a[href="#larp-search"]{display:none}
 @media(max-width:820px){
   #main .ph-jump a,#main .ph-jump summary{min-height:44px}
-  #main .segments.sticky .info h3{-webkit-line-clamp:3}
-  #main .segments.sticky .info{height:auto;min-height:14rem}
+}
+
+/* The brand is fixed while the cover and waves reserve its space. Size
+   all three together so the first article or archive is in view. */
+#container:has(#cpe-db){--ph-banner:clamp(14rem,30svh,22rem);--ph-wave:7svh}
+#container:has(#cpe-db) #brand h1{margin:0;font-size:clamp(1.25rem,3vw,2.2rem);line-height:1.35;text-wrap:balance}
+#container:has(#cpe-db) #brand .meta{justify-content:center;flex-wrap:wrap;margin-top:.6rem}
+#container:has(#cpe-db) #brand .meta .item{white-space:nowrap}
+#container:has(#cpe-db) :is(#header,#brand){height:var(--ph-banner)}
+#container:has(#cpe-db) .waves{height:var(--ph-wave)}
+@media(min-width:821px) and (max-height:850px){
+  #container:has(.ph-topics) :is(#header,#brand){height:max(13rem,36svh)}
+  #container:has(.ph-topics) .waves{height:9svh}
+}
+@media(max-width:820px){
+  #container:has(.ph-topics){--ph-banner:clamp(8.5rem,25svh,17rem)}
+  #container:has(#cpe-db){--ph-banner:clamp(11.5rem,27svh,17rem)}
+  #container:has(:is(.ph-topics,#cpe-db)) :is(#header,#brand){height:var(--ph-banner);min-height:0}
+  #container:has(:is(.ph-topics,#cpe-db)) .waves{height:5svh;min-height:2rem}
+  #container:has(:is(.ph-topics,#cpe-db)) #imgs{height:calc(var(--ph-banner) + 12svh);min-height:18rem}
+  #container:has(#cpe-db) #brand h1{letter-spacing:.04em}
+  #container:has(#cpe-db) #brand .meta .item:not(:first-child){display:none}
+  #main .ph-topics{margin:.5rem;gap:.45rem}
+  #main .ph-heading h2.divider{margin:.45rem 0;flex:1 1 0}
+  #main .segments.sticky>.item{margin-block:.5rem 1rem!important}
+  #main .segments.sticky .cover{height:clamp(4.5rem,15svh,13rem)}
+  #main .segments.sticky .info{display:flex;flex-direction:column;height:auto;min-height:14rem}
+  #main .segments.sticky .info h3{order:-1;margin:.35rem 0 .25rem;font-size:1.08rem;line-height:1.35;display:block;color:#aa3454}
+  [data-theme=dark] #main .segments.sticky .info h3{color:#ffa5b9}
+  #main .segments.sticky .info .meta:not(.footer){justify-content:flex-start;margin-bottom:.45rem}
+}
+@media(max-width:480px){
+  #main .article:has(#cpe-db)>.breadcrumb{margin:.45rem 0}
+  #main .article:has(#cpe-db) .ph-jump:not(:lang(zh-TW)){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+  #main .article:has(#cpe-db) .ph-jump a{padding:0 .3rem;text-align:center;text-wrap:balance}
+  #main .ph-heading h2.divider{font-size:1rem;letter-spacing:.02em}
+  #main .ph-heading a{padding-inline:.25rem}
+}
+@media(max-height:660px) and (max-width:480px){
+  #main .ph-topics a{min-height:44px}
+  #main .ph-topics{gap:.3rem}
+  #main .segments.sticky .cover{height:4.5rem}
+  #main .segments.sticky .info h3{font-size:1rem}
 }

@@ -1445,6 +1445,7 @@
   const techniqueColumn=['zh-cn','ja','ko','es'].indexOf(key)
   // Controls which only appear in the compact archive.
   const controls=[
+    ['最新收錄場次','Latest exam in this archive','最新收录场次','最新の収録回','최근 수록 시험','Último examen incluido'],
     ['改搜全站文章','Search all articles','搜索全站文章','サイト全体を検索','사이트 전체 검색','Buscar en todo el sitio'],
     ['題號、題名、日期或解法','ID, title, date or topic','题号、题名、日期或解法','問題番号・題名・日付・解法','번호, 제목, 날짜, 풀이','N.º, título, fecha o tema'],
     ['進階篩選','Filters','高级筛选','絞り込み','상세 필터','Filtros'],
@@ -1551,6 +1552,7 @@
   root.innerHTML = `
     <div class="cp-head">
       <div><div class="cp-title"><svg viewBox="0 0 24 24" width="25" height="25" aria-hidden="true"><path d="M5 3h14v18H5zM8 8l1 1 2-2m2 1h3M8 13l1 1 2-2m2 1h3M8 17h8"/></svg>${ui('CPE 歷屆考題資料庫')}</div>
+        <div class="cp-latest">${ui('最新收錄場次')} <time datetime="${dates[0].replaceAll('/','-')}">${dates[0]}</time></div>
         <div class="cp-sub">${dates.length} ${ui('場考試')} · ${records.length} ${ui('筆紀錄')} · ${unique('id').length} ${ui('篇題解')}<span class="cp-range">${dates.at(-1).slice(0,7)} – ${dates[0].slice(0,7)}</span></div></div>
       <a href="#cpe介紹">${ui('看考試介紹')} ↓</a>
     </div>
@@ -1830,5 +1832,8 @@
   archive.firstElementChild.lang=root.lang
   original[0].before(archive)
   archive.append(...original)
+  // Keep the introduction and the static exam index intact until the
+  // interactive archive is ready. Its shortcut should land on the search.
+  root.parentElement.prepend(root)
   root.hidden=false
 })()

@@ -186,6 +186,10 @@
     if(!editions)editions=fetch('/pagefind/editions.json',{cache:'no-cache'})
       .then(response=>response.ok?response.json():null)
       .catch(()=>null)
+      .then(ids=>{
+        if(!ids)editions=null
+        return ids
+      })
     return editions
   }
   // Resolve navigation searches in the chosen language. Verify the actual
@@ -298,13 +302,14 @@
       return [...rows.values()]
     }
     if(language)return collect(await query(language),language)
-    const [groups,ids]=await Promise.all([query(),editionMap()])
+    const pending=editionMap()
+    const [groups,ids]=await Promise.all([query(),pending])
     if(ids&&groups.every(group=>group.results.every(hit=>byKey.has(ids[hit.id]?.[1])))){
       return collect(groups,null,ids)
     }
     // During deployment the index and map may be from different builds.
     // Fall back to one matching language without guessing a result's URL.
-    editions=null
+    if(editions===pending)editions=null
     for(const locale of [current,...locales.filter(item=>item.key!==current.key)]){
       const rows=collect(await query(locale.key),locale.key)
       if(rows.length)return rows
@@ -385,11 +390,33 @@
     dialog.append(header,status,pane)
     document.body.append(dialog)
     let timer,version=0,results=[],shown=0
+    let pagefind,moduleUrl='/pagefind/pagefind.js'
+    async function startIndex(){
+      let index
+      try{
+        index=await import(moduleUrl)
+        // An empty preload waits for WASM and metadata without requesting
+        // any term chunks, result fragments or the optional title dictionary.
+        await index.preload('')
+        return index
+      }catch(error){
+        // Drop a failed worker, or bypass a cached module load failure.
+        if(index)await index.destroy()
+        else moduleUrl='/pagefind/pagefind.js?retry='+Date.now()
+        pagefind=null
+        throw error
+      }
+    }
+    function prepareIndex(){
+      if(!pagefind)pagefind=startIndex()
+      return pagefind
+    }
     async function load(id,append=false){
       more.disabled=true
       try{
         if(!append){
-          const index=await import('/pagefind/pagefind.js')
+          const index=await prepareIndex()
+          if(id!==version)return
           const rows=await rankedResults(index,searchTerm(input.value.trim()),filter.value)
           if(id!==version)return
           results=rows
@@ -445,8 +472,18 @@
       dialog.showModal()
       trigger.setAttribute('aria-expanded','true')
       input.focus()
+      // Start both requests on intent. Only a real query should show errors.
+      prepareIndex().catch(()=>{})
+      editionMap()
     }
-    trigger.addEventListener('click',open)
+    function retryFailedQuery(){
+      if(dialog.open&&status.textContent===text.failed&&input.value.trim())refresh()
+    }
+    trigger.addEventListener('click',()=>{
+      open()
+      retryFailedQuery()
+    })
+    window.addEventListener('online',retryFailedQuery)
     window.addEventListener('ph:search',event=>{
       if(typeof event.detail!=='string'||dialog.open)return
       filter.value=''

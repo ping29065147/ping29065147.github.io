@@ -14,25 +14,25 @@
         <category>UVa</category>
         <category>math</category>
         <category>CPE</category>
-        <category>string</category>
-        <category>sort</category>
+        <category>DP</category>
         <category>graph</category>
         <category>BFS</category>
+        <category>string</category>
+        <category>sort</category>
         <category>搜尋</category>
+        <category>bit manipulation</category>
         <category>prime</category>
         <category>Josephus</category>
+        <category>greedy</category>
+        <category>vector</category>
         <category>simulation</category>
         <category>DFS</category>
         <category>geometry</category>
-        <category>greedy</category>
-        <category>vector</category>
-        <category>DP</category>
         <category>array</category>
         <category>knapsack</category>
         <category>bitwise</category>
-        <category>bit manipulation</category>
-        <category>probability</category>
         <category>enumeration</category>
+        <category>probability</category>
         <category>stack</category>
         <category>queue</category>
         <category>gcd</category>
@@ -41,61 +41,61 @@
         <category>binary search</category>
         <category>binary</category>
         <category>combinatorics</category>
+        <category>Fibonacci</category>
         <category>map</category>
         <category>Closest Pair</category>
         <category>DNC</category>
-        <category>Fibonacci</category>
-        <category>topological sort</category>
-        <category>tree</category>
         <category>big number</category>
+        <category>topological sort</category>
         <category>Coin Change</category>
-        <category>MST</category>
-        <category>Prim</category>
+        <category>tree</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
         <category>permutation</category>
+        <category>MST</category>
+        <category>Prim</category>
         <category>game theory</category>
         <category>unordered set</category>
         <category>bellman</category>
         <category>two pointers</category>
-        <category>prefix sum</category>
         <category>LIS</category>
         <category>LDS</category>
         <category>union find</category>
         <category>dijkstra</category>
         <category>priority queue</category>
+        <category>prefix sum</category>
         <category>Minimum cost</category>
         <category>Kadane&#39;s Algorithm</category>
         <category>articulation point</category>
         <category>bridge</category>
         <category>merge sort</category>
         <category>set</category>
-        <category>brute force</category>
         <category>bcc</category>
-        <category>combination</category>
-        <category>kruskcal</category>
+        <category>brute force</category>
         <category>Convex Hull</category>
         <category>Andrew&#39;s Monotone Chain</category>
-        <category>unordered_map</category>
+        <category>combination</category>
+        <category>kruskcal</category>
         <category>scc</category>
+        <category>unordered_map</category>
         <category>list</category>
         <category>deque</category>
         <category>search</category>
-        <category>segment tree</category>
         <category>date</category>
+        <category>segment tree</category>
         <category>LCM</category>
         <category>bitmask</category>
         <category>BIT</category>
-        <category>A=B</category>
-        <category>steam</category>
-        <category>LeetCode</category>
-        <category>Gobang</category>
-        <category>LARP</category>
         <category>Paper Reading</category>
         <category>VR</category>
+        <category>LeetCode</category>
         <category>Information Security</category>
         <category>Big Data</category>
+        <category>Gobang</category>
+        <category>A=B</category>
+        <category>steam</category>
+        <category>LARP</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/UVa-10309-Turn-the-Lights-Off/</guid>
             <title>UVa 10309 - Turn the Lights Off</title>
@@ -302,8 +302,8 @@
             <category>Python 3</category>
             <category>UVa</category>
             <category>CPE</category>
-            <category>graph</category>
             <category>DP</category>
+            <category>graph</category>
             <category>bitwise</category>
             <category>Floyd-Warshall</category>
             <pubDate>Thu, 24 Dec 2026 09:38:03 +0800</pubDate>
@@ -1293,8 +1293,8 @@
             <category>Python 3</category>
             <category>UVa</category>
             <category>CPE</category>
-            <category>graph</category>
             <category>DP</category>
+            <category>graph</category>
             <category>bitwise</category>
             <category>Floyd-Warshall</category>
             <pubDate>Wed, 23 Dec 2026 23:55:08 +0800</pubDate>

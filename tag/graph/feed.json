@@ -17,9 +17,9 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "string",
                 "graph",
-                "BFS"
+                "BFS",
+                "string"
             ]
         },
         {
@@ -53,8 +53,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "graph",
                 "DP",
+                "graph",
                 "bitwise",
                 "Floyd-Warshall"
             ]
@@ -72,8 +72,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "sort",
                 "graph",
+                "sort",
                 "MST",
                 "Prim"
             ]
@@ -109,9 +109,9 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "string",
                 "graph",
                 "BFS",
+                "string",
                 "DFS"
             ]
         },
@@ -182,8 +182,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "graph",
                 "DP",
+                "graph",
                 "array",
                 "tree"
             ]
@@ -201,8 +201,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "sort",
                 "graph",
+                "sort",
                 "MST",
                 "union find"
             ]
@@ -239,8 +239,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "graph",
                 "DP",
+                "graph",
                 "bitwise",
                 "Floyd-Warshall"
             ]
@@ -258,8 +258,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "string",
                 "graph",
+                "string",
                 "array",
                 "dijkstra"
             ]
@@ -351,8 +351,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "graph",
                 "DP",
+                "graph",
                 "tree"
             ]
         },
