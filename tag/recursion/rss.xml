@@ -8,31 +8,31 @@
         <pubDate>Thu, 24 Dec 2026 09:38:08 +0800</pubDate>
         <lastBuildDate>Thu, 24 Dec 2026 09:38:08 +0800</lastBuildDate>
         <category>C++</category>
+        <category>UVa</category>
+        <category>DP</category>
         <category>C</category>
         <category>Java</category>
         <category>Python 3</category>
-        <category>UVa</category>
-        <category>math</category>
-        <category>CPE</category>
-        <category>DP</category>
         <category>graph</category>
         <category>BFS</category>
+        <category>CPE</category>
+        <category>math</category>
+        <category>搜尋</category>
         <category>string</category>
         <category>sort</category>
-        <category>搜尋</category>
-        <category>bit manipulation</category>
-        <category>prime</category>
-        <category>Josephus</category>
-        <category>greedy</category>
-        <category>vector</category>
         <category>simulation</category>
         <category>DFS</category>
         <category>geometry</category>
-        <category>array</category>
+        <category>bit manipulation</category>
+        <category>greedy</category>
+        <category>prime</category>
+        <category>Josephus</category>
+        <category>vector</category>
         <category>knapsack</category>
         <category>bitwise</category>
-        <category>enumeration</category>
+        <category>array</category>
         <category>probability</category>
+        <category>enumeration</category>
         <category>stack</category>
         <category>queue</category>
         <category>gcd</category>
@@ -41,14 +41,14 @@
         <category>binary search</category>
         <category>binary</category>
         <category>combinatorics</category>
-        <category>Fibonacci</category>
         <category>map</category>
         <category>Closest Pair</category>
         <category>DNC</category>
+        <category>Fibonacci</category>
         <category>big number</category>
         <category>topological sort</category>
-        <category>Coin Change</category>
         <category>tree</category>
+        <category>Coin Change</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
@@ -61,11 +61,11 @@
         <category>two pointers</category>
         <category>LIS</category>
         <category>LDS</category>
-        <category>union find</category>
-        <category>dijkstra</category>
-        <category>priority queue</category>
         <category>prefix sum</category>
         <category>Minimum cost</category>
+        <category>dijkstra</category>
+        <category>priority queue</category>
+        <category>union find</category>
         <category>Kadane&#39;s Algorithm</category>
         <category>articulation point</category>
         <category>bridge</category>
@@ -77,8 +77,8 @@
         <category>Andrew&#39;s Monotone Chain</category>
         <category>combination</category>
         <category>kruskcal</category>
-        <category>scc</category>
         <category>unordered_map</category>
+        <category>scc</category>
         <category>list</category>
         <category>deque</category>
         <category>search</category>
@@ -87,26 +87,26 @@
         <category>LCM</category>
         <category>bitmask</category>
         <category>BIT</category>
-        <category>Paper Reading</category>
-        <category>VR</category>
         <category>LeetCode</category>
-        <category>Information Security</category>
-        <category>Big Data</category>
-        <category>Gobang</category>
         <category>A=B</category>
         <category>steam</category>
+        <category>Gobang</category>
+        <category>Paper Reading</category>
+        <category>Information Security</category>
+        <category>Big Data</category>
         <category>LARP</category>
+        <category>VR</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/UVa-288-Arithmetic-Operations-With-Large-Integers/</guid>
             <title>UVa 288 - Arithmetic Operations With Large Integers</title>
             <link>https://www.pinghenotes.com/UVa-288-Arithmetic-Operations-With-Large-Integers/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <category>string</category>
             <category>simulation</category>
             <category>recursion</category>
@@ -548,12 +548,12 @@
             <title>UVa 10090 - Marbles</title>
             <link>https://www.pinghenotes.com/UVa-10090-Marbles/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <category>gcd</category>
             <category>recursion</category>
             <pubDate>Thu, 24 Dec 2026 09:38:05 +0800</pubDate>
@@ -758,10 +758,10 @@
             <title>UVa 798 - Tile Puzzle</title>
             <link>https://www.pinghenotes.com/UVa-798-Tile-Puzzle/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>DFS</category>
             <category>array</category>
@@ -1057,10 +1057,10 @@
             <title>UVa 10364 - Square</title>
             <link>https://www.pinghenotes.com/UVa-10364-Square/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>sort</category>
             <category>DFS</category>
@@ -1284,10 +1284,10 @@
             <title>UVa 11085 - Back to the 8-Queens</title>
             <link>https://www.pinghenotes.com/UVa-11085-Back-to-the-8-Queens/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>DFS</category>
             <category>array</category>
@@ -1497,10 +1497,10 @@
             <title>UVa 10810 - Ultra-QuickSort</title>
             <link>https://www.pinghenotes.com/UVa-10810-Ultra-QuickSort/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>sort</category>
             <category>array</category>
@@ -1705,12 +1705,12 @@
             <title>UVa 12041 - BFS (Binary Fibonacci String)</title>
             <link>https://www.pinghenotes.com/UVa-12041-BFS-Binary-Fibonacci-String/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <category>string</category>
             <category>recursion</category>
             <category>Fibonacci</category>
@@ -1882,12 +1882,12 @@
             <title>UVa 437 - The Tower of Babylon</title>
             <link>https://www.pinghenotes.com/UVa-437-The-Tower-of-Babylon/</link>
             <category>C++</category>
+            <category>UVa</category>
+            <category>DP</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
-            <category>DP</category>
             <category>DFS</category>
             <category>array</category>
             <category>recursion</category>
@@ -2099,12 +2099,12 @@
             <title>UVa 10626 - Buying Coke</title>
             <link>https://www.pinghenotes.com/UVa-10626-Buying-Coke/</link>
             <category>C++</category>
+            <category>UVa</category>
+            <category>DP</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
-            <category>DP</category>
             <category>recursion</category>
             <pubDate>Wed, 23 Dec 2026 23:18:04 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10626-buying-coke&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10626-buying-coke&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/106/10626.pdf&#34;&gt;UVa 10626 - Buying Coke&lt;/a&gt;&lt;/h2&gt;
@@ -2335,10 +2335,10 @@
             <title>UVa 297 - Quadtrees</title>
             <link>https://www.pinghenotes.com/UVa-297-Quadtrees/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>string</category>
             <category>array</category>
@@ -2524,12 +2524,12 @@
             <title>UVa 10104 - Euclid Problem</title>
             <link>https://www.pinghenotes.com/UVa-10104-Euclid-Problem/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <category>recursion</category>
             <pubDate>Wed, 23 Dec 2026 22:50:00 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10104-euclid-problem&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10104-euclid-problem&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/101/10104.pdf&#34;&gt;UVa 10104 - Euclid Problem&lt;/a&gt;&lt;/h2&gt;
@@ -2675,12 +2675,12 @@
             <title>UVa 10101 - Bangla Numbers</title>
             <link>https://www.pinghenotes.com/UVa-10101-Bangla-Numbers/</link>
             <category>C++</category>
+            <category>UVa</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
+            <category>math</category>
             <category>recursion</category>
             <pubDate>Wed, 23 Dec 2026 16:33:01 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10101-bangla-numbers&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10101-bangla-numbers&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/101/10101.pdf&#34;&gt;UVa 10101 - Bangla Numbers&lt;/a&gt;&lt;/h2&gt;

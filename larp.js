@@ -2,6 +2,12 @@
   const root = document.getElementById('larp-db')
   if (!root) return
   const article = root.parentElement
+  // Restore native <details> matching for the browser's Find shortcut.
+  // Leave the explicit spoiler masks intact, even during a page search.
+  document.addEventListener('keydown',event=>{
+    if((event.ctrlKey||event.metaKey)&&event.key.toLowerCase()==='f')
+      document.documentElement.classList.add('lr-find')
+  })
   const table = article.querySelector('#劇本殺評分清單 ~ table')
     || article.querySelector('#劇本殺評分清單 ~ * table')
   if (!table || !table.tBodies.length) return

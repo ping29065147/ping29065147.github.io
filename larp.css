@@ -1,3 +1,19 @@
+/* Without scripting these rules never apply to the original article. */
+.lr-preparing #larp-db:empty ~ * {display:none}
+.lr-preparing #larp-db:empty {min-height:100svh}
+/* Reserve the search shortcut's slot without exposing an inactive link. */
+.lr-preparing .article.wrap:not(:has(#larp-db input)) .ph-jump a[href="#larp-search"] {
+  display:flex;
+  visibility:hidden
+}
+/* A closed review can contain hundreds of rows. Only the summary needs
+   layout until its own disclosure opens, including on a direct link. */
+@media screen {
+  :root:not(.lr-find) .md details.lr-review:not([open]) > .lr-body {display:none}
+  /* Skip offscreen ranking panels, but use exact heights for deep links. */
+  .md .lr-ranking {content-visibility:auto;contain-intrinsic-block-size:auto 18rem}
+  .md:has(#larp-db ~ :target, #larp-db ~ * :target) .lr-ranking {content-visibility:visible}
+}
 #larp-db {
   --ink:var(--grey-8);
   --soft:var(--grey-6);

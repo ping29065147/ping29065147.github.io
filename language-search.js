@@ -390,11 +390,16 @@
     dialog.append(header,status,pane)
     document.body.append(dialog)
     let timer,version=0,results=[],shown=0
-    let pagefind,moduleUrl='/pagefind/pagefind.js'
+    const modulePath='/pagefind/pagefind.js?v=1.6.0-1'
+    let pagefind,moduleUrl=modulePath,resetIndex=false
     async function startIndex(){
       let index
       try{
         index=await import(moduleUrl)
+        if(resetIndex){
+          await index.destroy()
+          resetIndex=false
+        }
         // An empty preload waits for WASM and metadata without requesting
         // any term chunks, result fragments or the optional title dictionary.
         await index.preload('')
@@ -402,7 +407,7 @@
       }catch(error){
         // Drop a failed worker, or bypass a cached module load failure.
         if(index)await index.destroy()
-        else moduleUrl='/pagefind/pagefind.js?retry='+Date.now()
+        else moduleUrl=modulePath+'&retry='+Date.now()
         pagefind=null
         throw error
       }
@@ -433,8 +438,16 @@
         shown+=cards.length
         more.hidden=shown>=results.length
         if(append)cards[0]?.querySelector('a')?.focus()
-      }catch{
-        if(id===version)status.textContent=text.failed
+      }catch(error){
+        if(id!==version)return
+        // An open tab can outlive a deployment. Only a missing hashed file
+        // needs a fresh manifest on retry. Temporary failures reuse the rest.
+        if(/^(404|410) fetching .*\.pf_(index|filter|fragment)$/.test(error?.message)){
+          resetIndex=true
+          pagefind=editions=methods=null
+          more.hidden=true
+        }
+        status.textContent=text.failed
       }finally{
         if(id===version)more.disabled=false
       }
