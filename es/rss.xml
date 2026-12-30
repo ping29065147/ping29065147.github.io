@@ -10,34 +10,34 @@
     <item>
       <title>UVa 10579 - Fibonacci Numbers</title>
       <link>https://www.pinghenotes.com/es/UVa-10579-Fibonacci-Numbers/</link>
-      <description>Te daré un número entero. n Por favor, imprima el documento número… n El número de Fey, tanto el primer término como el segundo término son… 1 A partir del tercer pun…</description>
+      <description>Dado un entero n, imprime el término de índice n de la sucesión de Fibonacci. Los dos primeros términos valen 1 y cada término posterior es la suma de los dos anteriores.</description>
       <guid isPermaLink="true">https://www.pinghenotes.com/es/UVa-10579-Fibonacci-Numbers/</guid>
       <pubDate>Thu, 24 Dec 2026 03:30:00 GMT</pubDate>
       <content:encoded>
         <![CDATA[<h2> Problema:  <a href="https://onlinejudge.org/external/105/10579.pdf">UVa 10579 - Fibonacci Numbers</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/test_data/2010-06-09">CPE 2010/06/09 · Problema 6</a></p>
 <h2> Enunciado del problema</h2>
-<p>Te daré un número entero. <code>n</code> Por favor, imprima el documento número… <code>n</code> El número de Fey, tanto el primer término como el segundo término son… <code>1</code> A partir del tercer punto, cada uno de los puntos siguientes es el resultado de la suma de los dos puntos anteriores.</p>
+<p>Dado un entero <code>n</code>, imprime el término de índice <code>n</code> de la sucesión de Fibonacci. Los dos primeros términos valen <code>1</code> y cada término posterior es la suma de los dos anteriores.</p>
 <hr>
 <p><strong>Entrada:</strong><br>
-Por cada línea, ingresa un número entero <code>n</code>. Se garantiza que la respuesta no superará los <code>1000</code> dígitos. La lectura continúa…<code>EOF</code></p>
+Cada línea contiene un entero <code>n</code>. La respuesta tiene como máximo <code>1000</code> dígitos. Lee hasta <code>EOF</code></p>
 <hr>
 <p><strong>Salida:</strong><br>
 Para cada caso, imprime el número de Fibonacci de índice <code>n</code> completo en una sola línea.</p>
 <h2> Solución</h2>
 <p>Primer punto de consulta: el tercer item, <code>1 + 1 = 2</code>. Este problema parece demasiado simple, ¿no cree?<br>
-Echemos un vistazo al segundo pago. Solo el monto del pago… <code>100</code> Ya hay algo listo. <code>21</code> Ya está listo, incluso. <code>long long</code> No puedo dejarlo ir, XD</p>
+Fíjate en el segundo caso. El término <code>100</code> ya tiene <code>21</code> dígitos. ¡Ni siquiera cabe en un <code>long long</code>! XD</p>
 <p>Este problema es muy similar al anterior, <a href="https://www.pinghenotes.com/es/UVa-495-Fibonacci-Freeze/">UVa 495 - Fibonacci Freeze</a>. Pero esta vez solo es necesario imprimir los números; la cadena de letras en inglés no es necesaria.<br>
 Además, en la última línea del problema está escrito <code>1000</code>, que representa el número de dígitos de la respuesta. Si la matriz se utiliza solo hasta el <code>1000</code> º termino, no será suficiente.<br>
-Se continúa sumando los valores de la fórmula de Fey. <code>4782</code> Por primera vez, Xiang Cai sintió algo así. <code>1000</code> Posición, hasta el número <code>4787</code> Solo hay un elemento de tipo “item”. <code>1001</code> Ya está listo, así que se cuenta como uno más. <code>4786</code> Eso será suficiente.</p>
+El término <code>4782</code> es el primer número de Fibonacci con <code>1000</code> dígitos. El término <code>4787</code> ya tiene <code>1001</code> dígitos, así que basta con calcular hasta el término <code>4786</code>.</p>
 <p><code>C++</code> Junto con <code>C</code>, aquí se utiliza una matriz bidimensional para realizar sumas de grandes números. <code>f[i][0]</code> coloca el dígito de la posición centésima en el lugar correspondiente al elemento <code>i</code>. <code>f[i][1]</code> coloca el dígito de la posición decena en el lugar correspondiente al mismo elemento. <code>len[i]</code> se registra cuántos dígitos tiene ese elemento.<br>
-Lleva el número 1 <code>17</code> En cuanto a los dos puntos anteriores, son… <code>610</code> junto con <code>987</code></p>
+Lleva el número 1 <code>17</code> En cuanto a los dos puntos anteriores, son <code>610</code> junto con <code>987</code></p>
 <ul>
 <li>Números de una cadena <code>0 + 7 = 7</code>, almacenados <code>7</code></li>
 <li>Diez dígitos <code>1 + 8 = 9</code>, almacenados <code>9</code></li>
 <li>Cien dígitos <code>6 + 9 = 15</code>, almacenados en <code>5</code>, operación de carry <code>1</code></li>
 </ul>
-<p>En este momento, ambos números ya han sido sumados. Solo queda colocar el número <code>1</code> en la posición del milímetro; también es necesario añadir un uno a la posición correspondiente al decímetro. Al imprimirlo al revés, el resultado será…<code>1597</code><br>
+<p>En este momento, ambos números ya han sido sumados. Solo queda colocar el número <code>1</code> en la posición del milímetro; también es necesario añadir un uno a la posición correspondiente al decímetro. Al imprimirlo al revés, el resultado será <code>1597</code><br>
 arreglo Los espacios que aún no se han utilizado están marcados con <code>0</code>. Por lo tanto, si las dos cifras tienen diferentes cantidades de dígitos, es posible sumarlas directamente.</p>
 <p>Supongamos que la primera pregunta es <code>100</code>, la segunda es <code>3</code>, y la tercera es <code>102</code>. ¿Acaso hay que repetir todo esto tres veces?<br>
 Aquí, se utiliza <code>last</code> para indicar a qué categoría pertenece cada elemento. Después de haber procesado el <code>100</code> º elemento, el <code>3</code> º elemento simplemente se extrae y se imprime. El último paso también solo requiere realizar dos operaciones más.<br>
@@ -161,17 +161,17 @@ En cada línea, primero indique cuántos elementos contienen <code>5、10、20�
 <p><strong>Salida:</strong><br>
 Para cada caso, imprime el número mínimo de monedas alineado a la derecha en un campo de tres caracteres.</p>
 <h2> Solución</h2>
-<p>La segunda deuda requiere el pago de <code>55</code> monedas. Pero no tengo monedas de <code>50</code> en mi poder.<br>
+<p>En el segundo caso hay que pagar <code>55</code> centavos, pero no tenemos monedas de <code>50</code> centavos.<br>
 tomar <code>20 + 20 + 10 + 5</code> Solo se necesitan cuatro, por favor den un centavo al dueño para los gastos. <code>20 + 20 + 5</code> También son cuatro.<br>
 Entonces, si se le da un extra de <code>5</code> puntos al jefe, pagando <code>1.05</code> yuanes, solo se tendrá que devolver <code>50</code> puntos. En total, son solo tres puntos, XD.</p>
 <p>Por lo tanto, es necesario separar el monto que se paga del monto que se recibe como propina.<br>
-Dividí todo el monto por <code>5</code> centésimos. De esta manera, los seis valores de las denominaciones se convierten en…<code>1、2、4、10、20、40</code><br>
+Dividí todo el monto por <code>5</code> centésimos. De esta manera, los seis valores de las denominaciones se convierten en <code>1、2、4、10、20、40</code><br>
 <code>pay[j]</code> Para obtener el mínimo de <code>j</code> monedas, se necesitan <code>change[j]</code> monedas. Para obtener el mínimo de <code>j</code> monedas, se necesitan <code>0</code> monedas. No es necesario usar monedas para ambos casos. Puede dejar un número muy grande en cualquier lugar.</p>
 <p>Al obtener una moneda con un valor de <code>v</code>, lo que resta es ver si <code>pay[j - v] + 1</code> es menor que <code>pay[j]</code>.<br>
 Cada moneda que tengo puede utilizarse solo una vez. Por lo tanto, es necesario utilizar las monedas de mayor valor primero, para evitar tener que usar la misma moneda nuevamente después de actualizar algo. <code>pay[v]</code><code>pay[2v]</code><br>
 El dueño ya no tiene ese problema; cada tipo de billete puede ser aumentado gradualmente, una vez que se ha pasado por los niveles inferiores.</p>
 <p>Por último, en cuanto al precio del producto. <code>price</code> Consume todo el dinero que tenga, tome lo necesario. <code>pay[j] + change[j - price]</code> Lo mínimo es la respuesta.<br>
-Cuando se convierten decimales a números enteros, recuerde realizar operaciones de redondeo. De lo contrario, si se pierde un dígito, podría ser problemático.</p>
+Cuando se convierten decimales a enteros, recuerde realizar operaciones de redondeo. De lo contrario, si se pierde un dígito, podría ser problemático.</p>
 <h2> Código de ejemplo</h2>
 <div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
 #include &lt;vector&gt;
@@ -353,9 +353,9 @@ La primera línea indica el número de casos <code>T</code>. A continuación hay
 <p><strong>Salida:</strong><br>
 Se debe generar el archivo según el formato indicado en <code>The maximum and minimum are 81 and 30.</code>. Al final, debe haber un punto.</p>
 <h2> Solución</h2>
-<p>El primer pago fue…<code>1+2*3*4+5</code><br>
+<p>El primer pago fue <code>1+2*3*4+5</code><br>
 Si hacemos primero las multiplicaciones y divisiones y luego las sumas y restas, obtenemos <code>1 + 24 + 5 = 30</code><br>
-¿Y si lo añadimos primero? Entonces, se convertirá en…<code>(1 + 2) × 3 × (4 + 5) = 81</code></p>
+¿Y si lo añadimos primero? Entonces, se convertirá en <code>(1 + 2) × 3 × (4 + 5) = 81</code></p>
 <p>¿Por qué es más grande el valor cuando se añade primero? Veamos lo que pasa con <code>a + b × c</code>.<br>
 Si calculamos primero el <code>a + b</code>, el resultado será el <code>a × c + b × c</code>. En otras palabras, lo que era originalmente el <code>a</code> se multiplicará por uno más. <code>c</code><br>
 Dado que los números proporcionados en la pregunta son, como mínimo, el <code>1</code>, y cada segmento resultante también es, como mínimo, el <code>1</code>, entonces este procedimiento solo servirá para aumentar el valor o mantenerlo igual.<br>
@@ -511,7 +511,7 @@ for _ in range(t):
 <p>En la mesa hay <code>n</code> piedras. <code>Stan</code> y <code>Ollie</code> se turnan para tomarlas. <code>Stan</code> es el primero en tomarlas. Cada persona solo puede tomar la cantidad establecida por el problema. La persona que se quede sin piedra al final, gana. Si ambos jugadores son muy inteligentes, ¿quién ganará?</p>
 <hr>
 <p><strong>Entrada:</strong><br>
-En cada línea, primero se indica la cantidad de piedras <code>n &lt;= 1000000</code> y la cantidad de tipos de piedras que se pueden tomar <code>m &lt;= 10</code>. Luego, hay <code>m</code> números enteros que representan la cantidad máxima de piedras que se pueden tomar en cada ocasión. Debe haber también <code>1</code> elementos en este grupo. Se lee…<code>EOF</code></p>
+Cada línea empieza con el número de piedras <code>n &lt;= 1000000</code> y el de jugadas posibles <code>m &lt;= 10</code>. Siguen <code>m</code> enteros positivos que indican cuántas piedras se pueden retirar en un turno. Siempre se incluye <code>1</code>. Lee hasta <code>EOF</code></p>
 <hr>
 <p><strong>Salida:</strong><br>
 Para cada caso, imprime <code>Stan wins</code> o <code>Ollie wins</code></p>
@@ -523,7 +523,7 @@ Quedan tres piedras que pueden ser tomadas directamente. En cuanto a las cuatro 
 <code>win[0]</code> Fue una derrota, porque el último objeto ya fue tomado por el oponente.</p>
 <p>Luego, comenzamos por uno y continuamos hacia arriba, considerando cada una de las posibles formas de tomarlo. <code>a[j]</code> Intente al menos una vez. Por supuesto, no se puede tomar más cantidad de lo que hay sobre la mesa.<br>
 Siempre que exista una situación en la que, después de tomar alguna carta, <code>win[i - a[j]]</code> resulta ser una carta perdedora, entonces debo dejar esa situación para el oponente. De esa manera, yo seguramente ganaré.<br>
-Después de probar todo, no se puede encontrar ninguna solución. Al final, solo queda rendirse. <code>win[n]</code> Sabía que tendría algo en mente desde el principio. <code>Stan</code> ¿Podrán ganar? La complejidad del tiempo…<code>O(nm)</code></p>
+Si ninguna jugada sirve, perdemos. Al final consultamos <code>win[n]</code> para saber si gana <code>Stan</code>, que juega primero. La complejidad temporal es <code>O(nm)</code></p>
 <h2> Código de ejemplo</h2>
 <div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
 #include &lt;vector&gt;
@@ -623,22 +623,22 @@ for line in sys.stdin:
     <item>
       <title>UVa 10042 - Smith Numbers</title>
       <link>https://www.pinghenotes.com/es/UVa-10042-Smith-Numbers/</link>
-      <description>Un número compuesto, si la suma de sus dígitos es exactamente igual a la suma de los dígitos de sus factores primos, entonces se le llama Smith Number. Te dan un núme…</description>
+      <description>Un número compuesto, si la suma de sus dígitos es exactamente igual a la suma de los dígitos de sus factores primos, entonces se le llama Smith Number. Te dan un ente…</description>
       <guid isPermaLink="true">https://www.pinghenotes.com/es/UVa-10042-Smith-Numbers/</guid>
       <pubDate>Thu, 24 Dec 2026 02:21:06 GMT</pubDate>
       <content:encoded>
         <![CDATA[<h2> Problema:  <a href="https://onlinejudge.org/external/100/10042.pdf">UVa 10042 - Smith Numbers</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/10042.pdf">CPE 2012/03/27 · Problema 6</a></p>
 <h2> Enunciado del problema</h2>
-<p>Un número compuesto, si la suma de sus dígitos es exactamente igual a la suma de los dígitos de sus factores primos, entonces se le llama <code>Smith Number</code>. Te dan un número entero positivo; encuentra el primer número mayor que ese número. <code>Smith Number</code></p>
+<p>Un número compuesto, si la suma de sus dígitos es exactamente igual a la suma de los dígitos de sus factores primos, entonces se le llama <code>Smith Number</code>. Te dan un entero positivo; encuentra el primer número mayor que ese número. <code>Smith Number</code></p>
 <hr>
 <p><strong>Entrada:</strong><br>
-En la primera línea hay una cadena que contiene <code>T</code> puntos y caso de prueba trazos. En cada trazo se introduce un número entero positivo menor que <code>10^9</code>. <code>n</code></p>
+La primera línea indica el número de casos de prueba, <code>T</code>. Cada caso contiene un entero positivo menor que <code>10^9</code>. <code>n</code></p>
 <hr>
 <p><strong>Salida:</strong><br>
 Para cada caso, imprime el menor valor estrictamente mayor que <code>n</code> que sea un <code>Smith Number</code></p>
 <h2> Solución</h2>
-<p>Si consideramos <code>22</code>, <code>2 + 2 = 4</code> y factorización en primos como parte de <code>2 × 11</code>, entonces el otro lado sería…<code>2 + 1 + 1 = 4</code><br>
+<p>Si consideramos <code>22</code>, <code>2 + 2 = 4</code> y factorización en primos como parte de <code>2 × 11</code>, entonces el otro lado sería <code>2 + 1 + 1 = 4</code><br>
 Es necesario prestar atención. <code>11</code> También hay que desmontarlo en dos partes más. <code>1</code> Simplemente calculen. <code>2 + 11</code> Está equivocado.</p>
 <p>Efectivamente, cuando se mira el caso <code>4 = 2 × 2</code>, son necesarios los cálculos para ambos <code>2</code>. Por lo tanto, también es necesario considerar el caso <code>4</code>.<br>
 ¿Y ese <code>13</code>? Está entre los <code>1 + 3</code> de ambos lados. De esta manera, cada número primo está en el lugar correcto, ¿no? XD<br>
@@ -805,31 +805,31 @@ for _ in range(int(input())):
     <item>
       <title>UVa 719 - Glass Beads</title>
       <link>https://www.pinghenotes.com/es/UVa-719-Glass-Beads/</link>
-      <description>En cada perla de la cadena, se utiliza una letra en minúscula para identificarla. Se elige una perla como punto de partida y se realiza un círculo alrededor de ella,…</description>
+      <description>Cada cuenta de un collar se representa mediante una letra minúscula. Elige una cuenta inicial y da una vuelta completa en el sentido original. ¿Desde qué posición se…</description>
       <guid isPermaLink="true">https://www.pinghenotes.com/es/UVa-719-Glass-Beads/</guid>
       <pubDate>Thu, 24 Dec 2026 02:21:05 GMT</pubDate>
       <content:encoded>
         <![CDATA[<h2> Problema:  <a href="https://onlinejudge.org/external/7/719.pdf">UVa 719 - Glass Beads</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/719.pdf">CPE 2012/03/27 · Problema 7</a></p>
 <h2> Enunciado del problema</h2>
-<p>En cada perla de la cadena, se utiliza una letra en minúscula para identificarla. Se elige una perla como punto de partida y se realiza un círculo alrededor de ella, según la dirección original. La pregunta es: ¿cuál es el número de perlas desde donde se obtiene el conjunto cadena de caracteresorden lexicográfico más pequeño?</p>
+<p>Cada cuenta de un collar se representa mediante una letra minúscula. Elige una cuenta inicial y da una vuelta completa en el sentido original. ¿Desde qué posición se obtiene la cadena lexicográficamente menor?</p>
 <hr>
 <p><strong>Entrada:</strong><br>
-La primera línea contiene <code>T</code> puntos y caso de prueba letras minúsculas inglesas, con un máximo de tres líneas por punto. <code>10000</code></p>
+La primera línea indica el número de casos de prueba, <code>T</code>. Cada caso consiste en una línea de letras minúsculas de longitud máxima <code>10000</code></p>
 <hr>
 <p><strong>Salida:</strong><br>
 Se asigna un número a cada respuesta, comenzando por el número <code>1</code>. Si hay varias respuestas, se utiliza el número más pequeño.</p>
 <h2> Solución</h2>
 <p>La última letra es <code>aaabaaa</code>, y la primera letra ya es <code>a</code>. ¿Se puede hacer algo más pequeño?<br>
-Comenzando desde la quinta letra y leyendo hacia atrás, al terminar la lectura, el texto vuelve a la posición inicial. En este caso, <code>aaaaaab</code> se coloca en la posición inicial, mientras que <code>b</code> se coloca al final. Por lo tanto, la respuesta es…<code>5</code></p>
+Comenzando desde la quinta letra y leyendo hacia atrás, al terminar la lectura, el texto vuelve a la posición inicial. En este caso, <code>aaaaaab</code> se coloca en la posición inicial, mientras que <code>b</code> se coloca al final. Por lo tanto, la respuesta es <code>5</code></p>
 <p>Si en cada posición se realiza una extracción, y si se encuentra que toda la secuencia está compuesta por valores <code>a</code>, entonces definitivamente hay algo que puede ser mejor XD.<br>
-Aquí se utiliza el método de representación mínima. Primero, tomemos… <code>i、j</code> Dos posiciones al principio. Suponiendo que ya hay una en esa posición. <code>k</code> Es como una letra… Solo más tarde se descubre su verdadera naturaleza. <code>s[i + k] &gt; s[j + k]</code></p>
+Aquí se utiliza el método de representación mínima. Primero, tomemos <code>i、j</code> Dos posiciones al principio. Suponiendo que ya hay una en esa posición. <code>k</code> Es como una letra… Solo más tarde se descubre su verdadera naturaleza. <code>s[i + k] &gt; s[j + k]</code></p>
 <p>En este momento, además de <code>i</code>, también se pueden eliminar <code>i + 1</code> hasta <code>i + k</code> al mismo tiempo.<br>
 Dado que ambos lados se mueven hacia la derecha por una posición al mismo tiempo, todavía quedan <code>k - 1</code> letras por pasar. Lo siguiente será compararlas con el grupo que acabamos de perder.<br>
 Se movió hasta la posición <code>k</code>, pero al principio perdió. Por lo tanto, basta con mover <code>i</code> <code>k + 1</code> casillas hacia atrás. Si se utiliza <code>j</code>, el resultado seguirá siendo el mismo: perdería.</p>
-<p>Si dos posiciones se chocan entre sí, entonces el objeto que acaba de moverse será desplazado una casilla más hacia atrás. Luego, se vuelve a empezar desde el principio. Si la distancia supera la longitud de cadena de caracteres, entonces se calcula el resto de <code>n</code> y se vuelve al punto inicial.<br>
+<p>Si dos posiciones se chocan entre sí, entonces el objeto que acaba de moverse será desplazado una casilla más hacia atrás. Luego, se vuelve a empezar desde el principio. Si la distancia supera la longitud de la cadena, entonces se calcula el resto de <code>n</code> y se vuelve al punto inicial.<br>
 Uno de los corredores puede detenerse después de haber completado una vuelta, o incluso después de haber corrido toda la circunferencia. Lo importante es elegir la posición más pequeña posible.<br>
-Cada vez que se juegan algunas letras, se pueden saltar algunas posiciones. Por lo tanto, complejidad temporal significa…<code>O(n)</code></p>
+En cada comparación saltamos tantas posiciones como letras hemos comparado. La complejidad temporal es <code>O(n)</code></p>
 <h2> Código de ejemplo</h2>
 <div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
 #include &lt;string&gt;
@@ -1208,7 +1208,7 @@ for tc in range(1, next(data) + 1):
 <p>Normalmente, en Hanoi solo hay tres columnas. Ahora te daremos una columna más. Primero, usaremos cuatro columnas para mover los platos hacia un lado. Luego, usaremos tres columnas para mover el resto de los objetos hasta su destino. Finalmente, volveremos a usar cuatro columnas para mover esos objetos de nuevo. ¿Cuántas veces tendremos que repetir este proceso para lograr el resultado deseado?</p>
 <hr>
 <p><strong>Entrada:</strong><br>
-Cada línea contiene un número entero, <code>n</code> o <code>0 &lt;= n &lt;= 10000</code>, que representa la cantidad de platos. Se lee…<code>EOF</code></p>
+Cada línea contiene un entero <code>n</code>, con <code>0 &lt;= n &lt;= 10000</code>, que indica el número de discos. Lee hasta <code>EOF</code></p>
 <hr>
 <p><strong>Salida:</strong><br>
 Para cada caso, imprime el número mínimo de movimientos.</p>
@@ -1373,14 +1373,14 @@ for line in sys.stdin:
 <p>Se nos da un cuadro con <code>n</code> casillas por lado. ¿Cuántos cuadrados y rectángulos existen en el espacio bidimensional? ¿Y en el espacio tridimensional, cuántos sólidos cuadrados y rectangulares? Lo mismo ocurre en el espacio cuadrático: los sólidos cuyos lados tienen la misma longitud deben calcularse por separado, sin duplicar los cálculos.</p>
 <hr>
 <p><strong>Entrada:</strong><br>
-Por favor, ingrese un número entero para cada línea: <code>n</code>, <code>0 &lt;= n &lt;= 100</code>. Luego, lea el valor correspondiente a <code>EOF</code>. Tenga en cuenta que <code>0</code> también representa un carácter, caso de prueba.</p>
+Cada línea contiene un entero <code>n</code>, con <code>0 &lt;= n &lt;= 100</code>. Lee hasta <code>EOF</code>. Recuerda que <code>0</code> también es un caso de prueba.</p>
 <hr>
 <p><strong>Salida:</strong><br>
-En cada caso, se imprimen, en orden, la cantidad de figuras isósceles y no isósceles en el plano 2D, 3D y 4D. En total, se utilizan seis números enteros, separados entre sí por espacios en blanco.</p>
+En cada caso, se imprimen, en orden, la cantidad de figuras isósceles y no isósceles en el plano 2D, 3D y 4D. En total, se utilizan seis enteros, separados entre sí por espacios en blanco.</p>
 <h2> Solución</h2>
 <p>Al ver lo que es el espacio cuádruple, me quedo sin ganas de dibujar, jajaja.<br>
-Primero, observe el segundo ejemplo: <code>n = 2</code>. Contiene cuatro cuadrados pequeños y un cuadrado grande. Además, hay dos rectángulos horizontales y dos rectángulos verticales. Por lo tanto, los dos números anteriores son…<code>5 4</code></p>
-<p>Supongamos que necesitamos encontrar los bordes del rectángulo. <code>k</code> en el cuadrado, en la esquina superior izquierda hay un espacio disponible para colocar… <code>n - k + 1</code> En cada posición, hay tantas direcciones como posibilidades… En total, se trata de un número cuadrado de tamaño determinado.<br>
+Primero, observe el segundo ejemplo: <code>n = 2</code>. Contiene cuatro cuadrados pequeños y un cuadrado grande. Además, hay dos rectángulos horizontales y dos rectángulos verticales. Por lo tanto, los dos números anteriores son <code>5 4</code></p>
+<p>Supongamos que necesitamos encontrar los bordes del rectángulo. <code>k</code> en el cuadrado, en la esquina superior izquierda hay un espacio disponible para colocar <code>n - k + 1</code> En cada posición, hay tantas direcciones como posibilidades… En total, se trata de un número cuadrado de tamaño determinado.<br>
 Reubicar el lado desde <code>n</code> a <code>1</code>. Ahora ya está en su lugar. <code>1² + 2² + ... + n²</code><br>
 En el caso tridimensional, hay una dirección adicional que se puede elegir; esto convierte la suma en algo de tercera orden. En el caso cuadridimensional, la suma se convierte en algo de cuarto orden.</p>
 <p>¿Cómo se calcula ese rectángulo? Para empezar, no importa si las longitudes de los lados son iguales o no. Lo importante es solo la dirección en la que está orientado. <code>n + 1</code> Se pueden seleccionar dos líneas como límites.<br>
@@ -1478,14 +1478,14 @@ for line in sys.stdin:
 <p>En Nueva Zelanda, existen monedas con <code>5、10、20、50</code> puntos de valor, además de monedas o billetes de <code>1、2、5、10、20、50、100</code> dólares. Se pueden utilizar ambos tipos de monedas siempre que sea necesario. Se pregunta cuántas formas hay de obtener la cantidad específica de dinero deseada. Cualquier orden de obtención de los fondos se considera como una sola forma.</p>
 <hr>
 <p><strong>Entrada:</strong><br>
-Introduzca un valor por línea. El máximo número de valores por línea es… <code>300.00</code> Yuan, definitivamente. <code>5</code> Factor de división, ingrese el valor. <code>0.00</code> Fin</p>
+Introduzca un valor por línea. El máximo número de valores por línea es <code>300.00</code> Yuan, definitivamente. <code>5</code> Factor de división, ingrese el valor. <code>0.00</code> Fin</p>
 <hr>
 <p><strong>Salida:</strong><br>
 En cada línea, se indica el monto en seis casillas. Los dos decimales se indican en esa misma línea. Luego, se indica el método utilizado para calcular el monto en diecisiete casillas. Ambos elementos se colocan en la parte derecha de la línea, alineados entre sí.</p>
 <h2> Solución</h2>
 <p>El primer pago que necesitamos hacer. <code>20</code> Por favor, puede tomar uno directamente. <code>20</code> Dividir, o bien dos <code>10</code> División, uno <code>10</code> Sumar dos elementos <code>5</code> En resumen, al final son cuatro. <code>5</code> Cuatro tipos en total.</p>
-<p>Al igual que con <code>UVa 166</code>, también se puede considerar <code>5</code> como una unidad. De esta manera, en el peor de los casos, solo se necesita calcular hasta…<code>300 × 20 = 6000</code><br>
-Pero esta vez, hay varias formas de manejarlo. Por eso, se utilizan… <code>dp[j]</code> Recopilo los registros necesarios. <code>j</code> Número de métodos, <code>dp[0] = 1</code> No llevar nada también es una forma de “llevar algo”, ¿verdad?</p>
+<p>Al igual que con <code>UVa 166</code>, también se puede considerar <code>5</code> como una unidad. De esta manera, en el peor de los casos, solo se necesita calcular hasta <code>300 × 20 = 6000</code><br>
+Pero esta vez, hay varias formas de manejarlo. Por eso, se utilizan <code>dp[j]</code> Recopilo los registros necesarios. <code>j</code> Número de métodos, <code>dp[0] = 1</code> No llevar nada también es una forma de “llevar algo”, ¿verdad?</p>
 <p>Supongamos que ahora se quiere añadir una cantidad de <code>v</code>. En otras palabras, el valor original de <code>dp[j]</code> es cero, es decir, no se utiliza ninguna cantidad de ese dinero.<br>
 Si hay alguno que pueda usarse, entonces saca uno de ellos primero. El resto será de <code>dp[j - v]</code> unidades. Sumando los dos, se obtiene el total deseado.</p>
 <p>Aquí, se debe colocar el monto de dinero al exterior. El valor puede variar desde poco hasta mucho. De esta manera, el mismo dinero puede utilizarse en numerosas ocasiones.<br>
@@ -1585,13 +1585,13 @@ for line in sys.stdin:
 <p>Haga <code>x!</code> con factorización en primos. Los elementos que aparecen repetidamente también deben contarse. Actualmente, sabemos que hay un total de <code>n</code> factores. Ahora, ¿cuál es el valor mínimo de <code>x</code>?</p>
 <hr>
 <p><strong>Entrada:</strong><br>
-Cada línea contiene un número entero, <code>n</code>, <code>0 &lt;= n &lt;= 10000001</code>. Un máximo de <code>1000</code> datos pueden ingresarse. La lectura termina cuando se encuentra un número negativo.</p>
+Cada línea contiene un entero <code>n</code>, con <code>0 &lt;= n &lt;= 10000001</code>. Hay como máximo <code>1000</code> casos de prueba. La entrada termina con un número negativo.</p>
 <hr>
 <p><strong>Salida:</strong><br>
 Se deben imprimir los números de identificación de cada prueba junto con las respuestas. Por ejemplo: <code>Case 1: 4!</code>. Si no se encuentra ningún resultado, se debe imprimir un “–”. <code>Case 1: Not possible.</code></p>
 <p>En el ejemplo del texto de entrada, la última línea carece de un punto final. Por favor, sigan las instrucciones de salida y mantengan los puntos finales como se indica en <a href="https://zerojudge.tw/ShowProblem?problemid=d423">Ejemplos de ZeroJudge</a>.</p>
 <h2> Solución</h2>
-<p><code>4! = 1 × 2 × 3 × 4 = 2 × 3 × 2 × 2</code> Por lo tanto, el primer pago que te hacemos es de <code>4</code>. La respuesta es…<code>4!</code><br>
+<p><code>4! = 1 × 2 × 3 × 4 = 2 × 3 × 2 × 2</code> Por lo tanto, el primer pago que te hacemos es de <code>4</code>. La respuesta es <code>4!</code><br>
 Entonces, si te dan el número <code>3</code>, <code>3!</code> solo tiene dos factores. En cambio, en el siguiente número <code>4!</code>, hay cuatro factores. Por lo tanto, no es seguro que cada número tenga una respuesta válida.</p>
 <p>No es necesario calcular realmente los productos escalares, ya que <code>i!</code> es simplemente <code>(i - 1)!</code> multiplicado por <code>i</code>. Lo único que se necesita saber es cuántos factores primos tiene el número <code>i</code>, y luego sumar ese número a los anteriores.<br>
 Aquí se utiliza el método del tamizado para calcularlo. Cuando se encuentra un número primo como <code>p</code>, se suman todos sus múltiplos.<br>
@@ -1602,7 +1602,7 @@ Después de procesar <code>i</code>, puede agregar directamente <code>cnt[i - 1]
 Hasta el número <code>3000000!</code>, ya hay <code>11117795</code> divisores. Este número es mayor que el límite establecido en el problema. Cuando se calcule la potencia de los números primos, recuerde utilizar la fórmula adecuada. <code>long long</code></p>
 <p>Busca la posición del primer elemento <code>cnt[x] &gt;= n</code> en el conjunto. Solo si ambos son iguales, se encuentra la respuesta.<br>
 <code>0!</code> junto con <code>1!</code> Todo es así. <code>1</code> Por lo tanto, se hace la pregunta. <code>0</code> Cuando sea necesario, debemos proceder de esa manera. <code>0</code> Solo cuando comienzas a buscar, podrás encontrar lo más pequeño. <code>0!</code><br>
-<code>Python</code> Aquí se utiliza <code>array</code> para almacenar números enteros. Esto ahorra espacio en comparación con la opción de crear directamente tres millones de secuencias de números enteros.</p>
+<code>Python</code> usa aquí <code>array</code> para guardar los enteros. Así se consume menos memoria que con una lista de tres millones de enteros.</p>
 <h2> Código de ejemplo</h2>
 <div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
 
@@ -1752,24 +1752,24 @@ for tc, n in enumerate(map(int, sys.stdin.read().split()), 1):
 <p>La rueda de la bicicleta tiene varios agujeros causados por clavos. Se pueden utilizar dos tipos de piezas de reparación para rellenar esos agujeros; cada tipo cuenta con un número infinito de piezas disponibles. Sin embargo, no se puede cortar ninguna de estas piezas. ¿Cuánta pieza de reparación se necesita para rellenar todos los agujeros?</p>
 <hr>
 <p><strong>Entrada:</strong><br>
-Primero, ingrese la cantidad de agujeros que se necesitan: <code>n</code>, el diámetro del neumático: <code>c</code>, y la longitud de las piezas de reparación para los neumáticos: <code>t1、t2</code>, <code>1 &lt;= n &lt;= 1000</code>, <code>c</code> (máximo: <code>1000000</code>). Luego, ingrese la distancia entre los <code>n</code> agujeros, indicada en dirección del reloj. <code>EOF</code></p>
+Cada caso empieza con el número de pinchazos <code>n</code>, la circunferencia del neumático <code>c</code> y las longitudes de los parches <code>t1、t2</code>. Se cumple <code>1 &lt;= n &lt;= 1000</code> y el valor de <code>c</code> no supera <code>1000000</code>. Siguen las distancias a los <code>n</code> pinchazos, medidas desde la marca en sentido horario. Lee hasta <code>EOF</code></p>
 <hr>
 <p><strong>Salida:</strong><br>
 Cada impresión produce una longitud total mínima. Si las dos agujas están separadas por una distancia de <code>k</code>, entonces se puede utilizar un trozo de material de reparación de largo <code>k</code> para reparar ambas agujas al mismo tiempo.</p>
 <h2> Solución</h2>
-<p>El segundo ejemplo muestra que una vuelta completa del neumático es <code>20</code>, y los agujeros están en…<code>1、2、3、13</code><br>
+<p>El segundo ejemplo muestra que una vuelta completa del neumático es <code>20</code>, y los agujeros están en <code>1、2、3、13</code><br>
 Desde el punto <code>1</code>, se está colocando una pieza de longitud <code>12</code>; la pieza queda justo en el lugar adecuado. <code>13</code><br>
-Entonces, si se dobla hacia la derecha desde <code>13</code>, pasando por encima de las señales y luego hasta <code>3</code>, la distancia es <code>20 - 13 + 3 = 10</code>. Por lo tanto, aunque la longitud es <code>9</code>, todavía hay una pequeña diferencia. La respuesta es…<code>12</code></p>
+Entonces, si se dobla hacia la derecha desde <code>13</code>, pasando por encima de las señales y luego hasta <code>3</code>, la distancia es <code>20 - 13 + 3 = 10</code>. Por lo tanto, aunque la longitud es <code>9</code>, todavía hay una pequeña diferencia. La respuesta es <code>12</code></p>
 <p>Lo difícil de este problema es que las ruedas son redondas. Si el agujero se encuentra en los puntos <code>19</code> y <code>1</code>, entonces basta con una sola pieza de rueda con una longitud de <code>2</code>.<br>
 Así que primero se ordenan los posiciones, y luego se añade una longitud igual a la distancia entre cada posición. De esta manera, después de <code>19</code>, se podrá ver <code>21</code>.</p>
 <p>Primero, pensen en cómo se haría si todo estuviera dispuesto en una línea continua.<br>
-Supongamos que el elemento más izquierdo aún no ha sido reemplazado… <code>i</code> En cada agujero, se coloca el material de reparación desde ese punto. Si se mueve hacia la izquierda, no se reparará más que los agujeros que aún no han sido tratados. Por el contrario, si se mueve hacia la derecha, se reparará un poco menos en ese área.<br>
+Supongamos que el elemento más izquierdo aún no ha sido reemplazado <code>i</code> En cada agujero, se coloca el material de reparación desde ese punto. Si se mueve hacia la izquierda, no se reparará más que los agujeros que aún no han sido tratados. Por el contrario, si se mueve hacia la derecha, se reparará un poco menos en ese área.<br>
 Use los datos de <code>first[i]</code> y <code>second[i]</code> para registrar el primer agujero que no fue cubierto después de colocar los dos tipos de piezas para reparar neumáticos. Cabe mencionar que aquellos agujeros ubicados en el extremo también se consideran cubiertos.<br>
 Estos dos posiciones solo se mueven hacia la derecha, así que basta con usar dos indicadores para calcular todo correctamente.</p>
-<p>Luego, use el parámetro <code>dp[i]</code> para registrar la longitud necesaria para completar el recorrido desde el <code>i</code> er agujero hasta el último. Suma las dos longitudes posibles con la respuesta restante, y elija la menor de las dos valores como el resultado final.<br>
+<p>En <code>dp[i]</code> guardamos la longitud mínima necesaria para cubrir desde el pinchazo de índice <code>i</code> hasta el último. Probamos las dos longitudes de parche, sumamos en cada caso la solución restante y elegimos el mínimo.<br>
 En el círculo, se puede comenzar por mover cada pieza hacia el primer agujero que se encuentre, y luego cortarla desde el punto de inicio de esa pieza.<br>
 Si hay otras piezas que pasan por el punto de corte, la parte que se superpone ya ha sido rellenada por esa pieza. De lo contrario, toda esa pieza podría ser omitida, lo que permitiría ahorrar espacio.<br>
-Por lo tanto, se intenta cada agujero como punto de partida. En cada ocasión, solo se contabilizan los <code>n</code> agujeros consecutivos: complejidad temporal <code>O(n²)</code>, espacio. <code>O(n)</code></p>
+Probamos cada pinchazo como punto de partida y en cada intento consideramos solo <code>n</code> pinchazos consecutivos. La complejidad temporal es <code>O(n²)</code> y la complejidad espacial es <code>O(n)</code></p>
 <h2> Código de ejemplo</h2>
 <div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
 #include &lt;algorithm&gt;
@@ -1955,12 +1955,12 @@ for n in data:
 <p>Les presento una serie de expresiones matemáticas, que incluyen operaciones de suma, resta, multiplicación y exponenciación. No hay paréntesis en las expresiones. Por favor, ayúdenme a obtener la respuesta correcta.</p>
 <hr>
 <p><strong>Entrada:</strong><br>
-Cada línea contiene una expresión matemática sin espacios en blanco. La longitud de cada línea no debe exceder <code>3000</code> caracteres. En cada línea pueden aparecer hasta <code>100</code> operadores matemáticos. Los números enteros utilizados como exponentes deben tener una máxima longitud de <code>1000</code> dígitos. El símbolo <code>**</code> indica la potencia; el exponente debe ser un número entero, y el valor entre paréntesis debe estar entre <code>1</code> y <code>9</code>. <code>EOF</code></p>
+Cada línea contiene una expresión sin espacios de longitud máxima <code>3000</code>, con un máximo de <code>100</code> operadores y enteros positivos de hasta <code>1000</code> dígitos. El operador <code>**</code> indica una potencia cuya base está entre <code>1</code> y <code>9</code> y cuyo exponente es un entero positivo. Lee hasta <code>EOF</code></p>
 <hr>
 <p><strong>Salida:</strong><br>
 Para cada caso, imprime el resultado completo en una sola línea. El ejemplo se divide en varias líneas únicamente por su longitud.</p>
 <h2> Solución</h2>
-<p>La fórmula hipotética es <code>1-2**3+4*5</code>. Primero se realiza el cubrimiento, obteniendo así <code>1-8+4*5</code>. Luego, se realiza la multiplicación, quedando como <code>1-8+20</code>. La respuesta es…<code>13</code><br>
+<p>La fórmula hipotética es <code>1-2**3+4*5</code>. Primero se realiza el cubrimiento, obteniendo así <code>1-8+4*5</code>. Luego, se realiza la multiplicación, quedando como <code>1-8+20</code>. La respuesta es <code>13</code><br>
 Si utilizamos el valor <code>Python</code> para escribir esta pregunta, creo que podríamos terminar en una sola línea, XD<br>
 Pero, de todos modos, será mejor que calcule yo mismo las operaciones matemáticas.</p>
 <p>Estoy utilizando <code>pos</code> para indicar en qué parte del texto me encuentro actualmente. Primero, escriba un <code>power</code> para indicar los números consecutivos que deben leerse.<br>
@@ -1969,12 +1969,12 @@ Para los exponentes continuos, se procede desde la derecha. Por ejemplo, para el
 Si el número base es <code>1</code>, entonces, sin importar cuántas potencias se utilicen, la respuesta siempre será <code>1</code>. Solo necesitamos leer toda esta secuencia de potencias.</p>
 <p>Si al regresar todavía vemos signos estrellados, entonces solo queda la operación de multiplicación. Se continúa sumando los siguientes números hasta que se vean signos de adición o se haya leído todos los números necesarios.<br>
 Es importante notar que el signo de desplazamiento se utiliza para eliminar toda la entrada que viene después. En este caso, <code>3-2*5</code> debe ser eliminada. <code>10</code></p>
-<p><code>Java</code> Se pueden utilizar <code>BigInteger</code> y <code>Python</code> para expresar números enteros. En cuanto a <code>C++</code> y <code>C</code>, se pueden escribir números de gran magnitud por sí mismos.<br>
+<p><code>Java</code> Se pueden utilizar <code>BigInteger</code> y <code>Python</code> para expresar enteros. En cuanto a <code>C++</code> y <code>C</code>, se pueden escribir números de gran magnitud por sí mismos.<br>
 Coloque el dígito de una posición en la celda número <code>0</code>, y el dígito de diez en la celda número <code>1</code>. De esta manera, al realizar las multiplicaciones, el resultado de la celda número <code>i</code> multiplicado por el resultado de la celda número <code>j</code> se sumará a la celda número <code>i + j</code>. Finalmente, todos los resultados se sumarán para obtener el resultado final.<br>
 Cuando se trata de operaciones con potencias, se utiliza la potencia rápida. Si el exponente es impar, se debe multiplicar el base una vez más. Luego, se divide el exponente por dos, y se multiplica el base por sí mismo.</p>
 <p>Para evitar tener que decidir si el signo es positivo o negativo en cada operación de suma o resta, separo los valores que se van a sumar y los que se van a restar. Luego, utilizo el valor mayor para restar el menor. Si es necesario tomar prestado un dígito, lo hago en el dígito superior.<br>
 Si se quiere reducir una cantidad bastante grande, primero imprima el signo negativo. Asegúrese de dejar un <code>0</code> al final, por si acaso.<br>
-El número grande en el problema tiene un máximo de mil dígitos, por lo que el módulo es mayor que eso. <code>1</code> En ese momento, es posible calcular la potencia de este rango; así, el exponente puede ser introducido en… <code>int</code> Dentro</p>
+El número grande en el problema tiene un máximo de mil dígitos, por lo que el módulo es mayor que eso. <code>1</code> En ese momento, es posible calcular la potencia de este rango; así, el exponente puede ser introducido en <code>int</code> Dentro</p>
 <h2> Código de ejemplo</h2>
 <div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
 #include &lt;cstdlib&gt;
@@ -2396,12 +2396,12 @@ Cada hoja contiene dos mapas. En la primera línea de cada mapa se indica el nom
 <p><strong>Salida:</strong><br>
 Supongamos que hay dos mapas, llamados <code>A</code> y <code>B</code>, respectivamente. Si ambos mapas son correctos, entonces se imprime el número <code>YES: B is a more detailed version of A</code>; de lo contrario, no se imprime nada. <code>NO: B is not a more detailed version of A</code></p>
 <h2> Solución</h2>
-<p>El segundo ejemplo comienza en <code>Bogota</code>, pasando por <code>Armenia</code> se llega a <code>Cali</code>, y después, pasando por <code>Medellin</code>, se puede llegar a…<code>Barranquilla</code><br>
+<p>El segundo ejemplo comienza en <code>Bogota</code>, pasando por <code>Armenia</code> se llega a <code>Cali</code>, y después, pasando por <code>Medellin</code>, se puede llegar a <code>Barranquilla</code><br>
 Si claramente existe una ruta posible para llegar allí, ¿por qué la respuesta es <code>NO</code>?</p>
 <p>Vuelvo a mirar el primer mapa. Hay una calle que conecta directamente entre <code>Bogota</code> y <code>Barranquilla</code>.<br>
 Para llegar a <code>Barranquilla</code>, es necesario pasar por <code>Cali</code> primero. Pero <code>Cali</code> ya está marcado en el mapa, así que ese camino no puede considerarse como una opción válida.</p>
 <p>Después de conocer esta limitación, todo se vuelve mucho más fácil. Basta con comenzar desde cada punto del mapa antiguo y realizar una ruta por el nuevo mapa. <code>BFS</code><br>
-Si el punto de partida no se encuentra en el nuevo mapa, se devolverá un mensaje de error. Luego, se marcarán todos los puntos que se han recorrido.<br>
+Si el punto inicial está fuera del nuevo mapa, devolvemos un resultado negativo. En caso contrario, marcamos todas las posiciones alcanzables.<br>
 Aquí hay que tener cuidado con los lugares antiguos; siempre es necesario marcarlos. Pero no deben colocarse dentro de <code>queue</code>, ya que esos lugares antiguos pueden servir como destino final, y no como estaciones intermedias.</p>
 <p>Después de correr, hay que volver a examinar los puntos que estaban junto al punto de partida. Si algún punto no está marcado, entonces no se puede continuar con la carrera.<br>
 <code>C</code> Por ahora, voy a numerar los nombres de los lugares. En el primer mapa hay <code>m</code> puntos; los que tienen números mayores o iguales a <code>m</code> son nuevos lugares.</p>
@@ -2747,18 +2747,18 @@ for a in data:
 <p>Hay <code>10 × 10</code> luces. Al presionar un interruptor, se pueden cambiar los estados de las luces tanto en dirección vertical como horizontal. Las luces que están encendidas se vuelven apagadas, y las que están apagadas se vuelven encendidas. ¿Cuántas veces hay que presionar el interruptor para apagar todas las luces?</p>
 <hr>
 <p><strong>Entrada:</strong><br>
-Para cada caso, primero ingrese el caso de prueba que representa el nombre. Luego, ingrese diez líneas, con cada línea conteniendo diez caracteres. El <code>O</code> representa el color claro, mientras que el <code>#</code> representa el color oscuro. Si el nombre es <code>end</code>, entonces finalice la operación.</p>
+Cada caso empieza con un nombre. Siguen diez líneas de diez caracteres cada una. El símbolo <code>O</code> indica una luz encendida y <code>#</code> una apagada. La entrada termina cuando el nombre es <code>end</code>.</p>
 <hr>
 <p><strong>Salida:</strong><br>
-Se indica el nombre de cada impresión, así como el mínimo número de veces que se debe imprimir. Hay un espacio en blanco entre cada entrada. No se permite imprimir más de <code>100</code> veces. <code>-1</code></p>
+Imprime el nombre del caso y el número mínimo de pulsaciones separados por un espacio. Si es imposible apagar todas las luces o se requieren más de <code>100</code> pulsaciones, imprime <code>-1</code></p>
 <h2> Solución</h2>
 <p>Vi que había cien interruptores, y cada uno de ellos podía ser activado o desactivado. Eso significa que tendré que probar <code>2^100</code> variantes diferentes, ¿no? XD</p>
 <p>Echemos un vistazo al primer renglón. Supongamos que las opciones relacionadas con los interruptores en ese renglón ya han sido decididas; sin embargo, el tercer panel sigue encendido.<br>
 Lo único que todavía puede moverse es el tercer interruptor en la segunda fila. Por lo tanto, es necesario presionar ese interruptor.<br>
 Por el contrario, si la tercera luz en la primera fila ya está apagada, entonces definitivamente no se puede presionar el tercer interruptor en la segunda fila.</p>
-<p>Así, una vez que se decide la primera fila, la segunda fila también se decide de inmediato. Lo importante es asegurarse de que todas las personas en la décima fila hayan apagado sus dispositivos.<br>
+<p>Una vez decidida la primera fila, la segunda queda determinada, y así sucesivamente. Al final basta con comprobar que todas las luces de la décima fila estén apagadas.<br>
 El mismo interruptor puede volver a su estado original si se presiona dos veces. Además, no importa quién lo presione primero. Por lo tanto, en la primera fila, solo se necesita presionar <code>2^10 = 1024</code> veces para lograr el efecto deseado.</p>
-<p>Aquí, se utiliza una cantidad entera de diez dígitos para almacenar información. Los dígitos iluminados representan los valores <code>1</code>. Para realizar una cambio entre estos valores, se utiliza…<code>XOR</code><br>
+<p>Aquí, se utiliza una cantidad entera de diez dígitos para almacenar información. Los dígitos iluminados representan los valores <code>1</code>. Para realizar una cambio entre estos valores, se utiliza <code>XOR</code><br>
 Supongamos que en la fila anterior se presiona <code>prev</code>, y en esta fila se presiona <code>cur</code>. Entonces, las influencias que recibiremos serán <code>prev</code>, <code>cur</code> y <code>cur</code>, quienes se moverán una casilla hacia la izquierda o derecha.<br>
 Los bits que se han movido hacia la izquierda deben ser ocultados con <code>1023</code>. Las posiciones que quedan iluminadas serán las que se deben activar en la fila siguiente. <code>next</code></p>
 <p>El resultado final, si es <code>next</code>, y si es <code>0</code>, significa que no es necesario presionar el botón correspondiente a la undécima fila. Este método puede utilizarse para actualizar la respuesta.<br>
@@ -2938,8 +2938,8 @@ Cada caso empieza con <code>n</code>, con <code>1 &lt;= n &lt;= 2000000000</code
 <p><strong>Salida:</strong><br>
 Se deben imprimir, en orden, la cantidad de cada tipo de caja que se va a comprar. Si existe una solución válida, entonces la mejor solución será única. Por lo tanto, se deben imprimir las cajas justo antes de que estén completamente llenadas. <code>failed</code></p>
 <h2> Solución</h2>
-<p>El primer ejemplo contiene <code>43</code> flores. La primera tipo de flor cuesta una unidad de dinero por cada tres flores; la segunda tipo de flor cuesta dos unidades de dinero por cada cuatro flores.<br>
-El primer tipo parece más económico. Pero si compramos todos los productos del primer tipo, quedará una unidad excedente. Por lo tanto, primero tomemos uno del segundo tipo; así, con las <code>39</code> unidades restantes, podremos envolver trece cajas.</p>
+<p>En el primer ejemplo hay <code>43</code> canicas. Una caja del primer tipo cuesta una unidad y admite tres canicas. Una del segundo cuesta dos y admite cuatro.<br>
+El primer tipo parece más barato, pero si solo usamos esas cajas sobrará una canica. Con una caja del segundo tipo quedan <code>39</code> canicas, que caben exactamente en trece cajas del primero.</p>
 <p>Supongamos que se compran dos tipos de cosas por separado. <code>x、y</code> La caja, es algo que hay que resolver. <code>n1 × x + n2 × y = n</code><br>
 Primero, utilizando la extensión de Euclides, se encuentra un conjunto de soluciones para <code>n1 × x + n2 × y = g</code>. <code>g</code> representa dos capacidades diferentes. máximo común divisor<br>
 Si <code>n</code> no es divisible por <code>g</code>, entonces definitivamente no hay solución. Si es posible, podemos multiplicar todos estos valores por <code>n / g</code> para obtener <code>n</code>.</p>
@@ -2947,7 +2947,7 @@ Si <code>n</code> no es divisible por <code>g</code>, entonces definitivamente n
 Por lo tanto, <code>a = n1 / g</code> y <code>b = n2 / g</code>; dado que el primer tipo de la caja <code>b</code> puede intercambiarse exactamente con el segundo tipo de la caja <code>a</code>, y además, después de realizar el múltiplo común, las dos capacidades son coprimas. Por lo tanto, todos los valores de <code>x</code> difieren en una cantidad que es múltiplo de <code>b</code>.<br>
 Primero, calcula el resto de <code>x</code> dividido por <code>b</code>, y obtienes valores que se encuentran entre <code>0</code> y <code>b - 1</code>. Luego, utiliza las bolas restantes para realizar el cálculo necesario. <code>y</code><br>
 En este momento, <code>x</code> ya representa la solución más pequeña que no es negativa. Pero si <code>y</code> sigue siendo negativo, entonces realmente no hay solución posible.</p>
-<p>Al final, solo hay que comparar. <code>c1 × b</code> junto con <code>c2 × a</code> Si se opta por el primer método, será más económico. En cambio, si se elige el segundo método, cada uno de los costos será mayor. <code>a</code> La caja debe ser reemplazada. <code>b</code> Caja número uno: cambio en una sola vez. <code>y / a</code> Si no, se mantendrá la respuesta original.<br>
+<p>Comparamos <code>c1 × b</code> con <code>c2 × a</code>. Si el primer tipo resulta más barato, sustituimos cada grupo de <code>a</code> cajas del segundo tipo por <code>b</code> del primero. Hacemos <code>y / a</code> sustituciones de una vez. En caso contrario, mantenemos la solución original.<br>
 Los productos intermedios pueden ser muy grandes. Usa enteros de <code>64</code> bits en todo el cálculo.</p>
 <h2> Código de ejemplo</h2>
 <div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
@@ -3133,7 +3133,7 @@ for n in data:
 <p>En el norte hay muchos pueblos. Entre dos pueblos, solo existe una única carretera que no pasa por ninguno de los pueblos. ¿Cuántos kilómetros separan los dos pueblos más alejados entre sí?</p>
 <hr>
 <p><strong>Entrada:</strong><br>
-Cada línea contiene tres números enteros positivos. <code>a、b、c</code> , representa al pueblo <code>a</code> junto con <code>b</code> Hay una distancia de cierta longitud entre ellas. <code>c</code> Un camino bidireccional, con números que van desde… <code>1</code> Al principio, había un máximo de <code>10000</code> En el pueblo, cada cantidad medida se separa con una línea vacía. Al leerlo…<code>EOF</code></p>
+Cada línea contiene tres enteros positivos <code>a、b、c</code>. Entre las aldeas <code>a</code> y <code>b</code> hay un camino de doble sentido de longitud <code>c</code>. La numeración empieza en <code>1</code> y hay como máximo <code>10000</code> aldeas. Una línea en blanco separa los casos. Lee hasta <code>EOF</code></p>
 <hr>
 <p><strong>Salida:</strong><br>
 Para cada caso, imprime la distancia máxima.</p>
@@ -3143,7 +3143,7 @@ Eh, ¿cómo es que la respuesta es <code>22</code>? Porque desde <code>5</code> 
 <p>Entre cada dos pueblos solo existe un camino por el cual se puede viajar. Por lo tanto, este gráfico representa una “árbol”. La tarea que se nos pide es determinar el diámetro de ese árbol.<br>
 Selecciona cualquier pueblo como punto de partida, y realiza un recorrido por ese lugar. <code>BFS</code> Encuentre el pueblo más alejado de allí, y vaya una vez más hacia ese pueblo. <code>BFS</code> Esta vez, la distancia más larga es, en realidad, la respuesta.</p>
 <p>¿Por qué se puede elegir a voluntad?<br>
-Considere el punto inicial como la raíz del árbol. Supongamos que el camino más largo es el que va desde <code>a</code> hasta <code>b</code>. El primer punto al que se llega al caminar hacia arriba es…<code>p</code><br>
+Considere el punto inicial como la raíz del árbol. Supongamos que el camino más largo es el que va desde <code>a</code> hasta <code>b</code>. El primer punto al que se llega al caminar hacia arriba es <code>p</code><br>
 La primera vez que se encuentra el punto más profundo, <code>x</code>, si está debajo de <code>p</code>, entonces se utiliza ese punto en lugar de los puntos ubicados en el mismo lado. La distancia recorrida a través de <code>p</code> hasta el otro lado solo será mayor o igual a la distancia original.<br>
 Si <code>x</code> se encuentra fuera de <code>p</code>, para llegar desde <code>x</code> hasta <code>a</code> es necesario rodear <code>p</code> antes de poder bajar. Además, la distancia total no será menor de lo que sería si se continuara por el camino directo.<br>
 Por lo tanto, seguramente existe un camino más largo que puede comenzar desde <code>x</code>.</p>
@@ -3394,10 +3394,10 @@ Para cada caso, imprime la longitud total mínima.</p>
 <h2> Solución</h2>
 <p>Si sumamos todos los cinco caminos de ejemplo, el resultado será <code>34</code>. ¿Es posible regresar al punto de partida si se utiliza cada uno de esos caminos solo una vez?<br>
 Miren que tanto <code>1</code> como <code>3</code> han tomado tres caminos diferentes. Cada vez que se adentran en alguno de esos caminos, deben salir de nuevo. Incluso el punto de partida también requiere que uno salga primero y luego regrese. Por lo tanto, el número de lados utilizado en cada punto debe ser par.</p>
-<p>Entonces, hagamos que <code>1</code> vaya entre <code>3</code> una vez más. En realidad, la distancia es <code>12</code>, pero después de pasar por <code>2</code>, la distancia se reduce a <code>3 + 4 = 7</code>. La respuesta es…<code>34 + 7 = 41</code><br>
+<p>Entonces, hagamos que <code>1</code> vaya entre <code>3</code> una vez más. En realidad, la distancia es <code>12</code>, pero después de pasar por <code>2</code>, la distancia se reduce a <code>3 + 4 = 7</code>. La respuesta es <code>34 + 7 = 41</code><br>
 Los puntos que se pasan en el camino tendrán dos líneas adicionales, por lo que solo cambiará la paridad de los dos extremos.<br>
-Después de emparejar todos los puntos de grado impar en pares de puntos de grado par, como las rutas originales siguen estar conectadas entre sí, es posible completar el circuito de Euler.</p>
-<p>Primero, utilice <code>Floyd-Warshall</code> para calcular la distancia más corta entre dos puntos.<br>
+Emparejamos los vértices de grado impar para que todos tengan grado par. Como el grafo original es conexo, obtenemos un circuito euleriano.</p>
+<p>Primero usamos <code>Floyd-Warshall</code> para calcular la distancia mínima entre cada par de vértices.<br>
 Si entre los dos puntos hay varios caminos posibles, entonces la distancia más corta se obtiene al elegir el camino más breve. Pero al calcular la longitud total y el número de caminos posibles, es necesario considerar todos ellos.</p>
 <p>Aquí utilizamos <code>mask</code> para registrar qué puntos tienen grado impar. Al leer un lado, invertimos los bits correspondientes a los dos extremos del mismo.<br>
 <code>dp[mask]</code> Son esos puntos cuya distancia mínima a través de la combinación de todos ellos debe recorrerse.<br>
@@ -3626,28 +3626,28 @@ for n in data:
     <item>
       <title>UVa 10905 - Children's Game</title>
       <link>https://www.pinghenotes.com/es/UVa-10905-Childrens-Game/</link>
-      <description>Les daré algunos números enteros. Ustedes pueden decidir el orden en el que se colocan esos números. Luego, sumen todos ellos juntos. ¿Cuál será el resultado más grande?</description>
+      <description>Les daré algunos enteros. Ustedes pueden decidir el orden en el que se colocan esos números. Luego, sumen todos ellos juntos. ¿Cuál será el resultado más grande?</description>
       <guid isPermaLink="true">https://www.pinghenotes.com/es/UVa-10905-Childrens-Game/</guid>
       <pubDate>Thu, 24 Dec 2026 01:38:02 GMT</pubDate>
       <content:encoded>
         <![CDATA[<h2> Problema:  <a href="https://onlinejudge.org/external/109/10905.pdf">UVa 10905 - Children's Game</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/10905.pdf">CPE 2012/12/18 · Problema 6</a></p>
 <h2> Enunciado del problema</h2>
-<p>Les daré algunos números enteros. Ustedes pueden decidir el orden en el que se colocan esos números. Luego, sumen todos ellos juntos. ¿Cuál será el resultado más grande?</p>
+<p>Les daré algunos enteros. Ustedes pueden decidir el orden en el que se colocan esos números. Luego, sumen todos ellos juntos. ¿Cuál será el resultado más grande?</p>
 <hr>
 <p><strong>Entrada:</strong><br>
-Para cada caso, ingrese primero <code>n</code>, <code>1 &lt;= n &lt;= 50</code>, luego los <code>n</code> números enteros. Para terminar, ingrese <code>n = 0</code>.</p>
+Para cada caso, ingrese primero <code>n</code>, <code>1 &lt;= n &lt;= 50</code>, luego los <code>n</code> enteros. Para terminar, ingrese <code>n = 0</code>.</p>
 <hr>
 <p><strong>Salida:</strong><br>
 Para cada caso, imprime el mayor número que se puede formar por concatenación.</p>
 <h2> Solución</h2>
 <p>En el primer ejemplo tenemos <code>123、124、56、90</code>. Si ordenamos de mayor a menor, el primer elemento sería <code>124</code>, que ya pierde frente a <code>90</code> en el primer dígito.<br>
-Ahora, si cambiamos a cadena de caracteres, pasando de los elementos grandes a los pequeños, la segunda operación añadirá otro elemento <code>9</code>. Como cadena de caracteres se encarga de ordenar los elementos, <code>90</code> quedará antes que <code>9</code>. Así, el resultado será <code>909</code>. Pero si lo hacemos al revés, el resultado será <code>990</code>.</p>
-<p>En realidad, solo necesitamos comparar <code>a + b</code> con <code>b + a</code>. El signo más utilizado aquí sirve para unir los dos elementos cadena de caracteres entre sí.<br>
+Ahora, si cambiamos a cadena, pasando de los elementos grandes a los pequeños, la segunda operación añadirá otro elemento <code>9</code>. Como cadena se encarga de ordenar los elementos, <code>90</code> quedará antes que <code>9</code>. Así, el resultado será <code>909</code>. Pero si lo hacemos al revés, el resultado será <code>990</code>.</p>
+<p>En realidad, solo necesitamos comparar <code>a + b</code> con <code>b + a</code>. El signo más utilizado aquí sirve para unir los dos elementos cadena entre sí.<br>
 Si el valor de <code>a + b</code> es bastante grande, entonces coloque <code>a</code> delante de él. Si ambos valores son iguales, como en el caso de <code>12</code> y <code>1212</code>, entonces no hay diferencia alguna en cuanto al orden en el que se colocan.</p>
 <p>Dado que se intercambian dos dígitos adyacentes, ni el número antes ni el después cambian; la longitud del segmento central también permanece igual. Por lo tanto, al intercambiar los dos dígitos en el orden incorrecto, todo el número cambia de tamaño.<br>
 De esta manera, también se mantendrá un orden consistente. Supongamos que <code>a</code> contiene <code>m</code> elementos, y <code>b</code> contiene <code>n</code> elementos. Al mover el elemento <code>a × 10^n + b &gt; b × 10^m + a</code>, esto equivale a comparar con <code>a / (10^m - 1)</code>. <code>b / (10^n - 1)</code><br>
-Por supuesto, no es necesario eliminar realmente el programa; simplemente comparamos con cadena de caracteres. Después de organizar los resultados en orden, se pueden imprimir. Ni siquiera es necesario escribir números grandes, XD.</p>
+Por supuesto, no es necesario eliminar realmente el programa; simplemente comparamos con cadena. Después de organizar los resultados en orden, se pueden imprimir. Ni siquiera es necesario escribir números grandes, XD.</p>
 <h2> Código de ejemplo</h2>
 <div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
 #include &lt;algorithm&gt;
@@ -3769,7 +3769,7 @@ for token in data:
       <title>UVa 10162 - Last Digit</title>
       <link>https://www.pinghenotes.com/es/UVa-10162-Last-Digit/</link>
       <description>
-        <![CDATA[Damos el número entero n. ¿Cuál es el dígito de la posición decimal de 1^1 + 2^2 + 3^3 + ... + n^n? Entrada: Introduzca un número entero para cada línea: n, 1 <= n <=…]]>
+        <![CDATA[Damos el entero n. ¿Cuál es el dígito de la posición decimal de 1^1 + 2^2 + 3^3 + ... + n^n? Entrada: Introduzca un entero para cada línea: n, 1 <= n <= 2 × 10^100. P…]]>
       </description>
       <guid isPermaLink="true">https://www.pinghenotes.com/es/UVa-10162-Last-Digit/</guid>
       <pubDate>Thu, 24 Dec 2026 01:38:01 GMT</pubDate>
@@ -3777,22 +3777,22 @@ for token in data:
         <![CDATA[<h2> Problema:  <a href="https://onlinejudge.org/external/101/10162.pdf">UVa 10162 - Last Digit</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/10162.pdf">CPE 2012/12/18 · Problema 7</a></p>
 <h2> Enunciado del problema</h2>
-<p>Damos el número entero <code>n</code>. ¿Cuál es el dígito de la posición decimal de <code>1^1 + 2^2 + 3^3 + ... + n^n</code>?</p>
+<p>Damos el entero <code>n</code>. ¿Cuál es el dígito de la posición decimal de <code>1^1 + 2^2 + 3^3 + ... + n^n</code>?</p>
 <hr>
 <p><strong>Entrada:</strong><br>
-Introduzca un número entero para cada línea: <code>n</code>, <code>1 &lt;= n &lt;= 2 × 10^100</code>. Para terminar, introduzca <code>0</code>.</p>
+Introduzca un entero para cada línea: <code>n</code>, <code>1 &lt;= n &lt;= 2 × 10^100</code>. Para terminar, introduzca <code>0</code>.</p>
 <hr>
 <p><strong>Salida:</strong><br>
 Para cada caso, imprime la cifra de las unidades de la suma.</p>
 <h2> Solución</h2>
-<p>El tercer ejemplo es <code>1 + 4 + 27 = 32</code>, así que se imprime como…<code>2</code><br>
+<p>El tercer ejemplo es <code>1 + 4 + 27 = 32</code>, así que se imprime como <code>2</code><br>
 Al ver <code>10^100</code>, no se apresure a escribir números muy grandes. La pregunta solo requiere dígitos de una posición; por ejemplo, el dígito de la tercera posición en la potencia de <code>2</code> es <code>2、4、8、6</code>, y esto se repite constantemente.</p>
-<p>Por favor, escriba todas las potencias de <code>0</code> hasta <code>9</code>. Comenzando por la primera potencia, el ciclo de cada dígito solo puede ser…<code>1、2、4</code><br>
+<p>Por favor, escriba todas las potencias de <code>0</code> hasta <code>9</code>. Comenzando por la primera potencia, el ciclo de cada dígito solo puede ser <code>1、2、4</code><br>
 Por lo tanto, después de sumar <code>i</code> y <code>20</code>, el dígito de la posición decimal del número original no cambia. Además, el exponente aumenta exactamente en <code>4</code> veces. El dígito de la posición decimal de <code>i^i</code> se repite cada <code>20</code> elementos.</p>
 <p>Aquí es muy fácil utilizar <code>n % 20</code> para consultar la tabla correspondiente. Pero lo que se pide en el problema es encontrar la suma total, ¿verdad?<br>
 Los dígitos de las decimas posiciones de los <code>20</code> elementos anteriores sumados suman <code>94</code>. Por lo tanto, con cada ronda adicional, el dígito de las decimas posiciones del resultado aumentará en <code>4</code>. Serán necesarias cinco rondas para que el resultado vuelva al valor original.<br>
-Justo, cinco rondas son… <code>100</code> Eso es todo; solo necesitamos saberlo. <code>n</code> Basta con los dos últimos.</p>
-<p>Primero, guarde las respuestas de <code>0</code> a <code>99</code>. Cada vez que se realice un multiplicación, tome el dígito decimal resultante. Luego, procese los valores de <code>n</code> en cadena de caracteres. Mientras lee, también calcule el resto de <code>100</code>. Eso es todo.</p>
+Justo, cinco rondas son <code>100</code> Eso es todo; solo necesitamos saberlo. <code>n</code> Basta con los dos últimos.</p>
+<p>Primero, guarde las respuestas de <code>0</code> a <code>99</code>. Cada vez que se realice una multiplicación, tome el dígito decimal resultante. Luego, procese los valores de <code>n</code> en cadena. Mientras lee, también calcule el resto de <code>100</code>. Eso es todo.</p>
 <h2> Código de ejemplo</h2>
 <div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
 #include &lt;string&gt;

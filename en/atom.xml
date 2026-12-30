@@ -2310,7 +2310,7 @@ for line in sys.stdin:
 There are paths everywhere, so why is the answer <code>NO</code>?</p>
 <p>Look back at the first map. There's a street connecting <code>Bogota</code> directly to <code>Barranquilla</code>.<br>
 Now we have to go through <code>Cali</code> to reach <code>Barranquilla</code>, and <code>Cali</code> was already on the original map. That path doesn't count.</p>
-<p>Once we understand that restriction, the rest is straightforward. Start a <code>BFS</code> on the new map from each old location.<br>
+<p>For each location on the original map, run a breadth-first search from that location on the new map.<br>
 If the starting location is missing from the new map, return failure immediately. Otherwise mark all reachable locations.<br>
 When we reach an old location, still mark it, but don't put it into the <code>queue</code> to explore farther. An old location can be a destination but can't serve as an intermediate stop.</p>
 <p>Afterward, check all the original neighbors of the starting location. Even one unmarked neighbor means failure.<br>
@@ -3036,10 +3036,10 @@ for n in data:
 <h2> Approach</h2><p>In the sample, going from <code>4</code> to <code>1</code>, then on to <code>6</code> and <code>3</code>, covers <code>5 + 7 + 9 = 21</code> kilometers.<br>
 Wait, why is the answer <code>22</code>? Starting at <code>5</code> adds a kilometer on the way to <code>1</code> XD</p>
 <p>There's exactly one path between any two villages, so this graph is a tree and we're looking for its diameter.<br>
-Start at any village and run <code>BFS</code> to find the village farthest away. Run <code>BFS</code> again from there. The greatest distance this time is the answer.</p>
+Start at any village and use BFS to traverse the tree, accumulating road lengths on the unique path to each village. Start a second traversal at a village with the greatest accumulated distance. The largest distance in that traversal is the diameter.</p>
 <p>Why can we start anywhere?<br>
 Root the tree at the starting village. Suppose a longest path runs from <code>a</code> to <code>b</code>, and the first point where their paths upward meet is <code>p</code>.<br>
-Let <code>x</code> be the deepest vertex found in the first search. If it's below <code>p</code>, replace the endpoint on its side with it. The distance through <code>p</code> to the opposite endpoint can only increase or stay the same.<br>
+Let <code>x</code> be a vertex farthest from the root by total road length. If it is in the subtree rooted at <code>p</code>, use it in place of the endpoint on the same branch, keeping the other endpoint. The path through <code>p</code> cannot get shorter.<br>
 If <code>x</code> is outside that subtree, the path from <code>x</code> to <code>a</code> has to go above <code>p</code> before coming down. That path can't be shorter either.<br>
 So there's always a longest path starting at <code>x</code>.</p>
 <p>There's only one way to reach each vertex, so we know its distance on the first visit. Remember to add the road lengths instead of counting BFS levels.<br>
