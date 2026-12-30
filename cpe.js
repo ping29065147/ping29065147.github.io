@@ -824,20 +824,639 @@
     const tokens=words+' '+words.replace(/[-–—_/]/g,' ')
     return ' '+tokens.split(/\s+/).map(norm).join(' ')+' '
   }
-  const en = document.documentElement.lang === 'en'
-  if (en) root.lang='en'
-  const ui = (zh,english) => en ? english : zh
-  const searchLabel = ui('搜尋題號、題名、日期或解法','UVa number, title, date or topic')
-  // Keep category keys stable in shared URLs, saved filters and analytics.
-  const categories = {
-    數學:'Math', 陣列:'Arrays', 動態規劃:'Dynamic programming', 模擬:'Simulation',
-    資料結構:'Data structures', 遞迴與搜尋:'Recursion and search', 貪心:'Greedy',
-    字串:'Strings', 枚舉:'Enumeration', 排序:'Sorting', 圖論:'Graph theory',
-    幾何:'Geometry', 遞迴:'Recursion', 搜尋:'Search', 未分類:'Uncategorized'
+  const site=window.PH_I18N
+  if (!window.PH_UI) return // Raw links remain readable if translations cannot load.
+  const {t,variants,key}=window.PH_UI
+  // Complete technique labels keyed by the English badge component. Each row
+  // contains Simplified Chinese, Japanese, Korean and Spanish respectively.
+  const techniqueNames = {
+    "3n+1":["3n+1","3n+1","3n+1","3n+1"],
+    "collatz cycle length":["考拉兹序列长度","コラッツ列の長さ","콜라츠 수열의 길이","Longitud del ciclo de Collatz"],
+    "skyline":["天际线","スカイライン","스카이라인","Silueta urbana"],
+    "range maximum":["区间最大值","区間最大値","구간 최댓값","Máximo en un intervalo"],
+    "breakpoints":["转折点","変化点","변화 지점","Puntos de cambio"],
+    "maximum submatrix sum":["最大子矩阵和","部分行列の最大和","부분 행렬의 최대 합","Suma máxima de una submatriz"],
+    "kadane’s algorithm":["Kadane 算法","カダネ法","카데인 알고리즘","Algoritmo de Kadane"],
+    "rank mapping":["排名映射","順位の対応付け","순위 매핑","Correspondencia de posiciones"],
+    "longest increasing subsequence (lis)":["最长递增子序列 (LIS)","最長増加部分列 (LIS)","최장 증가 부분 수열 (LIS)","Subsecuencia creciente más larga (LIS)"],
+    "headings and coordinates":["朝向与坐标","向きと座標","방향과 좌표","Orientación y coordenadas"],
+    "binary tree":["二叉树","二分木","이진 트리","Árbol binario"],
+    "level-order traversal (bfs)":["层序遍历 (BFS)","レベル順走査 (BFS)","레벨 순회 (BFS)","Recorrido por niveles (BFS)"],
+    "string parsing":["字符串解析","文字列の解析","문자열 파싱","Análisis de cadenas"],
+    "board rotations":["棋盘旋转","盤面の回転","게임판 회전","Rotación del tablero"],
+    "sets":["集合","集合","집합","Conjuntos"],
+    "repeated states":["重复状态","状態の重複","중복 상태","Estados repetidos"],
+    "time conversion":["时间换算","時刻の変換","시간 변환","Conversión de horas"],
+    "midnight rollover":["跨午夜","日付をまたぐ処理","자정 넘기기","Cruce de medianoche"],
+    "call charges":["通话费用","通話料金","통화 요금","Tarifas de llamadas"],
+    "coin change":["零钱兑换","硬貨の両替","동전 교환","Cambio de monedas"],
+    "counting combinations":["组合计数","組合せの数え上げ","조합의 수","Recuento de combinaciones"],
+    "unbounded knapsack":["完全背包","個数制限なしナップサック","무한 배낭 문제","Mochila ilimitada"],
+    "josephus problem":["约瑟夫问题","ヨセフスの問題","요세푸스 문제","Problema de Josefo"],
+    "recursion":["递归","再帰","재귀","Recursión"],
+    "primes in factorials":["阶乘中的质因子","階乗の素因数","팩토리얼의 소인수","Factores primos de un factorial"],
+    "legendre’s formula":["勒让德公式","ルジャンドルの公式","르장드르 공식","Fórmula de Legendre"],
+    "dfs":["深度优先搜索 (DFS)","深さ優先探索 (DFS)","깊이 우선 탐색 (DFS)","Búsqueda en profundidad (DFS)"],
+    "backtracking":["回溯","バックトラック","백트래킹","Vuelta atrás"],
+    "bounded knapsack":["有限背包","個数制限付きナップサック","유한 배낭 문제","Mochila acotada"],
+    "multiway huffman coding":["多叉哈夫曼编码","多分岐ハフマン符号","다진 허프만 부호화","Codificación de Huffman multivía"],
+    "consecutive postage values":["连续邮资","連続して作れる郵便料金","연속 우편 요금","Importes postales consecutivos"],
+    "decompression":["解压缩","解凍","압축 해제","Descompresión"],
+    "linked list":["链表","連結リスト","연결 리스트","Lista enlazada"],
+    "move to front":["移到表头","先頭への移動","맨 앞으로 이동","Mover al principio"],
+    "chessboard coordinates":["棋盘坐标","チェス盤の座標","체스판 좌표","Coordenadas del tablero de ajedrez"],
+    "boundary checks":["边界检查","境界チェック","경계 검사","Control de límites"],
+    "perfect squares":["完全平方数","平方数","완전제곱수","Cuadrados perfectos"],
+    "digit splitting":["数位拆分","桁の分割","자릿수 분리","Separación de dígitos"],
+    "zero padding":["补零","ゼロ埋め","0으로 채우기","Relleno con ceros"],
+    "digit chains":["数字链","数の連鎖","숫자 연쇄","Cadenas de dígitos"],
+    "sorting":["排序","ソート","정렬","Ordenación"],
+    "diagonal enumeration":["对角线枚举","対角線順の列挙","대각선 순서로 나열","Enumeración diagonal"],
+    "fractions":["分数","分数","분수","Fracciones"],
+    "quotation marks":["引号","引用符","따옴표","Comillas"],
+    "alternating states":["交替状态","状態の切り替え","상태 전환","Alternancia de estados"],
+    "big integers":["大整数","多倍長整数","큰 정수","Enteros grandes"],
+    "expression parsing":["表达式解析","式の解析","수식 파싱","Análisis de expresiones"],
+    "fast exponentiation":["快速幂","高速べき乗","빠른 거듭제곱","Exponenciación rápida"],
+    "operator precedence":["运算符优先级","演算子の優先順位","연산자 우선순위","Precedencia de operadores"],
+    "prime factorization":["质因数分解","素因数分解","소인수분해","Factorización en primos"],
+    "divisor count":["约数个数","約数の個数","약수의 개수","Número de divisores"],
+    "sieve of eratosthenes":["埃拉托斯特尼筛法","エラトステネスの篩","에라토스테네스의 체","Criba de Eratóstenes"],
+    "quadtrees":["四叉树","四分木","쿼드 트리","Árboles cuaternarios"],
+    "preorder traversal":["前序遍历","先行順走査","전위 순회","Recorrido en preorden"],
+    "image merging":["图像合并","画像の合成","이미지 합성","Combinación de imágenes"],
+    "inversions":["逆序对","転倒数","역전쌍","Inversiones"],
+    "adjacent swaps":["相邻交换","隣接要素の交換","인접 원소 교환","Intercambios adyacentes"],
+    "bubble sort":["冒泡排序","バブルソート","버블 정렬","Ordenación de burbuja"],
+    "calendar conversion":["历法转换","暦の変換","달력 변환","Conversión de calendarios"],
+    "cycles":["周期","周期","주기","Ciclos"],
+    "modular arithmetic":["模运算","剰余演算","모듈러 연산","Aritmética modular"],
+    "eulerian circuit":["欧拉回路","オイラー閉路","오일러 회로","Circuito euleriano"],
+    "hierholzer’s algorithm":["Hierholzer 算法","ヒエルホルツァー法","히어홀처 알고리즘","Algoritmo de Hierholzer"],
+    "lexicographic order":["字典序","辞書順","사전순","Orden lexicográfico"],
+    "articulation points":["割点","関節点","단절점","Puntos de articulación"],
+    "terminal commands":["终端指令","端末コマンド","터미널 명령","Comandos de terminal"],
+    "cursor movement":["光标移动","カーソル移動","커서 이동","Movimiento del cursor"],
+    "insert and overwrite":["插入与覆盖","挿入と上書き","삽입과 덮어쓰기","Inserción y sobrescritura"],
+    "digit frequencies":["数字出现频率","各数字の出現頻度","숫자별 등장 빈도","Frecuencia de dígitos"],
+    "guessing game":["猜数游戏","数当てゲーム","숫자 맞히기","Juego de adivinanzas"],
+    "binary exponentiation":["二进制快速幂","繰り返し二乗法","이진 거듭제곱","Exponenciación binaria"],
+    "line intersections":["直线交点","直線の交点","직선의 교점","Intersección de rectas"],
+    "cross product":["叉积","外積","외적","Producto vectorial"],
+    "parallel and coincident lines":["平行与重合直线","直線の平行と一致","평행하거나 일치하는 직선","Rectas paralelas y coincidentes"],
+    "call forwarding":["呼叫转移","着信転送","착신 전환","Desvío de llamadas"],
+    "cycle detection":["环检测","閉路検出","사이클 탐지","Detección de ciclos"],
+    "time intervals":["时间区间","時間区間","시간 구간","Intervalos de tiempo"],
+    "sum of proper divisors":["真约数之和","真の約数の和","진약수의 합","Suma de divisores propios"],
+    "perfect numbers":["完全数","完全数","완전수","Números perfectos"],
+    "base conversion":["进制转换","基数変換","진법 변환","Cambio de base"],
+    "polynomial formatting":["多项式格式化","多項式の整形","다항식 출력 형식","Formato de polinomios"],
+    "expression evaluation":["表达式求值","式の評価","수식 계산","Evaluación de expresiones"],
+    "palindromes":["回文","回文","회문","Palíndromos"],
+    "mirror images":["镜像","鏡像","거울상","Imágenes especulares"],
+    "character mapping":["字符映射","文字の対応付け","문자 매핑","Correspondencia de caracteres"],
+    "prime sieve":["素数筛","素数の篩","소수 체","Criba de primos"],
+    "middle interval":["中间区间","中央の区間","가운데 구간","Intervalo central"],
+    "case-insensitive whole-word matching":["忽略大小写的全词匹配","大文字と小文字を区別しない単語単位の照合","대소문자를 구분하지 않는 단어 단위 검색","Palabras completas sin distinguir mayúsculas"],
+    "combinations":["组合","組合せ","조합","Combinaciones"],
+    "lexicographic rank":["字典序排名","辞書順の順位","사전순 순위","Posición lexicográfica"],
+    "memoized search":["记忆化搜索","メモ化探索","메모이제이션 탐색","Búsqueda con memoización"],
+    "block stacking":["积木堆叠","ブロック積み","블록 쌓기","Apilamiento de bloques"],
+    "knight moves":["骑士走法","ナイトの移動","나이트의 이동","Movimientos del caballo"],
+    "bfs":["广度优先搜索 (BFS)","幅優先探索 (BFS)","너비 우선 탐색 (BFS)","Búsqueda en anchura (BFS)"],
+    "shortest path":["最短路径","最短経路","최단 경로","Camino más corto"],
+    "stack":["栈","スタック","스택","Pila"],
+    "parentheses":["圆括号","丸括弧","소괄호","Paréntesis"],
+    "matrix multiplication":["矩阵乘法","行列積","행렬 곱셈","Multiplicación de matrices"],
+    "minimum period":["最小周期","最小周期","최소 주기","Período mínimo"],
+    "repeated substrings":["重复子串","繰り返し部分文字列","반복 부분 문자열","Subcadenas repetidas"],
+    "character shifts":["字符移位","文字のシフト","문자 이동","Desplazamiento de caracteres"],
+    "point in rectangle":["点在矩形内","長方形の内外判定","사각형 내부 판정","Punto en un rectángulo"],
+    "index permutation":["下标置换","添字の置換","인덱스 순열","Permutación de índices"],
+    "output formatting":["输出格式","出力形式","출력 형식","Formato de salida"],
+    "word reversal":["单词反转","単語の反転","단어 뒤집기","Inversión de palabras"],
+    "nested loops":["嵌套循环","多重ループ","중첩 반복문","Bucles anidados"],
+    "pattern formatting":["图案输出","パターン出力","패턴 출력","Formato de patrones"],
+    "clockwise rotation":["顺时针旋转","時計回りの回転","시계 방향 회전","Rotación en sentido horario"],
+    "2d array":["二维数组","二次元配列","2차원 배열","Arreglo bidimensional"],
+    "space padding":["空格填充","空白埋め","공백 채우기","Relleno con espacios"],
+    "word count":["单词计数","単語数","단어 수","Recuento de palabras"],
+    "state tracking":["状态跟踪","状態の追跡","상태 추적","Seguimiento de estados"],
+    "fibonacci numbers":["斐波那契数","フィボナッチ数","피보나치 수","Números de Fibonacci"],
+    "big integer addition":["大整数加法","多倍長整数の加算","큰 정수 덧셈","Suma de enteros grandes"],
+    "precomputation":["预计算","事前計算","사전 계산","Precálculo"],
+    "intersections":["交集","共通部分","교집합","Intersecciones"],
+    "subsets":["子集","部分集合","부분집합","Subconjuntos"],
+    "letter frequencies":["字母频率","文字の出現頻度","알파벳 빈도","Frecuencia de letras"],
+    "case sensitivity":["区分大小写","大文字と小文字の区別","대소문자 구분","Distinción de mayúsculas"],
+    "fenwick tree (bit)":["树状数组 (BIT)","フェニック木 (BIT)","펜윅 트리 (BIT)","Árbol de Fenwick (BIT)"],
+    "coordinate compression":["坐标压缩","座標圧縮","좌표 압축","Compresión de coordenadas"],
+    "kth smallest":["第 k 小","小さい方から k 番目","k번째로 작은 값","K-ésimo menor"],
+    "spreadsheet updates":["电子表格更新","表計算シートの更新","스프레드시트 갱신","Actualización de hojas de cálculo"],
+    "coordinate tracking":["坐标跟踪","座標の追跡","좌표 추적","Seguimiento de coordenadas"],
+    "train rearrangement":["火车重排","列車の並べ替え","열차 재배열","Reordenación de trenes"],
+    "prime powers":["质数幂","素数のべき乗","소수의 거듭제곱","Potencias de primos"],
+    "3d maze":["三维迷宫","三次元迷路","3차원 미로","Laberinto 3D"],
+    "minimax path":["最小瓶颈路径","最大辺重みを最小化する経路","최대 가중치가 최소인 경로","Camino minimax"],
+    "dijkstra’s algorithm":["迪杰斯特拉算法","ダイクストラ法","다익스트라 알고리즘","Algoritmo de Dijkstra"],
+    "preorder, inorder and postorder":["前序、中序和后序遍历","先行順・通りがけ順・帰りがけ順","전위·중위·후위 순회","Preorden, inorden y postorden"],
+    "team queues":["团队队列","チームごとのキュー","팀별 대기열","Colas por equipos"],
+    "matrix parity checks":["矩阵奇偶校验","行列のパリティ検査","행렬 패리티 검사","Comprobación de paridad de una matriz"],
+    "goldbach’s conjecture":["哥德巴赫猜想","ゴールドバッハ予想","골드바흐의 추측","Conjetura de Goldbach"],
+    "widest path":["最大瓶颈路径","最大容量経路","최대 용량 경로","Camino de máxima capacidad"],
+    "8-way connected components":["八连通分量","8 近傍の連結成分","8방향 연결 요소","Componentes conexas en ocho direcciones"],
+    "climbing simulation":["爬井模拟","登り方のシミュレーション","등반 시뮬레이션","Simulación de ascenso"],
+    "integer arithmetic":["整数运算","整数演算","정수 연산","Aritmética entera"],
+    "angle between clock hands":["时针与分针夹角","時計の針の角度","시곗바늘 사이의 각도","Ángulo entre las agujas del reloj"],
+    "counting arrangements":["排列计数","並べ方の数え上げ","배열의 수","Recuento de disposiciones"],
+    "runs of three":["连续三个","3 個連続","연속된 세 개","Rachas de tres"],
+    "average":["平均值","平均","평균","Media"],
+    "minimum moves":["最少移动次数","最小移動回数","최소 이동 횟수","Mínimo de movimientos"],
+    "inversion count":["逆序对计数","転倒数の計算","역전쌍 개수","Número de inversiones"],
+    "stable sort":["稳定排序","安定ソート","안정 정렬","Ordenación estable"],
+    "tree recognition":["判断是否为树","木の判定","트리 판별","Reconocimiento de árboles"],
+    "anagrams":["字母异位词","アナグラム","애너그램","Anagramas"],
+    "sorting letters":["字母排序","文字のソート","글자 정렬","Ordenación de letras"],
+    "connected components":["连通分量","連結成分","연결 요소","Componentes conexas"],
+    "counting pips":["骰子点数统计","サイコロの目の数え上げ","주사위 눈 세기","Recuento de puntos de un dado"],
+    "balance scales":["天平","天秤","양팔저울","Balanza"],
+    "counterfeit coin":["假币","偽硬貨","가짜 동전","Moneda falsa"],
+    "matching brackets":["括号匹配","括弧の対応","괄호 짝 맞추기","Emparejamiento de delimitadores"],
+    "complete binary tree":["完全二叉树","完全二分木","완전 이진 트리","Árbol binario completo"],
+    "parity":["奇偶性","偶奇","홀짝 판별","Paridad"],
+    "knight placement":["骑士摆放","ナイトの配置","나이트 배치","Colocación de caballos"],
+    "case analysis":["分类讨论","場合分け","경우 나누기","Análisis de casos"],
+    "seven-segment display":["七段数码管","7 セグメント表示","7세그먼트 표시기","Pantalla de siete segmentos"],
+    "ascii art":["ASCII 字符画","アスキーアート","아스키 아트","Arte ASCII"],
+    "text justification":["文本两端对齐","両端揃え","양쪽 맞춤","Justificación de texto"],
+    "space distribution":["空格分配","空白の配分","공백 분배","Distribución de espacios"],
+    "binary search on the answer":["二分答案","答えの二分探索","정답 이분 탐색","Búsqueda binaria sobre la respuesta"],
+    "greedy partitioning":["贪心划分","貪欲法による分割","그리디 분할","Partición voraz"],
+    "lexicographically smallest rotation":["字典序最小循环移位","辞書順最小の巡回シフト","사전순으로 가장 앞서는 순환 이동","Rotación lexicográficamente mínima"],
+    "two pointers":["双指针","尺取り法","투 포인터","Dos punteros"],
+    "lake size":["湖泊面积","湖の面積","호수 넓이","Superficie del lago"],
+    "distinct digits":["互不相同的数位","重複しない数字","서로 다른 자릿수","Dígitos distintos"],
+    "cube intersection":["立方体相交","立方体の共通部分","정육면체의 교집합","Intersección de cubos"],
+    "volume":["体积","体積","부피","Volumen"],
+    "high-precision decimal exponentiation":["高精度小数乘方","高精度小数のべき乗","고정밀 소수 거듭제곱","Potencias decimales de alta precisión"],
+    "maximum bipartite matching":["二分图最大匹配","二部グラフの最大マッチング","이분 그래프 최대 매칭","Emparejamiento bipartito máximo"],
+    "augmenting paths":["增广路径","増加路","증가 경로","Caminos aumentantes"],
+    "rectangular tiling":["矩形铺砌","長方形の敷き詰め","직사각형 타일링","Recubrimiento con rectángulos"],
+    "water levels":["水位","水位","수위","Nivel del agua"],
+    "volume and percentages":["体积与百分比","体積と割合","부피와 백분율","Volumen y porcentajes"],
+    "maximum flow":["最大流","最大流","최대 유량","Flujo máximo"],
+    "ford–fulkerson":["福特–富尔克森算法","フォード・ファルカーソン法","포드–풀커슨","Ford–Fulkerson"],
+    "all-pairs shortest paths":["全源最短路径","全点対最短経路","모든 정점 쌍의 최단 경로","Caminos mínimos entre todos los pares"],
+    "floyd–warshall":["弗洛伊德算法","ワーシャル・フロイド法","플로이드–워셜","Floyd–Warshall"],
+    "letter shifts":["字母移位","英字のシフト","알파벳 이동","Desplazamiento de letras"],
+    "format validation":["格式验证","書式の検証","형식 검사","Verificación de formato"],
+    "continued fractions":["连分数","連分数","연분수","Fracciones continuas"],
+    "euclidean algorithm":["欧几里得算法","ユークリッドの互除法","유클리드 호제법","Algoritmo de Euclides"],
+    "square roots":["平方根","平方根","제곱근","Raíces cuadradas"],
+    "minimum steps":["最少步数","最小手数","최소 단계 수","Mínimo de pasos"],
+    "median":["中位数","中央値","중앙값","Mediana"],
+    "manhattan distance":["曼哈顿距离","マンハッタン距離","맨해튼 거리","Distancia de Manhattan"],
+    "line-by-line substitution":["逐行替换","行単位の置換","줄 단위 치환","Sustitución línea por línea"],
+    "minimize the maximum":["最小化最大值","最大値の最小化","최댓값 최소화","Minimización del máximo"],
+    "binary search":["二分查找","二分探索","이분 탐색","Búsqueda binaria"],
+    "sum of odd numbers":["奇数之和","奇数の和","홀수의 합","Suma de impares"],
+    "arithmetic progression":["等差数列","等差数列","등차수열","Progresión aritmética"],
+    "permutations":["排列","順列","순열","Permutaciones"],
+    "factorials":["阶乘","階乗","팩토리얼","Factoriales"],
+    "fibonacci representation":["斐波那契表示法","フィボナッチ表現","피보나치 표현","Representación de Fibonacci"],
+    "circular primes":["循环素数","循環素数","순환 소수","Primos circulares"],
+    "prefix sums":["前缀和","累積和","누적 합","Sumas de prefijos"],
+    "factorization":["因式分解","因数分解","인수분해","Factorización"],
+    "product of digits":["各位数字之积","各桁の積","각 자릿수의 곱","Producto de los dígitos"],
+    "graph diameter":["图的直径","グラフの直径","그래프의 지름","Diámetro de un grafo"],
+    "container stacking":["集装箱堆叠","コンテナ積み","컨테이너 쌓기","Apilamiento de contenedores"],
+    "greedy enumeration":["贪心枚举","貪欲法による列挙","그리디 열거","Enumeración voraz"],
+    "base representation":["进制表示","基数表現","진법 표현","Representación en una base"],
+    "stirling numbers of the second kind":["第二类斯特林数","第二種スターリング数","제2종 스털링 수","Números de Stirling de segunda especie"],
+    "bitwise parity":["位奇偶性","ビットのパリティ","비트 패리티","Paridad de bits"],
+    "interval stabbing":["区间选点","区間を覆う点の選択","구간을 지나는 점 선택","Selección de puntos que cubren intervalos"],
+    "geometry":["几何","幾何","기하","Geometría"],
+    "linear equation parsing":["一次方程解析","一次方程式の解析","일차방정식 파싱","Análisis de ecuaciones lineales"],
+    "floor division":["向下取整除法","切り下げ除算","내림 나눗셈","División redondeada hacia abajo"],
+    "priority queue scheduling":["优先队列调度","優先度付きキューによるスケジューリング","우선순위 큐 스케줄링","Planificación con cola de prioridad"],
+    "levenshtein edit distance":["莱文斯坦编辑距离","レーベンシュタイン距離","레벤슈타인 편집 거리","Distancia de Levenshtein"],
+    "minimum spanning tree (mst)":["最小生成树 (MST)","最小全域木 (MST)","최소 신장 트리 (MST)","Árbol de expansión mínima (MST)"],
+    "kruskal":["克鲁斯卡尔算法","クラスカル法","크루스칼","Kruskal"],
+    "union-find":["并查集","素集合データ構造","유니온 파인드","Conjuntos disjuntos"],
+    "consecutive prime sums":["连续质数之和","連続する素数の和","연속된 소수의 합","Suma de primos consecutivos"],
+    "remainders":["余数","余り","나머지","Restos"],
+    "maximum spanning forest":["最大生成森林","最大全域森","최대 신장 포리스트","Bosque de expansión máxima"],
+    "linear search":["线性查找","線形探索","선형 탐색","Búsqueda lineal"],
+    "interval containment":["区间包含","区間の包含","구간 포함 관계","Inclusión de intervalos"],
+    "pair counting":["数对计数","ペアの数え上げ","쌍의 개수","Recuento de pares"],
+    "set intersection":["集合交集","集合の共通部分","교집합","Intersección de conjuntos"],
+    "mixed radix":["混合进制","混合基数","혼합 기수법","Base mixta"],
+    "tree dp":["树形动态规划","木 DP","트리 DP","Programación dinámica en árboles"],
+    "minimum vertex cover":["最小顶点覆盖","最小頂点被覆","최소 정점 덮개","Cobertura mínima de vértices"],
+    "deadline scheduling":["截止时间调度","締切を考慮したスケジューリング","마감 기한 스케줄링","Planificación con plazos"],
+    "min-heap priority queue":["最小堆优先队列","最小ヒープの優先度付きキュー","최소 힙 우선순위 큐","Cola de prioridad con montículo mínimo"],
+    "grid paths":["网格路径","格子上の経路","격자 경로","Caminos en una cuadrícula"],
+    "column frequencies":["各列频率","列ごとの頻度","열별 빈도","Frecuencias por columna"],
+    "edit distance":["编辑距离","編集距離","편집 거리","Distancia de edición"],
+    "approximate periods":["近似周期","近似周期","근사 주기","Períodos aproximados"],
+    "digit sum":["数位和","各桁の和","자릿수의 합","Suma de dígitos"],
+    "search bounds":["搜索范围","探索範囲","탐색 범위","Límites de búsqueda"],
+    "scoring consecutive answers":["连续答对计分","連続正解の得点計算","연속 정답 점수 계산","Puntuación de aciertos consecutivos"],
+    "cuboids":["长方体","直方体","직육면체","Prismas rectangulares"],
+    "pairing faces":["面配对","面の組合せ","면 짝짓기","Emparejamiento de caras"],
+    "circular array":["循环数组","循環配列","원형 배열","Arreglo circular"],
+    "absolute differences":["绝对差","差の絶対値","차의 절댓값","Diferencias absolutas"],
+    "interval dp":["区间动态规划","区間 DP","구간 DP","Programación dinámica por intervalos"],
+    "time limits":["时间限制","時間制限","시간 제한","Límites de tiempo"],
+    "rolling array":["滚动数组","配列の使い回し","롤링 배열","Arreglo rotativo"],
+    "digit counts":["数字计数","数字の個数","숫자 개수","Recuento de dígitos"],
+    "leading zeros":["前导零","先頭のゼロ","앞자리 0","Ceros iniciales"],
+    "prime gaps":["质数间隔","素数の間隔","소수 간격","Distancia entre primos"],
+    "permutation ranks":["排列排名","順列の順位","순열 순위","Posición de permutaciones"],
+    "increasing and decreasing runs":["连续上升与下降段","連続する増加列と減少列","연속 증가 및 감소 구간","Tramos crecientes y decrecientes"],
+    "logical deduction":["逻辑推理","論理的推論","논리적 추론","Deducción lógica"],
+    "candidate pairs":["候选数对","候補のペア","후보 쌍","Pares candidatos"],
+    "sum and product":["和与积","和と積","합과 곱","Suma y producto"],
+    "vertex connectivity":["点连通度","頂点連結度","정점 연결도","Conectividad de vértices"],
+    "node splitting":["拆点","頂点分割","정점 분할","División de nodos"],
+    "max flow / min cut":["最大流与最小割","最大流・最小カット","최대 유량과 최소 컷","Flujo máximo y corte mínimo"],
+    "edmonds–karp":["埃德蒙兹–卡普算法","エドモンズ・カープ法","에드몬드–카프","Edmonds–Karp"],
+    "virtual keyboard":["虚拟键盘","仮想キーボード","가상 키보드","Teclado virtual"],
+    "minimum keystrokes":["最少按键次数","最小打鍵数","최소 키 입력 횟수","Mínimo de pulsaciones"],
+    "divisor sums":["约数和","約数の和","약수의 합","Suma de divisores"],
+    "quotient grouping":["数论分块","商ごとの区間分割","몫이 같은 구간 묶기","Agrupación por cociente"],
+    "lcm":["最小公倍数","最小公倍数","최소공배수","Mínimo común múltiplo"],
+    "arithmetic series":["等差级数","等差級数","등차급수","Serie aritmética"],
+    "bipartite graph":["二分图","二部グラフ","이분 그래프","Grafo bipartito"],
+    "two-coloring":["二染色","2 色塗り分け","두 색 칠하기","Coloración con dos colores"],
+    "eight-direction word search":["八方向单词搜索","8 方向の単語探索","8방향 단어 찾기","Búsqueda de palabras en ocho direcciones"],
+    "circle tangency":["圆相切","円の接触","원의 접촉","Tangencia de círculos"],
+    "pruning":["剪枝","枝刈り","가지치기","Poda"],
+    "josephus recurrence":["约瑟夫递推式","ヨセフスの漸化式","요세푸스 점화식","Recurrencia de Josefo"],
+    "reversing digits":["数字反转","桁の反転","자릿수 뒤집기","Inversión de dígitos"],
+    "binary and hexadecimal":["二进制与十六进制","2 進数と 16 進数","2진수와 16진수","Binario y hexadecimal"],
+    "bit count":["比特计数","ビット数の計算","비트 수 세기","Recuento de bits"],
+    "interval covering":["区间覆盖","区間被覆","구간 덮기","Cobertura de intervalos"],
+    "sorting segments":["线段排序","線分のソート","선분 정렬","Ordenación de segmentos"],
+    "minimum number of terms":["最少项数","最小項数","최소 항의 개수","Número mínimo de términos"],
+    "job scheduling":["作业调度","ジョブスケジューリング","작업 스케줄링","Planificación de trabajos"],
+    "exchange argument":["交换论证","交換法による証明","교환 논증","Argumento de intercambio"],
+    "team partitioning":["团队划分","チーム分け","팀 나누기","División en equipos"],
+    "knapsack":["背包问题","ナップサック問題","배낭 문제","Problema de la mochila"],
+    "bit operations":["位运算","ビット演算","비트 연산","Operaciones de bits"],
+    "long addition":["竖式加法","筆算の足し算","세로셈 덧셈","Suma en columna"],
+    "counting carries":["进位计数","繰り上がりの回数","받아올림 횟수","Recuento de acarreos"],
+    "divisibility":["整除性","整除性","나누어떨어지는지 판별","Divisibilidad"],
+    "choosing signs":["正负号选择","符号の選択","부호 선택","Elección de signos"],
+    "marking seen values":["标记已出现的值","既出の値の記録","이미 나온 값 표시","Marcado de valores vistos"],
+    "minimum sum of distances":["最小距离和","距離の総和の最小化","거리 합의 최솟값","Suma mínima de distancias"],
+    "digit sums":["各位数字之和","各桁の和","각 자릿수의 합","Suma de los dígitos"],
+    "smith numbers":["史密斯数","スミス数","스미스 수","Números de Smith"],
+    "marking strike days":["标记罢工日","ストライキ日の記録","파업일 표시","Marcado de días de huelga"],
+    "probability":["概率","確率","확률","Probabilidad"],
+    "geometric series":["等比级数","等比級数","등비급수","Serie geométrica"],
+    "ascii character frequencies":["ASCII 字符频率","ASCII 文字の出現頻度","ASCII 문자 빈도","Frecuencia de caracteres ASCII"],
+    "frequency sort":["按频率排序","頻度順ソート","빈도순 정렬","Ordenación por frecuencia"],
+    "longest common subsequence (lcs)":["最长公共子序列 (LCS)","最長共通部分列 (LCS)","최장 공통 부분 수열 (LCS)","Subsecuencia común más larga (LCS)"],
+    "displacement":["位移","変位","변위","Desplazamiento"],
+    "constant acceleration":["匀加速运动","等加速度運動","등가속도 운동","Aceleración constante"],
+    "monotonic stack":["单调栈","単調スタック","단조 스택","Pila monótona"],
+    "histogram":["直方图","ヒストグラム","히스토그램","Histograma"],
+    "largest rectangle of zeros":["最大全零矩形","0 だけの最大長方形","0으로만 이루어진 최대 직사각형","Mayor rectángulo de ceros"],
+    "pizza cuts":["切披萨","ピザの切り分け","피자 자르기","Cortes de pizza"],
+    "keyboard shifts":["键盘移位","キーボードのずれ","키보드 위치 이동","Desplazamiento de teclas"],
+    "8-puzzle":["八数码","8 パズル","8 퍼즐","Puzle de ocho fichas"],
+    "state search":["状态搜索","状態探索","상태 탐색","Búsqueda de estados"],
+    "path reconstruction":["路径还原","経路復元","경로 복원","Reconstrucción de caminos"],
+    "extended euclidean algorithm":["扩展欧几里得算法","拡張ユークリッドの互除法","확장 유클리드 호제법","Algoritmo extendido de Euclides"],
+    "linear diophantine equation":["线性丢番图方程","一次不定方程式","일차 디오판토스 방정식","Ecuación diofántica lineal"],
+    "minimum cost":["最小成本","最小費用","최소 비용","Coste mínimo"],
+    "large number formatting":["大数格式化","大きな数の整形","큰 수 출력 형식","Formato de números grandes"],
+    "number names":["数字读法","数の読み方","수 읽기","Nombres de números"],
+    "greatest common divisor (gcd)":["最大公约数 (GCD)","最大公約数 (GCD)","최대공약수 (GCD)","Máximo común divisor (MCD)"],
+    "long multiplication":["竖式乘法","筆算の掛け算","세로셈 곱셈","Multiplicación en columna"],
+    "running median":["动态中位数","逐次中央値","실시간 중앙값","Mediana incremental"],
+    "insertion sort":["插入排序","挿入ソート","삽입 정렬","Ordenación por inserción"],
+    "pair sums":["两数之和","2 数の和","두 수의 합","Suma de pares"],
+    "0/1 knapsack":["0/1 背包","0/1 ナップサック","0/1 배낭 문제","Mochila 0/1"],
+    "multiple queries":["多次查询","複数のクエリ","다중 쿼리","Consultas múltiples"],
+    "expense sharing":["费用分摊","費用の分担","비용 분담","Reparto de gastos"],
+    "averages":["平均值","平均値","평균값","Promedios"],
+    "rounding":["四舍五入","四捨五入","반올림","Redondeo"],
+    "ranked ballots":["偏好排序选票","順位付き投票","선호 순위 투표","Votos por orden de preferencia"],
+    "elimination rounds":["逐轮淘汰","段階的な脱落","단계별 탈락","Rondas eliminatorias"],
+    "vote counts":["计票","得票数","득표수","Recuento de votos"],
+    "word ladder":["单词阶梯","単語のはしご","단어 사다리","Escalera de palabras"],
+    "stacking by weight and strength":["按重量与承重堆叠","重量と耐荷重に基づく積み重ね","무게와 지지력에 따른 쌓기","Apilamiento por peso y resistencia"],
+    "grid coordinates":["网格坐标","格子座標","격자 좌표","Coordenadas de cuadrícula"],
+    "last digit of powers":["幂的个位数","べき乗の一の位","거듭제곱의 일의 자리","Último dígito de una potencia"],
+    "cumulative days":["累计天数","累積日数","누적 일수","Días acumulados"],
+    "large binary integers":["大二进制整数","大きな 2 進整数","큰 이진 정수","Enteros binarios grandes"],
+    "combinatorics":["组合数学","組合せ論","조합론","Combinatoria"],
+    "counting squares, rectangles and hypercubes":["正方形、矩形与超立方体计数","正方形・長方形・超立方体の数え上げ","정사각형, 직사각형, 초입방체 세기","Recuento de cuadrados, rectángulos e hipercubos"],
+    "comparing program output":["程序输出比较","プログラム出力の比較","프로그램 출력 비교","Comparación de salidas de programas"],
+    "minesweeper":["扫雷","マインスイーパー","지뢰 찾기","Buscaminas"],
+    "neighboring cells":["相邻单元格","隣接マス","이웃 칸","Celdas vecinas"],
+    "repeated division":["连续除法","繰り返し除算","반복 나눗셈","División repetida"],
+    "powers":["幂","べき乗","거듭제곱","Potencias"],
+    "intervals":["区间","区間","구간","Intervalos"],
+    "longest gap":["最长间隔","最長の空き時間","최장 공백 시간","Intervalo libre más largo"],
+    "binary strings":["二进制字符串","二進文字列","이진 문자열","Cadenas binarias"],
+    "primality testing":["素性测试","素数判定","소수 판별","Prueba de primalidad"],
+    "percentage rounding":["百分比取整","百分率の丸め","백분율 반올림","Redondeo de porcentajes"],
+    "arc and chord lengths":["弧长与弦长","弧と弦の長さ","호와 현의 길이","Longitud de arco y cuerda"],
+    "angle conversion":["角度换算","角度の変換","각도 변환","Conversión de ángulos"],
+    "map":["映射表","連想配列","맵","Mapa asociativo"],
+    "species frequencies":["物种频率","種別の出現頻度","종별 빈도","Frecuencia de especies"],
+    "fast doubling":["快速倍增","高速ダブリング","빠른 배가법","Duplicación rápida"],
+    "reversed digits":["数字反转","桁の逆順","자릿수 역순","Dígitos invertidos"],
+    "trial division":["试除法","試し割り","시행 나눗셈","División por tentativa"],
+    "parallelograms":["平行四边形","平行四辺形","평행사변형","Paralelogramos"],
+    "vectors":["向量","ベクトル","벡터","Vectores"],
+    "coordinates":["坐标","座標","좌표","Coordenadas"],
+    "four-peg tower of hanoi":["四柱汉诺塔","4 本の棒のハノイの塔","기둥 네 개의 하노이 탑","Torres de Hanói con cuatro postes"],
+    "differences":["差分","差分","차분","Diferencias"],
+    "flood fill":["洪水填充","塗りつぶし","영역 채우기","Relleno por difusión"],
+    "polynomial derivative":["多项式求导","多項式の微分","다항식 미분","Derivada de un polinomio"],
+    "horner’s method":["秦九韶算法","ホーナー法","호너의 방법","Método de Horner"],
+    "periodic sequences":["周期序列","周期数列","주기 수열","Sucesiones periódicas"],
+    "least common multiple (lcm)":["最小公倍数 (LCM)","最小公倍数 (LCM)","최소공배수 (LCM)","Mínimo común múltiplo (MCM)"],
+    "chinese postman problem":["中国邮递员问题","中国人郵便配達問題","중국인 우체부 문제","Problema del cartero chino"],
+    "bitmask dp":["状态压缩动态规划","ビット DP","비트마스크 DP","Programación dinámica con máscaras de bits"],
+    "tree diameter":["树的直径","木の直径","트리의 지름","Diámetro de un árbol"],
+    "farthest vertex":["最远顶点","最遠頂点","가장 먼 정점","Vértice más lejano"],
+    "first-row enumeration":["枚举第一行","最初の行の全探索","첫 행 완전 탐색","Enumeración de la primera fila"],
+    "xor":["异或","排他的論理和","배타적 논리합","O exclusiva"],
+    "polynomial expansion":["多项式展开","多項式の展開","다항식 전개","Expansión de polinomios"],
+    "operators":["运算符","演算子","연산자","Operadores"],
+    "segment–sphere intersection":["线段与球相交","線分と球の交差","선분과 구의 교차","Intersección de un segmento y una esfera"],
+    "dot product":["点积","内積","내적","Producto escalar"],
+    "bitmask":["位掩码","ビットマスク","비트마스크","Máscara de bits"],
+    "factors":["因数","因数","인수","Factores"],
+    "cuboid surface area":["长方体表面积","直方体の表面積","직육면체의 겉넓이","Área de un prisma rectangular"],
+    "prim":["普里姆算法","プリム法","프림 알고리즘","Prim"],
+    "distances":["距离","距離","거리","Distancias"],
+    "maze navigation":["迷宫寻路","迷路探索","미로 탐색","Recorrido de laberintos"],
+    "directions and coordinates":["方向与坐标","方向と座標","방향과 좌표","Direcciones y coordenadas"],
+    "game theory":["博弈论","ゲーム理論","게임 이론","Teoría de juegos"],
+    "winning and losing positions":["必胜态与必败态","必勝局面と必敗局面","필승 상태와 필패 상태","Posiciones ganadoras y perdedoras"],
+    "congruences":["同余","合同式","합동식","Congruencias"],
+    "gcd of differences":["差值的最大公约数","差の最大公約数","차의 최대공약수","MCD de diferencias"],
+    "die orientation":["骰子朝向","サイコロの向き","주사위 방향","Orientación del dado"],
+    "opposite faces":["相对面","向かい合う面","마주 보는 면","Caras opuestas"],
+    "tracking key presses":["按键跟踪","キー入力の追跡","키 입력 추적","Seguimiento de pulsaciones"],
+    "counts by country":["按国家统计","国別集計","국가별 집계","Recuento por país"],
+    "grid simulation":["网格模拟","格子上のシミュレーション","격자 시뮬레이션","Simulación en cuadrícula"],
+    "simultaneous updates":["同步更新","同時更新","동시 갱신","Actualizaciones simultáneas"],
+    "lower bound":["下界","下限","하한","Cota inferior"],
+    "closest pair sum":["最接近的两数之和","目標値に最も近い 2 数の和","목표에 가장 가까운 두 수의 합","Suma de dos valores más cercana"],
+    "interval bounds":["区间边界","区間の境界","구간 경계","Extremos de un intervalo"],
+    "bidirectional longest increasing subsequence (lis)":["双向最长递增子序列 (LIS)","両方向の最長増加部分列 (LIS)","양방향 최장 증가 부분 수열 (LIS)","Subsecuencia creciente más larga en ambos sentidos (LIS)"],
+    "sieve":["筛法","篩法","체 알고리즘","Criba"],
+    "dial rotation":["拨盘旋转","ダイヤルの回転","다이얼 회전","Giro del dial"],
+    "sum of squared digits":["各位数字的平方和","各桁の二乗和","각 자릿수의 제곱합","Suma de los cuadrados de los dígitos"],
+    "dijkstra":["迪杰斯特拉算法","ダイクストラ法","다익스트라","Dijkstra"],
+    "priority queue":["优先队列","優先度付きキュー","우선순위 큐","Cola de prioridad"],
+    "water jugs":["水壶问题","水差し問題","물통 문제","Problema de las jarras"],
+    "palindromic subsequences":["回文子序列","回文部分列","회문 부분 수열","Subsecuencias palíndromas"],
+    "inclusion-exclusion":["容斥原理","包除原理","포함 배제 원리","Principio de inclusión y exclusión"],
+    "memoization":["记忆化","メモ化","메모이제이션","Memoización"],
+    "state compression":["状态压缩","状態圧縮","상태 압축","Compresión de estados"],
+    "quotient and remainder":["商与余数","商と余り","몫과 나머지","Cociente y resto"],
+    "last digit":["个位数","一の位","일의 자리","Último dígito"],
+    "longest common subsequence (lcs) via lis":["用 LIS 求最长公共子序列 (LCS)","LIS による最長共通部分列 (LCS)","LIS로 최장 공통 부분 수열(LCS) 구하기","Subsecuencia común más larga (LCS) mediante LIS"],
+    "diagonal coordinates":["对角线坐标","対角線の座標","대각선 좌표","Coordenadas diagonales"],
+    "subset sum":["子集和","部分和","부분집합의 합","Suma de subconjuntos"],
+    "equal partition":["等和划分","等和分割","합이 같은 두 집합으로 분할","Partición en sumas iguales"],
+    "greedy counting":["贪心计数","貪欲法による数え上げ","그리디 방식으로 세기","Recuento voraz"],
+    "tournament rankings":["锦标赛排名","大会順位","대회 순위","Clasificación del torneo"],
+    "lowbit":["最低有效位","最下位の 1 ビット","가장 낮은 1 비트","Bit activo menos significativo"],
+    "tree":["树","木","트리","Árbol"],
+    "topological sort":["拓扑排序","トポロジカルソート","위상 정렬","Ordenación topológica"],
+    "moving marbles":["移动弹珠","ビー玉の移動","구슬 이동","Movimiento de canicas"],
+    "maximum subarray sum":["最大子数组和","連続部分列の最大和","최대 연속 부분 배열 합","Suma máxima de un subarreglo"],
+    "subset sum with negatives":["含负数的子集和","負数を含む部分和","음수가 있는 부분집합의 합","Suma de subconjuntos con negativos"],
+    "bitset":["位集","ビット集合","비트 집합","Conjunto de bits"],
+    "recurrence patterns":["递推规律","漸化式の規則性","점화식 규칙","Patrones de recurrencia"],
+    "expression extrema":["表达式极值","式の最大値と最小値","수식의 최댓값과 최솟값","Extremos de expresiones"],
+    "addition and multiplication":["加法与乘法","加算と乗算","덧셈과 곱셈","Suma y multiplicación"],
+    "digit dp":["数位动态规划","桁 DP","자릿수 DP","Programación dinámica por dígitos"],
+    "substring matching":["子串匹配","部分文字列の照合","부분 문자열 매칭","Coincidencia de subcadenas"],
+    "kmp":["KMP 算法","KMP 法","KMP 알고리즘","Algoritmo KMP"],
+    "bitwise or":["按位或","ビットごとの論理和","비트 OR","O bit a bit"],
+    "masks":["掩码","マスク","마스크","Máscaras"],
+    "upper and lower bounds":["上下界","上限と下限","상한과 하한","Cotas superior e inferior"],
+    "kth shortest path":["第 k 短路径","k 番目の最短経路","k번째 최단 경로","K-ésimo camino más corto"],
+    "matching exchange pairs":["交换配对","交換ペアの照合","교환 쌍 매칭","Emparejamiento de intercambios"],
+    "sum of odd numbers in a range":["区间奇数和","区間内の奇数の和","구간 내 홀수의 합","Suma de impares en un intervalo"],
+    "merge sort":["归并排序","マージソート","병합 정렬","Ordenación por mezcla"],
+    "bingo":["宾果","ビンゴ","빙고","Bingo"],
+    "line detection":["连线检测","ライン判定","줄 완성 판정","Detección de líneas"],
+    "word tokenization":["单词切分","単語への分割","단어 분리","Separación en palabras"],
+    "set deduplication":["集合去重","集合による重複排除","집합으로 중복 제거","Eliminación de duplicados con conjuntos"],
+    "prime factor counts in factorials":["阶乘中的质因子计数","階乗の素因数の個数","팩토리얼의 소인수 개수","Recuento de factores primos en factoriales"],
+    "binary ascii decoding":["二进制 ASCII 解码","2 進 ASCII の復号","이진 ASCII 해독","Decodificación de ASCII binario"],
+    "rock-paper-scissors":["石头剪刀布","じゃんけん","가위바위보","Piedra, papel o tijera"],
+    "win ratio":["胜率","勝率","승률","Proporción de victorias"],
+    "custom sort":["自定义排序","独自のソート","사용자 정의 정렬","Ordenación personalizada"],
+    "string concatenation":["字符串拼接","文字列連結","문자열 연결","Concatenación de cadenas"],
+    "largest number":["最大数","最大の数","가장 큰 수","Número más grande"],
+    "matrix":["矩阵","行列","행렬","Matriz"],
+    "expanding squares from the center":["从中心扩展正方形","中心からの正方形の拡張","중심에서 정사각형 확장","Expansión de cuadrados desde el centro"],
+    "telephone keypad mapping":["电话按键映射","電話キーの対応付け","전화 키패드 매핑","Correspondencia del teclado telefónico"],
+    "divisibility by 9":["9 的整除性","9 の倍数判定","9의 배수 판정","Divisibilidad por 9"],
+    "alternating sum":["交错和","交代和","교대합","Suma alternada"],
+    "divisibility by 11":["11 的整除性","11 の倍数判定","11의 배수 판정","Divisibilidad por 11"],
+    "binary representation":["二进制表示","2 進表現","이진 표현","Representación binaria"],
+    "queue":["队列","キュー","큐","Cola"],
+    "discarding cards":["弃牌","カードを捨てる操作","카드 버리기","Descarte de cartas"],
+    "optimal merge":["最优合并","最適併合","최적 병합","Mezcla óptima"],
+    "last nonzero digit":["末尾非零数字","末尾の 0 でない数字","끝에서 처음 만나는 0이 아닌 숫자","Último dígito distinto de cero"],
+    "population recurrence":["种群数量递推","個体数の漸化式","개체 수 점화식","Recurrencia de población"],
+    "optimal necklace length":["最优项链长度","ネックレスの最適な長さ","목걸이의 최적 길이","Longitud óptima de un collar"],
+    "disc count":["圆盘数量","円盤の枚数","원판 개수","Número de discos"],
+    "box stacking":["箱子堆叠","箱の積み重ね","상자 쌓기","Apilamiento de cajas"],
+    "load limits":["承重限制","耐荷重","하중 제한","Límites de carga"],
+    "point in polygon":["点在多边形内","多角形の内外判定","다각형 내부 판정","Punto en un polígono"],
+    "ray casting":["射线法","レイキャスティング","광선 투사법","Lanzamiento de rayos"],
+    "alternating signs":["正负交替","符号の交替","부호 교대","Signos alternos"],
+    "triangular array":["三角形数组","三角配列","삼각형 배열","Arreglo triangular"],
+    "brick sums":["砖块求和","レンガの和","벽돌의 합","Suma de ladrillos"],
+    "minimum transport cost":["最小运输成本","最小輸送費","최소 운송 비용","Coste mínimo de transporte"],
+    "duplicate detection":["重复检测","重複検出","중복 탐지","Detección de duplicados"],
+    "counting shortest paths around obstacles":["绕障碍物的最短路径计数","障害物を避ける最短経路の数え上げ","장애물을 피하는 최단 경로의 수","Recuento de caminos mínimos con obstáculos"],
+    "prefix maximum":["前缀最大值","先頭からの最大値","누적 최댓값","Máximo de prefijos"],
+    "eight queens":["八皇后","8 クイーン","여덟 퀸 문제","Ocho reinas"],
+    "wraparound map":["边缘相连的地图","端がつながる地図","양 끝이 이어진 지도","Mapa con bordes conectados"],
+    "negabinary":["负二进制","負の 2 進法","음의 이진법","Base negativa −2"],
+    "bottle exchange":["空瓶兑换","空き瓶交換","빈 병 교환","Canje de botellas"],
+    "greedy choice":["贪心选择","貪欲選択","그리디 선택","Elección voraz"],
+    "round trip":["往返","往復","왕복","Ida y vuelta"],
+    "minimizing the longest jump":["最小化最大跳跃距离","最大ジャンプ距離の最小化","최대 점프 거리 최소화","Minimización del salto más largo"],
+    "directed graph":["有向图","有向グラフ","방향 그래프","Grafo dirigido"],
+    "adjacency matrix":["邻接矩阵","隣接行列","인접 행렬","Matriz de adyacencia"],
+    "reversing groups":["分组反转","グループごとの反転","그룹별 뒤집기","Inversión por grupos"],
+    "comparing dates":["比较日期","日付の比較","날짜 비교","Comparación de fechas"],
+    "age calculation":["年龄计算","年齢計算","나이 계산","Cálculo de edad"],
+    "word splitting":["拆分单词","単語の分割","단어 나누기","División de palabras"],
+    "indexing":["索引","添字付け","인덱싱","Indexación"],
+    "pluralization":["复数形式转换","複数形への変換","복수형 변환","Formación del plural"],
+    "suffix rules":["词尾规则","語尾の規則","어미 규칙","Reglas de sufijos"],
+    "alternating subsequence":["交替子序列","交互部分列","교대 부분 수열","Subsecuencia alternante"],
+    "turning points":["转折点","転換点","전환점","Puntos de giro"],
+    "string partitioning":["字符串划分","文字列分割","문자열 분할","Partición de cadenas"],
+    "maximum sum":["最大和","最大和","최대 합","Suma máxima"],
+    "coin selection":["硬币选择","硬貨の選択","동전 선택","Selección de monedas"],
+    "making change":["找零","お釣りの計算","거스름돈 계산","Cálculo del cambio"],
+    "shortest paths":["最短路径","最短経路","최단 경로","Caminos más cortos"],
+    "custom comparator":["自定义比较器","独自の比較関数","사용자 정의 비교 함수","Comparador personalizado"],
+    "digital root":["数字根","数字根","디지털 루트","Raíz digital"],
+    "comparing road network connectivity":["路网连通性比较","道路網の連結性の比較","도로망 연결성 비교","Comparación de conectividad vial"],
+    "large integer remainders":["大整数取余","多倍長整数の剰余","큰 정수의 나머지","Restos de enteros grandes"],
+    "central symmetry":["中心对称","点対称","점대칭","Simetría central"],
+    "matrix operations":["矩阵操作","行列操作","행렬 연산","Operaciones matriciales"],
+    "minimum and maximum":["最小值与最大值","最小値と最大値","최솟값과 최댓값","Mínimo y máximo"],
+    "travel distance":["行程距离","移動距離","이동 거리","Distancia recorrida"],
+    "sorted pairing":["排序后配对","ソート後のペア作り","정렬 후 짝짓기","Emparejamiento tras ordenar"],
+    "minimum overtime cost":["最低加班费","最小残業代","최소 초과 근무 수당","Coste mínimo de horas extra"],
+    "counting triangles":["三角形计数","三角形の数え上げ","삼각형 개수","Recuento de triángulos"],
+    "triangle inequality":["三角形不等式","三角不等式","삼각 부등식","Desigualdad triangular"],
+    "quadrilateral classification":["四边形分类","四角形の分類","사각형 분류","Clasificación de cuadriláteros"],
+    "train arrangement":["火车编组","列車の編成","열차 편성","Organización de trenes"],
+    "counting perfect squares":["完全平方数计数","平方数の個数","완전제곱수 개수","Recuento de cuadrados perfectos"],
+    "adjacent digits differing by one":["相邻数位差为一","隣り合う桁の差が 1","이웃한 자릿수의 차가 1","Dígitos adyacentes con diferencia de uno"],
+    "prefix function":["前缀函数","接頭辞関数","접두사 함수","Función de prefijo"],
+    "longest palindromic suffix":["最长回文后缀","最長回文接尾辞","가장 긴 회문 접미사","Sufijo palíndromo más largo"],
+    "fixed points":["不动点","不動点","고정점","Puntos fijos"],
+    "derangements":["错排","完全順列","완전순열","Desarreglos"],
+    "digit sum game":["数位和游戏","各桁の和のゲーム","자릿수 합 게임","Juego de la suma de dígitos"],
+    "coordinate comparison":["坐标比较","座標の比較","좌표 비교","Comparación de coordenadas"],
+    "multi-source bfs":["多源广度优先搜索 (BFS)","多始点幅優先探索 (BFS)","다중 시작점 너비 우선 탐색 (BFS)","Búsqueda en anchura desde múltiples orígenes (BFS)"],
+    "integer division":["整数除法","整数除算","정수 나눗셈","División entera"],
+    "lattice points":["格点","格子点","격자점","Puntos de la retícula"],
+    "symmetry":["对称性","対称性","대칭성","Simetría"],
+    "sliding window":["滑动窗口","スライディングウィンドウ","슬라이딩 윈도우","Ventana deslizante"],
+    "counting queen attacks":["皇后攻击计数","クイーンの攻撃の数え上げ","퀸의 공격 횟수","Recuento de ataques de la reina"],
+    "diagonals":["对角线","対角線","대각선","Diagonales"],
+    "run-length encoding (rle)":["游程编码 (RLE)","ランレングス符号化 (RLE)","런 길이 부호화 (RLE)","Codificación por longitud de rachas (RLE)"],
+    "prefix and suffix overlap":["前后缀重叠","接頭辞と接尾辞の重なり","접두사와 접미사의 겹침","Solapamiento de prefijos y sufijos"],
+    "palindrome partitioning":["回文划分","回文分割","회문 분할","Partición en palíndromos"],
+    "center expansion":["中心扩展","中心からの拡張","중심에서 확장","Expansión desde el centro"],
+    "fire escape":["火场逃生","火災からの脱出","화재 탈출","Escape de un incendio"],
+    "meal portion sizes":["每份餐量","1 食分の量","한 끼 분량","Tamaño de las raciones"],
+    "middle-square method":["平方取中法","平方採中法","제곱 중간법","Método de cuadrados medios"],
+    "doubling":["倍增","倍増","두 배로 늘리기","Duplicación"],
+    "minimum paste operations":["最少粘贴次数","最小貼り付け回数","최소 붙여넣기 횟수","Mínimo de operaciones de pegado"],
+    "area of rectangle intersection":["矩形相交面积","長方形の共通部分の面積","직사각형의 겹치는 넓이","Área de intersección de rectángulos"],
+    "bitmask enumeration":["位掩码枚举","ビット全探索","비트마스크 완전 탐색","Enumeración de máscaras de bits"],
+    "set difference":["差集","差集合","차집합","Diferencia de conjuntos"],
+    "deduplication":["去重","重複排除","중복 제거","Eliminación de duplicados"],
+    "vowels":["元音","母音","모음","Vocales"],
+    "character comparison":["字符比较","文字比較","문자 비교","Comparación de caracteres"],
+    "lookup table":["查找表","参照表","조회표","Tabla de consulta"],
+    "prime factors":["质因子","素因数","소인수","Factores primos"],
+    "luhn check digit":["卢恩校验位","ルーン検査数字","룬 검사 숫자","Dígito de control de Luhn"],
+    "comparing adjacent heights":["相邻高度比较","隣り合う高さの比較","이웃한 높이 비교","Comparación de alturas contiguas"],
+    "sorting prices":["价格排序","価格のソート","가격 정렬","Ordenación de precios"],
+    "multiplication overflow":["乘法溢出","乗算のオーバーフロー","곱셈 오버플로","Desbordamiento en la multiplicación"],
+    "weighted interval scheduling":["带权区间调度","重み付き区間スケジューリング","가중 구간 스케줄링","Planificación de intervalos ponderados"],
+    "string lookup":["字符串查找","文字列検索","문자열 조회","Búsqueda de cadenas"],
+    "quadratic polynomial":["二次多项式","二次多項式","이차다항식","Polinomio cuadrático"],
+    "monotonicity":["单调性","単調性","단조성","Monotonía"],
+    "increasing and decreasing order":["升序与降序","昇順と降順","오름차순과 내림차순","Orden ascendente y descendente"],
+    "hexadecimal output":["十六进制输出","16 進出力","16진수 출력","Salida hexadecimal"],
+    "counting paths on a checkerboard":["棋盘路径计数","盤上の経路数","체커판 경로의 수","Recuento de caminos en un tablero"],
+    "moving elements":["元素移动","要素の移動","원소 이동","Movimiento de elementos"],
+    "virtual nodes":["虚拟节点","仮想頂点","가상 노드","Nodos virtuales"],
+    "simulating a stack, queue and priority queue":["模拟栈、队列与优先队列","スタック・キュー・優先度付きキューのシミュレーション","스택, 큐, 우선순위 큐 시뮬레이션","Simulación de pila, cola y cola de prioridad"],
+    "maximum value":["最大值","最大値","최댓값","Valor máximo"],
+    "tied rankings":["并列排名","同順位","공동 순위","Empates en la clasificación"],
+    "calendar dates":["日历日期","暦の日付","달력 날짜","Fechas del calendario"],
+    "days of the week":["星期","曜日","요일","Días de la semana"],
+    "binary fibonacci strings":["斐波那契二进制字符串","フィボナッチ二進文字列","피보나치 이진 문자열","Cadenas binarias de Fibonacci"],
+    "divide and conquer":["分治法","分割統治法","분할 정복","Divide y vencerás"],
+    "substrings":["子串","部分文字列","부분 문자열","Subcadenas"],
+    "binary digit dp":["二进制数位动态规划","2 進桁 DP","이진 자릿수 DP","Programación dinámica por dígitos binarios"],
+    "set stack":["集合栈","集合のスタック","집합 스택","Pila de conjuntos"],
+    "union and intersection":["并集与交集","和集合と共通部分","합집합과 교집합","Unión e intersección"],
+    "counting squares":["正方形计数","正方形の数え上げ","정사각형 개수","Recuento de cuadrados"],
+    "sum of squares":["平方和","平方和","제곱합","Suma de cuadrados"],
+    "musical notes":["音符","音符","음표","Notas musicales"],
+    "measure lengths":["小节时长","小節の長さ","마디 길이","Duración de compases"],
+    "binary bit counts":["二进制位计数","ビット数の計算","이진 비트 수 세기","Recuento de bits binarios"],
+    "primes":["素数","素数","소수","Números primos"],
+    "rerooting":["换根","根の付け替え","루트 바꾸기","Cambio de raíz"],
+    "sum of weighted distances":["加权距离和","重み付き距離の和","가중 거리의 합","Suma de distancias ponderadas"],
+    "language identification":["语言识别","言語識別","언어 판별","Identificación de idiomas"],
+    "minimum cut":["最小割","最小カット","최소 컷","Corte mínimo"],
+    "interval scheduling":["区间调度","区間スケジューリング","구간 스케줄링","Planificación de intervalos"],
+    "earliest finish":["最早结束时间","最も早い終了時刻","가장 빠른 종료 시각","Finalización más temprana"],
+    "repeated values":["重复值","重複値","중복 값","Valores repetidos"],
+    "maximum number of bridges":["最大桥数","橋の最大本数","최대 다리 수","Número máximo de puentes"],
+    "complete graphs":["完全图","完全グラフ","완전 그래프","Grafos completos"],
+    "leap years":["闰年","うるう年","윤년","Años bisiestos"],
+    "date ranges":["日期范围","日付の範囲","날짜 범위","Intervalos de fechas"],
+    "counting reachable vertices":["可达顶点计数","到達可能な頂点数","도달 가능한 정점 수","Recuento de vértices alcanzables"],
+    "robot instructions":["机器人指令","ロボットの命令","로봇 명령","Instrucciones de robot"],
+    "array lookup":["数组查找","配列参照","배열 조회","Consulta de arreglos"],
+    "segment tree":["线段树","セグメント木","세그먼트 트리","Árbol de segmentos"],
+    "point updates":["单点更新","一点更新","한 점 갱신","Actualización puntual"],
+    "range product signs":["区间乘积符号","区間積の符号","구간 곱의 부호","Signo del producto de un intervalo"],
+    "rule of product":["乘法原理","積の法則","곱의 법칙","Principio multiplicativo"],
+    "full-line string lookup":["整行字符串查找","行全体の文字列検索","한 줄 전체 문자열 검색","Búsqueda de líneas completas"],
+    "base 26":["二十六进制","26 進法","26진법","Base 26"],
+    "counting":["计数","数え上げ","개수 세기","Recuento"],
+    "marking values":["标记数值","値の記録","값 표시","Marcado de valores"],
+    "finding missing numbers":["查找缺失数字","欠けた数字の探索","빠진 숫자 찾기","Búsqueda de números faltantes"],
+    "circular intervals":["环形区间","循環区間","원형 구간","Intervalos circulares"],
+    "activity selection":["活动选择","活動選択","활동 선택","Selección de actividades"],
+    "letter case":["字母大小写","大文字と小文字","대소문자","Mayúsculas y minúsculas"],
+    "trailing zeros in factorials":["阶乘末尾零的个数","階乗の末尾のゼロの数","팩토리얼 끝의 0의 개수","Ceros finales de un factorial"],
+    "range counting":["区间计数","区間内の個数","구간 내 개수","Recuento en un intervalo"],
+    "merging intervals":["合并区间","区間の併合","구간 병합","Fusión de intervalos"],
+    "cumulative sums":["累加和","累積和","누적 합","Sumas acumuladas"],
+    "meet in the middle":["折半枚举","半分全列挙","중간에서 만나기","Búsqueda por mitades"],
+    "worst-case analysis":["最坏情况分析","最悪時解析","최악의 경우 분석","Análisis del peor caso"],
+    "round scores":["各轮得分","ラウンド別得点","라운드별 점수","Puntuaciones por ronda"],
+    "tie detection":["平局判断","引き分け判定","무승부 판정","Detección de empates"],
+    "reducing fractions":["分数约分","約分","약분","Simplificación de fracciones"],
+    "cross multiplication":["交叉相乘","交差乗算","교차 곱셈","Multiplicación en cruz"],
+    "gcd":["最大公约数","最大公約数","최대공약수","Máximo común divisor"],
+    "dream tracking":["梦境跟踪","夢の追跡","꿈 추적","Seguimiento de sueños"],
+    "counting paint colors":["油漆颜色计数","塗料の色数","페인트 색상 수","Recuento de colores de pintura"],
+    "proper divisors":["真约数","真の約数","진약수","Divisores propios"],
+    "perfect, deficient and abundant numbers":["完全数、亏数与盈数","完全数・不足数・過剰数","완전수, 부족수, 과잉수","Números perfectos, deficientes y abundantes"],
+    "min-heap scheduling":["最小堆调度","最小ヒープによるスケジューリング","최소 힙 스케줄링","Planificación con montículo mínimo"],
+    "reverse vertex insertion":["逆序插入顶点","逆順の頂点挿入","정점 역순 삽입","Inserción inversa de vértices"],
+    "contiguous ranges":["连续区间","連続区間","연속 구간","Intervalos contiguos"],
+    "weighted averages":["加权平均","加重平均","가중 평균","Medias ponderadas"],
+    "subsequence enumeration":["子序列枚举","部分列の列挙","부분 수열 열거","Enumeración de subsecuencias"]
   }
-  const categoryName = value => en && categories[value] || value
-  const position = n => ui('第 '+n+' 題','Q'+n)
+  const techniqueColumn=['zh-cn','ja','ko','es'].indexOf(key)
+  const localizedTechniques=detail=>(detail||'').split(' · ').map(s=>techniqueNames[s.toLowerCase()]||[s,s,s,s])
+  // Controls which only appear in the compact archive.
+  const controls=[
+    ['題號、題名、日期或解法','ID, title, date or topic','题号、题名、日期或解法','問題番号・題名・日付・解法','번호, 제목, 날짜, 풀이','N.º, título, fecha o tema'],
+    ['進階篩選','Filters','高级筛选','絞り込み','상세 필터','Filtros'],
+    ['跳到結果','Jump to results','跳到结果','結果へ移動','결과로 이동','Ir a resultados'],
+    ['複製連結','Copy link','复制链接','リンクをコピー','링크 복사','Copiar enlace'],
+    ['題庫搜尋結果','Problem search results','题库搜索结果','問題の検索結果','문제 검색 결과','Resultados de la búsqueda de problemas'],
+    ['不重複','Unique problems','不重复','重複なし','중복 제외','Sin duplicados'],
+    ['已選 ','Selected ','已选 ','選択中　','선택한 조건　','Filtros activos · ']
+  ]
+  const column=['zh','en','zh-cn','ja','ko','es'].indexOf(key)
+  const compact=new Map(controls.map(row=>[row[0],row[column]||row[1]]))
+  const ui=(name,n)=>compact.get(name)??t(name,n)
+  root.lang=document.documentElement.lang
+  const searchLabel=ui('搜尋題號、題名、日期或解法')
+  // The URL and filter always use the original category and exam date.
+  const categoryKey=value=>value==='排序'?'排序演算法':value
+  const categoryName=value=>key==='zh'?value:ui(categoryKey(value))
+  const position=n=>ui('第 {n} 題',n)
+  // Include all labels so a shared query still matches after switching languages.
+  const positionAliases=n=>variants('第 {n} 題').map(label=>label.replace('{n}',n))
   const records = []
+  const exactPositions = new Map()
   const original = []
   let date = ''
   for (let el=heading.nextElementSibling; el && !el.matches('h2,.tags,footer'); el=el.nextElementSibling) {
@@ -853,16 +1472,20 @@
       const a = li.querySelector('a[href]')
       if (!a) continue
       const path = new URL(a.href).pathname
-      const id = path.match(/^\/(?:en\/)?UVa-(\d+)-/i)?.[1]
+      const id = (site?.original(path) || path).match(/^\/UVa-(\d+)-/i)?.[1]
       if (!id) continue
       const title = a.textContent.trim().replace(/^UVa\s*\d+\s*[-–—]\s*/i,'')
       const topic = topics[id] || '未分類'
       const category = topic.split(' ')[0]
-      const detail = methods[id]
-      const display = en ? [categoryName(category),detail].filter(Boolean).join(' · ') : topic
+      const labels=positionAliases(number)
+      for(const label of labels) exactPositions.set(norm(label),number)
+      const detail=methods[id]
+      const names=localizedTechniques(detail)
+      const localized=techniqueColumn<0?detail:names.map(row=>row[techniqueColumn]).join(' · ')
+      const display=key==='zh'?topic:[categoryName(category),localized].filter(Boolean).join(' · ')
       records.push({date,number,id,title,path,topic:display,category,
-        methods:methodTerms(detail,categories[category]),
-        search:norm([date,'UVa',id,title,topic,'第'+number+'題',categories[category]||'','Q'+number,
+        methods:methodTerms(detail,variants(categoryKey(category))[1]),
+        search:norm([date,'UVa',id,title,topic,...labels,...variants(categoryKey(category)),...names.flat(),
           id==='798'?'Title Puzzle':''].join(' '))})
     }
   }
@@ -871,34 +1494,34 @@
   const dates = unique('date').sort().reverse()
   root.innerHTML = `
     <div class="cp-head">
-      <div><div class="cp-title"><svg viewBox="0 0 24 24" width="25" height="25" aria-hidden="true"><path d="M5 3h14v18H5zM8 8l1 1 2-2m2 1h3M8 13l1 1 2-2m2 1h3M8 17h8"/></svg>${ui('CPE 歷屆考題資料庫','CPE problem archive')}</div>
-        <div class="cp-sub">${dates.length} ${ui('場考試','exams')} · ${records.length} ${ui('筆紀錄','entries')} · ${unique('id').length} ${ui('篇題解','solutions')}<span class="cp-range">${dates.at(-1).slice(0,7)} – ${dates[0].slice(0,7)}</span></div></div>
-      <a href="#cpe介紹">${ui('看考試介紹','About the exam')} ↓</a>
+      <div><div class="cp-title"><svg viewBox="0 0 24 24" width="25" height="25" aria-hidden="true"><path d="M5 3h14v18H5zM8 8l1 1 2-2m2 1h3M8 13l1 1 2-2m2 1h3M8 17h8"/></svg>${ui('CPE 歷屆考題資料庫')}</div>
+        <div class="cp-sub">${dates.length} ${ui('場考試')} · ${records.length} ${ui('筆紀錄')} · ${unique('id').length} ${ui('篇題解')}<span class="cp-range">${dates.at(-1).slice(0,7)} – ${dates[0].slice(0,7)}</span></div></div>
+      <a href="#cpe介紹">${ui('看考試介紹')} ↓</a>
     </div>
     <div class="cp-bar">
       <label class="cp-search"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
-        <input type="search" aria-label="${searchLabel}" aria-describedby="cp-search-help" placeholder="${ui('題號、題名、日期或解法','ID, title, date or topic')}" autocomplete="off"></label>
-      <div class="cp-sub" id="cp-search-help">${ui('輸入 #100 可只看 UVa 100。','Type #100 to see only UVa 100.')}</div>
+        <input type="search" aria-label="${searchLabel}" aria-describedby="cp-search-help" placeholder="${ui('題號、題名、日期或解法')}" autocomplete="off"></label>
+      <div class="cp-sub" id="cp-search-help">${ui('輸入 #100 可只看 UVa 100。')}</div>
       <div class="cp-quick">
-        <button type="button" class="cp-toggle" aria-expanded="false" aria-controls="cp-advanced">${ui('進階篩選','Filters')}</button>
-        <button type="button" class="cp-jump" aria-controls="cp-results">${ui('跳到結果','Jump to results')} ↓</button>
+        <button type="button" class="cp-toggle" aria-expanded="false" aria-controls="cp-advanced">${ui('進階篩選')}</button>
+        <button type="button" class="cp-jump" aria-controls="cp-results">${ui('跳到結果')} ↓</button>
       </div>
       <div class="cp-selected" hidden></div>
       <div id="cp-advanced">
-        <div class="cp-pills" role="group" aria-label="${ui('年份篩選','Filter by year')}"></div>
-        <div class="cp-options"><span>${ui('題序（可複選，未勾選時顯示全部）','Question numbers · Leave all unchecked to see every question.')}</span><label class="cp-once"><input type="checkbox">${ui('相同題目只列一次','Hide duplicate problems')}</label></div>
-        <div class="cp-positions" role="group" aria-label="${ui('題序（可複選）','Question numbers within the exam')}"></div>
+        <div class="cp-pills" role="group" aria-label="${ui('年份篩選')}"></div>
+        <div class="cp-options"><span>${ui('題序（可複選，未勾選時顯示全部）')}</span><label class="cp-once"><input type="checkbox">${ui('相同題目只列一次')}</label></div>
+        <div class="cp-positions" role="group" aria-label="${ui('題序（可複選）')}"></div>
         <div class="cp-fields"></div>
       </div>
-      <div class="cp-tools"><strong role="status"></strong><button class="cp-reset" type="button">${ui('清除篩選','Clear filters')}</button>
-        <button class="cp-share" type="button" aria-label="${ui('複製篩選連結','Copy link to results')}">${ui('複製篩選連結','Copy link')}</button>
-        <label>${ui('排序','Sort')}<select aria-label="${ui('排序','Sort')}"><option>${ui('最新場次','Newest first')}</option><option>${ui('最早場次','Oldest first')}</option><option>${ui('題號由小到大','Lowest UVa number first')}</option></select></label>
+      <div class="cp-tools"><strong role="status"></strong><button class="cp-reset" type="button">${ui('清除篩選')}</button>
+        <button class="cp-share" type="button" aria-label="${ui('複製篩選連結')}">${ui('複製連結')}</button>
+        <label>${ui('排序')}<select aria-label="${ui('排序')}"><option>${ui('最新場次')}</option><option>${ui('最早場次')}</option><option>${ui('題號由小到大')}</option></select></label>
       </div>
     </div>
     <div class="cp-note" role="status"></div>
-    <input type="text" readonly hidden class="cp-copy" aria-label="${ui('篩選連結','Link to current results')}">
-    <div class="cp-results" id="cp-results" role="region" aria-label="${ui('題庫搜尋結果','Problem search results')}" tabindex="-1"></div>
-    <div class="cp-pages"><button type="button">${ui('上一頁','Previous')}</button><select aria-label="${ui('選擇頁碼','Select page')}"></select><button type="button">${ui('下一頁','Next')}</button></div>`
+    <input type="text" readonly hidden class="cp-copy" aria-label="${ui('篩選連結')}">
+    <div class="cp-results" id="cp-results" role="region" aria-label="${ui('題庫搜尋結果')}" tabindex="-1"></div>
+    <div class="cp-pages"><button type="button">${ui('上一頁')}</button><select aria-label="${ui('選擇頁碼')}"></select><button type="button">${ui('下一頁')}</button></div>`
   const $ = s => root.querySelector(s)
   const make = (name,text,cls) => {
     const e=document.createElement(name)
@@ -918,9 +1541,9 @@
     $('.cp-fields').append(l)
     return s
   }
-  const session=field(ui('考試場次','Exam date'),ui('全部場次','All dates'),dates)
-  const kind=field(ui('解題類型','Topic'),ui('全部類型','All topics'),unique('category').sort((a,b)=>
-    categoryName(a).localeCompare(categoryName(b),en?'en':'zh-TW')))
+  const session=field(ui('考試場次'),ui('全部場次'),dates)
+  const kind=field(ui('解題類型'),ui('全部類型'),unique('category').sort((a,b)=>
+    categoryName(a).localeCompare(categoryName(b),root.lang)))
   const boxes=unique('number').sort((a,b)=>a-b).map(n=>{
     const label=make('label','')
     const box=document.createElement('input')
@@ -1013,13 +1636,13 @@
     try{
       await navigator.clipboard.writeText(url.href)
       if(attempt!==copyAttempt)return
-      note.textContent=ui('已複製目前的篩選連結','Link to these results copied.')
+      note.textContent=ui('已複製目前的篩選連結')
     }catch{
       if(attempt!==copyAttempt)return
       copy.value=url.href
       copy.hidden=false
       copy.select()
-      note.textContent=ui('請複製下方連結','Copy the link below.')
+      note.textContent=ui('請複製下方連結')
     }
   }
   function clear(){
@@ -1039,11 +1662,11 @@
     const meta=make('div',r.date+' · '+position(r.number),'cp-meta')
     meta.prepend(make('span','UVa '+r.id,'cp-id'))
     const times=appearances.get(r.id)
-    if(times>1)meta.append(make('span',ui('歷年考過 '+times+' 次','Appeared on '+times+' exams'),'cp-repeat'))
+    if(times>1)meta.append(make('span',ui('歷年考過 {n} 次',times),'cp-repeat'))
     info.append(title,meta)
-    const link=make('a',ui('看題解','Solution')+' →','cp-link')
+    const link=make('a',ui('看題解')+' →','cp-link')
     link.href=r.path
-    link.setAttribute('aria-label',ui('查看 UVa '+r.id+' 題解','View UVa '+r.id+' solution'))
+    link.setAttribute('aria-label',ui('查看 UVa {n} 題解',r.id))
     line.append(info,make('span',r.topic,'cp-topic'),link)
     return line
   }
@@ -1060,11 +1683,12 @@
       abbreviation:word==='BIT'||/^(DP|BFS|DFS|LIS|LCS|MST|DSU|PQ|APSP|MITM|GCD|LCM|EGCD|KMP|RLE)$/i.test(word)
     }))
     const exact=text.match(/^(?:uva(?:\s*[-–—])?(?:\s*#)?|#)\s*(\d+)$/i)?.[1].replace(/^0+(?=\d)/,'')
+    const exactPosition=exactPositions.get(norm(text))
     const preferred=/^\d+$/.test(text)?text:null
     let matches=records.filter(r=>r.date.startsWith(year) && (!session.value||session.value===r.date)
       && (!selected.length||selected.includes(r.number))
       && (!kind.value||r.category===kind.value)
-      && (exact?r.id===exact:terms.every(({value,abbreviation})=>abbreviation&&r.methods
+      && (exact?r.id===exact:exactPosition?r.number===exactPosition:terms.every(({value,abbreviation})=>abbreviation&&r.methods
         ? r.methods.includes(' '+value+' ')
         : r.search.includes(value)||r.methods?.includes(' '+value))))
     matches.sort((a,b)=>{
@@ -1083,15 +1707,15 @@
     }
     const count=Math.ceil(matches.length/limit)
     const active=[session.value||year,selected.map(position).join(', '),categoryName(kind.value),
-      single&&ui('不重複','Unique problems')].filter(Boolean)
+      single&&ui('不重複')].filter(Boolean)
     summary.hidden=!active.length
-    summary.textContent=active.length?ui('已選 ','Selected ')+active.join(' · '):''
+    summary.textContent=active.length?ui('已選 ')+active.join(' · '):''
     page=Math.max(0,Math.min(page,count-1))
     $('.cp-tools strong').textContent=single?
-      matches.length+ui(' 題 · ',matches.length===1?' problem · ':' problems · ')+total+ui(' 筆',total===1?' entry':' entries'):
-      matches.length+' / '+records.length+ui(' 筆',' entries')
+      ui('{n} 題',matches.length)+' · '+ui('{n} 筆',total):
+      matches.length+' / '+ui('{n} 筆',records.length)
     $('.cp-results').replaceChildren(...matches.slice(page*limit,(page+1)*limit).map(row))
-    if (!matches.length) $('.cp-results').append(make('div',ui('找不到符合的題目，試試其他關鍵字或清除篩選。','No matching problems. Try a different search or clear the filters.'),'cp-empty'))
+    if (!matches.length) $('.cp-results').append(make('div',ui('找不到符合的題目，試試其他關鍵字或清除篩選。'),'cp-empty'))
     pager.hidden=count<2
     pager.firstElementChild.disabled=page===0
     pager.lastElementChild.disabled=page>=count-1
@@ -1125,8 +1749,8 @@
   }
   load()
   const archive=make('details','','cp-original')
-  archive.append(make('summary',ui('展開原始歷屆考題清單（'+records.length+' 筆）','Original problem list ('+records.length+' entries)')))
-  if(en)archive.firstElementChild.lang='en'
+  archive.append(make('summary',ui('展開原始歷屆考題清單（{n} 筆）',records.length)))
+  archive.firstElementChild.lang=root.lang
   original[0].before(archive)
   archive.append(...original)
   root.hidden=false

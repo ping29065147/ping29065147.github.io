@@ -1,22 +1,49 @@
-// Both languages share one Pagefind index. Rank the whole result set before
-// paging it, and only request the excerpts readers can currently see.
+// All editions share one Pagefind index. Rank and group articles before
+// paging so a single problem never fills the first screen with translations.
 ;(()=>{
   const trigger=document.querySelector('#rightNav .search')
   if(!trigger)return
-  const en=document.documentElement.lang==='en'
-  const text=en?{
-    title:'Search articles',close:'Close search',language:'Article language',
-    all:'All · English first',zh:'Traditional Chinese only',english:'English only',
-    placeholder:'Search by topic, title or problem number',loading:'Searching…',
-    count:n=>n===1?'1 result':n+' results',none:'No articles found. Try a different keyword or change the language filter.',
-    more:'Show more results',failed:'Could not load search results. Please try again.'
-  }:{
-    title:'搜尋文章',close:'關閉搜尋',language:'文章語言',
-    all:'全部 · 繁中優先',zh:'僅繁體中文',english:'僅英文',
-    placeholder:'輸入主題、文章標題或題號',loading:'搜尋中…',
-    count:n=>'找到 '+n+' 篇文章',none:'找不到符合的文章，請試試其他關鍵字或調整語言篩選。',
-    more:'顯示更多結果',failed:'目前無法載入搜尋結果，請稍後再試。'
+  const {current,locales}=window.PH_I18N
+  const byKey=new Map(locales.map(locale=>[locale.key,locale]))
+  const messages={
+    zh:{
+      title:'搜尋文章',close:'關閉搜尋',language:'文章語言',all:'全部 · 繁中優先',
+      placeholder:'輸入主題、文章標題或題號',loading:'搜尋中…',
+      count:n=>'找到 '+n+' 篇文章',none:'找不到符合的文章，請試試其他關鍵字或調整語言篩選。',
+      more:'顯示更多結果',failed:'目前無法載入搜尋結果，請稍後再試。'
+    },
+    en:{
+      title:'Search articles',close:'Close search',language:'Article language',all:'All · English first',
+      placeholder:'Search by topic, title or problem number',loading:'Searching…',
+      count:n=>n===1?'1 result':n+' results',none:'No articles found. Try a different keyword or change the language filter.',
+      more:'Show more results',failed:'Could not load search results. Please try again.'
+    },
+    'zh-cn':{
+      title:'搜索文章',close:'关闭搜索',language:'文章语言',all:'全部 · 简中优先',
+      placeholder:'输入主题、文章标题或题号',loading:'搜索中…',
+      count:n=>'找到 '+n+' 篇文章',none:'未找到相关文章，请尝试其他关键词或切换语言。',
+      more:'显示更多结果',failed:'暂时无法加载搜索结果，请稍后重试。'
+    },
+    ja:{
+      title:'記事を検索',close:'検索を閉じる',language:'記事の言語',all:'すべて · 日本語優先',
+      placeholder:'キーワード、記事名、問題番号で検索',loading:'検索中…',
+      count:n=>n+' 件の記事が見つかりました',none:'記事が見つかりません。キーワードや言語を変えてお試しください。',
+      more:'さらに表示',failed:'検索結果を読み込めませんでした。もう一度お試しください。'
+    },
+    ko:{
+      title:'글 검색',close:'검색 닫기',language:'글 언어',all:'전체 · 한국어 우선',
+      placeholder:'주제, 글 제목 또는 문제 번호로 검색',loading:'검색 중…',
+      count:n=>'검색 결과 '+n+'건',none:'검색 결과가 없습니다. 검색어나 언어를 바꿔 보세요.',
+      more:'결과 더 보기',failed:'검색 결과를 불러올 수 없습니다. 잠시 후 다시 시도해 주세요.'
+    },
+    es:{
+      title:'Buscar artículos',close:'Cerrar búsqueda',language:'Idioma de los artículos',all:'Todos · Español primero',
+      placeholder:'Tema, título o número de problema',loading:'Buscando…',
+      count:n=>n===1?'1 resultado':n+' resultados',none:'No se encontraron artículos. Prueba con otra palabra clave o cambia de idioma.',
+      more:'Mostrar más resultados',failed:'No se pudieron cargar los resultados. Inténtalo de nuevo.'
+    }
   }
+  const text=messages[current.key]||{...messages.en,all:'All · '+current.label+' first'}
   function problemQuery(term){
     // A title must have both a platform and a separator. Leave ordinary
     // queries like "2026-12", "100 days" and "UVa 100.5" alone.
@@ -39,29 +66,62 @@
       const separator=platform==='UVa'?' - ':'. '
       raw=platform+' '+id+(title?separator+title:'')
     }
-    // Match the shared zh-TW index's word boundaries on English pages, too.
-    if(en&&/\p{Script=Han}/u.test(raw)&&typeof Intl.Segmenter==='function'){
+    // Pagefind only applies word segmentation automatically on CJK pages
+    // whose browser locale requests it. A reader may search in any language.
+    if(!/^(zh|ja)(-|$)/i.test(current.lang)&&/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u.test(raw)&&typeof Intl.Segmenter==='function'){
       const words=new Intl.Segmenter('zh-TW',{granularity:'word'})
       return Array.from(words.segment(raw),word=>word.segment).join(' ')
     }
     return raw
   }
+  let editions
+  function editionMap(){
+    // Only the compact fragment ID map is fetched up front. Result snippets
+    // and their code blocks are fetched five at a time when actually shown.
+    if(!editions)editions=fetch('/pagefind/editions.json',{cache:'no-cache'})
+      .then(response=>response.ok?response.json():null)
+      .catch(()=>null)
+    return editions
+  }
   async function rankedResults(index,term,language){
-    const order=language?[language]:en?['en','zh']:['zh','en']
     // Keep the full title in both searches. A facet only promotes an exact
     // match already present in the full-text results for that language.
     const problem=problemQuery(term)
     const exact=problem?(problem.platform?[problem.platform.toLowerCase()]:['uva','leetcode']):[]
-    const groups=await Promise.all(order.map(async lang=>{
-      const query=key=>index.search(term,{filters:key?{Language:lang,Problem:key}:{Language:lang}})
-      const hits=await Promise.all([...exact.map(platform=>query(platform+'-'+problem.id)),query()])
+    const facets=[...exact.map(platform=>platform+'-'+problem.id),null]
+    const query=async lang=>Promise.all(facets.map(key=>{
+      const filters={}
+      if(lang)filters.Language=lang
+      if(key)filters.Problem=key
+      return index.search(term,{filters})
+    }))
+    function collect(groups,language,ids){
       const rows=new Map()
-      for(const group of hits){
-        for(const result of group.results)if(!rows.has(result.id))rows.set(result.id,{lang,result})
+      for(const {results} of groups){
+        const preferred=[],other=[]
+        for(const result of results){
+          const [id,lang]=ids?ids[result.id]:[result.id,language]
+          const bucket=lang===current.key?preferred:other
+          bucket.push({id,lang,result})
+        }
+        // Preserve Pagefind's relevance ranking inside each group.
+        for(const row of preferred.concat(other))if(!rows.has(row.id))rows.set(row.id,row)
       }
       return [...rows.values()]
-    }))
-    return groups.flat()
+    }
+    if(language)return collect(await query(language),language)
+    const [groups,ids]=await Promise.all([query(),editionMap()])
+    if(ids&&groups.every(group=>group.results.every(hit=>byKey.has(ids[hit.id]?.[1])))){
+      return collect(groups,null,ids)
+    }
+    // During deployment the index and map may be from different builds.
+    // Fall back to one matching language without guessing a result's URL.
+    editions=null
+    for(const locale of [current,...locales.filter(item=>item.key!==current.key)]){
+      const rows=collect(await query(locale.key),locale.key)
+      if(rows.length)return rows
+    }
+    return []
   }
   function resultPath(raw){
     const {pathname,hash}=new URL(raw,location.origin)
@@ -86,10 +146,11 @@
   }
   function render({lang,fragment}){
     const card=make('li')
-    card.lang=lang==='en'?'en':'zh-Hant'
+    const locale=byKey.get(lang)
+    card.lang=locale.lang
     const title=make('a',fragment.meta.title,'ps-title')
     title.href=resultPath(fragment.url)
-    const badge=make('span',lang==='en'?'English':'繁體中文','ps-language')
+    const badge=make('span',locale.label,'ps-language')
     card.append(badge,title,excerpt(fragment.excerpt))
     const sections=fragment.sub_results.filter(part=>part.url.includes('#')).slice(0,3)
     for(const part of sections){
@@ -119,8 +180,11 @@
     const filter=make('select')
     filter.setAttribute('aria-label',text.language)
     filter.add(new Option(text.all,''))
-    filter.add(new Option(text.zh,'zh'))
-    filter.add(new Option(text.english,'en'))
+    for(const locale of locales){
+      const option=new Option(locale.label,locale.key)
+      option.lang=locale.lang
+      filter.add(option)
+    }
     header.append(label,filter,close,input)
     const status=make('div',null,'ps-status')
     status.setAttribute('role','status')

@@ -5,9 +5,15 @@ async function initWaline(){
   const recent=document.querySelector('.rpost')
   if(!box&&!recent)return
   const serverURL=live?'https://pinghe-waline.pinghe-waline-preview.workers.dev':'http://127.0.0.1:8360'
+  const site=window.PH_I18N
   const en=document.documentElement.lang==='en'
-  const lang=en?'en-US':'zh-TW'
-  const ui=(zh,english)=>en?english:zh
+  const lang=en?'en-US':document.documentElement.lang
+  const ui=(zh,english)=>window.PH_UI?.variants(zh).length>1 ? window.PH_UI.t(zh) : (en?english:zh)
+  const oldGuide='/game/a-equals-b-en/'
+  function discussionPath(pathname){
+    const path=pathname.replace(/index\.html$/,'')
+    return path===oldGuide ? oldGuide : (site?.original(path) || path.replace(/^\/en\//,'/'))
+  }
   const note=document.createElement('p')
   note.className='waline-preview'
   note.textContent=live?ui('留言將公開顯示，請勿填寫私人資料。','Anyone can read your comment. Please keep personal information private.'):
@@ -36,9 +42,10 @@ async function initWaline(){
         for(const item of latest){
           const url=new URL(item.url,location.origin)
           if(url.origin!==location.origin)continue
-          if(en && !/^\/(?:en\/|game\/a-equals-b(?:-en)?\/)/.test(url.pathname)){
-            url.pathname='/en'+url.pathname
-          }
+          // Link to the locale only when it shares the same discussion.
+          const base=discussionPath(url.pathname)
+          const target=site?.localize(base,site.current.key)
+          url.pathname=target && discussionPath(target)===base ? target : base
           const li=document.createElement('li'),a=document.createElement('a')
           li.className='item'
           url.hash=String(item.objectId)
@@ -54,8 +61,8 @@ async function initWaline(){
     if(!box)return
     const el=document.createElement('div')
     box.append(el)
-    // An English interface over a Chinese post shares its discussion. A=B keeps both threads.
-    init({el,serverURL,lang,path:location.pathname.replace(/^\/en\//,'/').replace(/index\.html$/,''),
+    // Keep existing A=B threads separate. All other translations use the original post.
+    init({el,serverURL,lang,path:discussionPath(location.pathname),
       login:'disable',meta:['nick'],requiredMeta:['nick'],emoji:false,
       imageUploader:false,search:false,pageview:false,comment:false,reaction:false,like:false,noRss:true,
       wordLimit:1500,pageSize:10,dark:'html[data-theme="dark"]',
@@ -100,7 +107,7 @@ scheduleComments()
 const trigger=document.querySelector('#rightNav .search')
 if(trigger){
   trigger.setAttribute('role','button')
-  trigger.setAttribute('aria-label',document.documentElement.lang==='en'?'Search articles':'搜尋文章')
+  trigger.setAttribute('aria-label',window.PH_UI?.t('搜尋文章') || (document.documentElement.lang==='en'?'Search articles':'搜尋文章'))
   trigger.tabIndex=0
   trigger.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();trigger.click()}})
 }
@@ -153,8 +160,10 @@ if(trigger){
       window.gtag('event',name,params)
     }
   }
-  const problem=path=>path.match(/^\/(?:en\/)?uva-(\d+)-/i)?.[1]
-    || path.match(/^\/(?:en\/)?leetcode\/(LeetCode-\d+)-/i)?.[1]
+  function problem(path){
+    const source=window.PH_I18N?.original(path) || path.replace(/^\/en\//,'/')
+    return source.match(/^\/uva-(\d+)-/i)?.[1] || source.match(/^\/leetcode\/(LeetCode-\d+)-/i)?.[1]
+  }
   // Count the language actually visible on first reaching the switcher.
   // Initial selection and saved preferences are not manual switches.
   document.addEventListener('DOMContentLoaded',()=>{

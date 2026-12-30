@@ -84,9 +84,9 @@
 #cpe-db .cp-note{font-size:.8rem;color:var(--soft)}
 #cpe-db .cp-repeat{font-size:.78rem;color:var(--soft)}
 #cpe-db .cp-pills{margin:.65rem 0}
-html[lang=en] #cpe-db .cp-topic {max-width:15rem;overflow-wrap:anywhere}
+html:not([lang="zh-TW"]) #cpe-db .cp-topic {max-width:15rem;overflow-wrap:anywhere}
 @container (max-width:410px) {
-  html[lang=en] #cpe-db .cp-fields {grid-template-columns:minmax(0,1fr)}
+  html:not([lang="zh-TW"]) #cpe-db .cp-fields {grid-template-columns:minmax(0,1fr)}
 }
 @container (max-width:600px) {
   #cpe-db .cp-quick {display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.6rem}
@@ -105,8 +105,9 @@ html[lang=en] #cpe-db .cp-topic {max-width:15rem;overflow-wrap:anywhere}
 @container (max-width:460px) {
   #cpe-db .cp-range {display:block}
   #cpe-db .cp-range::before {content:none}
-  #cpe-db .cp-bar .cp-tools {display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 .4rem}
-  #cpe-db .cp-tools label {max-width:8.2rem;justify-self:end}
+  #cpe-db .cp-bar .cp-tools {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,auto);gap:0 .4rem}
+  #cpe-db .cp-tools label {max-width:min(8.2rem,100%);justify-self:end;margin-left:0}
+  #cpe-db .cp-tools select {max-width:100%}
   #cpe-db .cp-share {justify-self:start;text-align:left;padding-inline:0}
   #cpe-db .cp-reset {justify-self:end;padding-inline:0}
   #cpe-db .cp-quick button {padding-inline:.35rem}

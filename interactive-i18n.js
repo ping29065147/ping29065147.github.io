@@ -1,0 +1,163 @@
+// Use the original Traditional Chinese keys for filters, URLs and data. Column
+// order is independent of the order of languages in the navigation menu.
+;(function interactiveLabels(key,expose){
+  const keys=['zh','en','zh-cn','ja','ko','es']
+  if(typeof module==='object'&&module.exports&&!expose){
+    module.exports=locale=>interactiveLabels(locale,true)
+    return
+  }
+  if(!expose)key=window.PH_I18N?.current.key || (document.documentElement.lang==='en'?'en':'zh')
+  const column=keys.indexOf(key)
+  const rows=[
+    // Shared actions
+    ['精簡清單','List view','精简列表','リスト表示','목록 보기','Ver lista'],
+    ['切換卡片','Card view','卡片视图','カード表示','카드 보기','Ver tarjetas'],
+    ['清除篩選','Clear filters','清除筛选','絞り込みを解除','필터 초기화','Quitar filtros'],
+    ['排序','Sort','排序','並べ替え','정렬','Ordenar'],
+    ['最新場次','Newest first','最新场次','新しい順','최신순','Más recientes'],
+    ['最早場次','Oldest first','最早场次','古い順','오래된 순','Más antiguos'],
+    ['上一頁','Previous','上一页','前へ','이전','Anterior'],
+    ['下一頁','Next','下一页','次へ','다음','Siguiente'],
+    ['選擇頁碼','Select page','选择页码','ページを選択','페이지 선택','Elegir página'],
+    ['{n} 筆',['{n} entry','{n} entries'],'{n} 条','{n}件','{n}건',['{n} registro','{n} registros']],
+    ['未分類','Uncategorized','未分类','未分類','미분류','Sin categoría'],
+
+    // CPE archive
+    ['搜尋題號、題名、日期或解法','UVa number, title, date or topic','搜索题号、题名、日期或解法','問題番号、題名、日付、解法で検索','문제 번호, 제목, 날짜, 풀이로 검색','Número, título, fecha o tema'],
+    ['數學','Math','数学','数学','수학','Matemáticas'],
+    ['陣列','Arrays','数组','配列','배열','Arreglos'],
+    ['動態規劃','Dynamic programming','动态规划','動的計画法','동적 계획법','Programación dinámica'],
+    ['模擬','Simulation','模拟','シミュレーション','시뮬레이션','Simulación'],
+    ['資料結構','Data structures','数据结构','データ構造','자료 구조','Estructuras de datos'],
+    ['遞迴與搜尋','Recursion and search','递归与搜索','再帰と探索','재귀와 탐색','Recursión y búsqueda'],
+    ['貪心','Greedy','贪心','貪欲法','그리디','Algoritmos voraces'],
+    ['字串','Strings','字符串','文字列','문자열','Cadenas'],
+    ['枚舉','Enumeration','枚举','全探索','완전 탐색','Enumeración'],
+    ['排序演算法','Sorting','排序','ソート','정렬','Ordenamiento'],
+    ['圖論','Graph theory','图论','グラフ理論','그래프 이론','Teoría de grafos'],
+    ['幾何','Geometry','几何','幾何','기하','Geometría'],
+    ['遞迴','Recursion','递归','再帰','재귀','Recursión'],
+    ['搜尋','Search','搜索','探索','탐색','Búsqueda'],
+    ['第 {n} 題','Q{n}','第 {n} 题','第{n}問','{n}번','P{n}'],
+    ['CPE 歷屆考題資料庫','CPE problem archive','CPE 历年试题库','CPE 過去問データベース','CPE 기출문제 모음','Archivo de problemas del CPE'],
+    ['場考試','exams','场考试','回の試験','회 시험','exámenes'],
+    ['筆紀錄','entries','条记录','件の記録','개 기록','registros'],
+    ['篇題解','solutions','篇题解','件の解説','개 풀이','soluciones'],
+    ['看考試介紹','About the exam','查看考试介绍','試験について','시험 안내','Sobre el examen'],
+    ['輸入 #100 可只看 UVa 100。','Type #100 to see only UVa 100.','输入 #100 可只看 UVa 100。','#100 と入力すると UVa 100 のみ表示されます。','#100을 입력하면 UVa 100만 표시됩니다.','Escribe #100 para ver solo UVa 100.'],
+    ['年份篩選','Filter by year','按年份筛选','年で絞り込む','연도별 필터','Filtrar por año'],
+    ['題序（可複選，未勾選時顯示全部）','Question numbers · Leave all unchecked to see every question.','题序（可多选，不选则显示全部）','出題順（複数選択可。未選択ですべて表示）','출제 순서 (복수 선택 가능, 선택하지 않으면 전체 표시)','Posición en el examen · No marques ninguna para verlas todas.'],
+    ['相同題目只列一次','Hide duplicate problems','相同题目只列一次','重複する問題をまとめる','중복 문제 숨기기','Ocultar duplicados'],
+    ['題序（可複選）','Question numbers within the exam','题序（可多选）','出題順（複数選択可）','출제 순서 (복수 선택 가능)','Posiciones en el examen'],
+    ['複製篩選連結','Copy link to results','复制筛选链接','結果のリンクをコピー','결과 링크 복사','Copiar enlace a los resultados'],
+    ['題號由小到大','Lowest UVa number first','题号从小到大','問題番号の昇順','문제 번호순','Número UVa ascendente'],
+    ['篩選連結','Link to current results','筛选链接','検索結果へのリンク','현재 결과 링크','Enlace a los resultados'],
+    ['考試場次','Exam date','考试场次','試験日','시험 날짜','Fecha del examen'],
+    ['全部場次','All dates','全部场次','すべての日程','모든 날짜','Todas las fechas'],
+    ['解題類型','Topic','解题类型','解法の種類','풀이 유형','Tema'],
+    ['全部類型','All topics','全部类型','すべての解法','모든 유형','Todos los temas'],
+    ['已複製目前的篩選連結','Link to these results copied.','已复制当前筛选链接','結果のリンクをコピーしました。','현재 결과 링크를 복사했습니다.','Se ha copiado el enlace a los resultados.'],
+    ['請複製下方連結','Copy the link below.','请复制下方链接','以下のリンクをコピーしてください。','아래 링크를 복사하세요.','Copia el siguiente enlace.'],
+    ['歷年考過 {n} 次','Appeared on {n} exams','历年考过 {n} 次','過去に{n}回出題','총 {n}회 출제','Ha aparecido en {n} exámenes'],
+    ['看題解','Solution','看题解','解説を見る','풀이 보기','Solución'],
+    ['查看 UVa {n} 題解','View UVa {n} solution','查看 UVa {n} 题解','UVa {n} の解説を見る','UVa {n} 풀이 보기','Ver solución de UVa {n}'],
+    ['{n} 題',['{n} problem','{n} problems'],'{n} 题','{n}問','{n}문제',['{n} problema','{n} problemas']],
+    ['找不到符合的題目，試試其他關鍵字或清除篩選。','No matching problems. Try a different search or clear the filters.','找不到符合的题目，请更换关键词或清除筛选。','該当する問題はありません。キーワードを変えるか、絞り込みを解除してください。','일치하는 문제가 없습니다. 검색어를 바꾸거나 필터를 초기화하세요.','No hay problemas coincidentes. Cambia la búsqueda o quita los filtros.'],
+    ['展開原始歷屆考題清單（{n} 筆）','Original problem list ({n} entries)','展开原始历年试题列表（{n} 条）','元の過去問一覧を開く（{n}件）','기출문제 원본 목록 펼치기 ({n}건)','Lista original de problemas ({n} registros)'],
+    ['← 回到篩選結果','← Back to filtered results','← 返回筛选结果','← 絞り込み結果に戻る','← 필터링한 결과로 돌아가기','← Volver a los resultados filtrados'],
+
+    // LARP data values remain in the original language.
+    ['搜尋劇本、角色、地點或編號','Search by title, role, venue or ID','搜索剧本、角色、地点或编号','作品名、役名、会場、番号で検索','작품명, 배역, 장소, 번호로 검색','Título, personaje, lugar o número'],
+    ['情感本','Drama','情感本','ドラマ','감성극','Drama'],
+    ['推理本','Mystery','推理本','推理','추리','Misterio'],
+    ['恐怖本','Horror','恐怖本','ホラー','공포','Terror'],
+    ['機制陣營本','Strategy','机制阵营本','戦略・陣営','전략·진영','Estrategia'],
+    ['還原&其他本','Other','还原及其他本','再現・その他','재구성·기타','Otros'],
+    ['其他本','Other','其他本','その他','기타','Otros'],
+    ['全部','All','全部','すべて','전체','Todos'],
+    ['必玩','Must-play','必玩','必遊','강력 추천','Imprescindible'],
+    ['大推','Highly recommended','强烈推荐','イチオシ','적극 추천','Muy recomendable'],
+    ['推薦','Recommended','推荐','おすすめ','추천','Recomendado'],
+    ['普通','Average','一般','普通','보통','Regular'],
+    ['不推','Skip it','不推荐','おすすめしない','비추천','No lo recomiendo'],
+    ['燒掉','Burn it','烧掉','論外','최악','Para olvidar'],
+    ['人生角色','Role of a lifetime','人生角色','一生忘れない役','인생 배역','Papel de mi vida'],
+    ['很喜歡','Loved','很喜欢','大好き','매우 좋음','Me encantó'],
+    ['喜歡','Liked','喜欢','好き','좋음','Me gustó'],
+    ['不喜歡','Disliked','不喜欢','苦手','별로','No me gustó'],
+    ['未評分','Unrated','未评分','未評価','평가 없음','Sin valorar'],
+    ['有心得','Reviewed','有心得','感想あり','후기 있음','Con reseña'],
+    ['有售後','With letters','有售后','手紙あり','편지 있음','Con cartas'],
+    ['有重刷','Replayed','有重刷','再プレイあり','재플레이','Repetidas'],
+    ['編號由大到小','Newest first','编号从大到小','番号の降順','번호 내림차순','Número descendente'],
+    ['編號由小到大','Oldest first','编号从小到大','番号の昇順','번호 오름차순','Número ascendente'],
+    ['劇本評分高到低','Highest game rating','剧本评分从高到低','作品の評価順','작품 평점순','Mejor juego'],
+    ['角色評分高到低','Highest role rating','角色评分从高到低','役の評価順','배역 평점순','Mejor personaje'],
+    ['劇本','Game','剧本','作品','작품','Juego'],
+    ['角色','Role','角色','役','배역','Personaje'],
+    ['看心得','Review','看心得','感想を読む','후기 보기','Reseña'],
+    ['售後・有雷','Spoilers','售后・有剧透','ネタバレ','스포일러','Spoilers'],
+    ['角色與羈絆','Roles & bonds','角色与羁绊','役と絆','배역과 인연','Personajes y vínculos'],
+    ['CP','Pairings','CP','カップル','커플','Parejas'],
+    ['售後','Letters','售后','手紙','편지','Cartas'],
+    ['評分表','Ratings','评分表','評価表','평점표','Valoraciones'],
+    ['{n} 場',['{n} session','{n} sessions'],'{n} 场','{n}回','{n}회',['{n} partida','{n} partidas']],
+    ['↑ 回資料庫','↑ Back to database','↑ 返回数据库','↑ 一覧に戻る','↑ 목록으로 돌아가기','↑ Volver al catálogo'],
+    ['劇本殺資料庫','LARP database','剧本杀数据库','マーダーミステリーの記録','머더 미스터리 기록','Catálogo de rol en vivo'],
+    ['累計遊玩 ','','累计游玩 ','合計','총 ',''],
+    ['個劇名','titles','个剧名','作品','개 작품','títulos'],
+    ['篇排名心得','reviews','篇排名心得','件の感想','개 후기','reseñas'],
+    ['看排名與心得','Rankings & reviews','查看排名与心得','ランキングと感想','순위와 후기','Clasificación y reseñas'],
+    ['劇本類型','Genres','剧本类型','ジャンル','장르','Géneros'],
+    ['原始評分表','Original ratings table','原始评分表','元の評価表','원본 평점표','Tabla de valoraciones original'],
+    ['劇本排名分類','Rankings by genre','剧本排名分类','ジャンル別ランキング','장르별 순위','Clasificaciones por género'],
+    ['第{n}名','Rank {n}','第{n}名','第{n}位','{n}위','Puesto {n}'],
+    ['{n} 劇本殺心得','{n} review','{n} 剧本杀心得','{n} の感想','{n} 후기','Reseña de {n}'],
+    ['／',' / ','／','／',' / ',' / '],
+    ['心得','Review','心得','感想','후기','Reseña'],
+    ['收合','Close','收起','閉じる','닫기','Cerrar'],
+    ['收合心得 ↑','Close review ↑','收起心得 ↑','感想を閉じる ↑','후기 닫기 ↑','Cerrar reseña ↑'],
+    ['查看遊玩紀錄','View sessions','查看游玩记录','プレイ記録を見る','플레이 기록 보기','Ver partidas'],
+    ['查看售後・有雷','Letters · Spoilers','查看售后・有剧透','手紙を読む（ネタバレ）','편지 보기 · 스포일러','Cartas con spoilers'],
+    ['未標級','Unrated','未标级','ランクなし','등급 없음','Sin clasificar'],
+    ['收合名單','Show less','收起名单','閉じる','접기','Ver menos'],
+    ['顯示更多（+{n}）','Show more (+{n})','显示更多（+{n}）','さらに表示（+{n}）','더 보기 (+{n})','Ver más (+{n})'],
+    ['以下內容包含劇透，建議遊玩後閱讀。','These letters contain spoilers. Save them until after you’ve played.','以下内容包含剧透，建议游玩后阅读。','以下はネタバレを含みます。プレイ後にお読みください。','아래 내용에는 스포일러가 있습니다. 플레이 후에 읽어 주세요.','Estas cartas contienen spoilers. Léelas después de jugar.'],
+    ['{n} 篇 · 有雷',['{n} letter · Spoilers','{n} letters · Spoilers'],'{n} 篇 · 有剧透','手紙{n}通 · ネタバレ','편지 {n}개 · 스포일러',['{n} carta · Spoilers','{n} cartas · Spoilers']],
+    ['收起劇透','Hide spoiler','收起剧透','ネタバレを隠す','스포일러 숨기기','Ocultar spoiler'],
+    ['顯示劇透','Show spoiler','显示剧透','ネタバレを見る','스포일러 보기','Ver spoiler'],
+    ['劇本評分','Game rating','剧本评分','作品の評価','작품 평점','Valoración del juego'],
+    ['角色評分','Role rating','角色评分','役の評価','배역 평점','Valoración del personaje'],
+    ['全部評分','All ratings','全部评分','すべての評価','모든 평점','Todas'],
+    ['地點','Venue','地点','会場','장소','Lugar'],
+    ['全部地點','All venues','全部地点','すべての会場','모든 장소','Todos los lugares'],
+    ['紀錄篩選','Sessions','记录筛选','プレイ記録','기록 필터','Partidas'],
+    ['全部紀錄','All sessions','全部记录','すべての記録','모든 기록','Todas las partidas'],
+    ['共 ','','共 ','全','총 ',''],
+    [' · 符合 {n} 場',' · {n} matching',' · 符合 {n} 场',' · 該当{n}回',' · {n}회 일치',[' · {n} coincidencia',' · {n} coincidencias']],
+    ['展開{n}遊玩紀錄，','Expand {n}, ','展开{n}游玩记录，','{n}のプレイ記録を開く、','{n} 플레이 기록 펼치기, ','Mostrar partidas de {n}, '],
+    ['收合{n}遊玩紀錄，','Collapse {n}, ','收起{n}游玩记录，','{n}のプレイ記録を閉じる、','{n} 플레이 기록 접기, ','Ocultar partidas de {n}, '],
+    [' 本 · ',' titles · ',' 本 · ','作品 · ','개 작품 · ',' títulos · '],
+    ['沒有符合的紀錄，試試其他關鍵字或清除篩選。','No matches. Try a different search or clear the filters.','没有符合的记录，请更换关键词或清除筛选。','該当する記録はありません。キーワードを変えるか、絞り込みを解除してください。','일치하는 기록이 없습니다. 검색어를 바꾸거나 필터를 초기화하세요.','No hay coincidencias. Cambia la búsqueda o quita los filtros.'],
+    ['顯示全部 ×','Show all ×','显示全部 ×','すべて表示 ×','전체 보기 ×','Ver todo ×'],
+
+    // Comments and the search trigger. The strings are plain text.
+    ['搜尋文章','Search articles','搜索文章','記事を検索','게시글 검색','Buscar artículos'],
+    ['留言將公開顯示，請勿填寫私人資料。','Anyone can read your comment. Please keep personal information private.','留言将公开显示，请勿填写个人隐私信息。','コメントは公開されます。個人情報は入力しないでください。','댓글은 공개됩니다. 개인 정보를 입력하지 마세요.','Los comentarios son públicos. No incluyas datos personales.'],
+    ['最新留言','Recent comments','最新留言','最新のコメント','최근 댓글','Comentarios recientes'],
+    ['寫下想法或提問…','Share a thought or ask a question…','写下想法或提问…','感想や質問を書いてください…','의견이나 질문을 남겨 주세요…','Comparte una idea o haz una pregunta…'],
+    ['送出留言','Post comment','发布留言','コメントを投稿','댓글 등록','Publicar comentario'],
+    ['暱稱','Nickname','昵称','ニックネーム','닉네임','Apodo'],
+    ['留言服務暫時無法連線，請稍後再試。','Comments are temporarily unavailable. Please try again later.','留言服务暂时无法连接，请稍后再试。','現在コメントを利用できません。しばらくしてからもう一度お試しください。','지금은 댓글을 이용할 수 없습니다. 잠시 후 다시 시도해 주세요.','Los comentarios no están disponibles. Vuelve a intentarlo más tarde.']
+  ]
+  const labels=new Map(rows.map(row=>[row[0],row]))
+  const variants=source=>labels.get(source) || [source]
+  function t(source,value){
+    const row=variants(source)
+    const form=row[column] ?? row[1] ?? source
+    const text=Array.isArray(form)?form[value===1?0:1]:form
+    return value===undefined?text:text.replaceAll('{n}',()=>String(value))
+  }
+  if(expose)return {t,variants,key}
+  window.PH_UI={t,variants,key}
+})()

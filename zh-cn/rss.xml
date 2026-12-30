@@ -1,0 +1,3887 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Ping's notes (简体中文)</title>
+    <link>https://www.pinghenotes.com/zh-cn/</link>
+    <description>PingHe 的编程教程、竞赛题解和游戏攻略。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Thu, 24 Dec 2026 07:54:55 GMT</lastBuildDate>
+    <atom:link href="https://www.pinghenotes.com/zh-cn/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>UVa 10579 - Fibonacci Numbers</title>
+      <link>https://www.pinghenotes.com/zh-cn/UVa-10579-Fibonacci-Numbers/</link>
+      <description>UVa 10579 Fibonacci Numbers｜给你一个整数n，请你印出第n个费氏数，第一项跟第二项都是1，从第三项开始每一项都是前面两项相加。提供 C++、C、Java、Python 3 参考代码。</description>
+      <guid isPermaLink="true">https://www.pinghenotes.com/zh-cn/UVa-10579-Fibonacci-Numbers/</guid>
+      <pubDate>Thu, 24 Dec 2026 03:30:00 GMT</pubDate>
+      <content:encoded>
+        <![CDATA[<h2> 题目: <a href="https://onlinejudge.org/external/105/10579.pdf">UVa 10579 - Fibonacci Numbers</a></h2>
+<p><a href="https://cpe.mcu.edu.tw/cpe/test_data/2010-06-09">CPE 2010/06/09 第六题</a></p>
+<h2> 题目说明</h2>
+<p>给你一个整数<code>n</code>，请你印出第<code>n</code>个费氏数，第一项跟第二项都是<code>1</code>，从第三项开始每一项都是前面两项相加</p>
+<hr>
+<p><strong>输入：</strong><br>
+每行输入一个整数<code>n</code>，题目保证答案不会超过<code>1000</code>位，读到<code>EOF</code></p>
+<hr>
+<p><strong>输出：</strong><br>
+每笔印出一行完整的第<code>n</code>个费氏数</p>
+<h2> 解题方法</h2>
+<p>第一笔问第三项，<code>1 + 1 = 2</code>，这题也太简单了吧<br>
+再看一下第二笔，光是第<code>100</code>项就已经有<code>21</code>位了，连<code>long long</code>都放不下XD</p>
+<p>这题跟之前写过的 <a href="https://www.pinghenotes.com/zh-cn/UVa-495-Fibonacci-Freeze/">UVa 495 - Fibonacci Freeze</a> 很像，不过这次只要印数字，前面那一串英文就不用印了<br>
+还有题目最后面写的<code>1000</code>是答案的位数喔，如果数组只开到第<code>1000</code>项就不够了<br>
+把费氏数一路加下去，第<code>4782</code>项才第一次有<code>1000</code>位，到第<code>4787</code>项就有<code>1001</code>位了，所以算到第<code>4786</code>项就够了</p>
+<p><code>C++</code>跟<code>C</code>这边用二维数组来做大数加法，<code>f[i][0]</code>放第<code>i</code>项的个位数，<code>f[i][1]</code>放十位数，<code>len[i]</code>记录这一项有几位<br>
+拿第<code>17</code>项来看，前面两项是<code>610</code>跟<code>987</code></p>
+<ul>
+<li>个位数<code>0 + 7 = 7</code>，存<code>7</code></li>
+<li>十位数<code>1 + 8 = 9</code>，存<code>9</code></li>
+<li>百位数<code>6 + 9 = 15</code>，存<code>5</code>，进位<code>1</code></li>
+</ul>
+<p>这时候两个数字都加完了，还有一个<code>1</code>要放到千位数，位数也要记得加一，最后倒着印出来就是<code>1597</code><br>
+数组开在外面，还没用到的格子都是<code>0</code>，所以两个数字位数不一样也可以直接加</p>
+<p>假设第一笔问<code>100</code>，第二笔问<code>3</code>，第三笔又问<code>102</code>，难道要从头加三次吗<br>
+这边用<code>last</code>记录已经算到哪一项，算完第<code>100</code>项以后，第<code>3</code>项直接拿出来印就好了，最后一笔也只要再加两次<br>
+<code>Java</code>用<code>BigInteger</code>，<code>Python</code>直接加就可以了</p>
+<h2> 参考代码</h2>
+<div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
+
+using namespace std;
+
+unsigned char f[4787][1000];
+int len[4787];
+int main()
+{
+	ios::sync_with_stdio(false);
+	cout.tie(nullptr);
+	cin.tie(nullptr);
+
+	f[1][0] = 1;
+	len[0] = len[1] = 1;
+	int last = 1, n;
+	while (cin &gt;&gt; n)
+	{
+		while (last &lt; n)
+		{
+			int i = ++last, carry = 0;
+			len[i] = len[i - 1];
+			for (int j = 0; j &lt; len[i]; j++)
+			{
+				int x = f[i - 1][j] + f[i - 2][j] + carry;
+				f[i][j] = x % 10;
+				carry = x / 10;
+			}
+			if (carry)
+				f[i][len[i]++] = carry;
+		}
+		for (int i = len[n] - 1; i &gt;= 0; i--)
+			cout &lt;&lt; (int)f[n][i];
+		cout &lt;&lt; '\n';
+	}
+}</code></pre></div><div><strong>C</strong><pre><code>#include &lt;stdio.h&gt;
+
+unsigned char f[4787][1000];
+int len[4787];
+int main(void)
+{
+    f[1][0] = 1;
+    len[0] = len[1] = 1;
+    int last = 1, n;
+    while (scanf("%d", &amp;n) == 1)
+    {
+        while (last &lt; n)
+        {
+            int i = ++last, carry = 0;
+            len[i] = len[i - 1];
+            for (int j = 0; j &lt; len[i]; j++)
+            {
+                int x = f[i - 1][j] + f[i - 2][j] + carry;
+                f[i][j] = x % 10;
+                carry = x / 10;
+            }
+            if (carry)
+                f[i][len[i]++] = carry;
+        }
+        for (int i = len[n] - 1; i &gt;= 0; i--)
+            putchar('0' + f[n][i]);
+        putchar('\n');
+    }
+    return 0;
+}</code></pre></div><div><strong>Java</strong><pre><code>import java.math.BigInteger;
+import java.io.*;
+import java.util.*;
+
+public class Main
+{
+    public static void main(String[] args) throws IOException
+    {
+        Scanner sc = new Scanner(new BufferedInputStream(System.in));
+        BigInteger[] f = new BigInteger[4787];
+        f[0] = BigInteger.ZERO;
+        f[1] = BigInteger.ONE;
+        int last = 1;
+        while (sc.hasNextInt())
+        {
+            int n = sc.nextInt();
+            while (last &lt; n)
+            {
+                last++;
+                f[last] = f[last - 1].add(f[last - 2]);
+            }
+            System.out.println(f[n]);
+        }
+    }
+}</code></pre></div><div><strong>Python 3</strong><pre><code>import sys
+
+f = [0, 1]
+for line in sys.stdin:
+    if not line.strip():
+        continue
+    n = int(line)
+    while len(f) &lt;= n:
+        f.append(f[-1] + f[-2])
+    print(f[n])</code></pre></div></div>
+<p><a href="https://www.pinghenotes.com/zh-cn/cpp-tutorial/CPE-Collections/">回到 CPE 历届考题数据库</a></p>]]>
+      </content:encoded>
+    </item>
+    <item>
+      <title>UVa 166 - Making Change</title>
+      <link>https://www.pinghenotes.com/zh-cn/UVa-166-Making-Change/</link>
+      <description>UVa 166 Making Change｜买东西的时候你身上的零钱有限，老板的零钱有无限多，问付出去的硬币跟找回来的硬币加起来最少有几个。提供 C++、C、Java、Python 3 参考代码。</description>
+      <guid isPermaLink="true">https://www.pinghenotes.com/zh-cn/UVa-166-Making-Change/</guid>
+      <pubDate>Thu, 24 Dec 2026 02:21:09 GMT</pubDate>
+      <content:encoded>
+        <![CDATA[<h2> 题目: <a href="https://onlinejudge.org/external/1/166.pdf">UVa 166 - Making Change</a></h2>
+<p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/166.pdf">CPE 2012/09/25 第七题</a></p>
+<h2> 题目说明</h2>
+<p>买东西的时候你身上的零钱有限，老板的零钱有无限多，问付出去的硬币跟找回来的硬币加起来最少有几个</p>
+<hr>
+<p><strong>输入：</strong><br>
+每行先输入<code>5、10、20、50</code>分跟<code>1、2</code>元各有几个，再输入要付的金额，金额小于<code>5</code>元而且是<code>5</code>分的倍数，保证身上的钱够用，六个数量都是<code>0</code>就结束</p>
+<hr>
+<p><strong>输出：</strong><br>
+每笔印出最少的硬币数，靠右对齐占三格</p>
+<h2> 解题方法</h2>
+<p>第二笔要付<code>55</code>分，偏偏身上没有<code>50</code>分的硬币<br>
+拿<code>20 + 20 + 10 + 5</code>刚好要四个，拿一元给老板找<code>20 + 20 + 5</code>也是四个<br>
+那如果多拿一个<code>5</code>分给老板呢，付<code>1.05</code>元就只要找一个<code>50</code>分回来，加起来只要三个耶XD</p>
+<p>所以要把付多少钱跟找多少钱分开来看<br>
+我把所有金额都除以<code>5</code>分，这样六种面额就变成<code>1、2、4、10、20、40</code><br>
+<code>pay[j]</code>代表自己凑出<code>j</code>最少要几个，<code>change[j]</code>代表老板找<code>j</code>最少要几个，两边凑<code>0</code>都不用拿硬币，其他先放一个很大的数字</p>
+<p>拿到一个面额<code>v</code>的硬币，就看<code>pay[j - v] + 1</code>有没有比<code>pay[j]</code>小<br>
+自己的每一个硬币只能用一次，所以要从大往小跑，免得刚更新完<code>pay[v]</code>又拿同一个去更新<code>pay[2v]</code><br>
+老板就没有这个问题了，每种面额从小往大跑一次就可以一直拿</p>
+<p>最后从商品的价钱<code>price</code>试到身上所有的钱，取<code>pay[j] + change[j - price]</code>最小的就是答案<br>
+读小数转整数的时候记得四舍五入，不然少掉一块可就麻烦了</p>
+<h2> 参考代码</h2>
+<div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
+#include &lt;vector&gt;
+#include &lt;iomanip&gt;
+
+using namespace std;
+
+int main()
+{
+	ios::sync_with_stdio(false);
+	cout.tie(nullptr);
+	cin.tie(nullptr);
+
+	int coin[] = {1, 2, 4, 10, 20, 40}, cnt[6];
+	while (cin &gt;&gt; cnt[0])
+	{
+		int total = 0;
+		for (int i = 0; i &lt; 6; i++)
+		{
+			if (i)
+				cin &gt;&gt; cnt[i];
+			total += coin[i] * cnt[i];
+		}
+		if (!total)
+			break;
+		double money;
+		cin &gt;&gt; money;
+		int price = (int)(money * 20 + 0.5);
+		vector&lt;int&gt; pay(total + 1), change(total + 1);
+		pay[0] = change[0] = 0;
+		for (int j = 1; j &lt;= total; j++)
+			pay[j] = change[j] = 100000000;
+		for (int i = 0; i &lt; 6; i++)
+		{
+			int v = coin[i];
+			for (int k = 0; k &lt; cnt[i]; k++)
+				for (int j = total; j &gt;= v; j--)
+					if (pay[j - v] + 1 &lt; pay[j])
+						pay[j] = pay[j - v] + 1;
+			for (int j = v; j &lt;= total; j++)
+				if (change[j - v] + 1 &lt; change[j])
+					change[j] = change[j - v] + 1;
+		}
+		int ans = 100000000;
+		for (int j = price; j &lt;= total; j++)
+			if (pay[j] + change[j - price] &lt; ans)
+				ans = pay[j] + change[j - price];
+		cout &lt;&lt; setw(3) &lt;&lt; ans &lt;&lt; '\n';
+	}
+}</code></pre></div><div><strong>C</strong><pre><code>#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+
+int main(void)
+{
+    int coin[] = {1, 2, 4, 10, 20, 40}, cnt[6];
+    while (scanf("%d", &amp;cnt[0]) == 1)
+    {
+        int total = 0;
+        for (int i = 0; i &lt; 6; i++)
+        {
+            if (i)
+                scanf("%d", &amp;cnt[i]);
+            total += coin[i] * cnt[i];
+        }
+        if (!total)
+            break;
+        double money;
+        scanf("%lf", &amp;money);
+        int price = (int)(money * 20 + 0.5);
+        int *pay = malloc((total + 1) * sizeof(int)),
+            *change = malloc((total + 1) * sizeof(int));
+        pay[0] = change[0] = 0;
+        for (int j = 1; j &lt;= total; j++)
+            pay[j] = change[j] = 100000000;
+        for (int i = 0; i &lt; 6; i++)
+        {
+            int v = coin[i];
+            for (int k = 0; k &lt; cnt[i]; k++)
+                for (int j = total; j &gt;= v; j--)
+                    if (pay[j - v] + 1 &lt; pay[j])
+                        pay[j] = pay[j - v] + 1;
+            for (int j = v; j &lt;= total; j++)
+                if (change[j - v] + 1 &lt; change[j])
+                    change[j] = change[j - v] + 1;
+        }
+        int ans = 100000000;
+        for (int j = price; j &lt;= total; j++)
+            if (pay[j] + change[j - price] &lt; ans)
+                ans = pay[j] + change[j - price];
+        printf("%3d\n", ans);
+        free(pay);
+        free(change);
+    }
+    return 0;
+}</code></pre></div><div><strong>Java</strong><pre><code>import java.io.*;
+import java.util.*;
+
+public class Main
+{
+    public static void main(String[] args) throws IOException
+    {
+        Scanner sc = new Scanner(new BufferedInputStream(System.in));
+        sc.useLocale(Locale.US);
+        int[] coin = {1, 2, 4, 10, 20, 40}, cnt = new int[6];
+        while (sc.hasNextInt())
+        {
+            int total = 0;
+            for (int i = 0; i &lt; 6; i++)
+            {
+                cnt[i] = sc.nextInt();
+                total += coin[i] * cnt[i];
+            }
+            if (total == 0)
+                break;
+            int price = (int)Math.round(sc.nextDouble() * 20);
+            int[] pay = new int[total + 1], change = new int[total + 1];
+            pay[0] = change[0] = 0;
+            for (int j = 1; j &lt;= total; j++)
+                pay[j] = change[j] = 100000000;
+            for (int i = 0; i &lt; 6; i++)
+            {
+                int v = coin[i];
+                for (int k = 0; k &lt; cnt[i]; k++)
+                    for (int j = total; j &gt;= v; j--)
+                        if (pay[j - v] + 1 &lt; pay[j])
+                            pay[j] = pay[j - v] + 1;
+                for (int j = v; j &lt;= total; j++)
+                    if (change[j - v] + 1 &lt; change[j])
+                        change[j] = change[j - v] + 1;
+            }
+            int ans = 100000000;
+            for (int j = price; j &lt;= total; j++)
+                if (pay[j] + change[j - price] &lt; ans)
+                    ans = pay[j] + change[j - price];
+            System.out.printf("%3d%n", ans);
+        }
+    }
+}</code></pre></div><div><strong>Python 3</strong><pre><code>import sys
+
+coin = [1, 2, 4, 10, 20, 40]
+for line in sys.stdin:
+    data = line.split()
+    if not data:
+        continue
+    cnt = list(map(int, data[:6]))
+    total = sum(v * k for v, k in zip(coin, cnt))
+    if total == 0:
+        break
+    price = round(float(data[6]) * 20)
+    pay = [0] + [total + 1] * total
+    change = pay.copy()
+    for v, k in zip(coin, cnt):
+        for _ in range(k):
+            for j in range(total, v - 1, -1):
+                pay[j] = min(pay[j], pay[j - v] + 1)
+        for j in range(v, total + 1):
+            change[j] = min(change[j], change[j - v] + 1)
+
+    ans = min(pay[j] + change[j - price] for j in range(price, total + 1))
+    print(f'{ans:3d}')</code></pre></div></div>
+<p><a href="https://www.pinghenotes.com/zh-cn/cpp-tutorial/CPE-Collections/">回到 CPE 历届考题数据库</a></p>]]>
+      </content:encoded>
+    </item>
+    <item>
+      <title>UVa 10700 - Camel trading</title>
+      <link>https://www.pinghenotes.com/zh-cn/UVa-10700-Camel-trading/</link>
+      <description>UVa 10700 Camel trading｜给你一个只有加法跟乘法的算式，可以自己加括号决定运算顺序，问算出来最大跟最小分别是多少。提供 C++、C、Java、Python 3 参考代码。</description>
+      <guid isPermaLink="true">https://www.pinghenotes.com/zh-cn/UVa-10700-Camel-trading/</guid>
+      <pubDate>Thu, 24 Dec 2026 02:21:08 GMT</pubDate>
+      <content:encoded>
+        <![CDATA[<h2> 题目: <a href="https://onlinejudge.org/external/107/10700.pdf">UVa 10700 - Camel trading</a></h2>
+<p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/10700.pdf">CPE 2012/05/29 第六题</a></p>
+<h2> 题目说明</h2>
+<p>给你一个只有加法跟乘法的算式，可以自己加括号决定运算顺序，问算出来最大跟最小分别是多少</p>
+<hr>
+<p><strong>输入：</strong><br>
+第一行有<code>T</code>笔测资，接着每行一个算式，最多有<code>12</code>个数字，每个数字介于<code>1</code>到<code>20</code>之间</p>
+<hr>
+<p><strong>输出：</strong><br>
+按照<code>The maximum and minimum are 81 and 30.</code>的格式输出，最后有一个句点</p>
+<h2> 解题方法</h2>
+<p>第一笔是<code>1+2*3*4+5</code><br>
+照平常的先乘除后加减去算就是<code>1 + 24 + 5 = 30</code><br>
+那如果先加呢，变成<code>(1 + 2) × 3 × (4 + 5) = 81</code></p>
+<p>为什么先加会比较大，拿<code>a + b × c</code>来看看<br>
+把<code>a + b</code>先算就会变成<code>a × c + b × c</code>，等于把原本的<code>a</code>多乘了一个<code>c</code><br>
+因为题目给的数字最小就是<code>1</code>，算出来的每一段也都至少是<code>1</code>，所以这样做只会变大或一样大<br>
+加法在右边也是一样的道理，一直把加法移到乘法前面就会得到最大值，反过来就是最小值了</p>
+<p>所以我就一次算两个答案，<code>sum</code>一路加到遇到乘号就乘进<code>high</code>，<code>product</code>一路乘到遇到加号就加进<code>low</code><br>
+最后一段后面没有操作符，记得两边都要算进去，还有<code>20</code>连乘十二次会超过<code>int</code>喔</p>
+<h2> 参考代码</h2>
+<div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
+#include &lt;string&gt;
+
+using namespace std;
+
+int main()
+{
+	ios::sync_with_stdio(false);
+	cout.tie(nullptr);
+	cin.tie(nullptr);
+
+	int T;
+	cin &gt;&gt; T;
+	while (T--)
+	{
+		string s;
+		cin &gt;&gt; s;
+		long long high = 1, low = 0, sum = 0, product = 1, x = 0;
+		for (int i = 0;; i++)
+		{
+			char c = s[i];
+			if (c &gt;= '0' &amp;&amp; c &lt;= '9')
+			{
+				x = x * 10 + c - '0';
+				continue;
+			}
+			sum += x;
+			product *= x;
+			x = 0;
+			if (c != '+')
+			{
+				high *= sum;
+				sum = 0;
+			}
+			if (c != '*')
+			{
+				low += product;
+				product = 1;
+			}
+			if (c == 0)
+				break;
+		}
+		cout &lt;&lt; "The maximum and minimum are " &lt;&lt; high &lt;&lt; " and " &lt;&lt; low &lt;&lt; ".\n";
+	}
+}</code></pre></div><div><strong>C</strong><pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    int T;
+    scanf("%d", &amp;T);
+    while (T--)
+    {
+        char s[50];
+        scanf("%49s", s);
+        long long high = 1, low = 0, sum = 0, product = 1, x = 0;
+        for (int i = 0;; i++)
+        {
+            char c = s[i];
+            if (c &gt;= '0' &amp;&amp; c &lt;= '9')
+            {
+                x = x * 10 + c - '0';
+                continue;
+            }
+            sum += x;
+            product *= x;
+            x = 0;
+            if (c != '+')
+            {
+                high *= sum;
+                sum = 0;
+            }
+            if (c != '*')
+            {
+                low += product;
+                product = 1;
+            }
+            if (c == 0)
+                break;
+        }
+        printf("The maximum and minimum are %lld and %lld.\n", high, low);
+    }
+    return 0;
+}</code></pre></div><div><strong>Java</strong><pre><code>import java.io.*;
+import java.util.*;
+
+public class Main
+{
+    public static void main(String[] args) throws IOException
+    {
+        Scanner sc = new Scanner(new BufferedInputStream(System.in));
+        int T = sc.nextInt();
+        while (T-- &gt; 0)
+        {
+            String s = sc.next();
+            long high = 1, low = 0, sum = 0, product = 1, x = 0;
+            for (int i = 0;; i++)
+            {
+                char c = i == s.length() ? 0 : s.charAt(i);
+                if (c &gt;= '0' &amp;&amp; c &lt;= '9')
+                {
+                    x = x * 10 + c - '0';
+                    continue;
+                }
+                sum += x;
+                product *= x;
+                x = 0;
+                if (c != '+')
+                {
+                    high *= sum;
+                    sum = 0;
+                }
+                if (c != '*')
+                {
+                    low += product;
+                    product = 1;
+                }
+                if (c == 0)
+                    break;
+            }
+            System.out.println("The maximum and minimum are " + high + " and " + low +
+                               ".");
+        }
+    }
+}</code></pre></div><div><strong>Python 3</strong><pre><code>import sys
+from math import prod
+
+t = int(sys.stdin.readline())
+for _ in range(t):
+    s = sys.stdin.readline().strip()
+    high = prod(sum(map(int, part.split('+'))) for part in s.split('*'))
+    low = sum(prod(map(int, part.split('*'))) for part in s.split('+'))
+    print(f'The maximum and minimum are {high} and {low}.')</code></pre></div></div>
+<p><a href="https://www.pinghenotes.com/zh-cn/cpp-tutorial/CPE-Collections/">回到 CPE 历届考题数据库</a></p>]]>
+      </content:encoded>
+    </item>
+    <item>
+      <title>UVa 10404 - Bachet's Game</title>
+      <link>https://www.pinghenotes.com/zh-cn/UVa-10404-Bachets-Game/</link>
+      <description>UVa 10404 Bachet's Game｜桌上有n颗石头，Stan跟Ollie轮流拿，Stan先拿，每次只能拿题目指定的数量，拿走最后一颗的人赢，问两个人都很聪明的话谁会赢。提供 C++、C、Java、Python 3 参考代码。</description>
+      <guid isPermaLink="true">https://www.pinghenotes.com/zh-cn/UVa-10404-Bachets-Game/</guid>
+      <pubDate>Thu, 24 Dec 2026 02:21:07 GMT</pubDate>
+      <content:encoded>
+        <![CDATA[<h2> 题目: <a href="https://onlinejudge.org/external/104/10404.pdf">UVa 10404 - Bachet's Game</a></h2>
+<p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/10404.pdf">CPE 2012/05/29 第七题</a></p>
+<h2> 题目说明</h2>
+<p>桌上有<code>n</code>颗石头，<code>Stan</code>跟<code>Ollie</code>轮流拿，<code>Stan</code>先拿，每次只能拿题目指定的数量，拿走最后一颗的人赢，问两个人都很聪明的话谁会赢</p>
+<hr>
+<p><strong>输入：</strong><br>
+每行先给石头数量<code>n &lt;= 1000000</code>跟可以拿的种类数<code>m &lt;= 10</code>，接着有<code>m</code>个正整数代表一次可以拿几颗，里面一定有<code>1</code>，读到<code>EOF</code></p>
+<hr>
+<p><strong>输出：</strong><br>
+每笔印出<code>Stan wins</code>或是<code>Ollie wins</code></p>
+<h2> 解题方法</h2>
+<p>假设跟范例一样，每次可以拿<code>1、3、8</code>颗<br>
+剩一颗的时候拿走就赢了，剩两颗就很可怜，只能拿一颗，剩下那颗刚好送给对方XD<br>
+剩三颗可以直接拿完，剩四颗不管拿一颗还是三颗，对方都可以一次拿完，所以剩四颗也会输</p>
+<p>其实不用分现在轮到谁拿，用<code>win[i]</code>表示剩下<code>i</code>颗的时候，现在要拿的人能不能赢就好了<br>
+<code>win[0]</code>是输，因为最后一颗已经被对方拿走了</p>
+<p>接着从一颗开始往上算，把每种拿法<code>a[j]</code>都试一次，当然不能拿超过桌上有的数量<br>
+只要有一种拿完以后<code>win[i - a[j]]</code>是输的，就把这个局面留给对方，自己一定会赢<br>
+全部试完都找不到就只能认输了，最后看<code>win[n]</code>就知道先手的<code>Stan</code>会不会赢，时间复杂度<code>O(nm)</code></p>
+<h2> 参考代码</h2>
+<div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
+#include &lt;vector&gt;
+
+using namespace std;
+
+int main()
+{
+	ios::sync_with_stdio(false);
+	cout.tie(nullptr);
+	cin.tie(nullptr);
+
+	int n, m, a[10];
+	while (cin &gt;&gt; n &gt;&gt; m)
+	{
+		for (int i = 0; i &lt; m; i++)
+			cin &gt;&gt; a[i];
+		vector&lt;char&gt; win(n + 1);
+		for (int i = 1; i &lt;= n; i++)
+		{
+			win[i] = 0;
+			for (int j = 0; j &lt; m; j++)
+				if (a[j] &lt;= i &amp;&amp; !win[i - a[j]])
+				{
+					win[i] = 1;
+					break;
+				}
+		}
+		cout &lt;&lt; (win[n] ? "Stan wins" : "Ollie wins") &lt;&lt; '\n';
+	}
+}</code></pre></div><div><strong>C</strong><pre><code>#include &lt;stdio.h&gt;
+
+char win[1000001];
+int main(void)
+{
+    int n, m, a[10];
+    while (scanf("%d%d", &amp;n, &amp;m) == 2)
+    {
+        for (int i = 0; i &lt; m; i++)
+            scanf("%d", &amp;a[i]);
+        for (int i = 1; i &lt;= n; i++)
+        {
+            win[i] = 0;
+            for (int j = 0; j &lt; m; j++)
+                if (a[j] &lt;= i &amp;&amp; !win[i - a[j]])
+                {
+                    win[i] = 1;
+                    break;
+                }
+        }
+        puts(win[n] ? "Stan wins" : "Ollie wins");
+    }
+    return 0;
+}</code></pre></div><div><strong>Java</strong><pre><code>import java.io.*;
+import java.util.*;
+
+public class Main
+{
+    public static void main(String[] args) throws IOException
+    {
+        Scanner sc = new Scanner(new BufferedInputStream(System.in));
+        while (sc.hasNextInt())
+        {
+            int n = sc.nextInt(), m = sc.nextInt();
+            int[] a = new int[m];
+            for (int i = 0; i &lt; m; i++)
+                a[i] = sc.nextInt();
+            boolean[] win = new boolean[n + 1];
+            for (int i = 1; i &lt;= n; i++)
+            {
+                for (int j = 0; j &lt; m; j++)
+                    if (a[j] &lt;= i &amp;&amp; !win[i - a[j]])
+                    {
+                        win[i] = true;
+                        break;
+                    }
+            }
+            System.out.println(win[n] ? "Stan wins" : "Ollie wins");
+        }
+    }
+}</code></pre></div><div><strong>Python 3</strong><pre><code>import sys
+
+for line in sys.stdin:
+    if not line.strip():
+        continue
+    n, m, *moves = map(int, line.split())
+    win = bytearray(n + 1)
+    for i in range(1, n + 1):
+        for v in moves:
+            if v &lt;= i and not win[i - v]:
+                win[i] = 1
+                break
+    print('Stan wins' if win[n] else 'Ollie wins')</code></pre></div></div>
+<p><a href="https://www.pinghenotes.com/zh-cn/cpp-tutorial/CPE-Collections/">回到 CPE 历届考题数据库</a></p>]]>
+      </content:encoded>
+    </item>
+    <item>
+      <title>UVa 10042 - Smith Numbers</title>
+      <link>https://www.pinghenotes.com/zh-cn/UVa-10042-Smith-Numbers/</link>
+      <description>UVa 10042 Smith Numbers｜一个合数的各位数字和如果刚好等于它所有质因数的各位数字和，就叫做Smith Number，给你一个正整数，找出比它大的第一个Smith Number。提供 C++、C、Java、Python 3 参考代码。</description>
+      <guid isPermaLink="true">https://www.pinghenotes.com/zh-cn/UVa-10042-Smith-Numbers/</guid>
+      <pubDate>Thu, 24 Dec 2026 02:21:06 GMT</pubDate>
+      <content:encoded>
+        <![CDATA[<h2> 题目: <a href="https://onlinejudge.org/external/100/10042.pdf">UVa 10042 - Smith Numbers</a></h2>
+<p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/10042.pdf">CPE 2012/03/27 第六题</a></p>
+<h2> 题目说明</h2>
+<p>一个合数的各位数字和如果刚好等于它所有质因数的各位数字和，就叫做<code>Smith Number</code>，给你一个正整数，找出比它大的第一个<code>Smith Number</code></p>
+<hr>
+<p><strong>输入：</strong><br>
+第一行有<code>T</code>笔测资，每笔输入一个小于<code>10^9</code>的正整数<code>n</code></p>
+<hr>
+<p><strong>输出：</strong><br>
+每笔印出严格大于<code>n</code>的最小<code>Smith Number</code></p>
+<h2> 解题方法</h2>
+<p>拿<code>22</code>来看，<code>2 + 2 = 4</code>，质因数分解是<code>2 × 11</code>，所以另一边是<code>2 + 1 + 1 = 4</code><br>
+要注意<code>11</code>还要再拆成两个<code>1</code>，直接算<code>2 + 11</code>就错了</p>
+<p>再看<code>4 = 2 × 2</code>，两个<code>2</code>都要算，所以<code>4</code>也是<br>
+那<code>13</code>呢，左右两边都是<code>1 + 3</code>，这样每个质数都符合了吧XD<br>
+题目有特别说质数不算，所以要把它排除掉</p>
+<p>从<code>n + 1</code>开始一个一个试，先拷贝一份到<code>x</code>，从<code>2</code>开始只要除得尽就一直除，每除一次就加一次这个因数的各位数字和<br>
+试到<code>i × i &gt; x</code>就可以停了，因为剩下的<code>x</code>如果还是合数，一定有一个因数不超过它的平方根<br>
+如果<code>x</code>跟原本的数字一样，表示刚刚一次都没除到，直接跳过，否则剩下的<code>x</code>大于<code>1</code>也要记得算进去喔</p>
+<h2> 参考代码</h2>
+<div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
+
+using namespace std;
+
+int digit(int n)
+{
+	int sum = 0;
+	while (n)
+	{
+		sum += n % 10;
+		n /= 10;
+	}
+	return sum;
+}
+int smith(int n)
+{
+	int x = n, sum = 0;
+	for (int i = 2; i &lt;= x / i; i++)
+		while (x % i == 0)
+		{
+			sum += digit(i);
+			x /= i;
+		}
+	if (x == n)
+		return 0;
+	if (x &gt; 1)
+		sum += digit(x);
+	return sum == digit(n);
+}
+int main()
+{
+	ios::sync_with_stdio(false);
+	cout.tie(nullptr);
+	cin.tie(nullptr);
+
+	int T, n;
+	cin &gt;&gt; T;
+	while (T--)
+	{
+		cin &gt;&gt; n;
+		do
+		{
+			n++;
+		} while (!smith(n));
+		cout &lt;&lt; n &lt;&lt; '\n';
+	}
+}</code></pre></div><div><strong>C</strong><pre><code>#include &lt;stdio.h&gt;
+
+int digit(int n)
+{
+    int sum = 0;
+    while (n)
+    {
+        sum += n % 10;
+        n /= 10;
+    }
+    return sum;
+}
+int smith(int n)
+{
+    int x = n, sum = 0;
+    for (int i = 2; i &lt;= x / i; i++)
+        while (x % i == 0)
+        {
+            sum += digit(i);
+            x /= i;
+        }
+    if (x == n)
+        return 0;
+    if (x &gt; 1)
+        sum += digit(x);
+    return sum == digit(n);
+}
+int main(void)
+{
+    int T, n;
+    scanf("%d", &amp;T);
+    while (T--)
+    {
+        scanf("%d", &amp;n);
+        do
+        {
+            n++;
+        } while (!smith(n));
+        printf("%d\n", n);
+    }
+    return 0;
+}</code></pre></div><div><strong>Java</strong><pre><code>import java.io.*;
+import java.util.*;
+
+public class Main
+{
+    static int digit(int n)
+    {
+        int sum = 0;
+        while (n &gt; 0)
+        {
+            sum += n % 10;
+            n /= 10;
+        }
+        return sum;
+    }
+    static boolean smith(int n)
+    {
+        int x = n, sum = 0;
+        for (int i = 2; i &lt;= x / i; i++)
+            while (x % i == 0)
+            {
+                sum += digit(i);
+                x /= i;
+            }
+        if (x == n)
+            return false;
+        if (x &gt; 1)
+            sum += digit(x);
+        return sum == digit(n);
+    }
+    public static void main(String[] args) throws IOException
+    {
+        Scanner sc = new Scanner(new BufferedInputStream(System.in));
+        int T = sc.nextInt();
+        while (T-- &gt; 0)
+        {
+            int n = sc.nextInt();
+            do
+            {
+                n++;
+            } while (!smith(n));
+            System.out.println(n);
+        }
+    }
+}</code></pre></div><div><strong>Python 3</strong><pre><code>def digit(n):
+    return sum(map(int, str(n)))
+
+def smith(n):
+    x, total, i = n, 0, 2
+    while i * i &lt;= x:
+        while x % i == 0:
+            total += digit(i)
+            x //= i
+        i += 1
+    if x == n:
+        return False
+    if x &gt; 1:
+        total += digit(x)
+    return total == digit(n)
+
+for _ in range(int(input())):
+    n = int(input()) + 1
+    while not smith(n):
+        n += 1
+    print(n)</code></pre></div></div>
+<p><a href="https://www.pinghenotes.com/zh-cn/cpp-tutorial/CPE-Collections/">回到 CPE 历届考题数据库</a></p>]]>
+      </content:encoded>
+    </item>
+    <item>
+      <title>UVa 719 - Glass Beads</title>
+      <link>https://www.pinghenotes.com/zh-cn/UVa-719-Glass-Beads/</link>
+      <description>UVa 719 Glass Beads｜一条项链上的每颗珠子都用一个小写英文字母表示，选一颗当开头，照原本的方向绕一圈，问从第几颗开始得到的字符串字典序最小。提供 C++、C、Java、Python 3 参考代码。</description>
+      <guid isPermaLink="true">https://www.pinghenotes.com/zh-cn/UVa-719-Glass-Beads/</guid>
+      <pubDate>Thu, 24 Dec 2026 02:21:05 GMT</pubDate>
+      <content:encoded>
+        <![CDATA[<h2> 题目: <a href="https://onlinejudge.org/external/7/719.pdf">UVa 719 - Glass Beads</a></h2>
+<p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/719.pdf">CPE 2012/03/27 第七题</a></p>
+<h2> 题目说明</h2>
+<p>一条项链上的每颗珠子都用一个小写英文字母表示，选一颗当开头，照原本的方向绕一圈，问从第几颗开始得到的字符串字典序最小</p>
+<hr>
+<p><strong>输入：</strong><br>
+第一行有<code>T</code>笔测资，每笔一行小写英文字母，长度最多<code>10000</code></p>
+<hr>
+<p><strong>输出：</strong><br>
+每笔印出起点的编号，从<code>1</code>开始算，如果有好几个答案就印编号最小的</p>
+<h2> 解题方法</h2>
+<p>最后一笔是<code>aaabaaa</code>，第一个字母已经是<code>a</code>了还可以更小吗<br>
+从第五个字母开始往后读，读完再接回前面就变成<code>aaaaaab</code>，把<code>b</code>摆到最后面去了，所以答案是<code>5</code></p>
+<p>如果每个位置都切一次拿出来比，遇到一整串都是<code>a</code>就有得比了XD<br>
+这边用最小表示法，先拿<code>i、j</code>两个位置当开头，假设前面已经有<code>k</code>个字母一样，接下来才发现<code>s[i + k] &gt; s[j + k]</code></p>
+<p>这时候除了<code>i</code>可以删掉，<code>i + 1</code>到<code>i + k</code>也都可以一起删掉<br>
+因为两边同时往右移一格，前面还有<code>k - 1</code>个字母一样，接下来还是比到刚刚输掉的那一组<br>
+一直移到第<code>k</code>格，一开始就输了，所以直接把<code>i</code>往后移<code>k + 1</code>格就好了，换成<code>j</code>输也是一样</p>
+<p>如果两个位置撞在一起就把刚移动的再往后移一格，接着从头开始比，超过字符串长度就对<code>n</code>取余数绕回来<br>
+其中一个跑完或是比了一整圈都一样就可以停了，取比较小的位置加一<br>
+每次比了几个字母就会跳过几个位置，所以时间复杂度是<code>O(n)</code></p>
+<h2> 参考代码</h2>
+<div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
+#include &lt;string&gt;
+
+using namespace std;
+
+int main()
+{
+	ios::sync_with_stdio(false);
+	cout.tie(nullptr);
+	cin.tie(nullptr);
+
+	int T;
+	cin &gt;&gt; T;
+	while (T--)
+	{
+		string s;
+		cin &gt;&gt; s;
+		int n = s.size();
+		int i = 0, j = 1, k = 0;
+		while (i &lt; n &amp;&amp; j &lt; n &amp;&amp; k &lt; n)
+		{
+			char a = s[(i + k) % n], b = s[(j + k) % n];
+			if (a == b)
+			{
+				k++;
+				continue;
+			}
+			if (a &gt; b)
+			{
+				i += k + 1;
+				if (i == j)
+					i++;
+			}
+			else
+			{
+				j += k + 1;
+				if (i == j)
+					j++;
+			}
+			k = 0;
+		}
+		int ans = (i &lt; j ? i : j) + 1;
+		cout &lt;&lt; ans &lt;&lt; '\n';
+	}
+}</code></pre></div><div><strong>C</strong><pre><code>#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+
+int main(void)
+{
+    int T;
+    scanf("%d", &amp;T);
+    while (T--)
+    {
+        char s[10001];
+        scanf("%10000s", s);
+        int n = (int)strlen(s);
+        int i = 0, j = 1, k = 0;
+        while (i &lt; n &amp;&amp; j &lt; n &amp;&amp; k &lt; n)
+        {
+            char a = s[(i + k) % n], b = s[(j + k) % n];
+            if (a == b)
+            {
+                k++;
+                continue;
+            }
+            if (a &gt; b)
+            {
+                i += k + 1;
+                if (i == j)
+                    i++;
+            }
+            else
+            {
+                j += k + 1;
+                if (i == j)
+                    j++;
+            }
+            k = 0;
+        }
+        int ans = (i &lt; j ? i : j) + 1;
+        printf("%d\n", ans);
+    }
+    return 0;
+}</code></pre></div><div><strong>Java</strong><pre><code>import java.io.*;
+import java.util.*;
+
+public class Main
+{
+    public static void main(String[] args) throws IOException
+    {
+        Scanner sc = new Scanner(new BufferedInputStream(System.in));
+        int T = sc.nextInt();
+        while (T-- &gt; 0)
+        {
+            char[] s = sc.next().toCharArray();
+            int n = s.length;
+            int i = 0, j = 1, k = 0;
+            while (i &lt; n &amp;&amp; j &lt; n &amp;&amp; k &lt; n)
+            {
+                char a = s[(i + k) % n], b = s[(j + k) % n];
+                if (a == b)
+                {
+                    k++;
+                    continue;
+                }
+                if (a &gt; b)
+                {
+                    i += k + 1;
+                    if (i == j)
+                        i++;
+                }
+                else
+                {
+                    j += k + 1;
+                    if (i == j)
+                        j++;
+                }
+                k = 0;
+            }
+            int ans = (i &lt; j ? i : j) + 1;
+            System.out.println(ans);
+        }
+    }
+}</code></pre></div><div><strong>Python 3</strong><pre><code>for _ in range(int(input())):
+    s = input().strip()
+    n = len(s)
+    i, j, k = 0, 1, 0
+    while i &lt; n and j &lt; n and k &lt; n:
+        a, b = s[(i + k) % n], s[(j + k) % n]
+        if a == b:
+            k += 1
+            continue
+        if a &gt; b:
+            i += k + 1
+            if i == j:
+                i += 1
+        else:
+            j += k + 1
+            if i == j:
+                j += 1
+        k = 0
+    print(min(i, j) + 1)</code></pre></div></div>
+<p><a href="https://www.pinghenotes.com/zh-cn/cpp-tutorial/CPE-Collections/">回到 CPE 历届考题数据库</a></p>]]>
+      </content:encoded>
+    </item>
+    <item>
+      <title>UVa 11030 - Predator II</title>
+      <link>https://www.pinghenotes.com/zh-cn/UVa-11030-Predator-II/</link>
+      <description>UVa 11030 Predator II｜房间里有好几个多边形的隔间，墙壁彼此不相交，不过一个隔间可以包住另一个隔间，每次只能跳过一道墙，问从起点走到终点最少要跳几次。提供 C++、C、Java、Python 3 参考代码。</description>
+      <guid isPermaLink="true">https://www.pinghenotes.com/zh-cn/UVa-11030-Predator-II/</guid>
+      <pubDate>Thu, 24 Dec 2026 02:21:04 GMT</pubDate>
+      <content:encoded>
+        <![CDATA[<h2> 题目: <a href="https://onlinejudge.org/external/110/11030.pdf">UVa 11030 - Predator II</a></h2>
+<p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/11030.pdf">CPE 2011/12/20 第六题</a></p>
+<h2> 题目说明</h2>
+<p>房间里有好几个多边形的隔间，墙壁彼此不相交，不过一个隔间可以包住另一个隔间，每次只能跳过一道墙，问从起点走到终点最少要跳几次</p>
+<hr>
+<p><strong>输入：</strong><br>
+第一行有<code>T &lt;= 20</code>笔测资，每笔先输入隔间数<code>n &lt;= 20</code>，接下来每个隔间先给边数<code>s &lt;= 10</code>，再依序给<code>s</code>组顶点座标，接着输入<code>q</code>笔询问，每笔有起点跟终点的座标，座标介于<code>0</code>到<code>10000</code>，两个点都不会在墙上</p>
+<hr>
+<p><strong>输出：</strong><br>
+每笔先印<code>Case</code>跟从<code>1</code>开始的编号及冒号，接着每个询问印一行最少要跳几次</p>
+<h2> 解题方法</h2>
+<p>第一笔范例的<code>(3, 3)</code>在两个正方形里面，<code>(8, 9)</code>在右上角的三角形里面<br>
+先从小正方形跳出去，再跳出大正方形，最后跳进三角形，刚好三次</p>
+<p>这题如果把起点跟终点连起来算跟几条边相交就麻烦了<br>
+假设两个点中间刚好挡了一个隔间，直直走要跳进去再跳出来，可是我可以绕过去啊XD</p>
+<p>所以每个多边形分开来看，只要一个点在里面，另一个在外面，这道墙就一定要跳一次<br>
+因为隔间只会分开或是一层包一层，可以先跳出只有起点在里面的隔间，再从外往内跳进只有终点在里面的隔间，其他的都可以绕开</p>
+<p>接下来就是判断点有没有在多边形里面了<br>
+从<code>(a, b)</code>往右画一条水平射线，每穿过一条边就会从里面变外面或从外面变里面，所以交点有奇数个就在里面<br>
+一条边的两端要刚好只有一个<code>y &gt; b</code>才拿来算，这样水平边会被跳过，射线穿过顶点也不会把一般的穿越算两次</p>
+<p>交点的<code>x</code>座标是<code>x1 + (x2 - x1) × (b - y1) / (y2 - y1)</code>，要判断它有没有大于<code>a</code><br>
+移项乘过去就是程序里的<code>cross</code>，边往上时要大于零，往下的时候分母是负的，不等号要反过来喔</p>
+<h2> 参考代码</h2>
+<div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
+
+using namespace std;
+
+int x[20][10], y[20][10], s[20];
+int inside(int p, int a, int b)
+{
+	int count = 0;
+	for (int i = 0, j = s[p] - 1; i &lt; s[p]; j = i++)
+	{
+		int x1 = x[p][j], y1 = y[p][j], x2 = x[p][i], y2 = y[p][i];
+		if ((y1 &gt; b) == (y2 &gt; b))
+			continue;
+		int cross = (x2 - x1) * (b - y1) - (y2 - y1) * (a - x1);
+		if ((cross &gt; 0) == (y2 &gt; y1))
+			count++;
+	}
+	return count % 2;
+}
+int main()
+{
+	ios::sync_with_stdio(false);
+	cout.tie(nullptr);
+	cin.tie(nullptr);
+
+	int T;
+	cin &gt;&gt; T;
+	for (int tc = 1; tc &lt;= T; tc++)
+	{
+		int n, q;
+		cin &gt;&gt; n;
+		for (int i = 0; i &lt; n; i++)
+		{
+			cin &gt;&gt; s[i];
+			for (int j = 0; j &lt; s[i]; j++)
+			{
+				cin &gt;&gt; x[i][j] &gt;&gt; y[i][j];
+			}
+		}
+		cout &lt;&lt; "Case " &lt;&lt; tc &lt;&lt; ":\n";
+		cin &gt;&gt; q;
+		while (q-- &gt; 0)
+		{
+			int a, b, c, d, ans = 0;
+			cin &gt;&gt; a &gt;&gt; b &gt;&gt; c &gt;&gt; d;
+			for (int i = 0; i &lt; n; i++)
+				if (inside(i, a, b) != inside(i, c, d))
+					ans++;
+			cout &lt;&lt; ans &lt;&lt; '\n';
+		}
+	}
+}</code></pre></div><div><strong>C</strong><pre><code>#include &lt;stdio.h&gt;
+
+int x[20][10], y[20][10], s[20];
+int inside(int p, int a, int b)
+{
+    int count = 0;
+    for (int i = 0, j = s[p] - 1; i &lt; s[p]; j = i++)
+    {
+        int x1 = x[p][j], y1 = y[p][j], x2 = x[p][i], y2 = y[p][i];
+        if ((y1 &gt; b) == (y2 &gt; b))
+            continue;
+        int cross = (x2 - x1) * (b - y1) - (y2 - y1) * (a - x1);
+        if ((cross &gt; 0) == (y2 &gt; y1))
+            count++;
+    }
+    return count % 2;
+}
+int main(void)
+{
+    int T;
+    scanf("%d", &amp;T);
+    for (int tc = 1; tc &lt;= T; tc++)
+    {
+        int n, q;
+        scanf("%d", &amp;n);
+        for (int i = 0; i &lt; n; i++)
+        {
+            scanf("%d", &amp;s[i]);
+            for (int j = 0; j &lt; s[i]; j++)
+            {
+                scanf("%d%d", &amp;x[i][j], &amp;y[i][j]);
+            }
+        }
+        printf("Case %d:\n", tc);
+        scanf("%d", &amp;q);
+        while (q-- &gt; 0)
+        {
+            int a, b, c, d, ans = 0;
+            scanf("%d%d%d%d", &amp;a, &amp;b, &amp;c, &amp;d);
+            for (int i = 0; i &lt; n; i++)
+                if (inside(i, a, b) != inside(i, c, d))
+                    ans++;
+            printf("%d\n", ans);
+        }
+    }
+    return 0;
+}</code></pre></div><div><strong>Java</strong><pre><code>import java.io.*;
+import java.util.*;
+
+public class Main
+{
+    static int[][] x = new int[20][10], y = new int[20][10];
+    static int[] s = new int[20];
+    static int inside(int p, int a, int b)
+    {
+        int count = 0;
+        for (int i = 0, j = s[p] - 1; i &lt; s[p]; j = i++)
+        {
+            int x1 = x[p][j], y1 = y[p][j], x2 = x[p][i], y2 = y[p][i];
+            if ((y1 &gt; b) == (y2 &gt; b))
+                continue;
+            int cross = (x2 - x1) * (b - y1) - (y2 - y1) * (a - x1);
+            if ((cross &gt; 0) == (y2 &gt; y1))
+                count++;
+        }
+        return count % 2;
+    }
+    public static void main(String[] args) throws IOException
+    {
+        StreamTokenizer in =
+            new StreamTokenizer(new BufferedReader(new InputStreamReader(System.in)));
+        int T;
+        in.nextToken();
+        T = (int)in.nval;
+        for (int tc = 1; tc &lt;= T; tc++)
+        {
+            int n, q;
+            in.nextToken();
+            n = (int)in.nval;
+            for (int i = 0; i &lt; n; i++)
+            {
+                in.nextToken();
+                s[i] = (int)in.nval;
+                for (int j = 0; j &lt; s[i]; j++)
+                {
+                    in.nextToken();
+                    x[i][j] = (int)in.nval;
+                    in.nextToken();
+                    y[i][j] = (int)in.nval;
+                }
+            }
+            System.out.println("Case " + tc + ":");
+            in.nextToken();
+            q = (int)in.nval;
+            while (q-- &gt; 0)
+            {
+                int a, b, c, d, ans = 0;
+                in.nextToken();
+                a = (int)in.nval;
+                in.nextToken();
+                b = (int)in.nval;
+                in.nextToken();
+                c = (int)in.nval;
+                in.nextToken();
+                d = (int)in.nval;
+                for (int i = 0; i &lt; n; i++)
+                    if (inside(i, a, b) != inside(i, c, d))
+                        ans++;
+                System.out.println(ans);
+            }
+        }
+    }
+}</code></pre></div><div><strong>Python 3</strong><pre><code>import sys
+
+def inside(poly, a, b):
+    count = 0
+    for i, (x2, y2) in enumerate(poly):
+        x1, y1 = poly[i - 1]
+        if (y1 &gt; b) == (y2 &gt; b):
+            continue
+        cross = (x2 - x1) * (b - y1) - (y2 - y1) * (a - x1)
+        if (cross &gt; 0) == (y2 &gt; y1):
+            count += 1
+    return count % 2
+
+data = (int(x) for line in sys.stdin.buffer for x in line.split())
+for tc in range(1, next(data) + 1):
+    polygons = []
+    for _ in range(next(data)):
+        s = next(data)
+        polygons.append([(next(data), next(data)) for _ in range(s)])
+    print(f'Case {tc}:')
+    for _ in range(next(data)):
+        a, b, c, d = next(data), next(data), next(data), next(data)
+        print(sum(inside(p, a, b) != inside(p, c, d) for p in polygons))</code></pre></div></div>
+<p><a href="https://www.pinghenotes.com/zh-cn/cpp-tutorial/CPE-Collections/">回到 CPE 历届考题数据库</a></p>]]>
+      </content:encoded>
+    </item>
+    <item>
+      <title>UVa 10254 - The Priest Mathematician</title>
+      <link>https://www.pinghenotes.com/zh-cn/UVa-10254-The-Priest-Mathematician/</link>
+      <description>UVa 10254 The Priest Mathematician｜平常河内塔只有三根柱子，现在多给你一根，先用四根柱子把上面几个盘子移到旁边，接着用三根柱子把剩下的移到目的地，最后再用四根柱子把刚刚那几个移过去，问照这个方法最少要搬几次。提供 C++、C、Java、Python 3 参考代码。</description>
+      <guid isPermaLink="true">https://www.pinghenotes.com/zh-cn/UVa-10254-The-Priest-Mathematician/</guid>
+      <pubDate>Thu, 24 Dec 2026 02:21:03 GMT</pubDate>
+      <content:encoded>
+        <![CDATA[<h2> 题目: <a href="https://onlinejudge.org/external/102/10254.pdf">UVa 10254 - The Priest Mathematician</a></h2>
+<p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/10254.pdf">CPE 2011/12/20 第七题</a></p>
+<h2> 题目说明</h2>
+<p>平常河内塔只有三根柱子，现在多给你一根，先用四根柱子把上面几个盘子移到旁边，接着用三根柱子把剩下的移到目的地，最后再用四根柱子把刚刚那几个移过去，问照这个方法最少要搬几次</p>
+<hr>
+<p><strong>输入：</strong><br>
+每行有一个整数<code>n</code>，<code>0 &lt;= n &lt;= 10000</code>，代表盘子数量，读到<code>EOF</code></p>
+<hr>
+<p><strong>输出：</strong><br>
+每笔印出最少的移动次数</p>
+<h2> 解题方法</h2>
+<p>以前三根柱子的河内塔要搬<code>2^n - 1</code>次，现在多一根，范例的<code>64</code>个盘子居然只要搬<code>18433</code>次XD</p>
+<p>假设用四根柱子搬<code>n</code>个盘子最少要<code>dp[n]</code>次<br>
+先把上面<code>k</code>个搬到旁边，最后还要再搬一次，所以这边是<code>2 × dp[k]</code>，中间那<code>n - k</code>个只能用三根柱子，还要<code>2^(n - k) - 1</code>次<br>
+把每个<code>k</code>都试一次取最小就可以了，不过要算到一万还要一直比大数，有没有更快的方法呢</p>
+<p>先把前几个答案写出来看看<br>
+<code>0、1、3、5、9、13、17、25、33、41、49</code><br>
+前后两个相减就会发现<code>1</code>有一个，<code>2</code>有两个，<code>4</code>有三个，<code>8</code>有四个</p>
+<p>为什么会这样，想一下多一个盘子可以放在哪边<br>
+分给中间用三根柱子搬的那一堆，每多一个依序多花<code>1、2、4、8、...</code>次<br>
+分给上面用四根柱子搬的那一堆，因为要搬两趟，花的次数就是刚刚差值的两倍，从<code>2</code>开始</p>
+<p>两边各自都从最便宜的开始拿，每次挑两边目前比较小的那个，就能用最少的次数凑到<code>n</code>个盘子<br>
+第一个<code>1</code>只会从三根柱子那边拿到，接下来每个<code>2</code>的次方，除了三根柱子那边有一个，还有前一组全部乘二得到的，所以每组刚好多一个<br>
+这样一路加到<code>10000</code>就好了，<code>C++</code>跟<code>C</code>我用六格数组，每格存八位数，印的时候除了最高那格以外都要补满八位</p>
+<h2> 参考代码</h2>
+<div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
+#include &lt;iomanip&gt;
+
+using namespace std;
+
+typedef struct
+{
+	int d[6];
+} Big;
+Big add(Big a, Big b)
+{
+	int carry = 0;
+	for (int i = 0; i &lt; 6; i++)
+	{
+		int x = a.d[i] + b.d[i] + carry;
+		a.d[i] = x % 100000000;
+		carry = x / 100000000;
+	}
+	return a;
+}
+Big dp[10001];
+int main()
+{
+	ios::sync_with_stdio(false);
+	cout.tie(nullptr);
+	cin.tie(nullptr);
+
+	Big step = {0};
+	step.d[0] = 1;
+	int n = 0;
+	for (int group = 1; n &lt; 10000; group++)
+	{
+		for (int i = 0; i &lt; group &amp;&amp; n &lt; 10000; i++)
+		{
+			dp[n + 1] = add(dp[n], step);
+			n++;
+		}
+		step = add(step, step);
+	}
+	while (cin &gt;&gt; n)
+	{
+		int i = 5;
+		while (i &gt; 0 &amp;&amp; dp[n].d[i] == 0)
+			i--;
+		cout &lt;&lt; dp[n].d[i];
+		while (i &gt; 0)
+			cout &lt;&lt; setfill('0') &lt;&lt; setw(8) &lt;&lt; dp[n].d[--i];
+		cout &lt;&lt; '\n';
+	}
+}</code></pre></div><div><strong>C</strong><pre><code>#include &lt;stdio.h&gt;
+
+typedef struct
+{
+    int d[6];
+} Big;
+Big add(Big a, Big b)
+{
+    int carry = 0;
+    for (int i = 0; i &lt; 6; i++)
+    {
+        int x = a.d[i] + b.d[i] + carry;
+        a.d[i] = x % 100000000;
+        carry = x / 100000000;
+    }
+    return a;
+}
+Big dp[10001];
+int main(void)
+{
+    Big step = {0};
+    step.d[0] = 1;
+    int n = 0;
+    for (int group = 1; n &lt; 10000; group++)
+    {
+        for (int i = 0; i &lt; group &amp;&amp; n &lt; 10000; i++)
+        {
+            dp[n + 1] = add(dp[n], step);
+            n++;
+        }
+        step = add(step, step);
+    }
+    while (scanf("%d", &amp;n) == 1)
+    {
+        int i = 5;
+        while (i &gt; 0 &amp;&amp; dp[n].d[i] == 0)
+            i--;
+        printf("%d", dp[n].d[i]);
+        while (i &gt; 0)
+            printf("%08d", dp[n].d[--i]);
+        putchar('\n');
+    }
+    return 0;
+}</code></pre></div><div><strong>Java</strong><pre><code>import java.math.BigInteger;
+import java.io.*;
+import java.util.*;
+
+public class Main
+{
+    public static void main(String[] args) throws IOException
+    {
+        Scanner sc = new Scanner(new BufferedInputStream(System.in));
+        BigInteger[] dp = new BigInteger[10001];
+        dp[0] = BigInteger.ZERO;
+        BigInteger step = BigInteger.ONE;
+        int n = 0;
+        for (int group = 1; n &lt; 10000; group++)
+        {
+            for (int i = 0; i &lt; group &amp;&amp; n &lt; 10000; i++)
+            {
+                dp[n + 1] = dp[n].add(step);
+                n++;
+            }
+            step = step.shiftLeft(1);
+        }
+        while (sc.hasNextInt())
+            System.out.println(dp[sc.nextInt()]);
+    }
+}</code></pre></div><div><strong>Python 3</strong><pre><code>import sys
+
+dp = [0]
+step = group = 1
+while len(dp) &lt;= 10000:
+    for _ in range(group):
+        dp.append(dp[-1] + step)
+    group += 1
+    step *= 2
+
+for line in sys.stdin:
+    if line.strip():
+        print(dp[int(line)])</code></pre></div></div>
+<p><a href="https://www.pinghenotes.com/zh-cn/cpp-tutorial/CPE-Collections/">回到 CPE 历届考题数据库</a></p>]]>
+      </content:encoded>
+    </item>
+    <item>
+      <title>UVa 10177 - (2/3/4)-D Sqr/Rects/Cubes/Boxes?</title>
+      <link>https://www.pinghenotes.com/zh-cn/UVa-10177-2-3-4-D-Sqr-Rects-Cubes-Boxes/</link>
+      <description>UVa 10177 (2/3/4)-D Sqr/Rects/Cubes/Boxes?｜给你一个每边有n格的方格，问二维有几个正方形跟长方形，三维有几个正方体跟长方体，四维也一样，各边一样长的要另外算，不能重复算进去。提供 C++、C、Java、Python 3 参考代码。</description>
+      <guid isPermaLink="true">https://www.pinghenotes.com/zh-cn/UVa-10177-2-3-4-D-Sqr-Rects-Cubes-Boxes/</guid>
+      <pubDate>Thu, 24 Dec 2026 02:21:02 GMT</pubDate>
+      <content:encoded>
+        <![CDATA[<h2> 题目: <a href="https://onlinejudge.org/external/101/10177.pdf">UVa 10177 - (2/3/4)-D Sqr/Rects/Cubes/Boxes?</a></h2>
+<p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/10177.pdf">CPE 2011/09/27 第六题</a></p>
+<h2> 题目说明</h2>
+<p>给你一个每边有<code>n</code>格的方格，问二维有几个正方形跟长方形，三维有几个正方体跟长方体，四维也一样，各边一样长的要另外算，不能重复算进去</p>
+<hr>
+<p><strong>输入：</strong><br>
+每行输入一个整数<code>n</code>，<code>0 &lt;= n &lt;= 100</code>，读到<code>EOF</code>，注意<code>0</code>也是一笔测资</p>
+<hr>
+<p><strong>输出：</strong><br>
+每笔依序印出二维、三维、四维各自的等边跟非等边数量，总共六个整数，中间用空白隔开</p>
+<h2> 解题方法</h2>
+<p>看到四维我就不想画图了XD<br>
+先看第二笔范例<code>n = 2</code>，有四个小正方形跟一个大正方形，剩下横的两个长方形跟直的两个长方形，所以前两个数字是<code>5 4</code></p>
+<p>假设要找边长<code>k</code>的正方形，左上角横着可以放<code>n - k + 1</code>个位置，直的也有这么多个，乘起来就是这个大小的正方形数量<br>
+把边长从<code>n</code>算回<code>1</code>，刚好就是<code>1² + 2² + ... + n²</code><br>
+三维就多一个方向可以选，变成三次方的和，四维就变成四次方的和</p>
+<p>那长方形怎么算呢，先不管边长有没有一样，光是一个方向就有<code>n + 1</code>条格线可以选两条当边界<br>
+所以一个方向有<code>m = n × (n + 1) / 2</code>种选法，每个方向都可以自己选，二维就有<code>m²</code>种<br>
+最后再扣掉刚刚算过的正方形就好了，三维跟四维也一样，注意<code>5050</code>的四次方要用<code>long long</code>来存</p>
+<h2> 参考代码</h2>
+<div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
+
+using namespace std;
+
+int main()
+{
+	ios::sync_with_stdio(false);
+	cout.tie(nullptr);
+	cin.tie(nullptr);
+
+	int n;
+	while (cin &gt;&gt; n)
+	{
+		long long m = n * (n + 1) / 2, s2 = 0, s3 = 0, s4 = 0;
+		for (long long i = 1; i &lt;= n; i++)
+		{
+			s2 += i * i;
+			s3 += i * i * i;
+			s4 += i * i * i * i;
+		}
+		cout &lt;&lt; s2 &lt;&lt; ' ' &lt;&lt; m * m - s2 &lt;&lt; ' ' &lt;&lt; s3 &lt;&lt; ' ' &lt;&lt; m * m * m - s3 &lt;&lt; ' ' &lt;&lt; s4
+		     &lt;&lt; ' ' &lt;&lt; m * m * m * m - s4 &lt;&lt; '\n';
+	}
+}</code></pre></div><div><strong>C</strong><pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    int n;
+    while (scanf("%d", &amp;n) == 1)
+    {
+        long long m = n * (n + 1) / 2, s2 = 0, s3 = 0, s4 = 0;
+        for (long long i = 1; i &lt;= n; i++)
+        {
+            s2 += i * i;
+            s3 += i * i * i;
+            s4 += i * i * i * i;
+        }
+        printf("%lld %lld %lld %lld %lld %lld\n", s2, m * m - s2, s3, m * m * m - s3, s4,
+               m * m * m * m - s4);
+    }
+    return 0;
+}</code></pre></div><div><strong>Java</strong><pre><code>import java.io.*;
+import java.util.*;
+
+public class Main
+{
+    public static void main(String[] args) throws IOException
+    {
+        Scanner sc = new Scanner(new BufferedInputStream(System.in));
+        while (sc.hasNextInt())
+        {
+            int n = sc.nextInt();
+            long m = n * (n + 1) / 2, s2 = 0, s3 = 0, s4 = 0;
+            for (long i = 1; i &lt;= n; i++)
+            {
+                s2 += i * i;
+                s3 += i * i * i;
+                s4 += i * i * i * i;
+            }
+            System.out.println(s2 + " " + (m * m - s2) + " " + s3 + " " +
+                               (m * m * m - s3) + " " + s4 + " " + (m * m * m * m - s4));
+        }
+    }
+}</code></pre></div><div><strong>Python 3</strong><pre><code>import sys
+
+for line in sys.stdin:
+    if not line.strip():
+        continue
+    n = int(line)
+    m = n * (n + 1) // 2
+    ans = []
+    for d in range(2, 5):
+        s = sum(i ** d for i in range(1, n + 1))
+        ans.extend([s, m ** d - s])
+    print(*ans)</code></pre></div></div>
+<p><a href="https://www.pinghenotes.com/zh-cn/cpp-tutorial/CPE-Collections/">回到 CPE 历届考题数据库</a></p>]]>
+      </content:encoded>
+    </item>
+    <item>
+      <title>UVa 147 - Dollars</title>
+      <link>https://www.pinghenotes.com/zh-cn/UVa-147-Dollars/</link>
+      <description>UVa 147 Dollars｜新西兰有5、10、20、50分的硬币，还有1、2、5、10、20、50、100元的硬币或钞票，每种都可以一直拿，问凑出指定金额有几种方法，顺序不同算同一种。提供 C++、C、Java、Python 3 参考代码。</description>
+      <guid isPermaLink="true">https://www.pinghenotes.com/zh-cn/UVa-147-Dollars/</guid>
+      <pubDate>Thu, 24 Dec 2026 02:21:01 GMT</pubDate>
+      <content:encoded>
+        <![CDATA[<h2> 题目: <a href="https://onlinejudge.org/external/1/147.pdf">UVa 147 - Dollars</a></h2>
+<p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/147.pdf">CPE 2011/05/25 第七题</a></p>
+<h2> 题目说明</h2>
+<p>新西兰有<code>5、10、20、50</code>分的硬币，还有<code>1、2、5、10、20、50、100</code>元的硬币或钞票，每种都可以一直拿，问凑出指定金额有几种方法，顺序不同算同一种</p>
+<hr>
+<p><strong>输入：</strong><br>
+每行输入一个金额，最多<code>300.00</code>元，一定是<code>5</code>分的倍数，输入<code>0.00</code>结束</p>
+<hr>
+<p><strong>输出：</strong><br>
+每行先印金额占六格，取到小数点后两位，再印方法数占十七格，两个都靠右对齐</p>
+<h2> 解题方法</h2>
+<p>第一笔要凑<code>20</code>分，可以直接拿一个<code>20</code>分，或是两个<code>10</code>分，一个<code>10</code>分加两个<code>5</code>分，最后就是四个<code>5</code>分，总共四种</p>
+<p>跟<code>UVa 166</code>一样可以先把<code>5</code>分当成一个单位，这样最多只要算到<code>300 × 20 = 6000</code><br>
+不过这次是要算有几种拿法，所以用<code>dp[j]</code>记录凑出<code>j</code>的方法数，<code>dp[0] = 1</code>，什么都不拿也是一种拿法喔</p>
+<p>假设现在要加入面额<code>v</code>，原本的<code>dp[j]</code>就是完全没拿这种钱的方法数<br>
+有拿的话先拿一个出来，剩下的就有<code>dp[j - v]</code>种，两个加起来就好了</p>
+<p>这边要把面额放在外面，金额从小跑到大，这样同一种钱可以拿很多个<br>
+如果反过来先跑金额，<code>5 + 10</code>跟<code>10 + 5</code>就会被当成两种了<br>
+答案会超过<code>int</code>，先用<code>long long</code>把整张表建好，之后读到金额直接查表就可以了</p>
+<h2> 参考代码</h2>
+<div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
+#include &lt;iomanip&gt;
+
+using namespace std;
+
+int main()
+{
+	ios::sync_with_stdio(false);
+	cout.tie(nullptr);
+	cin.tie(nullptr);
+
+	long long dp[6001] = {1};
+	int coin[] = {1, 2, 4, 10, 20, 40, 100, 200, 400, 1000, 2000};
+	for (int i = 0; i &lt; 11; i++)
+		for (int j = coin[i]; j &lt;= 6000; j++)
+			dp[j] += dp[j - coin[i]];
+	double x;
+	while (cin &gt;&gt; x &amp;&amp; x &gt; 0)
+	{
+		int n = (int)(x * 20 + 0.5);
+		cout &lt;&lt; fixed &lt;&lt; setprecision(2) &lt;&lt; setw(6) &lt;&lt; x &lt;&lt; setw(17) &lt;&lt; dp[n] &lt;&lt; '\n';
+	}
+}</code></pre></div><div><strong>C</strong><pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    long long dp[6001] = {1};
+    int coin[] = {1, 2, 4, 10, 20, 40, 100, 200, 400, 1000, 2000};
+    for (int i = 0; i &lt; 11; i++)
+        for (int j = coin[i]; j &lt;= 6000; j++)
+            dp[j] += dp[j - coin[i]];
+    double x;
+    while (scanf("%lf", &amp;x) == 1 &amp;&amp; x &gt; 0)
+    {
+        int n = (int)(x * 20 + 0.5);
+        printf("%6.2f%17lld\n", x, dp[n]);
+    }
+    return 0;
+}</code></pre></div><div><strong>Java</strong><pre><code>import java.io.*;
+import java.util.*;
+
+public class Main
+{
+    public static void main(String[] args) throws IOException
+    {
+        Scanner sc = new Scanner(new BufferedInputStream(System.in));
+        long[] dp = new long[6001];
+        dp[0] = 1;
+        int coin[] = {1, 2, 4, 10, 20, 40, 100, 200, 400, 1000, 2000};
+        for (int i = 0; i &lt; 11; i++)
+            for (int j = coin[i]; j &lt;= 6000; j++)
+                dp[j] += dp[j - coin[i]];
+        sc.useLocale(Locale.US);
+        while (sc.hasNextDouble())
+        {
+            double x = sc.nextDouble();
+            if (x == 0)
+                break;
+            int n = (int)Math.round(x * 20);
+            System.out.printf(Locale.US, "%6.2f%17d%n", x, dp[n]);
+        }
+    }
+}</code></pre></div><div><strong>Python 3</strong><pre><code>import sys
+
+dp = [1] + [0] * 6000
+for v in [1, 2, 4, 10, 20, 40, 100, 200, 400, 1000, 2000]:
+    for j in range(v, 6001):
+        dp[j] += dp[j - v]
+
+for line in sys.stdin:
+    if not line.strip():
+        continue
+    x = float(line)
+    if x == 0:
+        break
+    print(f'{x:6.2f}{dp[round(x * 20)]:17d}')</code></pre></div></div>
+<p><a href="https://www.pinghenotes.com/zh-cn/cpp-tutorial/CPE-Collections/">回到 CPE 历届考题数据库</a></p>]]>
+      </content:encoded>
+    </item>
+    <item>
+      <title>UVa 10856 - Recover Factorial</title>
+      <link>https://www.pinghenotes.com/zh-cn/UVa-10856-Recover-Factorial/</link>
+      <description>UVa 10856 Recover Factorial｜把x!做质因数分解，重复出现的也要算，现在告诉你总共有n个质因数，问最小的x是多少。提供 C++、C、Java、Python 3 参考代码。</description>
+      <guid isPermaLink="true">https://www.pinghenotes.com/zh-cn/UVa-10856-Recover-Factorial/</guid>
+      <pubDate>Thu, 24 Dec 2026 02:21:00 GMT</pubDate>
+      <content:encoded>
+        <![CDATA[<h2> 题目: <a href="https://onlinejudge.org/external/108/10856.pdf">UVa 10856 - Recover Factorial</a></h2>
+<p><a href="https://cpe.mcu.edu.tw/cpe/test_data/problems#:~:text=10856%3A%20Recover%20Factorial">CPE 2010/12/23 第六题</a></p>
+<p>点进<a href="https://cpe.mcu.edu.tw/cpe/test_data/2010-12-23">这场的考试题目</a>怎么只有五题呢？打开上面的历次考题一览，找到 2010/12/23，这题就排在 Sumsets 后面喔</p>
+<h2> 题目说明</h2>
+<p>把<code>x!</code>做质因数分解，重复出现的也要算，现在告诉你总共有<code>n</code>个质因数，问最小的<code>x</code>是多少</p>
+<hr>
+<p><strong>输入：</strong><br>
+每行一个整数<code>n</code>，<code>0 &lt;= n &lt;= 10000001</code>，最多<code>1000</code>笔测资，读到负数结束</p>
+<hr>
+<p><strong>输出：</strong><br>
+每笔印出测资编号跟答案，例如<code>Case 1: 4!</code>，找不到就印<code>Case 1: Not possible.</code></p>
+<p>题本的范例最后一行少了一个句点，这边照输出说明跟 <a href="https://zerojudge.tw/ShowProblem?problemid=d423">ZeroJudge 的范例</a>保留句点喔</p>
+<h2> 解题方法</h2>
+<p><code>4! = 1 × 2 × 3 × 4 = 2 × 3 × 2 × 2</code>，所以第一笔给你<code>4</code>，答案就是<code>4!</code><br>
+那如果给你<code>3</code>呢，<code>3!</code>只有两个质因数，下一个<code>4!</code>就跳到四个了，所以不一定每个数字都有答案喔</p>
+<p>不用真的把阶乘算出来，因为<code>i!</code>就是<code>(i - 1)!</code>多乘一个<code>i</code>，只要知道<code>i</code>本身有几个质因数，再把前面的加进来就好了<br>
+这边用筛法来算，遇到一个质数<code>p</code>就把它所有的倍数都加一<br>
+不过像<code>12 = 2 × 2 × 3</code>，跑到<code>2</code>跟<code>3</code>各加一次还少了一个<code>2</code><br>
+所以<code>p²</code>的倍数还要再加一次，<code>p³</code>的倍数再加一次，一直做到超过范围为止</p>
+<p>从<code>2</code>开始往后跑，如果<code>cnt[i]</code>还是<code>0</code>就是质数，因为合数前面一定已经被加过了<br>
+处理完<code>i</code>就可以直接把<code>cnt[i - 1]</code>加进去，后面的质数也不会再动到这格<br>
+算到<code>3000000!</code>已经有<code>11117795</code>个质因数，比题目上限还大，算质数的次方记得用<code>long long</code></p>
+<p>最后二分搜索第一个<code>cnt[x] &gt;= n</code>的位置，刚好相等才有答案<br>
+<code>0!</code>跟<code>1!</code>都是<code>1</code>，所以问<code>0</code>个的时候要从<code>0</code>开始找，才会找到最小的<code>0!</code><br>
+<code>Python</code>这边用<code>array</code>存整数，比直接开三百万个整数的串列省空间</p>
+<h2> 参考代码</h2>
+<div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
+
+using namespace std;
+
+int cnt[3000001];
+int main()
+{
+	ios::sync_with_stdio(false);
+	cout.tie(nullptr);
+	cin.tie(nullptr);
+
+	for (int i = 2; i &lt;= 3000000; i++)
+	{
+		if (cnt[i] == 0)
+		{
+			for (long long p = i; p &lt;= 3000000; p *= i)
+				for (int j = (int)p; j &lt;= 3000000; j += (int)p)
+					cnt[j]++;
+		}
+		cnt[i] += cnt[i - 1];
+	}
+	int n, tc = 0;
+	while (cin &gt;&gt; n &amp;&amp; n &gt;= 0)
+	{
+		int l = 0, r = 3000000;
+		while (l &lt; r)
+		{
+			int mid = (l + r) / 2;
+			if (cnt[mid] &lt; n)
+				l = mid + 1;
+			else
+				r = mid;
+		}
+		cout &lt;&lt; "Case " &lt;&lt; ++tc &lt;&lt; ": ";
+		if (cnt[l] == n)
+			cout &lt;&lt; l &lt;&lt; "!\n";
+		else
+			cout &lt;&lt; "Not possible.\n";
+	}
+}</code></pre></div><div><strong>C</strong><pre><code>#include &lt;stdio.h&gt;
+
+int cnt[3000001];
+int main(void)
+{
+    for (int i = 2; i &lt;= 3000000; i++)
+    {
+        if (cnt[i] == 0)
+        {
+            for (long long p = i; p &lt;= 3000000; p *= i)
+                for (int j = (int)p; j &lt;= 3000000; j += (int)p)
+                    cnt[j]++;
+        }
+        cnt[i] += cnt[i - 1];
+    }
+    int n, tc = 0;
+    while (scanf("%d", &amp;n) == 1 &amp;&amp; n &gt;= 0)
+    {
+        int l = 0, r = 3000000;
+        while (l &lt; r)
+        {
+            int mid = (l + r) / 2;
+            if (cnt[mid] &lt; n)
+                l = mid + 1;
+            else
+                r = mid;
+        }
+        printf("Case %d: ", ++tc);
+        if (cnt[l] == n)
+            printf("%d!\n", l);
+        else
+            puts("Not possible.");
+    }
+    return 0;
+}</code></pre></div><div><strong>Java</strong><pre><code>import java.io.*;
+import java.util.*;
+
+public class Main
+{
+    public static void main(String[] args) throws IOException
+    {
+        Scanner sc = new Scanner(new BufferedInputStream(System.in));
+        int[] cnt = new int[3000001];
+        for (int i = 2; i &lt;= 3000000; i++)
+        {
+            if (cnt[i] == 0)
+            {
+                for (long p = i; p &lt;= 3000000; p *= i)
+                    for (int j = (int)p; j &lt;= 3000000; j += (int)p)
+                        cnt[j]++;
+            }
+            cnt[i] += cnt[i - 1];
+        }
+        int tc = 0;
+        while (sc.hasNextInt())
+        {
+            int n = sc.nextInt();
+            if (n &lt; 0)
+                break;
+            int l = 0, r = 3000000;
+            while (l &lt; r)
+            {
+                int mid = (l + r) / 2;
+                if (cnt[mid] &lt; n)
+                    l = mid + 1;
+                else
+                    r = mid;
+            }
+            System.out.print("Case " + (++tc) + ": ");
+            System.out.println(cnt[l] == n ? l + "!" : "Not possible.");
+        }
+    }
+}</code></pre></div><div><strong>Python 3</strong><pre><code>import sys
+from array import array
+from bisect import bisect_left
+
+limit = 3000000
+cnt = array('I', [0]) * (limit + 1)
+for i in range(2, limit + 1):
+    if cnt[i] == 0:
+        p = i
+        while p &lt;= limit:
+            for j in range(p, limit + 1, p):
+                cnt[j] += 1
+            p *= i
+    cnt[i] += cnt[i - 1]
+
+for tc, n in enumerate(map(int, sys.stdin.read().split()), 1):
+    if n &lt; 0:
+        break
+    x = bisect_left(cnt, n)
+    ans = f'{x}!' if cnt[x] == n else 'Not possible.'
+    print(f'Case {tc}: {ans}')</code></pre></div></div>
+<p><a href="https://www.pinghenotes.com/zh-cn/cpp-tutorial/CPE-Collections/">回到 CPE 历届考题数据库</a></p>]]>
+      </content:encoded>
+    </item>
+    <item>
+      <title>UVa 12654 - Patches</title>
+      <link>https://www.pinghenotes.com/zh-cn/UVa-12654-Patches/</link>
+      <description>UVa 12654 Patches｜自行车的轮胎被钉子刺了好几个洞，有两种长度的补胎片可以用，每种都有无限多片，不过不能剪开，问补完全部的洞最少需要多长的补胎片。提供 C++、C、Java、Python 3 参考代码。</description>
+      <guid isPermaLink="true">https://www.pinghenotes.com/zh-cn/UVa-12654-Patches/</guid>
+      <pubDate>Thu, 24 Dec 2026 01:38:09 GMT</pubDate>
+      <content:encoded>
+        <![CDATA[<h2> 题目: <a href="https://onlinejudge.org/external/126/12654.pdf">UVa 12654 - Patches</a></h2>
+<p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/12654.pdf">CPE 2013/12/17 第六题</a></p>
+<h2> 题目说明</h2>
+<p>自行车的轮胎被钉子刺了好几个洞，有两种长度的补胎片可以用，每种都有无限多片，不过不能剪开，问补完全部的洞最少需要多长的补胎片</p>
+<hr>
+<p><strong>输入：</strong><br>
+每笔先输入洞的数量<code>n</code>、轮胎周长<code>c</code>跟补胎片长度<code>t1、t2</code>，<code>1 &lt;= n &lt;= 1000</code>，<code>c</code>最多<code>1000000</code>，接着输入<code>n</code>个洞离记号顺时针方向的距离，读到<code>EOF</code></p>
+<hr>
+<p><strong>输出：</strong><br>
+每笔印出最小的总长度，两个洞如果刚好相距<code>k</code>，长度<code>k</code>的补胎片就可以一起补起来</p>
+<h2> 解题方法</h2>
+<p>第二笔范例轮胎一圈是<code>20</code>，洞在<code>1、2、3、13</code><br>
+从<code>1</code>开始贴一片长度<code>12</code>的，刚好可以贴到<code>13</code><br>
+那如果从<code>13</code>往右贴呢，绕过记号再走到<code>3</code>，距离是<code>20 - 13 + 3 = 10</code>，所以长度<code>9</code>的还是差了一点，答案是<code>12</code></p>
+<p>这题麻烦的地方是轮胎是圆的，像洞在<code>19</code>跟<code>1</code>的话，只要一片长度<code>2</code>的就好了<br>
+所以先把位置排好序，再把每个位置加上一圈的长度接在后面，这样<code>19</code>后面就会看到<code>21</code>了</p>
+<p>先想一下如果已经摊成一直线要怎么做<br>
+假设最左边还没补的是第<code>i</code>个洞，补胎片就从这个洞开始贴，往左移也不会多补到还没处理的洞，反而右边会少贴一点<br>
+用<code>first[i]</code>跟<code>second[i]</code>记录两种补胎片贴完以后第一个没盖到的洞，刚好在尾端的也算有盖到喔<br>
+这两个位置只会一直往右，所以先用两个指针跑一次就可以全部算好</p>
+<p>接着用<code>dp[i]</code>记录从第<code>i</code>个洞补到最后最少要多长，分别拿两种长度加上剩下的答案，取小的就好了<br>
+圆上可以先把每片都移到从它盖到的第一个洞开始贴，再从其中一片的起点剪开<br>
+如果有其他片跨过切点，跨过来的部分已经被这一片补过了，不然这一片就整个被包住可以省掉了<br>
+所以每个洞都试一次当起点，每次只算连续<code>n</code>个洞，时间复杂度<code>O(n²)</code>，空间<code>O(n)</code></p>
+<h2> 参考代码</h2>
+<div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
+#include &lt;algorithm&gt;
+
+using namespace std;
+
+int main()
+{
+	ios::sync_with_stdio(false);
+	cout.tie(nullptr);
+	cin.tie(nullptr);
+
+	int n, c, t1, t2, x[2000], first[2000], second[2000], dp[2000];
+	while (cin &gt;&gt; n &gt;&gt; c &gt;&gt; t1 &gt;&gt; t2)
+	{
+		for (int i = 0; i &lt; n; i++)
+			cin &gt;&gt; x[i];
+		sort(x, x + n);
+		for (int i = 0; i &lt; n; i++)
+			x[n + i] = x[i] + c;
+		int a = 0, b = 0;
+		for (int i = 0; i &lt; 2 * n; i++)
+		{
+			while (a &lt; 2 * n &amp;&amp; x[a] &lt;= x[i] + t1)
+				a++;
+			while (b &lt; 2 * n &amp;&amp; x[b] &lt;= x[i] + t2)
+				b++;
+			first[i] = a;
+			second[i] = b;
+		}
+		int ans = n * t1;
+		for (int start = 0; start &lt; n; start++)
+		{
+			int end = start + n;
+			for (int i = end - 1; i &gt;= start; i--)
+			{
+				int u = t1 + (first[i] &gt;= end ? 0 : dp[first[i]]);
+				int v = t2 + (second[i] &gt;= end ? 0 : dp[second[i]]);
+				dp[i] = u &lt; v ? u : v;
+			}
+			if (dp[start] &lt; ans)
+				ans = dp[start];
+		}
+		cout &lt;&lt; ans &lt;&lt; '\n';
+	}
+}</code></pre></div><div><strong>C</strong><pre><code>#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+
+int cmp(const void *a, const void *b)
+{
+    return *(const int *)a - *(const int *)b;
+}
+int main(void)
+{
+    int n, c, t1, t2, x[2000], first[2000], second[2000], dp[2000];
+    while (scanf("%d%d%d%d", &amp;n, &amp;c, &amp;t1, &amp;t2) == 4)
+    {
+        for (int i = 0; i &lt; n; i++)
+            scanf("%d", &amp;x[i]);
+        qsort(x, n, sizeof(int), cmp);
+        for (int i = 0; i &lt; n; i++)
+            x[n + i] = x[i] + c;
+        int a = 0, b = 0;
+        for (int i = 0; i &lt; 2 * n; i++)
+        {
+            while (a &lt; 2 * n &amp;&amp; x[a] &lt;= x[i] + t1)
+                a++;
+            while (b &lt; 2 * n &amp;&amp; x[b] &lt;= x[i] + t2)
+                b++;
+            first[i] = a;
+            second[i] = b;
+        }
+        int ans = n * t1;
+        for (int start = 0; start &lt; n; start++)
+        {
+            int end = start + n;
+            for (int i = end - 1; i &gt;= start; i--)
+            {
+                int u = t1 + (first[i] &gt;= end ? 0 : dp[first[i]]);
+                int v = t2 + (second[i] &gt;= end ? 0 : dp[second[i]]);
+                dp[i] = u &lt; v ? u : v;
+            }
+            if (dp[start] &lt; ans)
+                ans = dp[start];
+        }
+        printf("%d\n", ans);
+    }
+    return 0;
+}</code></pre></div><div><strong>Java</strong><pre><code>import java.io.*;
+import java.util.*;
+
+public class Main
+{
+    public static void main(String[] args) throws IOException
+    {
+        StreamTokenizer in =
+            new StreamTokenizer(new BufferedReader(new InputStreamReader(System.in)));
+        while (in.nextToken() != StreamTokenizer.TT_EOF)
+        {
+            int n = (int)in.nval;
+            in.nextToken();
+            int c = (int)in.nval;
+            in.nextToken();
+            int t1 = (int)in.nval;
+            in.nextToken();
+            int t2 = (int)in.nval;
+            int[] x = new int[2 * n], first = new int[2 * n], second = new int[2 * n],
+                  dp = new int[2 * n];
+            for (int i = 0; i &lt; n; i++)
+            {
+                in.nextToken();
+                x[i] = (int)in.nval;
+            }
+            Arrays.sort(x, 0, n);
+            for (int i = 0; i &lt; n; i++)
+                x[n + i] = x[i] + c;
+            int a = 0, b = 0;
+            for (int i = 0; i &lt; 2 * n; i++)
+            {
+                while (a &lt; 2 * n &amp;&amp; x[a] &lt;= x[i] + t1)
+                    a++;
+                while (b &lt; 2 * n &amp;&amp; x[b] &lt;= x[i] + t2)
+                    b++;
+                first[i] = a;
+                second[i] = b;
+            }
+            int ans = n * t1;
+            for (int start = 0; start &lt; n; start++)
+            {
+                int end = start + n;
+                for (int i = end - 1; i &gt;= start; i--)
+                {
+                    int u = t1 + (first[i] &gt;= end ? 0 : dp[first[i]]);
+                    int v = t2 + (second[i] &gt;= end ? 0 : dp[second[i]]);
+                    dp[i] = u &lt; v ? u : v;
+                }
+                if (dp[start] &lt; ans)
+                    ans = dp[start];
+            }
+            System.out.println(ans);
+        }
+    }
+}</code></pre></div><div><strong>Python 3</strong><pre><code>import sys
+
+data = (int(x) for line in sys.stdin.buffer for x in line.split())
+for n in data:
+    c, t1, t2 = next(data), next(data), next(data)
+    x = sorted(next(data) for _ in range(n))
+    x += [v + c for v in x]
+    first = [0] * (2 * n)
+    second = [0] * (2 * n)
+    a = b = 0
+    for i in range(2 * n):
+        while a &lt; 2 * n and x[a] &lt;= x[i] + t1:
+            a += 1
+        while b &lt; 2 * n and x[b] &lt;= x[i] + t2:
+            b += 1
+        first[i], second[i] = a, b
+
+    ans = n * t1
+    dp = [0] * (2 * n)
+    for start in range(n):
+        end = start + n
+        for i in range(end - 1, start - 1, -1):
+            u = t1 + (dp[first[i]] if first[i] &lt; end else 0)
+            v = t2 + (dp[second[i]] if second[i] &lt; end else 0)
+            dp[i] = min(u, v)
+        ans = min(ans, dp[start])
+    print(ans)</code></pre></div></div>
+<p><a href="https://www.pinghenotes.com/zh-cn/cpp-tutorial/CPE-Collections/">回到 CPE 历届考题数据库</a></p>]]>
+      </content:encoded>
+    </item>
+    <item>
+      <title>UVa 288 - Arithmetic Operations With Large Integers</title>
+      <link>https://www.pinghenotes.com/zh-cn/UVa-288-Arithmetic-Operations-With-Large-Integers/</link>
+      <description>UVa 288 Arithmetic Operations With Large Integers｜给你一串算式，里面有加、减、乘跟次方，没有括号，请你算出正确的答案。提供 C++、C、Java、Python 3 参考代码。</description>
+      <guid isPermaLink="true">https://www.pinghenotes.com/zh-cn/UVa-288-Arithmetic-Operations-With-Large-Integers/</guid>
+      <pubDate>Thu, 24 Dec 2026 01:38:08 GMT</pubDate>
+      <content:encoded>
+        <![CDATA[<h2> 题目: <a href="https://onlinejudge.org/external/2/288.pdf">UVa 288 - Arithmetic Operations With Large Integers</a></h2>
+<p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/288.pdf">CPE 2013/12/17 第七题</a></p>
+<h2> 题目说明</h2>
+<p>给你一串算式，里面有加、减、乘跟次方，没有括号，请你算出正确的答案</p>
+<hr>
+<p><strong>输入：</strong><br>
+每行一个不含空白的算式，长度最多<code>3000</code>，最多有<code>100</code>个操作符，正整数最多有<code>1000</code>位，<code>**</code>代表次方，底数是<code>1</code>到<code>9</code>，指数是正整数，读到<code>EOF</code></p>
+<hr>
+<p><strong>输出：</strong><br>
+每笔印出完整的计算结果，范例输出太长才会换行，写程序的时候要印在同一行喔</p>
+<h2> 解题方法</h2>
+<p>假设算式是<code>1-2**3+4*5</code>，先算次方变成<code>1-8+4*5</code>，再算乘法就剩下<code>1-8+20</code>，答案是<code>13</code><br>
+这题如果用<code>Python</code>写感觉一行就可以结束了XD<br>
+不过这边还是自己把算式拆开来算</p>
+<p>我用<code>pos</code>记录现在读到哪里，先写一个<code>power</code>把连续的数字读完<br>
+后面如果跟着两个星号，就再调用一次<code>power</code>去算指数<br>
+连续次方这边采用从右边开始算的方式，像<code>2**3**2</code>会先算<code>3**2</code>，所以是<code>2</code>的九次方<code>512</code><br>
+如果底数是<code>1</code>，后面不管几次方答案都是<code>1</code>，把这一串次方读过去就好了</p>
+<p>这样回来如果还看到星号，就只剩下乘法了，继续读下一个数乘进来，直到看到加减号或是读完为止<br>
+要注意减号是扣掉后面一整项，像<code>3-2*5</code>要扣掉的是<code>10</code></p>
+<p><code>Java</code>可以用<code>BigInteger</code>，<code>Python</code>直接用整数，<code>C++</code>跟<code>C</code>这边就自己写大数了<br>
+把个位数放在数组的第<code>0</code>格，十位数放在第<code>1</code>格，这样相乘的时候第<code>i</code>格乘上第<code>j</code>格就加到第<code>i + j</code>格，最后再一起进位<br>
+算次方的时候用快速幂，指数是奇数就多乘一次底数，接着把指数除以二，底数自己乘自己</p>
+<p>为了不要每次加减都要判断正负号，我把要加的跟要减的分开累加，最后再拿大的减小的，该借位就往上一位借<br>
+如果要减的比较大就先印负号，刚好相等记得还是要留一个<code>0</code>喔<br>
+题目里的大数最多一千位，所以底数大于<code>1</code>时，能算出这个范围的次方，指数就可以放进<code>int</code>里面</p>
+<h2> 参考代码</h2>
+<div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
+#include &lt;cstdlib&gt;
+
+using namespace std;
+
+typedef struct
+{
+	int n;
+	int *d;
+} Big;
+Big makeBig(int n)
+{
+	Big a = {n, (int *)calloc(n, sizeof(int))};
+	return a;
+}
+void trim(Big *a)
+{
+	while (a-&gt;n &gt; 1 &amp;&amp; a-&gt;d[a-&gt;n - 1] == 0)
+		a-&gt;n--;
+}
+Big calc(Big a, Big b, char op)
+{
+	int n = a.n &gt; b.n ? a.n : b.n;
+	Big c = makeBig(op == '*' ? a.n + b.n : n + 1);
+	if (op == '*')
+	{
+		for (int i = 0; i &lt; a.n; i++)
+			for (int j = 0; j &lt; b.n; j++)
+				c.d[i + j] += a.d[i] * b.d[j];
+	}
+	else
+	{
+		for (int i = 0; i &lt; a.n; i++)
+			c.d[i] = a.d[i];
+		for (int i = 0; i &lt; b.n; i++)
+			c.d[i] += op == '+' ? b.d[i] : -b.d[i];
+	}
+	for (int i = 0; i &lt; c.n - 1; i++)
+	{
+		if (c.d[i] &lt; 0)
+		{
+			c.d[i] += 10;
+			c.d[i + 1]--;
+		}
+		else
+		{
+			c.d[i + 1] += c.d[i] / 10;
+			c.d[i] %= 10;
+		}
+	}
+	trim(&amp;c);
+	free(a.d);
+	free(b.d);
+	return c;
+}
+int lessThan(Big a, Big b)
+{
+	if (a.n != b.n)
+		return a.n &lt; b.n;
+	for (int i = a.n - 1; i &gt;= 0; i--)
+		if (a.d[i] != b.d[i])
+			return a.d[i] &lt; b.d[i];
+	return 0;
+}
+Big copyBig(Big a)
+{
+	Big b = makeBig(a.n);
+	for (int i = 0; i &lt; a.n; i++)
+		b.d[i] = a.d[i];
+	return b;
+}
+char s[3005];
+int pos;
+Big power(void)
+{
+	int start = pos;
+	while (s[pos] &gt;= '0' &amp;&amp; s[pos] &lt;= '9')
+		pos++;
+	Big a = makeBig(pos - start);
+	for (int i = 0; i &lt; a.n; i++)
+		a.d[i] = s[pos - i - 1] - '0';
+	trim(&amp;a);
+	if (s[pos] != '*' || s[pos + 1] != '*')
+		return a;
+	pos += 2;
+	if (a.d[0] == 1)
+	{
+		while (1)
+		{
+			while (s[pos] &gt;= '0' &amp;&amp; s[pos] &lt;= '9')
+				pos++;
+			if (s[pos] != '*' || s[pos + 1] != '*')
+				break;
+			pos += 2;
+		}
+		return a;
+	}
+	Big e = power();
+	int k = 0;
+	for (int i = e.n - 1; i &gt;= 0; i--)
+		k = k * 10 + e.d[i];
+	free(e.d);
+	Big ans = makeBig(1);
+	ans.d[0] = 1;
+	while (k)
+	{
+		if (k % 2)
+		{
+			ans = calc(ans, copyBig(a), '*');
+		}
+		k /= 2;
+		if (k)
+		{
+			a = calc(a, copyBig(a), '*');
+		}
+	}
+	free(a.d);
+	return ans;
+}
+int main()
+{
+	ios::sync_with_stdio(false);
+	cout.tie(nullptr);
+	cin.tie(nullptr);
+
+	while (cin &gt;&gt; s)
+	{
+		pos = 0;
+		Big plusSum = makeBig(1), minusSum = makeBig(1);
+		char sign = '+';
+		while (1)
+		{
+			Big term = power();
+			while (s[pos] == '*')
+			{
+				pos++;
+				term = calc(term, power(), '*');
+			}
+			if (sign == '+')
+				plusSum = calc(plusSum, term, '+');
+			else
+				minusSum = calc(minusSum, term, '+');
+			if (!s[pos])
+				break;
+			sign = s[pos++];
+		}
+		int neg = lessThan(plusSum, minusSum);
+		Big ans = neg ? calc(minusSum, plusSum, '-') : calc(plusSum, minusSum, '-');
+		if (neg)
+			cout &lt;&lt; '-';
+		for (int i = ans.n - 1; i &gt;= 0; i--)
+			cout &lt;&lt; ans.d[i];
+		cout &lt;&lt; '\n';
+		free(ans.d);
+	}
+}</code></pre></div><div><strong>C</strong><pre><code>#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+
+typedef struct
+{
+    int n;
+    int *d;
+} Big;
+Big makeBig(int n)
+{
+    Big a = {n, (int *)calloc(n, sizeof(int))};
+    return a;
+}
+void trim(Big *a)
+{
+    while (a-&gt;n &gt; 1 &amp;&amp; a-&gt;d[a-&gt;n - 1] == 0)
+        a-&gt;n--;
+}
+Big calc(Big a, Big b, char op)
+{
+    int n = a.n &gt; b.n ? a.n : b.n;
+    Big c = makeBig(op == '*' ? a.n + b.n : n + 1);
+    if (op == '*')
+    {
+        for (int i = 0; i &lt; a.n; i++)
+            for (int j = 0; j &lt; b.n; j++)
+                c.d[i + j] += a.d[i] * b.d[j];
+    }
+    else
+    {
+        for (int i = 0; i &lt; a.n; i++)
+            c.d[i] = a.d[i];
+        for (int i = 0; i &lt; b.n; i++)
+            c.d[i] += op == '+' ? b.d[i] : -b.d[i];
+    }
+    for (int i = 0; i &lt; c.n - 1; i++)
+    {
+        if (c.d[i] &lt; 0)
+        {
+            c.d[i] += 10;
+            c.d[i + 1]--;
+        }
+        else
+        {
+            c.d[i + 1] += c.d[i] / 10;
+            c.d[i] %= 10;
+        }
+    }
+    trim(&amp;c);
+    free(a.d);
+    free(b.d);
+    return c;
+}
+int lessThan(Big a, Big b)
+{
+    if (a.n != b.n)
+        return a.n &lt; b.n;
+    for (int i = a.n - 1; i &gt;= 0; i--)
+        if (a.d[i] != b.d[i])
+            return a.d[i] &lt; b.d[i];
+    return 0;
+}
+Big copyBig(Big a)
+{
+    Big b = makeBig(a.n);
+    for (int i = 0; i &lt; a.n; i++)
+        b.d[i] = a.d[i];
+    return b;
+}
+char s[3005];
+int pos;
+Big power(void)
+{
+    int start = pos;
+    while (s[pos] &gt;= '0' &amp;&amp; s[pos] &lt;= '9')
+        pos++;
+    Big a = makeBig(pos - start);
+    for (int i = 0; i &lt; a.n; i++)
+        a.d[i] = s[pos - i - 1] - '0';
+    trim(&amp;a);
+    if (s[pos] != '*' || s[pos + 1] != '*')
+        return a;
+    pos += 2;
+    if (a.d[0] == 1)
+    {
+        while (1)
+        {
+            while (s[pos] &gt;= '0' &amp;&amp; s[pos] &lt;= '9')
+                pos++;
+            if (s[pos] != '*' || s[pos + 1] != '*')
+                break;
+            pos += 2;
+        }
+        return a;
+    }
+    Big e = power();
+    int k = 0;
+    for (int i = e.n - 1; i &gt;= 0; i--)
+        k = k * 10 + e.d[i];
+    free(e.d);
+    Big ans = makeBig(1);
+    ans.d[0] = 1;
+    while (k)
+    {
+        if (k % 2)
+        {
+            ans = calc(ans, copyBig(a), '*');
+        }
+        k /= 2;
+        if (k)
+        {
+            a = calc(a, copyBig(a), '*');
+        }
+    }
+    free(a.d);
+    return ans;
+}
+int main(void)
+{
+    while (scanf("%3000s", s) == 1)
+    {
+        pos = 0;
+        Big plusSum = makeBig(1), minusSum = makeBig(1);
+        char sign = '+';
+        while (1)
+        {
+            Big term = power();
+            while (s[pos] == '*')
+            {
+                pos++;
+                term = calc(term, power(), '*');
+            }
+            if (sign == '+')
+                plusSum = calc(plusSum, term, '+');
+            else
+                minusSum = calc(minusSum, term, '+');
+            if (!s[pos])
+                break;
+            sign = s[pos++];
+        }
+        int neg = lessThan(plusSum, minusSum);
+        Big ans = neg ? calc(minusSum, plusSum, '-') : calc(plusSum, minusSum, '-');
+        if (neg)
+            putchar('-');
+        for (int i = ans.n - 1; i &gt;= 0; i--)
+            putchar('0' + ans.d[i]);
+        putchar('\n');
+        free(ans.d);
+    }
+    return 0;
+}</code></pre></div><div><strong>Java</strong><pre><code>import java.math.BigInteger;
+import java.io.*;
+import java.util.*;
+
+public class Main
+{
+    static String s;
+    static int pos;
+    static BigInteger power()
+    {
+        int start = pos;
+        while (pos &lt; s.length() &amp;&amp; Character.isDigit(s.charAt(pos)))
+            pos++;
+        BigInteger a = new BigInteger(s.substring(start, pos));
+        if (!s.startsWith("**", pos))
+            return a;
+        pos += 2;
+        if (a.equals(BigInteger.ONE))
+        {
+            while (true)
+            {
+                while (pos &lt; s.length() &amp;&amp; Character.isDigit(s.charAt(pos)))
+                    pos++;
+                if (!s.startsWith("**", pos))
+                    break;
+                pos += 2;
+            }
+            return a;
+        }
+        return a.pow(power().intValueExact());
+    }
+    public static void main(String[] args) throws IOException
+    {
+        Scanner sc = new Scanner(new BufferedInputStream(System.in));
+        while (sc.hasNext())
+        {
+            s = sc.next();
+            pos = 0;
+            BigInteger ans = BigInteger.ZERO;
+            char sign = '+';
+            while (true)
+            {
+                BigInteger term = power();
+                while (pos &lt; s.length() &amp;&amp; s.charAt(pos) == '*')
+                {
+                    pos++;
+                    term = term.multiply(power());
+                }
+                ans = sign == '+' ? ans.add(term) : ans.subtract(term);
+                if (pos == s.length())
+                    break;
+                sign = s.charAt(pos++);
+            }
+            System.out.println(ans);
+        }
+    }
+}</code></pre></div><div><strong>Python 3</strong><pre><code>import sys
+
+def power():
+    global pos
+    start = pos
+    while pos &lt; len(s) and s[pos].isdigit():
+        pos += 1
+    a = int(s[start:pos])
+    if not s.startswith('**', pos):
+        return a
+    pos += 2
+    if a == 1:
+        while True:
+            while pos &lt; len(s) and s[pos].isdigit():
+                pos += 1
+            if not s.startswith('**', pos):
+                break
+            pos += 2
+        return 1
+    return a ** power()
+
+for line in sys.stdin:
+    s = line.strip()
+    if not s:
+        continue
+    pos = ans = 0
+    sign = 1
+    while True:
+        term = power()
+        while pos &lt; len(s) and s[pos] == '*':
+            pos += 1
+            term *= power()
+        ans += sign * term
+        if pos == len(s):
+            break
+        sign = 1 if s[pos] == '+' else -1
+        pos += 1
+    print(ans)</code></pre></div></div>
+<p><a href="https://www.pinghenotes.com/zh-cn/cpp-tutorial/CPE-Collections/">回到 CPE 历届考题数据库</a></p>]]>
+      </content:encoded>
+    </item>
+    <item>
+      <title>UVa 11336 - DRM</title>
+      <link>https://www.pinghenotes.com/zh-cn/UVa-11336-DRM/</link>
+      <description>UVa 11336 DRM｜一间公司要更新地图，旧地图里的地点都要保留，每一条街在新地图上可以拆成好几段，不过中间经过的地点都要是新加进去的，问第二张地图有没有符合规定。提供 C++、C、Java、Python 3 参考代码。</description>
+      <guid isPermaLink="true">https://www.pinghenotes.com/zh-cn/UVa-11336-DRM/</guid>
+      <pubDate>Thu, 24 Dec 2026 01:38:07 GMT</pubDate>
+      <content:encoded>
+        <![CDATA[<h2> 题目: <a href="https://onlinejudge.org/external/113/11336.pdf">UVa 11336 - DRM</a></h2>
+<p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/11336.pdf">CPE 2013/10/01 第六题</a></p>
+<h2> 题目说明</h2>
+<p>一间公司要更新地图，旧地图里的地点都要保留，每一条街在新地图上可以拆成好几段，不过中间经过的地点都要是新加进去的，问第二张地图有没有符合规定</p>
+<hr>
+<p><strong>输入：</strong><br>
+每笔有两张地图，每张第一行是地图名称，接着每行两个地名代表一条双向的街，读到<code>* * *</code>代表这张地图结束，读到<code>END</code>代表输入结束</p>
+<hr>
+<p><strong>输出：</strong><br>
+假设两张地图依序叫<code>A</code>跟<code>B</code>，符合就印<code>YES: B is a more detailed version of A</code>，否则印<code>NO: B is not a more detailed version of A</code></p>
+<h2> 解题方法</h2>
+<p>第二笔范例从<code>Bogota</code>出发，经过<code>Armenia</code>可以走到<code>Cali</code>，再经过<code>Medellin</code>也可以走到<code>Barranquilla</code><br>
+这样明明都有路可以走，为什么答案是<code>NO</code>呢</p>
+<p>回去看第一张地图，<code>Bogota</code>跟<code>Barranquilla</code>中间有一条街直接连起来<br>
+现在要走到<code>Barranquilla</code>一定要先经过<code>Cali</code>，偏偏<code>Cali</code>原本就在地图上了，所以这条路不能算</p>
+<p>知道这个限制以后就很好做了，从旧地图的每个点出发，在新地图上跑一次<code>BFS</code><br>
+起点如果不在新地图就直接回传失败，接着把走得到的点都做记号<br>
+这边要注意遇到旧地点还是要做记号，只是不要放进<code>queue</code>里面继续往下走，因为旧地点可以当终点，不能当中继站</p>
+<p>跑完再把原本跟起点相邻的点拿出来看，只要有一个没被标记到就不行了<br>
+<code>C</code>的部分我先把地名编号，读完第一张地图有<code>m</code>个点，后面编号大于等于<code>m</code>的就都是新地点了</p>
+<h2> 参考代码</h2>
+<div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
+#include &lt;map&gt;
+#include &lt;set&gt;
+#include &lt;string&gt;
+#include &lt;queue&gt;
+#include &lt;vector&gt;
+
+using namespace std;
+
+using Graph = map&lt;string, vector&lt;string&gt;&gt;;
+Graph readMap()
+{
+	Graph g;
+	string a, b;
+	while (cin &gt;&gt; a &gt;&gt; b)
+	{
+		if (a == "*")
+		{
+			cin &gt;&gt; a;
+			break;
+		}
+		g[a].push_back(b);
+		g[b].push_back(a);
+	}
+	return g;
+}
+bool check(const Graph &amp;oldMap, const Graph &amp;newMap)
+{
+	for (auto &amp;item : oldMap)
+	{
+		string start = item.first;
+		if (!newMap.count(start))
+			return false;
+		queue&lt;string&gt; q;
+		set&lt;string&gt; seen;
+		q.push(start);
+		seen.insert(start);
+		while (!q.empty())
+		{
+			string u = q.front();
+			q.pop();
+			for (auto &amp;v : newMap.at(u))
+				if (seen.insert(v).second &amp;&amp; !oldMap.count(v))
+					q.push(v);
+		}
+		for (auto &amp;v : item.second)
+			if (!seen.count(v))
+				return false;
+	}
+	return true;
+}
+int main()
+{
+	ios::sync_with_stdio(false);
+	cout.tie(nullptr);
+	cin.tie(nullptr);
+
+	string a, b;
+	while (cin &gt;&gt; a &amp;&amp; a != "END")
+	{
+		Graph oldMap = readMap();
+		cin &gt;&gt; b;
+		Graph newMap = readMap();
+		bool ok = check(oldMap, newMap);
+		cout &lt;&lt; (ok ? "YES: " : "NO: ") &lt;&lt; b &lt;&lt; (ok ? " is a " : " is not a ")
+		     &lt;&lt; "more detailed version of " &lt;&lt; a &lt;&lt; '\n';
+	}
+}</code></pre></div><div><strong>C</strong><pre><code>#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+#include &lt;stdlib.h&gt;
+#include &lt;ctype.h&gt;
+
+char *word(void)
+{
+    int c;
+    do
+    {
+        c = getchar();
+    } while (c != EOF &amp;&amp; isspace(c));
+    if (c == EOF)
+        return NULL;
+    int n = 0, cap = 32;
+    char *s = malloc(cap);
+    while (c != EOF &amp;&amp; !isspace(c))
+    {
+        if (n + 1 == cap)
+        {
+            cap *= 2;
+            s = realloc(s, cap);
+        }
+        s[n++] = (char)c;
+        c = getchar();
+    }
+    s[n] = 0;
+    return s;
+}
+typedef struct Edge
+{
+    int v;
+    struct Edge *next;
+} Edge;
+typedef struct
+{
+    char *name;
+    Edge *list[2];
+} Place;
+Place *p;
+int n;
+int id(char *s)
+{
+    for (int i = 0; i &lt; n; i++)
+        if (!strcmp(p[i].name, s))
+        {
+            free(s);
+            return i;
+        }
+    p = realloc(p, (n + 1) * sizeof(Place));
+    p[n].name = s;
+    p[n].list[0] = p[n].list[1] = NULL;
+    return n++;
+}
+void add(int u, int v, int t)
+{
+    Edge *e = malloc(sizeof(Edge));
+    e-&gt;v = v;
+    e-&gt;next = p[u].list[t];
+    p[u].list[t] = e;
+}
+void readMap(int t)
+{
+    while (1)
+    {
+        char *s = word();
+        if (!strcmp(s, "*"))
+        {
+            free(s);
+            free(word());
+            free(word());
+            break;
+        }
+        int u = id(s);
+        int v = id(word());
+        add(u, v, t);
+        add(v, u, t);
+    }
+}
+int check(int m)
+{
+    int *q = malloc(n * sizeof(int)), *seen = calloc(n, sizeof(int)), ok = 1;
+    for (int i = 0; i &lt; m &amp;&amp; ok; i++)
+    {
+        if (!p[i].list[1])
+        {
+            ok = 0;
+            break;
+        }
+        int l = 0, r = 0;
+        q[r++] = i;
+        seen[i] = i + 1;
+        while (l &lt; r)
+        {
+            int u = q[l++];
+            for (Edge *e = p[u].list[1]; e; e = e-&gt;next)
+            {
+                int v = e-&gt;v;
+                if (seen[v] == i + 1)
+                    continue;
+                seen[v] = i + 1;
+                if (v &gt;= m)
+                    q[r++] = v;
+            }
+        }
+        for (Edge *e = p[i].list[0]; e; e = e-&gt;next)
+            if (seen[e-&gt;v] != i + 1)
+                ok = 0;
+    }
+    free(q);
+    free(seen);
+    return ok;
+}
+void clearMap(void)
+{
+    for (int i = 0; i &lt; n; i++)
+    {
+        free(p[i].name);
+        for (int t = 0; t &lt; 2; t++)
+        {
+            Edge *e = p[i].list[t];
+            while (e)
+            {
+                Edge *next = e-&gt;next;
+                free(e);
+                e = next;
+            }
+        }
+    }
+    free(p);
+    p = NULL;
+    n = 0;
+}
+int main(void)
+{
+    char *a;
+    while ((a = word()) != NULL)
+    {
+        if (!strcmp(a, "END"))
+        {
+            free(a);
+            break;
+        }
+        readMap(0);
+        int m = n;
+        char *b = word();
+        readMap(1);
+        int ok = check(m);
+        printf("%s: %s is %sa more detailed version of %s\n", ok ? "YES" : "NO", b,
+               ok ? "" : "not ", a);
+        free(a);
+        free(b);
+        clearMap();
+    }
+    return 0;
+}</code></pre></div><div><strong>Java</strong><pre><code>import java.io.*;
+import java.util.*;
+
+public class Main
+{
+    static Map&lt;String, List&lt;String&gt;&gt; readMap(Scanner sc)
+    {
+        Map&lt;String, List&lt;String&gt;&gt; g = new HashMap&lt;&gt;();
+        while (true)
+        {
+            String a = sc.next(), b = sc.next();
+            if (a.equals("*"))
+            {
+                sc.next();
+                break;
+            }
+            g.computeIfAbsent(a, k -&gt; new ArrayList&lt;&gt;()).add(b);
+            g.computeIfAbsent(b, k -&gt; new ArrayList&lt;&gt;()).add(a);
+        }
+        return g;
+    }
+    static boolean check(Map&lt;String, List&lt;String&gt;&gt; oldMap,
+                         Map&lt;String, List&lt;String&gt;&gt; newMap)
+    {
+        for (String start : oldMap.keySet())
+        {
+            if (!newMap.containsKey(start))
+                return false;
+            Queue&lt;String&gt; q = new ArrayDeque&lt;&gt;();
+            Set&lt;String&gt; seen = new HashSet&lt;&gt;();
+            q.add(start);
+            seen.add(start);
+            while (!q.isEmpty())
+            {
+                String u = q.remove();
+                for (String v : newMap.get(u))
+                    if (seen.add(v) &amp;&amp; !oldMap.containsKey(v))
+                        q.add(v);
+            }
+            if (!seen.containsAll(oldMap.get(start)))
+                return false;
+        }
+        return true;
+    }
+    public static void main(String[] args) throws IOException
+    {
+        Scanner sc = new Scanner(new BufferedInputStream(System.in));
+        while (sc.hasNext())
+        {
+            String a = sc.next();
+            if (a.equals("END"))
+                break;
+            Map&lt;String, List&lt;String&gt;&gt; oldMap = readMap(sc);
+            String b = sc.next();
+            Map&lt;String, List&lt;String&gt;&gt; newMap = readMap(sc);
+            boolean ok = check(oldMap, newMap);
+            System.out.println((ok ? "YES: " : "NO: ") + b +
+                               (ok ? " is a " : " is not a ") +
+                               "more detailed version of " + a);
+        }
+    }
+}</code></pre></div><div><strong>Python 3</strong><pre><code>import sys
+from collections import defaultdict, deque
+
+def read_map():
+    g = defaultdict(list)
+    for a in data:
+        b = next(data)
+        if a == '*':
+            next(data)
+            break
+        g[a].append(b)
+        g[b].append(a)
+    return g
+
+def check(old, new):
+    for start in old:
+        if start not in new:
+            return False
+        q = deque([start])
+        seen = {start}
+        while q:
+            u = q.popleft()
+            for v in new[u]:
+                if v not in seen:
+                    seen.add(v)
+                    if v not in old:
+                        q.append(v)
+        if any(v not in seen for v in old[start]):
+            return False
+    return True
+
+data = (x for line in sys.stdin for x in line.split())
+for a in data:
+    if a == 'END':
+        break
+    old = read_map()
+    b = next(data)
+    new = read_map()
+    if check(old, new):
+        print(f'YES: {b} is a more detailed version of {a}')
+    else:
+        print(f'NO: {b} is not a more detailed version of {a}')</code></pre></div></div>
+<p><a href="https://www.pinghenotes.com/zh-cn/cpp-tutorial/CPE-Collections/">回到 CPE 历届考题数据库</a></p>]]>
+      </content:encoded>
+    </item>
+    <item>
+      <title>UVa 10309 - Turn the Lights Off</title>
+      <link>https://www.pinghenotes.com/zh-cn/UVa-10309-Turn-the-Lights-Off/</link>
+      <description>UVa 10309 Turn the Lights Off｜有10 × 10盏灯，按一个开关会让自己跟上下左右的灯都改变状态，亮的变暗，暗的变亮，问最少要按几次才可以把全部的灯关掉。提供 C++、C、Java、Python 3 参考代码。</description>
+      <guid isPermaLink="true">https://www.pinghenotes.com/zh-cn/UVa-10309-Turn-the-Lights-Off/</guid>
+      <pubDate>Thu, 24 Dec 2026 01:38:06 GMT</pubDate>
+      <content:encoded>
+        <![CDATA[<h2> 题目: <a href="https://onlinejudge.org/external/103/10309.pdf">UVa 10309 - Turn the Lights Off</a></h2>
+<p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/10309.pdf">CPE 2013/10/01 第七题</a></p>
+<h2> 题目说明</h2>
+<p>有<code>10 × 10</code>盏灯，按一个开关会让自己跟上下左右的灯都改变状态，亮的变暗，暗的变亮，问最少要按几次才可以把全部的灯关掉</p>
+<hr>
+<p><strong>输入：</strong><br>
+每笔先输入测资名称，接着输入十行，每行十个字符，<code>O</code>代表亮的，<code>#</code>代表暗的，名称是<code>end</code>就结束</p>
+<hr>
+<p><strong>输出：</strong><br>
+每笔印出测资名称跟最少次数，中间空一格，没办法关完或是超过<code>100</code>次就印<code>-1</code></p>
+<h2> 解题方法</h2>
+<p>看到有一百个开关，每个都可以按跟不按，这样不就要试<code>2^100</code>种了吗XD</p>
+<p>先看一下第一排，假设第一排的开关都已经决定好要不要按了，结果第三盏还亮着<br>
+剩下可以动到它的就只有第二排第三个开关，所以这个一定要按<br>
+反过来如果第一排第三盏已经暗了，第二排第三个开关就一定不能按</p>
+<p>这样第一排决定好，第二排也跟着决定了，一路算到最后只要检查第十排有没有全部熄掉就好了<br>
+同一个开关按两次就回到原状，而且先按谁都一样，所以第一排只要枚举<code>2^10 = 1024</code>种</p>
+<p>这边用一个整数的十个比特存一排，亮的放<code>1</code>，要切换就用<code>XOR</code><br>
+假设上一排按了<code>prev</code>，这一排按了<code>cur</code>，自己受到的影响就是<code>prev</code>、<code>cur</code>还有<code>cur</code>往左右各移一格<br>
+左移多出去的比特要用<code>1023</code>把它遮掉，剩下还亮着的位置就是下一排要按的<code>next</code></p>
+<p>最后算出来的<code>next</code>如果是<code>0</code>就代表不用再按第十一排了，这种走法才可以拿来更新答案<br>
+每排按了几次就是里面有几个<code>1</code>，先用<code>bits[i] = bits[i / 2] + i % 2</code>算好就可以直接查表</p>
+<h2> 参考代码</h2>
+<div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
+#include &lt;string&gt;
+
+using namespace std;
+
+int solve(int light[])
+{
+	int bits[1024] = {0};
+	for (int i = 1; i &lt; 1024; i++)
+		bits[i] = bits[i / 2] + i % 2;
+	int ans = 101;
+	for (int first = 0; first &lt; 1024; first++)
+	{
+		int prev = 0, cur = first, count = 0;
+		for (int i = 0; i &lt; 10; i++)
+		{
+			count += bits[cur];
+			int next = light[i] ^ prev ^ cur ^ ((cur &lt;&lt; 1) &amp; 1023) ^ (cur &gt;&gt; 1);
+			prev = cur;
+			cur = next;
+		}
+		if (cur == 0 &amp;&amp; count &lt; ans)
+			ans = count;
+	}
+	return ans == 101 ? -1 : ans;
+}
+int main()
+{
+	ios::sync_with_stdio(false);
+	cout.tie(nullptr);
+	cin.tie(nullptr);
+
+	string name, s;
+	int light[10];
+	while (cin &gt;&gt; name &amp;&amp; name != "end")
+	{
+		for (int i = 0; i &lt; 10; i++)
+		{
+			cin &gt;&gt; s;
+			light[i] = 0;
+			for (int j = 0; j &lt; 10; j++)
+				if (s[j] == 'O')
+					light[i] |= 1 &lt;&lt; j;
+		}
+		cout &lt;&lt; name &lt;&lt; ' ' &lt;&lt; solve(light) &lt;&lt; '\n';
+	}
+}</code></pre></div><div><strong>C</strong><pre><code>#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+
+int solve(int light[])
+{
+    int bits[1024] = {0};
+    for (int i = 1; i &lt; 1024; i++)
+        bits[i] = bits[i / 2] + i % 2;
+    int ans = 101;
+    for (int first = 0; first &lt; 1024; first++)
+    {
+        int prev = 0, cur = first, count = 0;
+        for (int i = 0; i &lt; 10; i++)
+        {
+            count += bits[cur];
+            int next = light[i] ^ prev ^ cur ^ ((cur &lt;&lt; 1) &amp; 1023) ^ (cur &gt;&gt; 1);
+            prev = cur;
+            cur = next;
+        }
+        if (cur == 0 &amp;&amp; count &lt; ans)
+            ans = count;
+    }
+    return ans == 101 ? -1 : ans;
+}
+int main(void)
+{
+    char name[1024], s[11];
+    int light[10];
+    while (scanf("%1023s", name) == 1 &amp;&amp; strcmp(name, "end") != 0)
+    {
+        for (int i = 0; i &lt; 10; i++)
+        {
+            scanf("%10s", s);
+            light[i] = 0;
+            for (int j = 0; j &lt; 10; j++)
+                if (s[j] == 'O')
+                    light[i] |= 1 &lt;&lt; j;
+        }
+        printf("%s %d\n", name, solve(light));
+    }
+    return 0;
+}</code></pre></div><div><strong>Java</strong><pre><code>import java.io.*;
+import java.util.*;
+
+public class Main
+{
+    static int solve(int light[])
+    {
+        int[] bits = new int[1024];
+        for (int i = 1; i &lt; 1024; i++)
+            bits[i] = bits[i / 2] + i % 2;
+        int ans = 101;
+        for (int first = 0; first &lt; 1024; first++)
+        {
+            int prev = 0, cur = first, count = 0;
+            for (int i = 0; i &lt; 10; i++)
+            {
+                count += bits[cur];
+                int next = light[i] ^ prev ^ cur ^ ((cur &lt;&lt; 1) &amp; 1023) ^ (cur &gt;&gt; 1);
+                prev = cur;
+                cur = next;
+            }
+            if (cur == 0 &amp;&amp; count &lt; ans)
+                ans = count;
+        }
+        return ans == 101 ? -1 : ans;
+    }
+    public static void main(String[] args) throws IOException
+    {
+        Scanner sc = new Scanner(new BufferedInputStream(System.in));
+        while (sc.hasNext())
+        {
+            String name = sc.next();
+            if (name.equals("end"))
+                break;
+            int[] light = new int[10];
+            for (int i = 0; i &lt; 10; i++)
+            {
+                char[] s = sc.next().toCharArray();
+                light[i] = 0;
+                for (int j = 0; j &lt; 10; j++)
+                    if (s[j] == 'O')
+                        light[i] |= 1 &lt;&lt; j;
+            }
+            System.out.println(name + " " + solve(light));
+        }
+    }
+}</code></pre></div><div><strong>Python 3</strong><pre><code>while True:
+    name = input().strip()
+    if name == 'end':
+        break
+    light = []
+    for _ in range(10):
+        s = input().strip()
+        light.append(sum(1 &lt;&lt; j for j in range(10) if s[j] == 'O'))
+
+    ans = 101
+    for first in range(1024):
+        prev, cur, count = 0, first, 0
+        for row in light:
+            count += cur.bit_count()
+            nxt = row ^ prev ^ cur ^ ((cur &lt;&lt; 1) &amp; 1023) ^ (cur &gt;&gt; 1)
+            prev, cur = cur, nxt
+        if cur == 0:
+            ans = min(ans, count)
+
+    print(name, ans if ans &lt;= 100 else -1)</code></pre></div></div>
+<p><a href="https://www.pinghenotes.com/zh-cn/cpp-tutorial/CPE-Collections/">回到 CPE 历届考题数据库</a></p>]]>
+      </content:encoded>
+    </item>
+    <item>
+      <title>UVa 10090 - Marbles</title>
+      <link>https://www.pinghenotes.com/zh-cn/UVa-10090-Marbles/</link>
+      <description>UVa 10090 Marbles｜有n颗弹珠跟两种盒子，每种盒子都有自己的价钱跟容量，买来的每一个盒子都要刚好装满，问两种盒子各买几个最便宜。提供 C++、C、Java、Python 3 参考代码。</description>
+      <guid isPermaLink="true">https://www.pinghenotes.com/zh-cn/UVa-10090-Marbles/</guid>
+      <pubDate>Thu, 24 Dec 2026 01:38:05 GMT</pubDate>
+      <content:encoded>
+        <![CDATA[<h2> 题目: <a href="https://onlinejudge.org/external/100/10090.pdf">UVa 10090 - Marbles</a></h2>
+<p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/10090.pdf">CPE 2013/05/28 第七题</a></p>
+<h2> 题目说明</h2>
+<p>有<code>n</code>颗弹珠跟两种盒子，每种盒子都有自己的价钱跟容量，买来的每一个盒子都要刚好装满，问两种盒子各买几个最便宜</p>
+<hr>
+<p><strong>输入：</strong><br>
+每笔先输入<code>n</code>，<code>1 &lt;= n &lt;= 2000000000</code>，接着两行分别输入两种盒子的价钱<code>c1、c2</code>跟容量<code>n1、n2</code>，每行都是价钱在前面，输入<code>n = 0</code>结束</p>
+<hr>
+<p><strong>输出：</strong><br>
+照顺序印出两种盒子要买的个数，题目保证有解的话最佳解只有一种，没办法刚好装完就印<code>failed</code></p>
+<h2> 解题方法</h2>
+<p>第一笔范例有<code>43</code>颗，第一种花一元可以装三颗，第二种花两元可以装四颗<br>
+第一种看起来比较划算，不过全部都买第一种会剩一颗，所以先拿一个第二种，剩下<code>39</code>颗就刚好可以装十三盒</p>
+<p>假设两种分别买<code>x、y</code>盒，就是要解<code>n1 × x + n2 × y = n</code><br>
+先用扩展欧几里得找出<code>n1 × x + n2 × y = g</code>的一组解，<code>g</code>是两个容量的最大公因数<br>
+如果<code>n</code>不能被<code>g</code>整除就一定无解，可以的话把这组解都乘上<code>n / g</code>就可以凑出<code>n</code>了</p>
+<p>不过算出来的盒子数可能是负的，总不能跟老板说我要买负三盒吧XD<br>
+令<code>a = n1 / g</code>、<code>b = n2 / g</code>，因为<code>b</code>盒第一种刚好可以换<code>a</code>盒第二种，而且约分后两个容量互质，所以所有解的<code>x</code>都只会差<code>b</code>的倍数<br>
+先把<code>x</code>对<code>b</code>取余数调到<code>0</code>到<code>b - 1</code>之间，再用剩下的弹珠算<code>y</code><br>
+这时候<code>x</code>已经是最小的非负解，如果<code>y</code>还是负的就真的没办法了</p>
+<p>最后只要比<code>c1 × b</code>跟<code>c2 × a</code>，如果换成第一种比较便宜，就把第二种每<code>a</code>盒换成<code>b</code>盒第一种，一次换<code>y / a</code>组，否则就维持原本的答案<br>
+过程中乘起来会很大，记得都要用<code>64</code>比特</p>
+<h2> 参考代码</h2>
+<div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
+
+using namespace std;
+
+long long ext(long long a, long long b, long long *x, long long *y)
+{
+	if (b == 0)
+	{
+		*x = 1;
+		*y = 0;
+		return a;
+	}
+	long long g = ext(b, a % b, y, x);
+	*y -= a / b * (*x);
+	return g;
+}
+int main()
+{
+	ios::sync_with_stdio(false);
+	cout.tie(nullptr);
+	cin.tie(nullptr);
+
+	long long n;
+	while (cin &gt;&gt; n &amp;&amp; n)
+	{
+		long long c1, n1, c2, n2, x, y;
+		cin &gt;&gt; c1 &gt;&gt; n1 &gt;&gt; c2 &gt;&gt; n2;
+		long long g = ext(n1, n2, &amp;x, &amp;y);
+		if (n % g)
+		{
+			cout &lt;&lt; "failed\n";
+			continue;
+		}
+		long long a = n1 / g, b = n2 / g;
+		x = (x * (n / g) % b + b) % b;
+		y = (n - n1 * x) / n2;
+		if (y &lt; 0)
+		{
+			cout &lt;&lt; "failed\n";
+			continue;
+		}
+		if (c1 * b &lt; c2 * a)
+		{
+			long long k = y / a;
+			x += k * b;
+			y -= k * a;
+		}
+		cout &lt;&lt; x &lt;&lt; ' ' &lt;&lt; y &lt;&lt; '\n';
+	}
+}</code></pre></div><div><strong>C</strong><pre><code>#include &lt;stdio.h&gt;
+
+long long ext(long long a, long long b, long long *x, long long *y)
+{
+    if (b == 0)
+    {
+        *x = 1;
+        *y = 0;
+        return a;
+    }
+    long long g = ext(b, a % b, y, x);
+    *y -= a / b * (*x);
+    return g;
+}
+int main(void)
+{
+    long long n;
+    while (scanf("%lld", &amp;n) == 1 &amp;&amp; n)
+    {
+        long long c1, n1, c2, n2, x, y;
+        scanf("%lld%lld%lld%lld", &amp;c1, &amp;n1, &amp;c2, &amp;n2);
+        long long g = ext(n1, n2, &amp;x, &amp;y);
+        if (n % g)
+        {
+            puts("failed");
+            continue;
+        }
+        long long a = n1 / g, b = n2 / g;
+        x = (x * (n / g) % b + b) % b;
+        y = (n - n1 * x) / n2;
+        if (y &lt; 0)
+        {
+            puts("failed");
+            continue;
+        }
+        if (c1 * b &lt; c2 * a)
+        {
+            long long k = y / a;
+            x += k * b;
+            y -= k * a;
+        }
+        printf("%lld %lld\n", x, y);
+    }
+    return 0;
+}</code></pre></div><div><strong>Java</strong><pre><code>import java.io.*;
+import java.util.*;
+
+public class Main
+{
+    static long[] ext(long a, long b)
+    {
+        if (b == 0)
+            return new long[] {a, 1, 0};
+        long[] t = ext(b, a % b);
+        return new long[] {t[0], t[2], t[1] - a / b * t[2]};
+    }
+    public static void main(String[] args) throws IOException
+    {
+        Scanner sc = new Scanner(new BufferedInputStream(System.in));
+        long n;
+        while ((n = sc.nextLong()) != 0)
+        {
+            long c1 = sc.nextLong(), n1 = sc.nextLong(), c2 = sc.nextLong(),
+                 n2 = sc.nextLong();
+            long[] res = ext(n1, n2);
+            long g = res[0], x = res[1], y;
+            if (n % g != 0)
+            {
+                System.out.println("failed");
+                continue;
+            }
+            long a = n1 / g, b = n2 / g;
+            x = (x * (n / g) % b + b) % b;
+            y = (n - n1 * x) / n2;
+            if (y &lt; 0)
+            {
+                System.out.println("failed");
+                continue;
+            }
+            if (c1 * b &lt; c2 * a)
+            {
+                long k = y / a;
+                x += k * b;
+                y -= k * a;
+            }
+            System.out.println(x + " " + y);
+        }
+    }
+}</code></pre></div><div><strong>Python 3</strong><pre><code>import sys
+
+def ext(a, b):
+    if b == 0:
+        return a, 1, 0
+    g, x, y = ext(b, a % b)
+    return g, y, x - a // b * y
+
+data = (int(x) for line in sys.stdin.buffer for x in line.split())
+for n in data:
+    if n == 0:
+        break
+    c1, n1 = next(data), next(data)
+    c2, n2 = next(data), next(data)
+    g, x, y = ext(n1, n2)
+    if n % g:
+        print('failed')
+        continue
+
+    a, b = n1 // g, n2 // g
+    x = x * (n // g) % b
+    y = (n - n1 * x) // n2
+    if y &lt; 0:
+        print('failed')
+        continue
+    if c1 * b &lt; c2 * a:
+        k = y // a
+        x += k * b
+        y -= k * a
+    print(x, y)</code></pre></div></div>
+<p><a href="https://www.pinghenotes.com/zh-cn/cpp-tutorial/CPE-Collections/">回到 CPE 历届考题数据库</a></p>]]>
+      </content:encoded>
+    </item>
+    <item>
+      <title>UVa 10308 - Roads in the North</title>
+      <link>https://www.pinghenotes.com/zh-cn/UVa-10308-Roads-in-the-North/</link>
+      <description>UVa 10308 Roads in the North｜北方有很多村庄，任两个村庄之间都只有一条不会重复经过村庄的路，问距离最远的两个村庄相隔几公里。提供 C++、C、Java、Python 3 参考代码。</description>
+      <guid isPermaLink="true">https://www.pinghenotes.com/zh-cn/UVa-10308-Roads-in-the-North/</guid>
+      <pubDate>Thu, 24 Dec 2026 01:38:04 GMT</pubDate>
+      <content:encoded>
+        <![CDATA[<h2> 题目: <a href="https://onlinejudge.org/external/103/10308.pdf">UVa 10308 - Roads in the North</a></h2>
+<p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/10308.pdf">CPE 2013/03/26 第六题</a></p>
+<h2> 题目说明</h2>
+<p>北方有很多村庄，任两个村庄之间都只有一条不会重复经过村庄的路，问距离最远的两个村庄相隔几公里</p>
+<hr>
+<p><strong>输入：</strong><br>
+每行有三个正整数<code>a、b、c</code>，代表村庄<code>a</code>跟<code>b</code>之间有一条长度<code>c</code>的双向道路，编号从<code>1</code>开始，最多有<code>10000</code>个村庄，每笔测资用一个空行隔开，读到<code>EOF</code></p>
+<hr>
+<p><strong>输出：</strong><br>
+每笔印出最远的距离</p>
+<h2> 解题方法</h2>
+<p>范例从<code>4</code>走到<code>1</code>，再走到<code>6</code>跟<code>3</code>，总共走了<code>5 + 7 + 9 = 21</code>公里<br>
+咦，答案怎么是<code>22</code>，因为从<code>5</code>出发到<code>1</code>多了一公里XD</p>
+<p>每两个村庄之间都只有一条路可以走，所以这张图就是一棵树，这题就是在找树的直径<br>
+随便找一个村庄当起点，跑一次<code>BFS</code>找到离它最远的村庄，再从这个村庄跑一次<code>BFS</code>，这次最远的距离就是答案了</p>
+<p>为什么可以随便选呢<br>
+把起点当树根，假设最长的一条路是<code>a</code>到<code>b</code>，两边往上走第一次碰到的点是<code>p</code><br>
+第一次找到最深的点<code>x</code>，如果在<code>p</code>底下，就拿它换掉跟它同一边的端点，经过<code>p</code>走到另一边的距离只会更长或一样长<br>
+如果<code>x</code>在<code>p</code>外面，从<code>x</code>走到<code>a</code>还得绕到<code>p</code>上面才会下来，距离也不会比原本短<br>
+所以一定有一条最长的路可以从<code>x</code>出发</p>
+<p>这边每个点都只有一种走法，第一次走到就知道距离了，记得加上道路长度，不能直接算走几层<br>
+另外最后一笔后面不一定会有空行，读完还要记得处理喔</p>
+<h2> 参考代码</h2>
+<div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
+#include &lt;cstring&gt;
+#include &lt;string&gt;
+#include &lt;sstream&gt;
+
+using namespace std;
+
+int head[10001], to[20000], nextEdge[20000], w[20000], cnt;
+long long dist[10001];
+void add(int a, int b, int c)
+{
+	cnt++;
+	to[cnt] = b;
+	w[cnt] = c;
+	nextEdge[cnt] = head[a];
+	head[a] = cnt;
+}
+int bfs(int start)
+{
+	int q[10001], l = 0, r = 0, far = start;
+	memset(dist, -1, sizeof(dist));
+	dist[start] = 0;
+	q[r++] = start;
+	while (l &lt; r)
+	{
+		int u = q[l++];
+		if (dist[u] &gt; dist[far])
+			far = u;
+		for (int i = head[u]; i; i = nextEdge[i])
+		{
+			int v = to[i];
+			if (dist[v] != -1)
+				continue;
+			dist[v] = dist[u] + w[i];
+			q[r++] = v;
+		}
+	}
+	return far;
+}
+int main()
+{
+	ios::sync_with_stdio(false);
+	cout.tie(nullptr);
+	cin.tie(nullptr);
+
+	string line;
+	int a, b, c, start = 0;
+	while (getline(cin, line))
+	{
+		if (istringstream(line) &gt;&gt; a &gt;&gt; b &gt;&gt; c)
+		{
+			add(a, b, c);
+			add(b, a, c);
+			start = a;
+		}
+		else if (start)
+		{
+			int v = bfs(bfs(start));
+			cout &lt;&lt; dist[v] &lt;&lt; '\n';
+			memset(head, 0, sizeof(head));
+			start = cnt = 0;
+		}
+	}
+	if (start)
+	{
+		int v = bfs(bfs(start));
+		cout &lt;&lt; dist[v] &lt;&lt; '\n';
+	}
+}</code></pre></div><div><strong>C</strong><pre><code>#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+
+int head[10001], to[20000], nextEdge[20000], w[20000], cnt;
+long long dist[10001];
+void add(int a, int b, int c)
+{
+    cnt++;
+    to[cnt] = b;
+    w[cnt] = c;
+    nextEdge[cnt] = head[a];
+    head[a] = cnt;
+}
+int bfs(int start)
+{
+    int q[10001], l = 0, r = 0, far = start;
+    memset(dist, -1, sizeof(dist));
+    dist[start] = 0;
+    q[r++] = start;
+    while (l &lt; r)
+    {
+        int u = q[l++];
+        if (dist[u] &gt; dist[far])
+            far = u;
+        for (int i = head[u]; i; i = nextEdge[i])
+        {
+            int v = to[i];
+            if (dist[v] != -1)
+                continue;
+            dist[v] = dist[u] + w[i];
+            q[r++] = v;
+        }
+    }
+    return far;
+}
+int main(void)
+{
+    char line[256];
+    int a, b, c, start = 0;
+    while (fgets(line, sizeof(line), stdin))
+    {
+        if (sscanf(line, "%d%d%d", &amp;a, &amp;b, &amp;c) == 3)
+        {
+            add(a, b, c);
+            add(b, a, c);
+            start = a;
+        }
+        else if (start)
+        {
+            int v = bfs(bfs(start));
+            printf("%lld\n", dist[v]);
+            memset(head, 0, sizeof(head));
+            start = cnt = 0;
+        }
+    }
+    if (start)
+    {
+        int v = bfs(bfs(start));
+        printf("%lld\n", dist[v]);
+    }
+    return 0;
+}</code></pre></div><div><strong>Java</strong><pre><code>import java.io.*;
+import java.util.*;
+
+public class Main
+{
+    static long[] dist = new long[10001];
+    static Map&lt;Integer, List&lt;int[]&gt;&gt; graph = new HashMap&lt;&gt;();
+    static int bfs(int start)
+    {
+        Arrays.fill(dist, -1);
+        Queue&lt;Integer&gt; q = new ArrayDeque&lt;&gt;();
+        q.add(start);
+        dist[start] = 0;
+        int far = start;
+        while (!q.isEmpty())
+        {
+            int u = q.remove();
+            if (dist[u] &gt; dist[far])
+                far = u;
+            for (int[] edge : graph.get(u))
+            {
+                int v = edge[0];
+                if (dist[v] != -1)
+                    continue;
+                dist[v] = dist[u] + edge[1];
+                q.add(v);
+            }
+        }
+        return far;
+    }
+    public static void main(String[] args) throws IOException
+    {
+        BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+        int start = 0;
+        String line;
+        while ((line = br.readLine()) != null)
+        {
+            StringTokenizer st = new StringTokenizer(line);
+            if (!st.hasMoreTokens())
+            {
+                if (start != 0)
+                {
+                    int v = bfs(bfs(start));
+                    System.out.println(dist[v]);
+                    graph.clear();
+                    start = 0;
+                }
+                continue;
+            }
+            int a = Integer.parseInt(st.nextToken()),
+                b = Integer.parseInt(st.nextToken()),
+                c = Integer.parseInt(st.nextToken());
+            graph.computeIfAbsent(a, k -&gt; new ArrayList&lt;&gt;()).add(new int[] {b, c});
+            graph.computeIfAbsent(b, k -&gt; new ArrayList&lt;&gt;()).add(new int[] {a, c});
+            start = a;
+        }
+        if (start != 0)
+        {
+            int v = bfs(bfs(start));
+            System.out.println(dist[v]);
+        }
+    }
+}</code></pre></div><div><strong>Python 3</strong><pre><code>import sys
+from collections import defaultdict, deque
+
+def bfs(start):
+    dist = {start: 0}
+    q = deque([start])
+    while q:
+        u = q.popleft()
+        for v, w in graph[u]:
+            if v not in dist:
+                dist[v] = dist[u] + w
+                q.append(v)
+    far = max(dist, key=dist.get)
+    return far, dist[far]
+
+def solve():
+    x, _ = bfs(next(iter(graph)))
+    print(bfs(x)[1])
+
+graph = defaultdict(list)
+for line in sys.stdin:
+    if line.strip():
+        a, b, c = map(int, line.split())
+        graph[a].append((b, c))
+        graph[b].append((a, c))
+    elif graph:
+        solve()
+        graph.clear()
+if graph:
+    solve()</code></pre></div></div>
+<p><a href="https://www.pinghenotes.com/zh-cn/cpp-tutorial/CPE-Collections/">回到 CPE 历届考题数据库</a></p>]]>
+      </content:encoded>
+    </item>
+    <item>
+      <title>UVa 10296 - Jogging Trails</title>
+      <link>https://www.pinghenotes.com/zh-cn/UVa-10296-Jogging-Trails/</link>
+      <description>UVa 10296 Jogging Trails｜公园里有很多条慢跑的路线连接各个供水站，从任一个供水站出发，每条路至少要跑过一次，最后还要回到原本出发的地方，问最短要跑多远。提供 C++、C、Java、Python 3 参考代码。</description>
+      <guid isPermaLink="true">https://www.pinghenotes.com/zh-cn/UVa-10296-Jogging-Trails/</guid>
+      <pubDate>Thu, 24 Dec 2026 01:38:03 GMT</pubDate>
+      <content:encoded>
+        <![CDATA[<h2> 题目: <a href="https://onlinejudge.org/external/102/10296.pdf">UVa 10296 - Jogging Trails</a></h2>
+<p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/10296.pdf">CPE 2013/03/26 第七题</a></p>
+<h2> 题目说明</h2>
+<p>公园里有很多条慢跑的路线连接各个供水站，从任一个供水站出发，每条路至少要跑过一次，最后还要回到原本出发的地方，问最短要跑多远</p>
+<hr>
+<p><strong>输入：</strong><br>
+每笔先输入供水站数量<code>n &lt;= 15</code>跟道路数量<code>m &lt; 1000</code>，接下来<code>m</code>行每行有两个供水站的编号跟道路长度，编号从<code>1</code>开始，道路是双向的，两站之间可能有好几条路，输入<code>0</code>结束</p>
+<hr>
+<p><strong>输出：</strong><br>
+每笔印出最短的总长度</p>
+<h2> 解题方法</h2>
+<p>范例的五条路全部加起来是<code>34</code>，如果每条都只跑一次可以回到原点吗<br>
+看一下<code>1</code>跟<code>3</code>都接了三条路，每次跑进去就要再跑出来，就算是起点也要先出去再回来，所以每个点用到的边数都要是偶数才行</p>
+<p>那就让<code>1</code>跟<code>3</code>之间多跑一次，直接跑要<code>12</code>，经过<code>2</code>只要<code>3 + 4 = 7</code>，答案就是<code>34 + 7 = 41</code><br>
+中间经过的点会多两条边，所以只会改变两个端点的奇偶性<br>
+把所有奇数度的点两两配对补成偶数度以后，因为原本的路都是连通的，就可以走出欧拉回路了</p>
+<p>先用<code>Floyd-Warshall</code>算出任两点的最短距离<br>
+两点之间有好几条路的话，算最短距离只要留最短的那条，不过一开始算总长度跟度数的时候每条都要算进去喔</p>
+<p>这边用<code>mask</code>记录还有哪些点是奇数度，读到一条边就把两个端点对应的比特反转<br>
+<code>dp[mask]</code>就是这些点配完对还要多跑的最短距离<br>
+固定第一个还亮着的点<code>i</code>，轮流跟其他亮着的点<code>j</code>配对，加上<code>d[i][j]</code>以后再去算拿掉这两个点的答案<br>
+全部配完就回传<code>0</code>，算过的记起来就不用一直重算了</p>
+<h2> 参考代码</h2>
+<div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
+#include &lt;cstring&gt;
+
+using namespace std;
+
+const long long INF = 1LL &lt;&lt; 60;
+int n;
+long long d[15][15], dp[1 &lt;&lt; 15];
+long long solve(int mask)
+{
+	if (mask == 0)
+		return 0;
+	if (dp[mask] != -1)
+		return dp[mask];
+	int i = 0;
+	while ((mask &amp; (1 &lt;&lt; i)) == 0)
+		i++;
+	long long ans = INF;
+	for (int j = i + 1; j &lt; n; j++)
+		if ((mask &amp; (1 &lt;&lt; j)) != 0)
+		{
+			long long cost = d[i][j] + solve(mask ^ (1 &lt;&lt; i) ^ (1 &lt;&lt; j));
+			if (cost &lt; ans)
+				ans = cost;
+		}
+	return dp[mask] = ans;
+}
+int main()
+{
+	ios::sync_with_stdio(false);
+	cout.tie(nullptr);
+	cin.tie(nullptr);
+
+	int m;
+	while (cin &gt;&gt; n &amp;&amp; n)
+	{
+		cin &gt;&gt; m;
+		int mask = 0;
+		long long sum = 0;
+		for (int i = 0; i &lt; n; i++)
+			for (int j = 0; j &lt; n; j++)
+				d[i][j] = i == j ? 0 : INF;
+		while (m-- &gt; 0)
+		{
+			int a, b, w;
+			cin &gt;&gt; a &gt;&gt; b &gt;&gt; w;
+			a--;
+			b--;
+			sum += w;
+			mask ^= (1 &lt;&lt; a) ^ (1 &lt;&lt; b);
+			if (w &lt; d[a][b])
+				d[a][b] = d[b][a] = w;
+		}
+		for (int k = 0; k &lt; n; k++)
+			for (int i = 0; i &lt; n; i++)
+				for (int j = 0; j &lt; n; j++)
+					if (d[i][j] &gt; d[i][k] + d[k][j])
+						d[i][j] = d[i][k] + d[k][j];
+		memset(dp, -1, sizeof(dp));
+		cout &lt;&lt; sum + solve(mask) &lt;&lt; '\n';
+	}
+}</code></pre></div><div><strong>C</strong><pre><code>#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+
+const long long INF = 1LL &lt;&lt; 60;
+int n;
+long long d[15][15], dp[1 &lt;&lt; 15];
+long long solve(int mask)
+{
+    if (mask == 0)
+        return 0;
+    if (dp[mask] != -1)
+        return dp[mask];
+    int i = 0;
+    while ((mask &amp; (1 &lt;&lt; i)) == 0)
+        i++;
+    long long ans = INF;
+    for (int j = i + 1; j &lt; n; j++)
+        if ((mask &amp; (1 &lt;&lt; j)) != 0)
+        {
+            long long cost = d[i][j] + solve(mask ^ (1 &lt;&lt; i) ^ (1 &lt;&lt; j));
+            if (cost &lt; ans)
+                ans = cost;
+        }
+    return dp[mask] = ans;
+}
+int main(void)
+{
+    int m;
+    while (scanf("%d", &amp;n) == 1 &amp;&amp; n)
+    {
+        scanf("%d", &amp;m);
+        int mask = 0;
+        long long sum = 0;
+        for (int i = 0; i &lt; n; i++)
+            for (int j = 0; j &lt; n; j++)
+                d[i][j] = i == j ? 0 : INF;
+        while (m-- &gt; 0)
+        {
+            int a, b, w;
+            scanf("%d%d%d", &amp;a, &amp;b, &amp;w);
+            a--;
+            b--;
+            sum += w;
+            mask ^= (1 &lt;&lt; a) ^ (1 &lt;&lt; b);
+            if (w &lt; d[a][b])
+                d[a][b] = d[b][a] = w;
+        }
+        for (int k = 0; k &lt; n; k++)
+            for (int i = 0; i &lt; n; i++)
+                for (int j = 0; j &lt; n; j++)
+                    if (d[i][j] &gt; d[i][k] + d[k][j])
+                        d[i][j] = d[i][k] + d[k][j];
+        memset(dp, -1, sizeof(dp));
+        printf("%lld\n", sum + solve(mask));
+    }
+    return 0;
+}</code></pre></div><div><strong>Java</strong><pre><code>import java.io.*;
+import java.util.*;
+
+public class Main
+{
+    static final long INF = 1L &lt;&lt; 60;
+    static int n;
+    static long[][] d = new long[15][15];
+    static long[] dp = new long[1 &lt;&lt; 15];
+    static long solve(int mask)
+    {
+        if (mask == 0)
+            return 0;
+        if (dp[mask] != -1)
+            return dp[mask];
+        int i = 0;
+        while ((mask &amp; (1 &lt;&lt; i)) == 0)
+            i++;
+        long ans = INF;
+        for (int j = i + 1; j &lt; n; j++)
+            if ((mask &amp; (1 &lt;&lt; j)) != 0)
+            {
+                long cost = d[i][j] + solve(mask ^ (1 &lt;&lt; i) ^ (1 &lt;&lt; j));
+                if (cost &lt; ans)
+                    ans = cost;
+            }
+        return dp[mask] = ans;
+    }
+    public static void main(String[] args) throws IOException
+    {
+        StreamTokenizer in =
+            new StreamTokenizer(new BufferedReader(new InputStreamReader(System.in)));
+        while (in.nextToken() != StreamTokenizer.TT_EOF &amp;&amp; (n = (int)in.nval) != 0)
+        {
+            in.nextToken();
+            int m = (int)in.nval;
+            int mask = 0;
+            long sum = 0;
+            for (int i = 0; i &lt; n; i++)
+                for (int j = 0; j &lt; n; j++)
+                    d[i][j] = i == j ? 0 : INF;
+            while (m-- &gt; 0)
+            {
+                in.nextToken();
+                int a = (int)in.nval;
+                in.nextToken();
+                int b = (int)in.nval;
+                in.nextToken();
+                int w = (int)in.nval;
+                a--;
+                b--;
+                sum += w;
+                mask ^= (1 &lt;&lt; a) ^ (1 &lt;&lt; b);
+                if (w &lt; d[a][b])
+                    d[a][b] = d[b][a] = w;
+            }
+            for (int k = 0; k &lt; n; k++)
+                for (int i = 0; i &lt; n; i++)
+                    for (int j = 0; j &lt; n; j++)
+                        if (d[i][j] &gt; d[i][k] + d[k][j])
+                            d[i][j] = d[i][k] + d[k][j];
+            Arrays.fill(dp, -1);
+            System.out.println(sum + solve(mask));
+        }
+    }
+}</code></pre></div><div><strong>Python 3</strong><pre><code>import sys
+from functools import lru_cache
+
+@lru_cache(None)
+def solve(mask):
+    if not mask:
+        return 0
+    first = mask &amp; -mask
+    i = first.bit_length() - 1
+    return min(d[i][j] + solve(mask ^ first ^ (1 &lt;&lt; j))
+               for j in range(i + 1, n) if mask &amp; (1 &lt;&lt; j))
+
+data = (int(x) for line in sys.stdin.buffer for x in line.split())
+for n in data:
+    if not n:
+        break
+    m = next(data)
+    d = [[float('inf')] * n for _ in range(n)]
+    for i in range(n):
+        d[i][i] = 0
+
+    total = mask = 0
+    for _ in range(m):
+        a, b, w = next(data) - 1, next(data) - 1, next(data)
+        total += w
+        mask ^= (1 &lt;&lt; a) ^ (1 &lt;&lt; b)
+        d[a][b] = d[b][a] = min(d[a][b], w)
+
+    for k in range(n):
+        for i in range(n):
+            for j in range(n):
+                d[i][j] = min(d[i][j], d[i][k] + d[k][j])
+    solve.cache_clear()
+    print(total + solve(mask))</code></pre></div></div>
+<p><a href="https://www.pinghenotes.com/zh-cn/cpp-tutorial/CPE-Collections/">回到 CPE 历届考题数据库</a></p>]]>
+      </content:encoded>
+    </item>
+    <item>
+      <title>UVa 10905 - Children's Game</title>
+      <link>https://www.pinghenotes.com/zh-cn/UVa-10905-Childrens-Game/</link>
+      <description>UVa 10905 Children's Game｜给你几个正整数，可以自己决定这些数字的顺序，把它们全部接在一起，问最大的数字是多少。提供 C++、C、Java、Python 3 参考代码。</description>
+      <guid isPermaLink="true">https://www.pinghenotes.com/zh-cn/UVa-10905-Childrens-Game/</guid>
+      <pubDate>Thu, 24 Dec 2026 01:38:02 GMT</pubDate>
+      <content:encoded>
+        <![CDATA[<h2> 题目: <a href="https://onlinejudge.org/external/109/10905.pdf">UVa 10905 - Children's Game</a></h2>
+<p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/10905.pdf">CPE 2012/12/18 第六题</a></p>
+<h2> 题目说明</h2>
+<p>给你几个正整数，可以自己决定这些数字的顺序，把它们全部接在一起，问最大的数字是多少</p>
+<hr>
+<p><strong>输入：</strong><br>
+每笔先输入<code>n</code>，<code>1 &lt;= n &lt;= 50</code>，接着输入<code>n</code>个正整数，输入<code>n = 0</code>结束</p>
+<hr>
+<p><strong>输出：</strong><br>
+每笔印出接起来最大的数字</p>
+<h2> 解题方法</h2>
+<p>第一笔范例有<code>123、124、56、90</code>，如果直接从大排到小，第一个就会是<code>124</code>，光是第一位就输给<code>90</code>了<br>
+那改成字符串从大排到小呢，第二笔又多了一个<code>9</code>，字符串排序会把<code>90</code>放在<code>9</code>前面，这样会得到<code>909</code>，可是反过来接是<code>990</code>耶</p>
+<p>其实只要比较<code>a + b</code>跟<code>b + a</code>就好了，这边的加号是把两个字符串接起来<br>
+如果<code>a + b</code>比较大就把<code>a</code>摆前面，两个一样大的话像<code>12</code>跟<code>1212</code>，怎么摆都没差</p>
+<p>因为交换相邻两个数字，前面跟后面都不会变，中间这段长度也一样，所以把顺序排错的两个交换，整个数字就会变大<br>
+这样比也会有一致的顺序，假设<code>a</code>有<code>m</code>位、<code>b</code>有<code>n</code>位，把<code>a × 10^n + b &gt; b × 10^m + a</code>移项，就相当于在比<code>a / (10^m - 1)</code>跟<code>b / (10^n - 1)</code><br>
+当然程序不用真的去除啦，直接比字符串就好了，排完照顺序印出来，连大数都不用写XD</p>
+<h2> 参考代码</h2>
+<div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
+#include &lt;algorithm&gt;
+#include &lt;string&gt;
+
+using namespace std;
+
+int main()
+{
+	ios::sync_with_stdio(false);
+	cout.tie(nullptr);
+	cin.tie(nullptr);
+
+	int n;
+	while (cin &gt;&gt; n &amp;&amp; n)
+	{
+		string s[50];
+		for (int i = 0; i &lt; n; i++)
+			cin &gt;&gt; s[i];
+		sort(s, s + n, [](const string &amp;a, const string &amp;b) { return a + b &gt; b + a; });
+		for (int i = 0; i &lt; n; i++)
+			cout &lt;&lt; s[i];
+		cout &lt;&lt; '\n';
+	}
+}</code></pre></div><div><strong>C</strong><pre><code>#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+#include &lt;stdlib.h&gt;
+#include &lt;ctype.h&gt;
+
+char *word(void)
+{
+    int c;
+    do
+    {
+        c = getchar();
+    } while (c != EOF &amp;&amp; isspace(c));
+    if (c == EOF)
+        return NULL;
+    int n = 0, cap = 32;
+    char *s = malloc(cap);
+    while (c != EOF &amp;&amp; !isspace(c))
+    {
+        if (n + 1 == cap)
+        {
+            cap *= 2;
+            s = realloc(s, cap);
+        }
+        s[n++] = (char)c;
+        c = getchar();
+    }
+    s[n] = 0;
+    return s;
+}
+int cmp(const void *x, const void *y)
+{
+    const char *a = *(char *const *)x, *b = *(char *const *)y;
+    size_t m = strlen(a), n = strlen(b);
+    for (size_t i = 0; i &lt; m + n; i++)
+    {
+        char ab = i &lt; m ? a[i] : b[i - m], ba = i &lt; n ? b[i] : a[i - n];
+        if (ab != ba)
+            return ba - ab;
+    }
+    return 0;
+}
+int main(void)
+{
+    int n;
+    while (scanf("%d", &amp;n) == 1 &amp;&amp; n)
+    {
+        char *s[50];
+        for (int i = 0; i &lt; n; i++)
+            s[i] = word();
+        qsort(s, n, sizeof(s[0]), cmp);
+        for (int i = 0; i &lt; n; i++)
+        {
+            printf("%s", s[i]);
+            free(s[i]);
+        }
+        putchar('\n');
+    }
+    return 0;
+}</code></pre></div><div><strong>Java</strong><pre><code>import java.io.*;
+import java.util.*;
+
+public class Main
+{
+    public static void main(String[] args) throws IOException
+    {
+        Scanner sc = new Scanner(new BufferedInputStream(System.in));
+        int n;
+        while ((n = sc.nextInt()) != 0)
+        {
+            String[] s = new String[n];
+            for (int i = 0; i &lt; n; i++)
+                s[i] = sc.next();
+            Arrays.sort(s, (a, b) -&gt; (b + a).compareTo(a + b));
+            System.out.println(String.join("", s));
+        }
+    }
+}</code></pre></div><div><strong>Python 3</strong><pre><code>import sys
+from functools import cmp_to_key
+
+def cmp(a, b):
+    return (a + b &lt; b + a) - (a + b &gt; b + a)
+
+data = (x for line in sys.stdin for x in line.split())
+for token in data:
+    n = int(token)
+    if n == 0:
+        break
+    s = [next(data) for _ in range(n)]
+    s.sort(key=cmp_to_key(cmp))
+    print(''.join(s))</code></pre></div></div>
+<p><a href="https://www.pinghenotes.com/zh-cn/cpp-tutorial/CPE-Collections/">回到 CPE 历届考题数据库</a></p>]]>
+      </content:encoded>
+    </item>
+    <item>
+      <title>UVa 10162 - Last Digit</title>
+      <link>https://www.pinghenotes.com/zh-cn/UVa-10162-Last-Digit/</link>
+      <description>UVa 10162 Last Digit｜给你一个整数n，求1^1 + 2^2 + 3^3 + ... + n^n的个位数。提供 C++、C、Java、Python 3 参考代码。</description>
+      <guid isPermaLink="true">https://www.pinghenotes.com/zh-cn/UVa-10162-Last-Digit/</guid>
+      <pubDate>Thu, 24 Dec 2026 01:38:01 GMT</pubDate>
+      <content:encoded>
+        <![CDATA[<h2> 题目: <a href="https://onlinejudge.org/external/101/10162.pdf">UVa 10162 - Last Digit</a></h2>
+<p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/10162.pdf">CPE 2012/12/18 第七题</a></p>
+<h2> 题目说明</h2>
+<p>给你一个整数<code>n</code>，求<code>1^1 + 2^2 + 3^3 + ... + n^n</code>的个位数</p>
+<hr>
+<p><strong>输入：</strong><br>
+每行一个整数<code>n</code>，<code>1 &lt;= n &lt;= 2 × 10^100</code>，输入<code>0</code>结束</p>
+<hr>
+<p><strong>输出：</strong><br>
+每笔印出总和的个位数</p>
+<h2> 解题方法</h2>
+<p>第三笔范例是<code>1 + 4 + 27 = 32</code>，所以印<code>2</code><br>
+看到<code>10^100</code>先不要急着写大数，题目只要个位数，像<code>2</code>的次方个位数就是<code>2、4、8、6</code>一直重复</p>
+<p>把<code>0</code>到<code>9</code>的次方都列一下，从一次方开始，个位数的周期只会是<code>1、2、4</code><br>
+所以<code>i</code>加上<code>20</code>以后，底数的个位数没变，指数也刚好多了<code>4</code>的倍数，<code>i^i</code>的个位数每<code>20</code>项就会重复一次</p>
+<p>这边很容易直接拿<code>n % 20</code>去查表，不过题目问的是总和喔<br>
+前<code>20</code>项的个位数加起来是<code>94</code>，所以每多一轮，答案的个位数就会多<code>4</code>，要跑五轮才会回到原本的个位数<br>
+刚好五轮是<code>100</code>项，这样只要知道<code>n</code>的最后两位就可以了</p>
+<p>先把<code>0</code>到<code>99</code>的答案存起来，每乘一次就取个位数，读进来的<code>n</code>当字符串处理，边读边对<code>100</code>取余数就好了</p>
+<h2> 参考代码</h2>
+<div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
+#include &lt;string&gt;
+
+using namespace std;
+
+int main()
+{
+	ios::sync_with_stdio(false);
+	cout.tie(nullptr);
+	cin.tie(nullptr);
+
+	int sum[100] = {};
+	for (int i = 1; i &lt; 100; i++)
+	{
+		int p = 1;
+		for (int j = 0; j &lt; i; j++)
+			p = p * i % 10;
+		sum[i] = (sum[i - 1] + p) % 10;
+	}
+	string s;
+	while (cin &gt;&gt; s &amp;&amp; s != "0")
+	{
+		int n = 0;
+		for (char c : s)
+			n = (n * 10 + c - '0') % 100;
+		cout &lt;&lt; sum[n] &lt;&lt; '\n';
+	}
+}</code></pre></div><div><strong>C</strong><pre><code>#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+
+int main(void)
+{
+    int sum[100] = {0};
+    for (int i = 1; i &lt; 100; i++)
+    {
+        int p = 1;
+        for (int j = 0; j &lt; i; j++)
+            p = p * i % 10;
+        sum[i] = (sum[i - 1] + p) % 10;
+    }
+    char s[105];
+    while (scanf("%104s", s) == 1 &amp;&amp; strcmp(s, "0"))
+    {
+        int n = 0;
+        for (int i = 0; s[i]; i++)
+            n = (n * 10 + s[i] - '0') % 100;
+        printf("%d\n", sum[n]);
+    }
+    return 0;
+}</code></pre></div><div><strong>Java</strong><pre><code>import java.io.*;
+import java.util.*;
+
+public class Main
+{
+    public static void main(String[] args) throws IOException
+    {
+        Scanner sc = new Scanner(new BufferedInputStream(System.in));
+        int[] sum = new int[100];
+        for (int i = 1; i &lt; 100; i++)
+        {
+            int p = 1;
+            for (int j = 0; j &lt; i; j++)
+                p = p * i % 10;
+            sum[i] = (sum[i - 1] + p) % 10;
+        }
+        while (sc.hasNext())
+        {
+            String s = sc.next();
+            if (s.equals("0"))
+                break;
+            int n = 0;
+            for (char c : s.toCharArray())
+                n = (n * 10 + c - '0') % 100;
+            System.out.println(sum[n]);
+        }
+    }
+}</code></pre></div><div><strong>Python 3</strong><pre><code>import sys
+
+prefix = [0]
+for i in range(1, 100):
+    prefix.append((prefix[-1] + pow(i, i, 10)) % 10)
+
+for line in sys.stdin:
+    s = line.strip()
+    if s == '0':
+        break
+    if s:
+        print(prefix[int(s[-2:])])</code></pre></div></div>
+<p><a href="https://www.pinghenotes.com/zh-cn/cpp-tutorial/CPE-Collections/">回到 CPE 历届考题数据库</a></p>]]>
+      </content:encoded>
+    </item>
+  </channel>
+</rss>

@@ -1,7 +1,7 @@
 (() => {
   const group = document.querySelector('.solution-switch')
   if (!group) return
-  if (document.documentElement?.lang === 'en') group.lang = 'en'
+  group.lang = document.documentElement.lang
   const bar = group.querySelector('.solution-options')
   const buttons = [...bar.querySelectorAll('button')]
   const panels = [...group.querySelectorAll('.solution-panel')]
@@ -55,24 +55,29 @@
 
 // Carry only the selected list, within this tab. Never mark a problem as solved.
 ;(()=>{
+  const site=globalThis.PH_I18N
   const en=document.documentElement?.lang==='en'
-  const home=(en?'/en':'')+'/cpp-tutorial/CPE-Collections/'
+  const homePath='/cpp-tutorial/CPE-Collections/'
+  const home=site ? site.localize(homePath,site.current.key) : (en?'/en':'')+homePath
+  const counterparts=new Set(site ?
+    site.locales.filter(l=>l.key!==site.current.key).map(l=>site.localize(location.pathname,l.key)) :
+    [en?location.pathname.slice(3):'/en'+location.pathname])
   const key='cpe-list-context'
   let context
   try{
     context=JSON.parse(sessionStorage.getItem(key))
     const ref=new URL(document.referrer)
     if(ref.origin!==location.origin||context.from!==ref.pathname||context.to!==location.pathname)return
-    const counterpart=en?location.pathname.slice(3):'/en'+location.pathname
-    if(context.from!==home && !(context.switched && context.from===counterpart))return
-    // Pass filters only to this same solution's other locale, on an explicit switch.
+    if(context.from!==home && !(context.switched && counterparts.has(context.from)))return
+    // Only pass filters to a verified translation of the same solution.
     document.addEventListener?.('click',e=>{
       const link=e.target.closest('.ph-language a[data-lang]')
-      if(!link || link.pathname!==counterpart || link.origin!==location.origin ||
+      if(!link || !counterparts.has(link.pathname) || link.origin!==location.origin ||
+         link.target || e.defaultPrevented || e.button>0 ||
          e.ctrlKey || e.metaKey || e.shiftKey || e.altKey)return
       try{
         sessionStorage.setItem(key,JSON.stringify({
-          from:location.pathname,to:counterpart,filters:context.filters,switched:true
+          from:location.pathname,to:link.pathname,filters:context.filters,switched:true
         }))
       }catch{}
     },true)
@@ -88,7 +93,7 @@
   box.className='cp-follow'
   const ret=document.createElement('a')
   ret.href=back
-  ret.textContent=en?'← Back to filtered results':'← 回到篩選結果'
+  ret.textContent=globalThis.PH_UI?.t('← 回到篩選結果') || (en?'← Back to filtered results':'← 回到篩選結果')
   box.append(ret)
   nav.prepend(box)
 })()
