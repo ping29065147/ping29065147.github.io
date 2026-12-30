@@ -55,11 +55,32 @@
     const bare=term.match(/^(#?)\s*(\d{1,6})$/)
     return bare&&{id:bare[1]?String(Number(bare[2])):bare[2]}
   }
+  // Only a complete number and a recognized programming language qualify.
+  // Keep actual titles, dates, decimals and unrelated free text searchable.
+  function codeQuery(term){
+    const parts=term.match(/^((?:(?:uva|leetcode)\s*[-–—]?\s*)?#?\s*\d{1,6})\s+(c\+\+|cpp|c|java|python(?:\s*3)?|py3?)$/i)
+    if(!parts)return null
+    const key=parts[2].toLowerCase()
+    return {...problemQuery(parts[1]),panel:key.startsWith('py')?'python':key==='c++'?'cpp':key}
+  }
+  function guideQuery(term){
+    const name=term.match(/^(?:steam\s+)?a\s*=\s*b(.*)$/i)
+    if(!name)return null
+    const rest=name[1].trim().replace(/^(?:攻略法?|解答|線上攻略|线上攻略|공략|gu[ií]a|guide|walkthrough|solutions?|game|steam)\s*/i,'')
+    if(!rest)return {level:null}
+    const level=rest.match(/^(?:(?:level|stage|chapter|nivel|關卡|关卡|ステージ|레벨)\s*)?#?(\d{1,2})\s*[-–—−]\s*(\d{1,2})(?:\s*(?:攻略|解答|공략|gu[ií]a|guide|walkthrough|solution))?$/i)
+    return level&&{level:Number(level[1])+'-'+Number(level[2])}
+  }
   function searchTerm(raw){
     const normalized=raw.normalize('NFKC').trim()
     // Bare A=B otherwise matches hundreds of unrelated code snippets.
-    if(/^a\s*=\s*b$/i.test(normalized))return 'A = B Steam'
-    const problem=problemQuery(normalized)
+    const guide=guideQuery(normalized)
+    if(guide)return guide.level?'A=B '+guide.level:'A = B Steam'
+    const request=normalized.replace(/(?:題解|题解|解題|解题|解答|解説|풀이|solutions?|soluci[oó]n)$/i,'').trimEnd()
+    if(codeQuery(request))return request
+    if(/^cpe\s*(?:歷屆|历届)?\s*(?:考題|考题|試題|试题|題庫|题库|考古題|考古题|past exams?|(?:problem )?archive|過去問|기출문제|exámenes anteriores)$/i.test(normalized))return 'CPE'
+    const short=request!==normalized&&problemQuery(request)
+    const problem=short?.platform&&!short.title?short:problemQuery(normalized)
     if(problem){
       const {platform,id,title}=problem
       if(!platform)return id
@@ -74,7 +95,43 @@
     }
     return raw
   }
-  let editions
+  let editions,methods
+  async function methodIds(term){
+    const word=term.trim().normalize('NFKC')
+    const key=word==='BIT'?'fenwick':word.toLowerCase().replace(/[\s_./–—’'-]+/g,'')
+    if(!key||key.length>96)return []
+    // These keys come from the CPE archive. Don't make every visitor load
+    // the archive itself, and keep ordinary full-text search working offline.
+    if(!methods)methods=fetch('/pagefind/methods.json',{cache:'no-cache'})
+      .then(response=>response.ok?response.json():null).catch(()=>null)
+    const dict=await methods
+    if(!dict){methods=null;return []}
+    return Object.hasOwn(dict,key)&&Array.isArray(dict[key])?dict[key]:[]
+  }
+  function anchored(fragment,anchor){
+    if(!anchor)return fragment
+    const label=anchor.text.replace(/^#\s*/,'')
+    const chapter=anchor.element==='h3'
+    // The article's introduction is unrelated to a specific A=B level.
+    // Keep the result concise without exposing the solution in the snippet.
+    const title=chapter?'A=B · '+label:fragment.meta.title+' · '+label
+    return {...fragment,url:fragment.url+'#'+encodeURIComponent(anchor.id),
+      meta:{...fragment.meta,title},excerpt:chapter?fragment.meta.title:fragment.excerpt,sub_results:[]}
+  }
+  async function findLevel(index,level,language){
+    // Consult actual translated headings. Never guess a slug or manufacture a
+    // link for a missing level. The original English URL is kept by Pagefind.
+    const lang=language||current.key
+    const {results}=await index.search('A = B Steam',{filters:{Language:lang}})
+    const hit=results[0]
+    if(!hit)return []
+    const fragment=await hit.data()
+    if(window.PH_I18N.original(fragment.url)!==window.PH_I18N.zhGuide)return []
+    const anchor=fragment.anchors.find(a=>a.element==='h3'&&a.id.startsWith(level+'-'))
+    if(!anchor)return []
+    const ids=await editionMap()
+    return [{lang,id:ids?.[hit.id]?.[0]??hit.id,result:{...hit,data:async()=>anchored(fragment,anchor)}}]
+  }
   function editionMap(){
     // Only the compact fragment ID map is fetched up front. Result snippets
     // and their code blocks are fetched five at a time when actually shown.
@@ -84,25 +141,39 @@
     return editions
   }
   async function rankedResults(index,term,language){
-    // Keep the full title in both searches. A facet only promotes an exact
-    // match already present in the full-text results for that language.
-    const problem=problemQuery(term)
+    const level=guideQuery(term)?.level
+    if(level)return findLevel(index,level,language)
+    const code=codeQuery(term)
+    const problem=code||problemQuery(term)
     const exact=problem?(problem.platform?[problem.platform.toLowerCase()]:['uva','leetcode']):[]
-    const facets=[...exact.map(platform=>platform+'-'+problem.id),null]
+    const idsByMethod=problem||term==='A = B Steam'||/^cpe$/i.test(term)?[]:await methodIds(term)
+    const facets=exact.map(platform=>platform+'-'+problem.id)
+    if(idsByMethod.length)facets.push({any:idsByMethod.map(id=>'uva-'+id)})
+    // For full titles require a text match as before. A language suffix or
+    // algorithm alias needn't occur verbatim in the article. In all cases
+    // keep other Pagefind hits below the exact results.
+    facets.push(null)
     const query=async lang=>Promise.all(facets.map(key=>{
       const filters={}
       if(lang)filters.Language=lang
       if(key)filters.Problem=key
-      return index.search(term,{filters})
+      return index.search(key&&(code||idsByMethod.length)?null:term,{filters})
     }))
     function collect(groups,language,ids){
       const rows=new Map()
-      for(const {results} of groups){
+      for(const [i,{results}] of groups.entries()){
         const preferred=[],other=[]
         for(const result of results){
           const [id,lang]=ids?ids[result.id]:[result.id,language]
           const bucket=lang===current.key?preferred:other
-          bucket.push({id,lang,result})
+          let hit=result
+          if(code&&facets[i]){
+            hit={...result,data:async()=>{
+              const fragment=await result.data()
+              return anchored(fragment,fragment.anchors.find(a=>a.id==='solution-'+code.panel))
+            }}
+          }
+          bucket.push({id,lang,result:hit})
         }
         // Preserve Pagefind's relevance ranking inside each group.
         for(const row of preferred.concat(other))if(!rows.has(row.id))rows.set(row.id,row)

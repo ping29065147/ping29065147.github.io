@@ -1,8 +1,4 @@
 (() => {
-  const root = document.getElementById('cpe-db')
-  const heading = document.getElementById('cpe歷屆考題-參考解答')
-  if (!root || !heading || !root.hidden) return
-
   // Optional topic hints. New links work without an entry here.
   const topics = {
     10579:'動態規劃 費氏數列 斐波那契 大數加法 Fibonacci',
@@ -775,58 +771,60 @@
   }
   // Expand only relevant techniques. Keep search synonyms out of the badges.
   const aliases = [
-    [/\bBFS\b/, 'breadth-first search breadth first search 廣度優先搜尋 廣度優先搜索 廣搜'],
-    [/\bDFS\b/, 'depth-first search depth first search 深度優先搜尋 深度優先搜索 深搜'],
-    [/\bDP\b|dynamic programming/i, 'DP dynamic programming 動態規劃 動規'],
-    [/\bLCS\b/, 'longest common subsequence 最長共同子序列 最長公共子序列'],
-    [/\bLIS\b/, 'longest increasing subsequence 最長遞增子序列 最長上升子序列'],
-    [/\bMST\b/, 'minimum spanning tree 最小生成樹 最小展開樹'],
-    [/union-find/i, 'disjoint set union DSU union find 並查集 聯集查找 不相交集合'],
-    [/Fenwick/, 'binary indexed tree BIT Fenwick tree 樹狀陣列 順序統計'],
-    [/priority queue/i, 'priority_queue priority queue PQ 優先佇列 優先隊列'],
-    [/min-heap/i, 'min heap minimum heap 最小堆積'],
-    [/maximum flow|max flow/i, 'max flow maximum flow network flow 最大流 網路流'],
-    [/minimum cut|min cut/i, 'minimum cut min cut 最小割'],
-    [/Floyd/, 'Floyd Warshall APSP all pairs shortest paths 全點對最短路徑'],
-    [/Dijkstra/, 'shortest path 最短路徑'],
-    [/widest path/i, 'maximum bottleneck path 最大瓶頸路徑'],
-    [/connected components/i, '連通分量 連通塊 連通區塊'],
-    [/articulation point/i, 'cut vertex 割點'],
-    [/bitmask/i, 'bit mask state compression 位元遮罩 狀態壓縮'],
-    [/unbounded knapsack/i, 'complete knapsack unlimited knapsack 完全背包 無限背包'],
-    [/\bbounded knapsack/i, 'limited knapsack multiple knapsack 有限背包 多重背包'],
-    [/0\/1 knapsack/, 'zero one knapsack 0-1 knapsack 01背包'],
-    [/coin change/i, 'making change change counting 找零 零錢兌換'],
-    [/extended Euclidean/i, 'extended Euclid extended gcd extgcd exgcd EGCD 擴展歐幾里得 擴充歐幾里得 延伸歐幾里得'],
-    [/Euclidean algorithm|\bGCD\b/i, 'greatest common divisor GCD Euclid 歐幾里得 輾轉相除法 最大公因數 最大公約數'],
-    [/\bLCM\b/, 'least common multiple 最小公倍數'],
-    [/prime factorization/i, 'prime factorisation prime factors 質因數分解 質因子分解'],
-    [/sieve/i, 'prime sieve prime numbers 質數篩法 篩法'],
-    [/digit sum/i, 'sum of digits 位數和 數位和 各位數字和'],
-    [/bit count/i, 'popcount set bits 位元計數'],
-    [/exponentiation/i, 'binary exponentiation fast power 快速冪'],
-    [/big integer/i, 'arbitrary precision bignum 大數 高精度'],
-    [/Fibonacci/, '費氏數列 費波那契 斐波那契'],
-    [/binary search/i, 'bisection 二分搜尋 二分搜 二分查找'],
-    [/Kadane/, 'maximum contiguous sum max subarray 最大連續和'],
-    [/\bKMP\b/, 'Knuth Morris Pratt string matching 字串匹配'],
-    [/meet in the middle/i, 'meet-in-the-middle MITM 折半枚舉'],
-    [/divide and conquer/i, 'divide-and-conquer 分治法'],
-    [/two pointers/i, 'two-pointer 雙指標'],
-    [/prefix sums/i, 'prefix sum cumulative sum 前綴和 累積和']
+    [/\bBFS\b/, 'breadth-first search', 'breadth first search', '廣度優先搜尋', '廣度優先搜索', '廣搜'],
+    [/\bDFS\b/, 'depth-first search', 'depth first search', '深度優先搜尋', '深度優先搜索', '深搜'],
+    [/\bDP\b|dynamic programming/i, 'DP', 'dynamic programming', '動態規劃', '動規'],
+    [/\bLCS\b/, 'longest common subsequence', '最長共同子序列', '最長公共子序列'],
+    [/\bLIS\b/, 'longest increasing subsequence', '最長遞增子序列', '最長上升子序列'],
+    [/\bMST\b/, 'minimum spanning tree', '最小生成樹', '最小展開樹'],
+    [/union-find/i, 'disjoint set union', 'DSU', 'union find', '並查集', '聯集查找', '不相交集合'],
+    [/Fenwick/, 'binary indexed tree', 'BIT', 'Fenwick tree', '樹狀陣列', '順序統計'],
+    [/priority queue/i, 'priority_queue', 'priority queue', 'PQ', '優先佇列', '優先隊列'],
+    [/min-heap/i, 'min heap', 'minimum heap', '最小堆積'],
+    [/maximum flow|max flow/i, 'max flow', 'maximum flow', 'network flow', '最大流', '網路流'],
+    [/minimum cut|min cut/i, 'minimum cut', 'min cut', '最小割'],
+    [/Floyd/, 'Floyd Warshall', 'APSP', 'all pairs shortest paths', '全點對最短路徑'],
+    [/Dijkstra/, 'shortest path', '最短路徑'],
+    [/widest path/i, 'maximum bottleneck path', '最大瓶頸路徑'],
+    [/connected components/i, '連通分量', '連通塊', '連通區塊'],
+    [/articulation point/i, 'cut vertex', '割點'],
+    [/bitmask/i, 'bit mask', 'state compression', '位元遮罩', '狀態壓縮'],
+    [/unbounded knapsack/i, 'complete knapsack', 'unlimited knapsack', '完全背包', '無限背包'],
+    [/\bbounded knapsack/i, 'limited knapsack', 'multiple knapsack', '有限背包', '多重背包'],
+    [/0\/1 knapsack/, 'zero one knapsack', '0-1 knapsack', '01背包'],
+    [/coin change/i, 'making change', 'change counting', '找零', '零錢兌換'],
+    [/extended Euclidean/i, 'extended Euclid', 'extended gcd', 'extgcd', 'exgcd', 'EGCD', '擴展歐幾里得', '擴充歐幾里得', '延伸歐幾里得'],
+    [/Euclidean algorithm|\bGCD\b/i, 'greatest common divisor', 'GCD', 'Euclid', '歐幾里得', '輾轉相除法', '最大公因數', '最大公約數'],
+    [/\bLCM\b/, 'least common multiple', '最小公倍數'],
+    [/prime factorization/i, 'prime factorisation', 'prime factors', '質因數分解', '質因子分解'],
+    [/sieve/i, 'prime sieve', 'prime numbers', '質數篩法', '篩法'],
+    [/digit sum/i, 'sum of digits', '位數和', '數位和', '各位數字和'],
+    [/bit count/i, 'popcount', 'set bits', '位元計數'],
+    [/exponentiation/i, 'binary exponentiation', 'fast power', '快速冪'],
+    [/big integer/i, 'arbitrary precision', 'bignum', '大數', '高精度'],
+    [/Fibonacci/, '費氏數列', '費波那契', '斐波那契'],
+    [/binary search/i, 'bisection', '二分搜尋', '二分搜', '二分查找'],
+    [/Kadane/, 'maximum contiguous sum', 'max subarray', '最大連續和'],
+    [/\bKMP\b/, 'Knuth Morris Pratt', 'string matching', '字串匹配'],
+    [/meet in the middle/i, 'meet-in-the-middle', 'MITM', '折半枚舉'],
+    [/divide and conquer/i, 'divide-and-conquer', '分治法'],
+    [/two pointers/i, 'two-pointer', '雙指標'],
+    [/prefix sums/i, 'prefix sum', 'cumulative sum', '前綴和', '累積和']
   ]
+  // Keep phrases intact for exact technique lookup in global search.
+  function methodAliases(text) {
+    const names=[]
+    for(const [pattern,...extra] of aliases)if(pattern.test(text))names.push(...extra)
+    return names
+  }
   function methodTerms(detail,category) {
     const text=[category,detail].filter(Boolean).join(' ')
-    const names=[text]
-    for(const [pattern,extra] of aliases)if(pattern.test(text))names.push(extra)
+    const names=[text,...methodAliases(text)]
     // Retain word starts so "bounded" won't also match "unbounded".
     const words=names.join(' ').replace(/[·(),]/g,' ')
     const tokens=words+' '+words.replace(/[-–—_/]/g,' ')
     return ' '+tokens.split(/\s+/).map(norm).join(' ')+' '
   }
-  const site=window.PH_I18N
-  if (!window.PH_UI) return // Raw links remain readable if translations cannot load.
-  const {t,variants,key}=window.PH_UI
   // Complete technique labels keyed by the English badge component. Each row
   // contains Simplified Chinese, Japanese, Korean and Spanish respectively.
   const techniqueNames = {
@@ -1432,8 +1430,19 @@
     "weighted averages":["加权平均","加重平均","가중 평균","Medias ponderadas"],
     "subsequence enumeration":["子序列枚举","部分列の列挙","부분 수열 열거","Enumeración de subsecuencias"]
   }
-  const techniqueColumn=['zh-cn','ja','ko','es'].indexOf(key)
   const localizedTechniques=detail=>(detail||'').split(' · ').map(s=>techniqueNames[s.toLowerCase()]||[s,s,s,s])
+  const categoryKey=value=>value==='排序'?'排序演算法':value
+  if(typeof module==='object'&&module.exports&&typeof document==='undefined'){
+    module.exports={norm,topics,methods,methodAliases,localizedTechniques,categoryKey}
+    return
+  }
+  const root = document.getElementById('cpe-db')
+  const heading = document.getElementById('cpe歷屆考題-參考解答')
+  if (!root || !heading || !root.hidden) return
+  const site=window.PH_I18N
+  if (!window.PH_UI) return // Raw links remain readable if translations cannot load.
+  const {t,variants,key}=window.PH_UI
+  const techniqueColumn=['zh-cn','ja','ko','es'].indexOf(key)
   // Controls which only appear in the compact archive.
   const controls=[
     ['題號、題名、日期或解法','ID, title, date or topic','题号、题名、日期或解法','問題番号・題名・日付・解法','번호, 제목, 날짜, 풀이','N.º, título, fecha o tema'],
@@ -1450,7 +1459,6 @@
   root.lang=document.documentElement.lang
   const searchLabel=ui('搜尋題號、題名、日期或解法')
   // The URL and filter always use the original category and exam date.
-  const categoryKey=value=>value==='排序'?'排序演算法':value
   const categoryName=value=>key==='zh'?value:ui(categoryKey(value))
   const position=n=>ui('第 {n} 題',n)
   // Include all labels so a shared query still matches after switching languages.

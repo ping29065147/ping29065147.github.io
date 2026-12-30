@@ -982,7 +982,7 @@ public class Main
       <title>UVa 11030 - Predator II</title>
       <link>https://www.pinghenotes.com/ja/UVa-11030-Predator-II/</link>
       <description>
-        <![CDATA[部屋の中にはいくつかの多角形のスペースがあり、壁同士は交わりません。しかし、一つのスペースは別のスペースを囲むことができます。一度に一つの壁を越えることができます。出発点から終点まで到達するには、最低で何回飛び越える必要がありますか？ 入力： 第一行にはT <= 20回の資金投入があります。各投入ごとに、先にn <= 20個のスペ…]]>
+        <![CDATA[部屋の中にはいくつかの多角形のスペースがあり、壁同士は交わりません。しかし、一つのスペースは別のスペースを囲むことができます。一度に一つの壁を越えることができます。出発点から終点まで到達するには、最低で何回飛び越える必要がありますか？ 入力： 1 行目はテストケース数 T <= 20 です。各ケースの最初に区画数 n <= 20…]]>
       </description>
       <guid isPermaLink="true">https://www.pinghenotes.com/ja/UVa-11030-Predator-II/</guid>
       <pubDate>Thu, 24 Dec 2026 02:21:04 GMT</pubDate>
@@ -993,10 +993,10 @@ public class Main
 <p>部屋の中にはいくつかの多角形のスペースがあり、壁同士は交わりません。しかし、一つのスペースは別のスペースを囲むことができます。一度に一つの壁を越えることができます。出発点から終点まで到達するには、最低で何回飛び越える必要がありますか？</p>
 <hr>
 <p><strong>入力：</strong><br>
-第一行には<code>T &lt;= 20</code>回の資金投入があります。各投入ごとに、先に<code>n &lt;= 20</code>個のスペースの数を入力してください。次に、各スペースに辺の数を<code>s &lt;= 10</code>個ずつ入力してください。その後、<code>s</code>組の頂点座標を順番に入力してください。最後に、<code>q</code>回の質問を入力します。各質問には、始点と終点の座標が含まれており、その座標は<code>0</code>から<code>10000</code>の範囲です。二つの点はどちらも壁に当たることはありません。</p>
+1 行目はテストケース数 <code>T &lt;= 20</code> です。各ケースの最初に区画数 <code>n &lt;= 20</code> が与えられ、区画ごとに辺の数 <code>s &lt;= 10</code> と <code>s</code> 組の頂点座標が順番に与えられます。続く <code>q</code> 件のクエリでは始点と終点の座標が与えられます。座標は <code>0</code> から <code>10000</code> の範囲で、どちらの点も壁の上にはありません。</p>
 <hr>
 <p><strong>出力：</strong><br>
-各取引ごとに先に印刷する<code>Case</code>従う<code>1</code>開始時の番号とコロン、その後、各質問ごとに少なくとも何回ずつジャンプする必要があるかを記載します。</p>
+各ケースでは <code>Case</code>、<code>1</code> から始まる番号、コロンを出力し、続いて各クエリの最小ジャンプ回数を 1 行ずつ出力します。</p>
 <h2> 解法</h2>
 <p>最初の例では、<code>(3, 3)</code>は2つの正方形の中にあり、<code>(8, 9)</code>は右上角の三角形の中にあります。<br>
 まず、小さな正方形から飛び出し、次に大きな正方形から飛び出し、最後に三角形に飛び込みます。ちょうど3回の動作です。</p>
@@ -3133,7 +3133,7 @@ for n in data:
     <item>
       <title>UVa 10308 - Roads in the North</title>
       <link>https://www.pinghenotes.com/ja/UVa-10308-Roads-in-the-North/</link>
-      <description>北部には多くの村があり、二つの村の間には、二度も通らない一本の道しかありません。最も遠い二つの村の距離は、いくキロメートルですか？ 入力： 各行には3つの整数が含まれています。a、b、c、村を代表していますaついてbその間には、ある程度の長さがあります。c双方向の道路で、番号は…から始まります。1始まります。最大で、10000その…</description>
+      <description>北部には多くの村があり、二つの村の間には、二度も通らない一本の道しかありません。最も遠い二つの村の距離は、いくキロメートルですか？ 入力： 各行の 3 つの正整数 a、b、c は、村 a と村 b の間に長さ c の双方向の道路があることを表します。村の番号は 1 から始まり、村は最大 10000 個です。ケース間には空行がありま…</description>
       <guid isPermaLink="true">https://www.pinghenotes.com/ja/UVa-10308-Roads-in-the-North/</guid>
       <pubDate>Thu, 24 Dec 2026 01:38:04 GMT</pubDate>
       <content:encoded>
@@ -3143,7 +3143,7 @@ for n in data:
 <p>北部には多くの村があり、二つの村の間には、二度も通らない一本の道しかありません。最も遠い二つの村の距離は、いくキロメートルですか？</p>
 <hr>
 <p><strong>入力：</strong><br>
-各行には3つの整数が含まれています。<code>a、b、c</code>、村を代表しています<code>a</code>ついて<code>b</code>その間には、ある程度の長さがあります。<code>c</code>双方向の道路で、番号は…から始まります。<code>1</code>始まります。最大で、<code>10000</code>その村では、各資金の記入は別々の行で区切られています。読み進めるときは…<code>EOF</code></p>
+各行の 3 つの正整数 <code>a、b、c</code> は、村 <code>a</code> と村 <code>b</code> の間に長さ <code>c</code> の双方向の道路があることを表します。村の番号は <code>1</code> から始まり、村は最大 <code>10000</code> 個です。ケース間には空行があります。入力の終わりは <code>EOF</code></p>
 <hr>
 <p><strong>出力：</strong><br>
 各印刷工程で、最も長い距離を印刷します。</p>
@@ -3781,7 +3781,7 @@ for token in data:
       <title>UVa 10162 - Last Digit</title>
       <link>https://www.pinghenotes.com/ja/UVa-10162-Last-Digit/</link>
       <description>
-        <![CDATA[整数 n が与えられます。1^1 + 2^2 + 3^3 + ... + n^n の一の位を求めてください。 入力： 各行に1つの整数n、1 <= n <= 2 × 10^100を入力し、0を入力して終了します。 出力： 各取引ごとに、合計の個位数を印字します。]]>
+        <![CDATA[整数 n が与えられます。1^1 + 2^2 + 3^3 + ... + n^n の一の位を求めてください。 入力： 各行に1つの整数n、1 <= n <= 2 × 10^100を入力し、0を入力して終了します。 出力： 各ケースで合計の一の位を出力します。]]>
       </description>
       <guid isPermaLink="true">https://www.pinghenotes.com/ja/UVa-10162-Last-Digit/</guid>
       <pubDate>Thu, 24 Dec 2026 01:38:01 GMT</pubDate>
@@ -3795,7 +3795,7 @@ for token in data:
 各行に1つの整数<code>n</code>、<code>1 &lt;= n &lt;= 2 × 10^100</code>を入力し、<code>0</code>を入力して終了します。</p>
 <hr>
 <p><strong>出力：</strong><br>
-各取引ごとに、合計の個位数を印字します。</p>
+各ケースで合計の一の位を出力します。</p>
 <h2> 解法</h2>
 <p>第三のサンプルは<code>1 + 4 + 27 = 32</code>ですので、印刷します。<code>2</code><br>
 <code>10^100</code>を見たら、すぐに大きな数を書き込む必要はありません。問題では、たった1桁の数字が必要です。例えば、<code>2</code>のべき乗の1桁の数字は、<code>2、4、8、6</code>と同じです。</p>
