@@ -6,15 +6,15 @@
   const en=document.documentElement.lang==='en'
   const text=en?{
     title:'Search articles',close:'Close search',language:'Article language',
-    all:'All · English first',zh:'Chinese only',english:'English only',
+    all:'All · English first',zh:'Traditional Chinese only',english:'English only',
     placeholder:'Search by topic, title or problem number',loading:'Searching…',
-    count:n=>n===1?'1 result':n+' results',none:'No results. Try another term or language.',
+    count:n=>n===1?'1 result':n+' results',none:'No articles found. Try a different keyword or change the language filter.',
     more:'Show more results',failed:'Could not load search results. Please try again.'
   }:{
     title:'搜尋文章',close:'關閉搜尋',language:'文章語言',
     all:'全部 · 繁中優先',zh:'僅繁體中文',english:'僅英文',
     placeholder:'輸入主題、文章標題或題號',loading:'搜尋中…',
-    count:n=>'找到 '+n+' 篇文章',none:'找不到文章，請試試其他關鍵字或語言。',
+    count:n=>'找到 '+n+' 篇文章',none:'找不到符合的文章，請試試其他關鍵字或調整語言篩選。',
     more:'顯示更多結果',failed:'目前無法載入搜尋結果，請稍後再試。'
   }
   function searchTerm(raw){
@@ -25,21 +25,28 @@
       const words=new Intl.Segmenter('zh-TW',{granularity:'word'})
       return Array.from(words.segment(raw),word=>word.segment).join(' ')
     }
+    const number=raw.normalize('NFKC').match(/^(uva|leetcode)?\s*#?\s*(\d{1,6})$/i)
+    if(number)return (number[1]?number[1].toLowerCase()==='uva'?'UVa ':'LeetCode ':'')+number[2]
     return raw
   }
   async function rankedResults(index,term,language){
     const order=language?[language]:en?['en','zh']:['zh','en']
+    const number=term.match(/^(?:(UVa|LeetCode) )?(\d{1,6})$/)
     const groups=await Promise.all(order.map(async lang=>{
-      const {results}=await index.search(term,{filters:{Language:lang}})
-      return results.map(result=>({lang,result}))
+      const query=problem=>index.search(term,{filters:problem?{Language:lang,Problem:problem}:{Language:lang}})
+      const exact=number?(number[1]?[number[1].toLowerCase()]:['uva','leetcode']):[]
+      const hits=await Promise.all([...exact.map(platform=>query(platform+'-'+number[2])),query()])
+      const rows=new Map()
+      for(const group of hits){
+        for(const result of group.results)if(!rows.has(result.id))rows.set(result.id,{lang,result})
+      }
+      return [...rows.values()]
     }))
     return groups.flat()
   }
   function resultPath(raw){
     const {pathname,hash}=new URL(raw,location.origin)
-    if(en&&!/^\/game\/a-equals-b(?:-en)?\/$/.test(pathname)&&!pathname.startsWith('/en/')){
-      return '/en'+pathname+hash
-    }
+    // Each indexed hit has its own article URL and language badge.
     return pathname+hash
   }
   const make=(tag,content,css)=>{

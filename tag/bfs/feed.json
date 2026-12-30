@@ -16,10 +16,10 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "graph",
-                "BFS",
                 "CPE",
-                "string"
+                "string",
+                "graph",
+                "BFS"
             ]
         },
         {
@@ -34,9 +34,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "CPE",
                 "graph",
                 "BFS",
-                "CPE",
                 "tree"
             ]
         },
@@ -52,11 +52,11 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "CPE",
+                "string",
                 "graph",
                 "BFS",
-                "CPE",
-                "DFS",
-                "string"
+                "DFS"
             ]
         },
         {
@@ -71,9 +71,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "BFS",
                 "CPE",
                 "string",
+                "BFS",
                 "array",
                 "tree"
             ]
@@ -90,9 +90,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "CPE",
                 "graph",
                 "BFS",
-                "CPE",
                 "array"
             ]
         },
@@ -108,9 +108,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "CPE",
                 "graph",
                 "BFS",
-                "CPE",
                 "array"
             ]
         },
@@ -126,9 +126,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "CPE",
                 "graph",
                 "BFS",
-                "CPE",
                 "prime",
                 "array"
             ]
@@ -145,10 +145,10 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "graph",
-                "BFS",
                 "CPE",
                 "string",
+                "graph",
+                "BFS",
                 "greedy"
             ]
         },
@@ -164,9 +164,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "CPE",
                 "graph",
                 "BFS",
-                "CPE",
                 "array"
             ]
         },
@@ -182,8 +182,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "BFS",
                 "CPE",
+                "BFS",
                 "array",
                 "queue"
             ]
@@ -200,8 +200,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "BFS",
                 "CPE",
+                "BFS",
                 "array",
                 "queue"
             ]
@@ -218,9 +218,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "CPE",
                 "graph",
-                "BFS",
-                "CPE"
+                "BFS"
             ]
         },
         {
@@ -235,9 +235,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "CPE",
                 "graph",
                 "BFS",
-                "CPE",
                 "bitmask"
             ]
         },
@@ -253,9 +253,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "CPE",
                 "graph",
                 "BFS",
-                "CPE",
                 "sort"
             ]
         },
@@ -271,9 +271,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "BFS",
                 "CPE",
-                "string"
+                "string",
+                "BFS"
             ]
         },
         {
@@ -288,9 +288,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "CPE",
                 "graph",
-                "BFS",
-                "CPE"
+                "BFS"
             ]
         },
         {

@@ -374,7 +374,7 @@
   const en = document.documentElement.lang === 'en'
   if (en) root.lang='en'
   const ui = (zh,english) => en ? english : zh
-  const searchLabel = ui('搜尋題號、題名、日期或解法','ID, title, date or method')
+  const searchLabel = ui('搜尋題號、題名、日期或解法','UVa number, title, date or topic')
   // Keep category keys stable in shared URLs, saved filters and analytics.
   const categories = {
     數學:'Math', 陣列:'Arrays', 動態規劃:'Dynamic programming', 模擬:'Simulation',
@@ -425,16 +425,16 @@
         <input type="search" aria-label="${searchLabel}" aria-describedby="cp-search-help" placeholder="${searchLabel}" autocomplete="off"></label>
       <div class="cp-sub" id="cp-search-help">${ui('輸入 #100 可只看 UVa 100。','Type #100 to see only UVa 100.')}</div>
       <div class="cp-pills" role="group" aria-label="${ui('年份篩選','Filter by year')}"></div>
-      <div class="cp-options"><span>${ui('題序（可複選，未勾選時顯示全部）','Exam position · Select any, or leave blank for all.')}</span><label class="cp-once"><input type="checkbox">${ui('相同題目只列一次','Hide duplicate problems')}</label></div>
-      <div class="cp-positions" role="group" aria-label="${ui('題序（可複選）','Exam positions')}"></div>
+      <div class="cp-options"><span>${ui('題序（可複選，未勾選時顯示全部）','Question numbers · Leave all unchecked to see every question.')}</span><label class="cp-once"><input type="checkbox">${ui('相同題目只列一次','Hide duplicate problems')}</label></div>
+      <div class="cp-positions" role="group" aria-label="${ui('題序（可複選）','Question numbers within the exam')}"></div>
       <div class="cp-fields"></div>
       <div class="cp-tools"><strong role="status"></strong><button class="cp-reset" type="button">${ui('清除篩選','Clear filters')}</button>
-        <button class="cp-share" type="button">${ui('複製篩選連結','Copy filtered link')}</button>
-        <label>${ui('排序','Sort')}<select aria-label="${ui('排序','Sort')}"><option>${ui('最新場次','Newest first')}</option><option>${ui('最早場次','Oldest first')}</option><option>${ui('題號由小到大','Lowest ID first')}</option></select></label>
+        <button class="cp-share" type="button">${ui('複製篩選連結','Copy link to results')}</button>
+        <label>${ui('排序','Sort')}<select aria-label="${ui('排序','Sort')}"><option>${ui('最新場次','Newest first')}</option><option>${ui('最早場次','Oldest first')}</option><option>${ui('題號由小到大','Lowest UVa number first')}</option></select></label>
       </div>
     </div>
     <div class="cp-note" role="status"></div>
-    <input type="text" readonly hidden class="cp-copy" aria-label="${ui('篩選連結','Filtered link')}">
+    <input type="text" readonly hidden class="cp-copy" aria-label="${ui('篩選連結','Link to current results')}">
     <div class="cp-results"></div>
     <div class="cp-pages"><button type="button">${ui('上一頁','Previous')}</button><select aria-label="${ui('選擇頁碼','Select page')}"></select><button type="button">${ui('下一頁','Next')}</button></div>`
   const $ = s => root.querySelector(s)
@@ -457,7 +457,7 @@
     return s
   }
   const session=field(ui('考試場次','Exam date'),ui('全部場次','All dates'),dates)
-  const kind=field(ui('解題類型','Method'),ui('全部類型','All methods'),unique('category').sort((a,b)=>
+  const kind=field(ui('解題類型','Topic'),ui('全部類型','All topics'),unique('category').sort((a,b)=>
     categoryName(a).localeCompare(categoryName(b),en?'en':'zh-TW')))
   const boxes=unique('number').sort((a,b)=>a-b).map(n=>{
     const label=make('label','')
@@ -548,7 +548,7 @@
     try{
       await navigator.clipboard.writeText(url.href)
       if(attempt!==copyAttempt)return
-      note.textContent=ui('已複製目前的篩選連結','Filtered link copied.')
+      note.textContent=ui('已複製目前的篩選連結','Link to these results copied.')
     }catch{
       if(attempt!==copyAttempt)return
       copy.value=url.href
@@ -574,7 +574,7 @@
     const meta=make('div',r.date+' · '+position(r.number),'cp-meta')
     meta.prepend(make('span','UVa '+r.id,'cp-id'))
     const times=appearances.get(r.id)
-    if(times>1)meta.append(make('span',ui('歷年考過 '+times+' 次','On '+times+' exams'),'cp-repeat'))
+    if(times>1)meta.append(make('span',ui('歷年考過 '+times+' 次','Appeared on '+times+' exams'),'cp-repeat'))
     info.append(title,meta)
     const link=make('a',ui('看題解','Solution')+' →','cp-link')
     link.href=r.path
@@ -611,7 +611,7 @@
     const count=Math.ceil(matches.length/limit)
     page=Math.max(0,Math.min(page,count-1))
     $('.cp-tools strong').textContent=single?
-      matches.length+ui(' 題 · ',' unique · ')+total+ui(' 筆',' entries'):
+      matches.length+ui(' 題 · ',matches.length===1?' problem · ':' problems · ')+total+ui(' 筆',total===1?' entry':' entries'):
       matches.length+' / '+records.length+ui(' 筆',' entries')
     $('.cp-results').replaceChildren(...matches.slice(page*limit,(page+1)*limit).map(row))
     if (!matches.length) $('.cp-results').append(make('div',ui('找不到符合的題目，試試其他關鍵字或清除篩選。','No matching problems. Try a different search or clear the filters.'),'cp-empty'))

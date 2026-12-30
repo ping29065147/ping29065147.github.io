@@ -12,32 +12,32 @@
         <category>Java</category>
         <category>Python 3</category>
         <category>UVa</category>
+        <category>math</category>
+        <category>CPE</category>
+        <category>搜尋</category>
+        <category>string</category>
+        <category>DP</category>
         <category>graph</category>
         <category>BFS</category>
-        <category>CPE</category>
-        <category>math</category>
-        <category>DP</category>
         <category>DFS</category>
         <category>geometry</category>
-        <category>string</category>
+        <category>bit manipulation</category>
         <category>sort</category>
+        <category>simulation</category>
         <category>prime</category>
         <category>Josephus</category>
-        <category>simulation</category>
-        <category>搜尋</category>
+        <category>greedy</category>
+        <category>vector</category>
         <category>knapsack</category>
         <category>bitwise</category>
         <category>array</category>
-        <category>greedy</category>
-        <category>vector</category>
-        <category>bit manipulation</category>
         <category>enumeration</category>
         <category>probability</category>
         <category>stack</category>
+        <category>queue</category>
         <category>gcd</category>
         <category>recursion</category>
         <category>Floyd-Warshall</category>
-        <category>queue</category>
         <category>binary search</category>
         <category>binary</category>
         <category>combinatorics</category>
@@ -46,8 +46,8 @@
         <category>Closest Pair</category>
         <category>DNC</category>
         <category>big number</category>
-        <category>topological sort</category>
         <category>Coin Change</category>
+        <category>topological sort</category>
         <category>tree</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
@@ -58,14 +58,14 @@
         <category>game theory</category>
         <category>unordered set</category>
         <category>bellman</category>
-        <category>two pointers</category>
         <category>prefix sum</category>
         <category>LIS</category>
         <category>LDS</category>
-        <category>union find</category>
-        <category>Minimum cost</category>
+        <category>two pointers</category>
         <category>dijkstra</category>
         <category>priority queue</category>
+        <category>union find</category>
+        <category>Minimum cost</category>
         <category>Kadane&#39;s Algorithm</category>
         <category>articulation point</category>
         <category>bridge</category>
@@ -83,22 +83,22 @@
         <category>deque</category>
         <category>search</category>
         <category>date</category>
-        <category>LCM</category>
         <category>segment tree</category>
+        <category>LCM</category>
         <category>bitmask</category>
         <category>BIT</category>
-        <category>Gobang</category>
         <category>Paper Reading</category>
-        <category>VR</category>
         <category>Information Security</category>
         <category>Big Data</category>
+        <category>VR</category>
+        <category>LeetCode</category>
         <category>A=B</category>
         <category>steam</category>
-        <category>LeetCode</category>
         <category>LARP</category>
+        <category>Gobang</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/game/a-equals-b-en/</guid>
-            <title>A=B Steam One-Instruction Esolang Walkthrough</title>
+            <title>A=B on Steam | A Walkthrough for All 47 Levels</title>
             <link>https://www.pinghenotes.com/game/a-equals-b-en/</link>
             <category>A=B</category>
             <category>steam</category>
@@ -106,7 +106,7 @@
             <description><![CDATA[ &lt;h1 id=&#34;ab-is-a-coding-game-that-has-only-one-instruction&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#ab-is-a-coding-game-that-has-only-one-instruction&#34;&gt;#&lt;/a&gt; A=B is a coding game that has only one instruction&lt;/h1&gt;
 &lt;p&gt;&lt;a href=&#34;https://store.steampowered.com/app/1720850/AB/?&#34;&gt;A=B on Steam&lt;/a&gt;&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
-&lt;p&gt;&lt;a href=&#34;/game/a-equals-b/&#34;&gt;點此查看中文版本&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;/game/a-equals-b/&#34;&gt;Read the walkthrough in Traditional Chinese&lt;/a&gt;&lt;/p&gt;
 &lt;/div&gt;
 &lt;div class=&#34;note info&#34;&gt;
 &lt;p&gt;April 10, 2022 — Chapter 6&lt;br /&gt;
@@ -116,9 +116,9 @@ April 2, 2022 — Chapter 3&lt;br /&gt;
 April 1, 2022 — Chapters 1 and 2&lt;/p&gt;
 &lt;/div&gt;
 &lt;h1 id=&#34;chapter-1-ab&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#chapter-1-ab&#34;&gt;#&lt;/a&gt; Chapter 1 A=B&lt;/h1&gt;
-&lt;p&gt;The examples in this chapter use strings made up of &lt;code&gt;a&lt;/code&gt;, &lt;code&gt;b&lt;/code&gt; and &lt;code&gt;c&lt;/code&gt; unless otherwise noted.&lt;/p&gt;
+&lt;p&gt;Unless a level says otherwise, the input is a string made up of &lt;code&gt;a&lt;/code&gt;, &lt;code&gt;b&lt;/code&gt; and &lt;code&gt;c&lt;/code&gt;.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;How it works&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;string1 = string2&lt;/code&gt; Replace the first occurrence of &lt;code&gt;string1&lt;/code&gt; with &lt;code&gt;string2&lt;/code&gt;, then start checking the rules from the top again.&lt;/p&gt;
+&lt;p&gt;The only instruction in A=B is &lt;code&gt;string1 = string2&lt;/code&gt;. Read the rules from top to bottom. As soon as one matches, replace the leftmost occurrence of &lt;code&gt;string1&lt;/code&gt; with &lt;code&gt;string2&lt;/code&gt; and go back to the first rule. Stop when none of the rules match.&lt;/p&gt;
 &lt;p&gt;For example, with &lt;code&gt;a = b&lt;/code&gt;, the input &lt;code&gt;aca&lt;/code&gt; becomes &lt;code&gt;bca&lt;/code&gt; and then &lt;code&gt;bcb&lt;/code&gt;. If the right side is empty, the matching text is deleted.&lt;/p&gt;
 &lt;h3 id=&#34;1-1-a-to-b&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#1-1-a-to-b&#34;&gt;#&lt;/a&gt; &lt;strong&gt;1-1 A to B&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;Replace every &lt;code&gt;a&lt;/code&gt; with &lt;code&gt;b&lt;/code&gt;.&lt;/p&gt;
@@ -133,7 +133,7 @@ April 1, 2022 — Chapters 1 and 2&lt;/p&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;c = C&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;1-3-singleton&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#1-3-singleton&#34;&gt;#&lt;/a&gt; &lt;strong&gt;1-3 SingLeton&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;Keep just one copy of each run of identical letters. For example, &lt;code&gt;aabba&lt;/code&gt; becomes &lt;code&gt;aba&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Reduce each run of identical letters to a single letter. For example, &lt;code&gt;aabba&lt;/code&gt; becomes &lt;code&gt;aba&lt;/code&gt;.&lt;/p&gt;
 &lt;p&gt;Example &lt;code&gt;abbcc&lt;/code&gt; → &lt;code&gt;abc&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;aa = a&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;bb = b&lt;/span&gt;&lt;/span&gt;
@@ -162,7 +162,8 @@ April 1, 2022 — Chapters 1 and 2&lt;/p&gt;
 &lt;hr /&gt;
 &lt;h1 id=&#34;chapter-2-keyword&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#chapter-2-keyword&#34;&gt;#&lt;/a&gt; Chapter 2 Keyword&lt;/h1&gt;
 &lt;p&gt;&lt;strong&gt;How it works&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;string1 = (return)string2&lt;/code&gt; If &lt;code&gt;string1&lt;/code&gt; occurs in the input, return &lt;code&gt;string2&lt;/code&gt; and stop. Put the fallback rule last. An empty left side matches even when the input is empty.&lt;/p&gt;
+&lt;p&gt;With &lt;code&gt;string1 = (return)string2&lt;/code&gt;, the program outputs &lt;code&gt;string2&lt;/code&gt; and stops as soon as it finds &lt;code&gt;string1&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;An empty left side matches anything, even an empty string. That’s why the last rule in 2-2 has to come &lt;em&gt;after&lt;/em&gt; the check for &lt;code&gt;aaa&lt;/code&gt;. Put it first and you’ll get &lt;code&gt;false&lt;/code&gt; every time!&lt;/p&gt;
 &lt;h3 id=&#34;2-1-hello-world&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#2-1-hello-world&#34;&gt;#&lt;/a&gt; &lt;strong&gt;2-1 Hello World&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;Output &lt;code&gt;helloworld&lt;/code&gt;.&lt;/p&gt;
 &lt;p&gt;Example &lt;code&gt;abc&lt;/code&gt; → &lt;code&gt;helloworld&lt;/code&gt;&lt;/p&gt;
@@ -210,7 +211,7 @@ April 1, 2022 — Chapters 1 and 2&lt;/p&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt; = (return)true&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;2-6-the-only&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#2-6-the-only&#34;&gt;#&lt;/a&gt; &lt;strong&gt;2-6 The Only&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;Return &lt;code&gt;true&lt;/code&gt; if exactly one letter stands alone. For example, in &lt;code&gt;aabcc&lt;/code&gt; only &lt;code&gt;b&lt;/code&gt; stands alone. Otherwise return &lt;code&gt;false&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;A letter stands alone if neither neighbor is the same letter. In &lt;code&gt;aabcc&lt;/code&gt;, only the &lt;code&gt;b&lt;/code&gt; stands alone. Return &lt;code&gt;true&lt;/code&gt; if exactly one position meets this condition, and &lt;code&gt;false&lt;/code&gt; otherwise.&lt;/p&gt;
 &lt;p&gt;Example &lt;code&gt;cbaaa&lt;/code&gt; → &lt;code&gt;false&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;aaa = aa&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;bbb = bb&lt;/span&gt;&lt;/span&gt;
@@ -229,6 +230,11 @@ April 1, 2022 — Chapters 1 and 2&lt;/p&gt;
 &lt;h3 id=&#34;2-7-ascend&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#2-7-ascend&#34;&gt;#&lt;/a&gt; &lt;strong&gt;2-7 Ascend&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;Return &lt;code&gt;true&lt;/code&gt; if there are more &lt;code&gt;c&lt;/code&gt;s than &lt;code&gt;b&lt;/code&gt;s and more &lt;code&gt;b&lt;/code&gt;s than &lt;code&gt;a&lt;/code&gt;s. Otherwise return &lt;code&gt;false&lt;/code&gt;.&lt;/p&gt;
 &lt;p&gt;Example &lt;code&gt;abbccc&lt;/code&gt; → &lt;code&gt;true&lt;/code&gt;&lt;/p&gt;
+&lt;div class=&#34;note info&#34;&gt;
+&lt;p&gt;&lt;strong&gt;How the solution works&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;The first three rules sort the string. Then &lt;code&gt;bc = -&lt;/code&gt; pairs each &lt;code&gt;b&lt;/code&gt; with a &lt;code&gt;c&lt;/code&gt;, &lt;code&gt;b- = -b&lt;/code&gt; moves the pair past any remaining &lt;code&gt;b&lt;/code&gt;s, and &lt;code&gt;a- = &lt;/code&gt; cancels one &lt;code&gt;a&lt;/code&gt; against that pair. Together, these rules remove one of each letter at a time.&lt;/p&gt;
+&lt;p&gt;For the counts to increase strictly, we need a &lt;code&gt;bc&lt;/code&gt; pair left over after we run out of &lt;code&gt;a&lt;/code&gt;s, and at least one extra &lt;code&gt;c&lt;/code&gt; after we pair up all the &lt;code&gt;b&lt;/code&gt;s. That’s exactly what &lt;code&gt;-c&lt;/code&gt; tells us. In every other case, we return &lt;code&gt;false&lt;/code&gt;.&lt;/p&gt;
+&lt;/div&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;ca = ac&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;ba = ab&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;cb = bc&lt;/span&gt;&lt;/span&gt;
@@ -269,8 +275,8 @@ April 1, 2022 — Chapters 1 and 2&lt;/p&gt;
 &lt;h1 id=&#34;chapter-3-start-and-end&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#chapter-3-start-and-end&#34;&gt;#&lt;/a&gt; Chapter 3 Start and End&lt;/h1&gt;
 &lt;p&gt;&lt;strong&gt;How it works&lt;/strong&gt;&lt;/p&gt;
 &lt;ol&gt;
-&lt;li&gt;&lt;code&gt;(start)a = b&lt;/code&gt; only matches an &lt;code&gt;a&lt;/code&gt; at the beginning. Use &lt;code&gt;(end)a = b&lt;/code&gt; for the end.&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;a = (start)b&lt;/code&gt; removes the first &lt;code&gt;a&lt;/code&gt; and puts a &lt;code&gt;b&lt;/code&gt; at the beginning. With &lt;code&gt;a = (end)b&lt;/code&gt;, the &lt;code&gt;b&lt;/code&gt; goes at the end.&lt;/li&gt;
+&lt;li&gt;On the left, &lt;code&gt;(start)&lt;/code&gt; and &lt;code&gt;(end)&lt;/code&gt; tell the game &lt;strong&gt;where to look&lt;/strong&gt;. For instance, &lt;code&gt;(start)a = b&lt;/code&gt; replaces an &lt;code&gt;a&lt;/code&gt; only if it’s the first letter. &lt;code&gt;(end)a = b&lt;/code&gt; checks the last letter instead. As before, the game goes back to the first rule after each replacement.&lt;/li&gt;
+&lt;li&gt;On the right, they tell the game &lt;strong&gt;where to put the replacement&lt;/strong&gt;. Both &lt;code&gt;a = (start)b&lt;/code&gt; and &lt;code&gt;a = (end)b&lt;/code&gt; remove the leftmost &lt;code&gt;a&lt;/code&gt;. The first puts a &lt;code&gt;b&lt;/code&gt; at the beginning of the string, and the second puts it at the end.&lt;/li&gt;
 &lt;/ol&gt;
 &lt;h3 id=&#34;3-1-remove&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#3-1-remove&#34;&gt;#&lt;/a&gt; &lt;strong&gt;3-1 Remove&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;Remove all leading and trailing &lt;code&gt;a&lt;/code&gt;s.&lt;/p&gt;
@@ -285,7 +291,7 @@ April 1, 2022 — Chapters 1 and 2&lt;/p&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;(start)c = (end)c&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;3-3-a-to-b-2&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#3-3-a-to-b-2&#34;&gt;#&lt;/a&gt; &lt;strong&gt;3-3 A to B 2&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;Replace all leading and trailing &lt;code&gt;a&lt;/code&gt;s with &lt;code&gt;b&lt;/code&gt;s.&lt;/p&gt;
+&lt;p&gt;Replace all leading and trailing &lt;code&gt;a&lt;/code&gt;s with &lt;code&gt;b&lt;/code&gt;s. Leave any &lt;code&gt;a&lt;/code&gt;s in the middle alone.&lt;/p&gt;
 &lt;p&gt;Example &lt;code&gt;aaca&lt;/code&gt; → &lt;code&gt;bbcb&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(start)a = (end)-&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;- = (start)b&lt;/span&gt;&lt;/span&gt;
@@ -340,7 +346,7 @@ April 1, 2022 — Chapters 1 and 2&lt;/p&gt;
 &lt;hr /&gt;
 &lt;h1 id=&#34;chapter-4-once-upon-a-time&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#chapter-4-once-upon-a-time&#34;&gt;#&lt;/a&gt; Chapter 4 Once Upon A Time&lt;/h1&gt;
 &lt;p&gt;&lt;strong&gt;How it works&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;(once)string1 = string2&lt;/code&gt; This rule can run only once per input. It stays available until it matches.&lt;/p&gt;
+&lt;p&gt;A rule like &lt;code&gt;(once)string1 = string2&lt;/code&gt; stays in play until it matches. Once it runs, the game skips it for the rest of that input.&lt;/p&gt;
 &lt;h3 id=&#34;4-1-hello-2&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#4-1-hello-2&#34;&gt;#&lt;/a&gt; &lt;strong&gt;4-1 Hello 2&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;Add &lt;code&gt;hello&lt;/code&gt; to the beginning of the string.&lt;/p&gt;
 &lt;p&gt;Example &lt;code&gt;abc&lt;/code&gt; → &lt;code&gt;helloabc&lt;/code&gt;&lt;/p&gt;
@@ -382,8 +388,11 @@ April 1, 2022 — Chapters 1 and 2&lt;/p&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;c+ = (start)c&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;4-6-reverse-2&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#4-6-reverse-2&#34;&gt;#&lt;/a&gt; &lt;strong&gt;4-6 Reverse 2&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;Reverse the string. I used seven dots in the original solution, which only works for up to seven letters. One moving marker does the trick for longer strings too. Each time a letter moves to the front, it goes before the ones already moved.&lt;/p&gt;
+&lt;p&gt;Reverse the string.&lt;/p&gt;
 &lt;p&gt;Example &lt;code&gt;abcab&lt;/code&gt; → &lt;code&gt;bacba&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;My first solution put seven dots at the front. That worked until I got a string longer than seven letters! Then I realized I only needed one marker, &lt;code&gt;-&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Take the letter right after the marker, turn it into a capital and put it just before the marker. On the next pass, move that capital to the front and turn it back into lowercase. The marker still points to the next letter to process.&lt;/p&gt;
+&lt;p&gt;For &lt;code&gt;abc&lt;/code&gt;, the steps are &lt;code&gt;-abc&lt;/code&gt; → &lt;code&gt;A-bc&lt;/code&gt; → &lt;code&gt;a-bc&lt;/code&gt; → &lt;code&gt;aB-c&lt;/code&gt; → &lt;code&gt;ba-c&lt;/code&gt; → &lt;code&gt;baC-&lt;/code&gt; → &lt;code&gt;cba-&lt;/code&gt;. Remove the marker and you’re done.&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once) = (start)-&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;A = (start)a&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;B = (start)b&lt;/span&gt;&lt;/span&gt;
@@ -495,7 +504,7 @@ April 1, 2022 — Chapters 1 and 2&lt;/p&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;-c = tc-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;4-15-expansion&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#4-15-expansion&#34;&gt;#&lt;/a&gt; &lt;strong&gt;4-15 Expansion&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;Repeat the letter at position &lt;code&gt;i&lt;/code&gt; exactly &lt;code&gt;i&lt;/code&gt; times, counting from 1. For example, &lt;code&gt;abc&lt;/code&gt; becomes &lt;code&gt;abbccc&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Write the first letter once, the second twice, and so on. The letter at position &lt;code&gt;i&lt;/code&gt; appears &lt;code&gt;i&lt;/code&gt; times.&lt;/p&gt;
 &lt;p&gt;Example &lt;code&gt;abc&lt;/code&gt; → &lt;code&gt;abbccc&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once) = -&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;-a = a-x&lt;/span&gt;&lt;/span&gt;
@@ -512,7 +521,7 @@ April 1, 2022 — Chapters 1 and 2&lt;/p&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;- =&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;4-16-merge&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#4-16-merge&#34;&gt;#&lt;/a&gt; &lt;strong&gt;4-16 Merge&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;Interleave the two comma-separated strings of &lt;code&gt;a&lt;/code&gt;s and &lt;code&gt;b&lt;/code&gt;s.&lt;/p&gt;
+&lt;p&gt;The input is two strings of &lt;code&gt;a&lt;/code&gt;s and &lt;code&gt;b&lt;/code&gt;s separated by a comma. Merge them by taking one letter from each in turn, starting with the first string.&lt;/p&gt;
 &lt;p&gt;Example &lt;code&gt;ab,ba&lt;/code&gt; → &lt;code&gt;abba&lt;/code&gt;&lt;/p&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once) = |&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;|, = &lt;/span&gt;&lt;/span&gt;
@@ -570,7 +579,7 @@ April 1, 2022 — Chapters 1 and 2&lt;/p&gt;
 &lt;p&gt;Multiply the two binary numbers.&lt;/p&gt;
 &lt;p&gt;Example &lt;code&gt;10*11&lt;/code&gt; → &lt;code&gt;110&lt;/code&gt;&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
-&lt;p&gt;Reference &lt;a href=&#34;https://www.bilibili.com/video/BV1Y34y1d7dR/&#34;&gt;A=B 全關卡解析 - 攻略&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;I used &lt;a href=&#34;https://www.bilibili.com/video/BV1Y34y1d7dR/&#34;&gt;this video walkthrough of all the A=B levels (in Chinese)&lt;/a&gt; as a reference.&lt;/p&gt;
 &lt;/div&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once) = (start)P&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;&amp;#x3C; = (start)Q&lt;/span&gt;&lt;/span&gt;
@@ -598,7 +607,7 @@ April 1, 2022 — Chapters 1 and 2&lt;/p&gt;
 &lt;p&gt;Divide the first binary number by the second and output the quotient and remainder.&lt;/p&gt;
 &lt;p&gt;Example &lt;code&gt;101/10&lt;/code&gt; → &lt;code&gt;10,1&lt;/code&gt;&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
-&lt;p&gt;Reference &lt;a href=&#34;https://www.bilibili.com/video/BV1Y34y1d7dR/&#34;&gt;A=B 全關卡解析 - 攻略&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;I used &lt;a href=&#34;https://www.bilibili.com/video/BV1Y34y1d7dR/&#34;&gt;this video walkthrough of all the A=B levels (in Chinese)&lt;/a&gt; as a reference.&lt;/p&gt;
 &lt;/div&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;(once) = /*&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;/0 = /&lt;/span&gt;&lt;/span&gt;
@@ -619,7 +628,7 @@ April 1, 2022 — Chapters 1 and 2&lt;/p&gt;
 &lt;hr /&gt;
 &lt;h1 id=&#34;chapter-6-aftermath&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#chapter-6-aftermath&#34;&gt;#&lt;/a&gt; Chapter 6 Aftermath&lt;/h1&gt;
 &lt;p&gt;&lt;strong&gt;How it works&lt;/strong&gt;&lt;br /&gt;
-No keywords allowed in this chapter. Even &lt;code&gt;(return)&lt;/code&gt; is off limits!&lt;/p&gt;
+This time you have to solve every puzzle without keywords. Even &lt;code&gt;(return)&lt;/code&gt; is off limits!&lt;/p&gt;
 &lt;h3 id=&#34;6-1-hello-again&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#6-1-hello-again&#34;&gt;#&lt;/a&gt; &lt;strong&gt;6-1 Hello Again&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;Output &lt;code&gt;helloworld&lt;/code&gt;.&lt;/p&gt;
 &lt;p&gt;Example &lt;code&gt;abc&lt;/code&gt; → &lt;code&gt;helloworld&lt;/code&gt;&lt;/p&gt;
@@ -629,10 +638,10 @@ No keywords allowed in this chapter. Even &lt;code&gt;(return)&lt;/code&gt; is o
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;a = helloworld&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;6-2-palindrome-2&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#6-2-palindrome-2&#34;&gt;#&lt;/a&gt; &lt;strong&gt;6-2 Palindrome 2&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;Return &lt;code&gt;true&lt;/code&gt; if the string is a palindrome. Otherwise return &lt;code&gt;false&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;The final string should be &lt;code&gt;true&lt;/code&gt; if the input is a palindrome and &lt;code&gt;false&lt;/code&gt; otherwise.&lt;/p&gt;
 &lt;p&gt;Example &lt;code&gt;abcba&lt;/code&gt; → &lt;code&gt;true&lt;/code&gt;&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
-&lt;p&gt;Reference &lt;a href=&#34;https://www.bilibili.com/video/BV1Y34y1d7dR/&#34;&gt;A=B 全關卡解析 - 攻略&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;I used &lt;a href=&#34;https://www.bilibili.com/video/BV1Y34y1d7dR/&#34;&gt;this video walkthrough of all the A=B levels (in Chinese)&lt;/a&gt; as a reference.&lt;/p&gt;
 &lt;/div&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;aa = ononnoa&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;ab = ononnob&lt;/span&gt;&lt;/span&gt;
@@ -654,7 +663,7 @@ No keywords allowed in this chapter. Even &lt;code&gt;(return)&lt;/code&gt; is o
 &lt;p&gt;If the input contains a &lt;code&gt;b&lt;/code&gt;, replace every &lt;code&gt;a&lt;/code&gt; with &lt;code&gt;b&lt;/code&gt;. Otherwise replace every &lt;code&gt;a&lt;/code&gt; with &lt;code&gt;c&lt;/code&gt;.&lt;/p&gt;
 &lt;p&gt;Example &lt;code&gt;aba&lt;/code&gt; → &lt;code&gt;bbb&lt;/code&gt;&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
-&lt;p&gt;Reference &lt;a href=&#34;https://www.bilibili.com/video/BV1Y34y1d7dR/&#34;&gt;A=B 全關卡解析 - 攻略&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;I used &lt;a href=&#34;https://www.bilibili.com/video/BV1Y34y1d7dR/&#34;&gt;this video walkthrough of all the A=B levels (in Chinese)&lt;/a&gt; as a reference.&lt;/p&gt;
 &lt;/div&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span&gt;%*cccccccc = b&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span&gt;cccccccc*@ = b&lt;/span&gt;&lt;/span&gt;

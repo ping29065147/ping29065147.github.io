@@ -16,8 +16,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "math",
+                "CPE",
                 "string",
                 "greedy"
             ]
@@ -52,8 +52,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "math",
+                "CPE",
                 "string",
                 "simulation",
                 "recursion"
@@ -71,10 +71,10 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "graph",
-                "BFS",
                 "CPE",
-                "string"
+                "string",
+                "graph",
+                "BFS"
             ]
         },
         {
@@ -107,8 +107,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "math",
+                "CPE",
                 "string",
                 "array"
             ]
@@ -125,8 +125,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "math",
+                "CPE",
                 "string",
                 "array"
             ]
@@ -161,11 +161,11 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "CPE",
+                "string",
                 "graph",
                 "BFS",
-                "CPE",
-                "DFS",
-                "string"
+                "DFS"
             ]
         },
         {
@@ -180,9 +180,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "BFS",
                 "CPE",
                 "string",
+                "BFS",
                 "array",
                 "tree"
             ]
@@ -199,9 +199,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "graph",
                 "CPE",
                 "string",
+                "graph",
                 "array",
                 "dijkstra"
             ]
@@ -218,8 +218,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "math",
+                "CPE",
                 "string",
                 "recursion",
                 "Fibonacci"
@@ -238,8 +238,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "DP",
                 "string",
+                "DP",
                 "array"
             ]
         },
@@ -256,8 +256,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "DP",
                 "string",
+                "DP",
                 "array"
             ]
         },
@@ -274,8 +274,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "DP",
                 "string",
+                "DP",
                 "array"
             ]
         },
@@ -309,10 +309,10 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "graph",
-                "BFS",
                 "CPE",
                 "string",
+                "graph",
+                "BFS",
                 "greedy"
             ]
         },
@@ -329,8 +329,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "DP",
                 "string",
+                "DP",
                 "binary search"
             ]
         },
@@ -346,8 +346,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "math",
+                "CPE",
                 "string",
                 "sort"
             ]
@@ -364,10 +364,10 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "math",
-                "DP",
-                "string"
+                "CPE",
+                "string",
+                "DP"
             ]
         }
     ]

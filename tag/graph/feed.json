@@ -16,10 +16,10 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "graph",
-                "BFS",
                 "CPE",
-                "string"
+                "string",
+                "graph",
+                "BFS"
             ]
         },
         {
@@ -34,9 +34,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "CPE",
                 "graph",
                 "BFS",
-                "CPE",
                 "tree"
             ]
         },
@@ -52,9 +52,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "graph",
                 "CPE",
                 "DP",
+                "graph",
                 "bitwise",
                 "Floyd-Warshall"
             ]
@@ -71,8 +71,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "graph",
                 "CPE",
+                "graph",
                 "sort",
                 "MST",
                 "Prim"
@@ -90,8 +90,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "graph",
                 "CPE",
+                "graph",
                 "array",
                 "stack"
             ]
@@ -108,11 +108,11 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "CPE",
+                "string",
                 "graph",
                 "BFS",
-                "CPE",
-                "DFS",
-                "string"
+                "DFS"
             ]
         },
         {
@@ -127,8 +127,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "graph",
                 "CPE",
+                "graph",
                 "array",
                 "Floyd-Warshall"
             ]
@@ -145,9 +145,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "CPE",
                 "graph",
                 "BFS",
-                "CPE",
                 "array"
             ]
         },
@@ -163,9 +163,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "CPE",
                 "graph",
                 "BFS",
-                "CPE",
                 "array"
             ]
         },
@@ -181,9 +181,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "graph",
                 "CPE",
                 "DP",
+                "graph",
                 "array",
                 "tree"
             ]
@@ -200,8 +200,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "graph",
                 "CPE",
+                "graph",
                 "sort",
                 "MST",
                 "union find"
@@ -219,9 +219,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "CPE",
                 "graph",
                 "BFS",
-                "CPE",
                 "prime",
                 "array"
             ]
@@ -238,9 +238,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "graph",
                 "CPE",
                 "DP",
+                "graph",
                 "bitwise",
                 "Floyd-Warshall"
             ]
@@ -257,9 +257,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "graph",
                 "CPE",
                 "string",
+                "graph",
                 "array",
                 "dijkstra"
             ]
@@ -276,8 +276,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "graph",
                 "CPE",
+                "graph",
                 "array",
                 "union find"
             ]
@@ -294,8 +294,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "graph",
                 "CPE",
+                "graph",
                 "array",
                 "dijkstra",
                 "priority queue"
@@ -313,9 +313,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "graph",
-                "CPE",
                 "math",
+                "CPE",
+                "graph",
                 "MST",
                 "Prim"
             ]
@@ -332,8 +332,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "graph",
                 "CPE",
+                "graph",
                 "array",
                 "union find"
             ]
@@ -350,9 +350,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "graph",
                 "CPE",
                 "DP",
+                "graph",
                 "tree"
             ]
         },
@@ -368,9 +368,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "graph",
-                "CPE",
                 "math",
+                "CPE",
+                "graph",
                 "greedy"
             ]
         }

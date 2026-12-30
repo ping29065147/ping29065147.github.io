@@ -9,20 +9,20 @@
   const en = document.documentElement.lang === 'en'
   if (en) root.lang='en'
   const ui = (zh,english) => en ? english : zh
-  const searchLabel = ui('搜尋劇本、角色、地點或編號','Title, role, venue or ID')
+  const searchLabel = ui('搜尋劇本、角色、地點或編號','Search by title, role, venue or ID')
   // Display localized labels while matching the original rating table's values.
   const labels = {
     情感本:'Drama', 推理本:'Mystery', 恐怖本:'Horror', 機制陣營本:'Strategy', '還原&其他本':'Other',
-    其他本:'Other', 未分類:'Uncategorized', 全部:'All', 必玩:'Must-play', 大推:'Excellent',
-    推薦:'Good', 普通:'Average', 不推:'Pass', 燒掉:'Avoid', 人生角色:'Favorite', 很喜歡:'Loved',
-    喜歡:'Liked', 不喜歡:'Disliked', 未評分:'Unrated', 有心得:'Reviewed', 有售後:'Afterwords',
+    其他本:'Other', 未分類:'Uncategorized', 全部:'All', 必玩:'Must-play', 大推:'Highly recommended',
+    推薦:'Recommended', 普通:'Average', 不推:'Skip it', 燒掉:'Burn it', 人生角色:'Role of a lifetime', 很喜歡:'Loved',
+    喜歡:'Liked', 不喜歡:'Disliked', 未評分:'Unrated', 有心得:'Reviewed', 有售後:'With letters',
     有重刷:'Replayed', 編號由大到小:'Newest first', 編號由小到大:'Oldest first',
-    劇本評分高到低:'Top games', 角色評分高到低:'Top roles', 劇本:'Game', 角色:'Role',
+    劇本評分高到低:'Highest game rating', 角色評分高到低:'Highest role rating', 劇本:'Game', 角色:'Role',
     看心得:'Review', '售後・有雷':'Spoilers', 角色與羈絆:'Roles & bonds', CP:'Pairings',
-    售後:'Afterwords', 評分表:'Ratings'
+    售後:'Letters', 評分表:'Ratings'
   }
   const localized = value => en && labels[value] || value
-  const playsText = n => n + ui(' 場',n===1?' play':' plays')
+  const playsText = n => n + ui(' 場',n===1?' session':' sessions')
 
   const genres = {blue:'情感本', green:'推理本', yellow:'恐怖本', orange:'機制陣營本', red:'還原&其他本'}
   const ratings = ['必玩','大推','推薦','普通','不推','燒掉']
@@ -47,7 +47,7 @@
         if (!titles.length) continue
         span.id ||= prefix + (++n)
         span.classList.add('lr-target')
-        const back = make('a','lr-back',ui('↑ 回資料庫','↑ Database'))
+        const back = make('a','lr-back',ui('↑ 回資料庫','↑ Back to database'))
         back.href = '#larp-search'
         span.after(back)
         for (const [,title] of titles) map.set(title, span.id)
@@ -57,8 +57,13 @@
   }
   const reviews = indexNotes('劇本排名與心得','rainbow','lr-review-')
   const extras = indexNotes('售後記錄','purple','lr-extra-')
+  // English table cells use translated ratings even before JavaScript runs.
+  // Keep the original filter keys and color scales for both languages.
+  const ratingKey = (value, choices) => en ? choices.find(key => labels[key] === value) || value : value
   const records = Array.from(table.tBodies[0].rows, tr => {
-    const [id,title,role,score,raw,place] = Array.from(tr.cells, td => td.textContent.trim())
+    const [id,title,role,gameRating,roleRating,place] = Array.from(tr.cells, td => td.textContent.trim())
+    const score = ratingKey(gameRating, ratings)
+    const raw = ratingKey(roleRating, roles)
     const color = Object.keys(genres).find(key => tr.cells[1].querySelector('.' + key))
     const genre = genres[color] || '未分類'
     const feeling = raw || '未評分'
@@ -168,7 +173,7 @@
           detail.scrollIntoView({block:'start'})
         })
         footer.append(back)
-        if (plays.length) footer.append(button(ui('查看遊玩紀錄','View plays'),()=>{
+        if (plays.length) footer.append(button(ui('查看遊玩紀錄','View sessions'),()=>{
           clearFilters()
           selectReview(detail.id)
           resetPage()
@@ -177,7 +182,7 @@
         }))
         const extra = extras.get(title.textContent.slice(1,-1))
         if (extra) {
-          const link = make('a','lr-back',ui('查看售後・有雷','Afterwords · Spoilers'))
+          const link = make('a','lr-back',ui('查看售後・有雷','Letters · Spoilers'))
           link.href = '#'+extra
           footer.append(link)
         }
@@ -260,7 +265,7 @@
     }
     if (!groups.length || groups.some(g=>!g.letters.length || g.block.children.length!==1)) return
     const panel = make('div','lr-ranking lr-extras')
-    groups[0].block.before(make('div','lr-note',ui('以下內容包含劇透，建議遊玩後閱讀。','Spoilers ahead. Read these after playing.')),panel)
+    groups[0].block.before(make('div','lr-note',ui('以下內容包含劇透，建議遊玩後閱讀。','These letters contain spoilers. Save them until after you’ve played.')),panel)
     for (const {title,block,letters} of groups) {
       const detail = make('details','lr-review')
       detail.id = title.id
@@ -320,7 +325,7 @@
   const score = menu(filters,ui('劇本評分','Game rating'),ratings.filter(v=>choices('score').includes(v)),ui('全部評分','All ratings'))
   const role = menu(filters,ui('角色評分','Role rating'),roles,ui('全部評分','All ratings'))
   const venue = menu(filters,ui('地點','Venue'),choices('place').sort((a,b)=>a.localeCompare(b,'zh-TW')),ui('全部地點','All venues'))
-  const note = menu(filters,ui('紀錄篩選','Plays'),['有心得','有售後','有重刷'],ui('全部紀錄','All plays'))
+  const note = menu(filters,ui('紀錄篩選','Sessions'),['有心得','有售後','有重刷'],ui('全部紀錄','All sessions'))
   const order = menu('.lr-tools',ui('排序','Sort'),['編號由大到小','編號由小到大','劇本評分高到低','角色評分高到低'])
   const types = ['', ...Object.values(genres)]
   if (choices('genre').includes('未分類')) types.push('未分類')

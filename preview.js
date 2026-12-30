@@ -10,8 +10,8 @@ async function initWaline(){
   const ui=(zh,english)=>en?english:zh
   const note=document.createElement('p')
   note.className='waline-preview'
-  note.textContent=live?ui('留言將公開顯示，請勿填寫私人資料。','Comments are public. Please omit personal details.'):
-    ui('正在連接測試留言服務…','Connecting to the comment preview…')
+  note.textContent=live?ui('留言將公開顯示，請勿填寫私人資料。','Anyone can read your comment. Please keep personal information private.'):
+    ui('正在連接測試留言服務…','Connecting to the test comment service…')
   if(box)box.prepend(note)
   try{
     let cloud=false
@@ -20,8 +20,8 @@ async function initWaline(){
       if(!status.ok)throw Error('Preview proxy unavailable')
       cloud=(await status.json()).mode==='cloud'
       note.textContent=cloud?
-        ui('雲端留言測試 · 暱稱及留言會儲存在測試用 Cloudflare D1，不會發布到正式網站。','Cloud preview · Your name and comment will be saved in the test Cloudflare D1 database only.'):
-        ui('本機留言測試 · 留言只儲存在這台電腦，不會發布到正式網站。','Local preview · Comments are saved on this computer only.')
+        ui('雲端留言測試 · 暱稱及留言會儲存在測試用 Cloudflare D1，不會發布到正式網站。','Cloud preview · Your nickname and comment will be stored in the Cloudflare D1 test database. They won’t appear on the live site.'):
+        ui('本機留言測試 · 留言只儲存在這台電腦，不會發布到正式網站。','Local preview · Comments stay on this computer and won’t appear on the live site.')
     }
     const {init,getRecentComment}=await import('/vendor/waline.js')
     async function recentComments(){
@@ -61,7 +61,7 @@ async function initWaline(){
       wordLimit:1500,pageSize:10,dark:'html[data-theme="dark"]',
       locale:{placeholder:ui('寫下想法或提問…','Share a thought or ask a question…'),
         submit:live?ui('送出留言','Post comment'):cloud?ui('送出測試留言','Post test comment'):ui('送出本機留言','Save locally'),
-        nick:ui('暱稱','Name')}})
+        nick:ui('暱稱','Nickname')}})
   }catch(e){
     note.textContent=live?ui('留言服務暫時無法連線，請稍後再試。','Comments are temporarily unavailable. Please try again later.'):
       ui('測試留言服務尚未就緒。請啟動 preview.cmd，稍後重新整理。','Comment preview unavailable. Start preview.cmd, then refresh the page.')
