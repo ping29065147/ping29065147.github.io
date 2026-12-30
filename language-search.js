@@ -25,8 +25,14 @@
       const words=new Intl.Segmenter('zh-TW',{granularity:'word'})
       return Array.from(words.segment(raw),word=>word.segment).join(' ')
     }
-    const number=raw.normalize('NFKC').match(/^(uva|leetcode)?\s*#?\s*(\d{1,6})$/i)
-    if(number)return (number[1]?number[1].toLowerCase()==='uva'?'UVa ':'LeetCode ':'')+number[2]
+    // Match copied problem slugs and zero-padded IDs, without altering
+    // arbitrary queries like dates, negative numbers or titles with digits.
+    const number=raw.normalize('NFKC').trim().match(/^(?:(uva|leetcode)\s*[-–—]?\s*)?(#?)\s*(\d{1,6})$/i)
+    if(number){
+      const platform=number[1]?.toLowerCase()
+      const prefix=platform==='uva'?'UVa ':platform==='leetcode'?'LeetCode ':''
+      return prefix+(platform||number[2]?String(Number(number[3])):number[3])
+    }
     return raw
   }
   async function rankedResults(index,term,language){

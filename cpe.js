@@ -32,7 +32,7 @@
     501:'資料結構 樹狀陣列 BIT 離散化 第 k 小 順序統計',
     714:'搜尋 二分搜尋 答案二分 貪心 抄書 分段',
     753:'圖論 二分圖最大匹配 BFS DFS 增廣路 插座 轉接頭',
-    798:'遞迴與搜尋 DFS 回溯 拼磚 矩形拼圖 Title Puzzle',
+    798:'遞迴與搜尋 DFS 回溯 拼磚 矩形拼圖 Tile Puzzle',
     1632:'動態規劃 區間 DP 寶藏 時間限制 滾動陣列',
     10099:'圖論 Floyd-Warshall 最大瓶頸路徑 導遊 旅客 搭車',
     10369:'圖論 最小生成樹 Prim MST 衛星 距離',
@@ -408,7 +408,8 @@
       const tags = topic.split(' ').slice(1).filter(s=>/^[A-Za-z0-9_+-]+$/.test(s))
       const display = en ? [categoryName(category),tags.join(' ')].filter(Boolean).join(' · ') : topic
       records.push({date,number,id,title,path,topic:display,category,
-        search:norm([date,'UVa',id,title,topic,'第'+number+'題',categories[category]||'','Q'+number].join(' '))})
+        search:norm([date,'UVa',id,title,topic,'第'+number+'題',categories[category]||'','Q'+number,
+          id==='798'?'Title Puzzle':''].join(' '))})
     }
   }
   if (!records.length) return
