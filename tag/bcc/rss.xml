@@ -14,30 +14,30 @@
         <category>UVa</category>
         <category>math</category>
         <category>CPE</category>
-        <category>DP</category>
         <category>graph</category>
         <category>BFS</category>
-        <category>prime</category>
-        <category>Josephus</category>
+        <category>搜尋</category>
         <category>string</category>
+        <category>DP</category>
         <category>sort</category>
         <category>simulation</category>
-        <category>搜尋</category>
-        <category>greedy</category>
-        <category>vector</category>
+        <category>prime</category>
+        <category>Josephus</category>
         <category>DFS</category>
         <category>geometry</category>
         <category>bit manipulation</category>
+        <category>greedy</category>
         <category>knapsack</category>
         <category>bitwise</category>
         <category>array</category>
+        <category>vector</category>
         <category>probability</category>
         <category>enumeration</category>
         <category>stack</category>
-        <category>queue</category>
-        <category>Floyd-Warshall</category>
         <category>gcd</category>
         <category>recursion</category>
+        <category>queue</category>
+        <category>Floyd-Warshall</category>
         <category>binary search</category>
         <category>binary</category>
         <category>combinatorics</category>
@@ -46,8 +46,8 @@
         <category>Closest Pair</category>
         <category>DNC</category>
         <category>big number</category>
-        <category>Coin Change</category>
         <category>topological sort</category>
+        <category>Coin Change</category>
         <category>tree</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
@@ -61,11 +61,11 @@
         <category>prefix sum</category>
         <category>LIS</category>
         <category>LDS</category>
-        <category>two pointers</category>
         <category>union find</category>
         <category>Minimum cost</category>
         <category>dijkstra</category>
         <category>priority queue</category>
+        <category>two pointers</category>
         <category>Kadane&#39;s Algorithm</category>
         <category>articulation point</category>
         <category>bridge</category>
@@ -82,20 +82,20 @@
         <category>list</category>
         <category>deque</category>
         <category>search</category>
-        <category>date</category>
         <category>segment tree</category>
+        <category>date</category>
         <category>LCM</category>
         <category>bitmask</category>
         <category>BIT</category>
-        <category>Paper Reading</category>
-        <category>VR</category>
-        <category>Information Security</category>
-        <category>Big Data</category>
         <category>A=B</category>
         <category>steam</category>
-        <category>LeetCode</category>
         <category>LARP</category>
+        <category>Paper Reading</category>
+        <category>VR</category>
+        <category>LeetCode</category>
         <category>Gobang</category>
+        <category>Information Security</category>
+        <category>Big Data</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/UVa-10972-RevolC-FaeLoN/</guid>
             <title>UVa 10972 - RevolC FaeLoN</title>
@@ -227,32 +227,30 @@
             <pubDate>Sun, 29 Nov 2020 17:30:39 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-1108-mining-your-own-business&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-1108-mining-your-own-business&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/11/1108.pdf&#34;&gt;UVA 1108 - Mining Your Own Business&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
-&lt;p&gt;John Digger是一座礦坑的擁有者，礦坑是由大量的地道及連接點組成&lt;br /&gt;
-不像某些人，Digger關心礦工的安全，他擔心礦坑會崩塌，於是他打算設置安全通道&lt;br /&gt;
-但是他又不想在每個連接點都設置安全通道，他希望能設置最低數量的安全通道，當礦坑崩塌時，所有礦工都能藉由地道到安全通道&lt;/p&gt;
+&lt;p&gt;礦坑裡任一個連接點坍塌後，其餘各點的礦工都要能逃到地面。最少要在幾個連接點設置安全通道？共有幾種放法？&lt;/p&gt;
 &lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;INPUT:&lt;/strong&gt;&lt;br /&gt;
-每筆測資的第一行為一個整數&lt;code&gt;N&lt;/code&gt;，代表地道的數量&lt;br /&gt;
-接下來會有&lt;code&gt;N&lt;/code&gt;行，每行有兩個整數&lt;code&gt;s&lt;/code&gt;與&lt;code&gt;t&lt;/code&gt;，代表這兩個連接點透過地道相連&lt;br /&gt;
-當&lt;code&gt;N&lt;/code&gt;為0時結束&lt;/p&gt;
+每筆測資的第一行是地道數量 &lt;code&gt;N&lt;/code&gt;，讀到 &lt;code&gt;0&lt;/code&gt; 時結束。&lt;br /&gt;
+接下來有 &lt;code&gt;N&lt;/code&gt; 行，每行的 &lt;code&gt;s t&lt;/code&gt; 代表連接點 &lt;code&gt;s&lt;/code&gt; 和 &lt;code&gt;t&lt;/code&gt; 之間有一條雙向地道。題目保證整座礦坑相通。&lt;/p&gt;
 &lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;OUTPUT:&lt;/strong&gt;&lt;br /&gt;
-先輸出第幾個case，接著輸出最少的安全通道數量及此數量的情況數&lt;/p&gt;
+依序輸出測資編號、最少的安全通道數量，以及使用這個數量時的放法總數。&lt;/p&gt;
 &lt;h1 id=&#34;解題方法&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#解題方法&#34;&gt;#&lt;/a&gt; 解題方法&lt;/h1&gt;
-&lt;p&gt;此題為點雙連通分量的應用題&lt;/p&gt;
+&lt;p&gt;先用 DFS 找出割點，並把礦坑拆成點雙連通分量。程式中的 &lt;code&gt;bcc&lt;/code&gt; 存的是每個分量裡不重複的連接點。&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
-&lt;p&gt;點雙連通分量：對於一個連通圖，任意兩點間至少存在兩條點不重複的路徑，那這個圖就是點雙連通(biconnected)&lt;/p&gt;
+&lt;p&gt;移除一個點和它相連的地道後，如果原本相通的礦坑被分成幾塊，這個點就是割點。相鄰的分量靠割點相連。&lt;/p&gt;
 &lt;/div&gt;
-&lt;p&gt;點&lt;a href=&#34;https://larrylai.dev/UVa-1108/&#34;&gt;這裡&lt;/a&gt;詳細解釋點雙連通分量，及此題的另一種參考解法&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://larrylai.dev/UVa-1108/&#34;&gt;這篇筆記&lt;/a&gt;有更詳細的點雙連通分量介紹和另一種解法。&lt;/p&gt;
 &lt;hr /&gt;
-&lt;p&gt;先找到每個連通圖的割點數量&lt;/p&gt;
+&lt;p&gt;設目前分量有 &lt;code&gt;k&lt;/code&gt; 個不同的連接點。輸入的 &lt;code&gt;N&lt;/code&gt; 算的是地道，選位置時要用 &lt;code&gt;k&lt;/code&gt;。&lt;/p&gt;
+&lt;p&gt;如果整座礦坑沒有割點，任一個點坍塌後，其餘的點仍然相通。只設一個安全通道時，萬一那個點坍塌，大家就出不去了。所以要選兩個不同的點，共有 &lt;code&gt;k * (k - 1) / 2&lt;/code&gt; 種放法。&lt;/p&gt;
+&lt;p&gt;例如，四個點圍成一圈，再加一條對角線。這時有五條地道、四個連接點，最少要設兩個安全通道，共有 &lt;code&gt;4 * 3 / 2 = 6&lt;/code&gt; 種放法。&lt;/p&gt;
+&lt;p&gt;如果礦坑有割點，就看每個分量包含幾個割點。&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;對於兩個割點以上的連通圖，即使一個割點崩塌，仍可以透過另一個割點到安全通道。&lt;/li&gt;
-&lt;li&gt;如果只有一個割點，那連通圖中至少要有一個安全通道&lt;/li&gt;
-&lt;li&gt;如果沒有割點的連通圖，那至少要設置兩個安全通道，當一個安全通道崩塌時，還可以到達另一個安全通道&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;只有一個割點&lt;/strong&gt;。這個點一旦坍塌，分量裡的礦工就無法往外走。因此要在其餘 &lt;code&gt;k - 1&lt;/code&gt; 個點中選一個設置安全通道。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;有兩個以上的割點&lt;/strong&gt;。即使其中一個坍塌，礦工仍能經由其他割點走到有安全通道的分量，這裡不用再設。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;總方法數的求法為只有一個割點的連通圖的方法數相乘&lt;br /&gt;
-沒有割點的連通圖的方法數則為C(N)取2&lt;/p&gt;
+&lt;p&gt;每個只有一個割點的分量各需要一個安全通道。各分量可以獨立選位置，所以把它們的 &lt;code&gt;k - 1&lt;/code&gt; 相乘，就得到總方法數。&lt;/p&gt;
 &lt;h1 id=&#34;參考程式碼&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考程式碼&#34;&gt;#&lt;/a&gt; 參考程式碼&lt;/h1&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-cpp&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;#&lt;/span&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;include&lt;/span&gt;&lt;span style=&#34;color:#B5695977;--shiki-dark:#C98A7D77&#34;&gt; &amp;#x3C;&lt;/span&gt;&lt;span style=&#34;color:#B56959;--shiki-dark:#C98A7D&#34;&gt;iostream&lt;/span&gt;&lt;span style=&#34;color:#B5695977;--shiki-dark:#C98A7D77&#34;&gt;&gt;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;#&lt;/span&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;include&lt;/span&gt;&lt;span style=&#34;color:#B5695977;--shiki-dark:#C98A7D77&#34;&gt; &amp;#x3C;&lt;/span&gt;&lt;span style=&#34;color:#B56959;--shiki-dark:#C98A7D&#34;&gt;vector&lt;/span&gt;&lt;span style=&#34;color:#B5695977;--shiki-dark:#C98A7D77&#34;&gt;&gt;&lt;/span&gt;&lt;/span&gt;

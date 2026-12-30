@@ -163,7 +163,19 @@
 .md .lr-tier button {font:inherit;font-size:.83rem;background:transparent;border:0;color:var(--primary-color);cursor:pointer;padding:.5rem}
 .md .lr-tier button:hover {text-decoration:underline}
 .md .lr-cast .lr-people>li[hidden] {display:none}
-.md :is(.lr-cast,.lr-review) .bulr:focus {filter:none}
+/* The theme only blurs text visually. A closed disclosure must also be absent
+   from the accessibility tree, and an open one must restore readable text. */
+.md .bulr[hidden] {display:none!important}
+.md .bulr:not([hidden]) {color:inherit;text-shadow:none}
+.md button.lr-spoiler-toggle {
+  font:inherit;font-size:.87rem;font-weight:600;line-height:1.4;cursor:pointer;
+  min-height:44px;padding:.45rem .85rem;margin:.2rem .5rem .2rem 0;
+  border:1px solid currentColor;border-radius:.65rem;background:var(--grey-1);color:#a12f50
+}
+[data-theme=dark] .md button.lr-spoiler-toggle {color:#ffb4ce}
+.md button.lr-spoiler-toggle:is(:hover,[aria-expanded=true]) {background:var(--grey-2);text-decoration:none}
+.md button.lr-spoiler-toggle:focus-visible {outline:2px solid currentColor;outline-offset:3px}
+.md button.lr-spoiler-toggle + p.bulr {margin-top:.3rem}
 @media(max-width:580px){
   .md .lr-tier {grid-template-columns:auto 1fr;padding:.45rem .6rem;gap:.25rem}
   .md .lr-tier button {grid-column:2;justify-self:start}

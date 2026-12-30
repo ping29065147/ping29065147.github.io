@@ -20,7 +20,13 @@
 .ph-jump details a{justify-content:flex-start;padding:.5rem .75rem;overflow-wrap:anywhere}
 :is(.ph-topics,.ph-heading,.ph-jump) :is(a,button,summary):is(:hover,:focus-visible){background:var(--wash);color:var(--accent)}
 :is(.ph-topics,.ph-heading,.ph-jump) :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-#main :is(#cpe-db,#larp-search,article h2[id]){scroll-margin-top:4.5rem}
+/* A fragment must be measured in its final position, not 80px into the
+   theme's slide-in. Native jumps also need clearance under the fixed nav. */
+#main :is(#cpe-db,#larp-search,article :is(h2,h3,h4,h5,h6)[id]){scroll-margin-top:4.5rem}
+body.loaded #main .wrap:has(:target){animation:none}
+/* Keep the unenhanced document readable if the theme never starts. */
+body:not(.loaded):not(.fullscreen){overflow:auto}
+body:not(.loaded) :is(.cards .item,.segments>.item){opacity:1}
 #recent-cards.ph-list{display:block;padding:0 1rem}
 #recent-cards.ph-list>.item{display:block;margin:0;width:100%;height:auto;opacity:1;box-shadow:none;border-radius:0;border-bottom:1px solid var(--grey-3);transform:none}
 #recent-cards.ph-list :is(.cover,.meta,.excerpt,.btn){display:none}

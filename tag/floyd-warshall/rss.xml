@@ -14,30 +14,30 @@
         <category>UVa</category>
         <category>math</category>
         <category>CPE</category>
-        <category>DP</category>
         <category>graph</category>
         <category>BFS</category>
-        <category>prime</category>
-        <category>Josephus</category>
+        <category>搜尋</category>
         <category>string</category>
+        <category>DP</category>
         <category>sort</category>
         <category>simulation</category>
-        <category>搜尋</category>
-        <category>greedy</category>
-        <category>vector</category>
+        <category>prime</category>
+        <category>Josephus</category>
         <category>DFS</category>
         <category>geometry</category>
         <category>bit manipulation</category>
+        <category>greedy</category>
         <category>knapsack</category>
         <category>bitwise</category>
         <category>array</category>
+        <category>vector</category>
         <category>probability</category>
         <category>enumeration</category>
         <category>stack</category>
-        <category>queue</category>
-        <category>Floyd-Warshall</category>
         <category>gcd</category>
         <category>recursion</category>
+        <category>queue</category>
+        <category>Floyd-Warshall</category>
         <category>binary search</category>
         <category>binary</category>
         <category>combinatorics</category>
@@ -46,8 +46,8 @@
         <category>Closest Pair</category>
         <category>DNC</category>
         <category>big number</category>
-        <category>Coin Change</category>
         <category>topological sort</category>
+        <category>Coin Change</category>
         <category>tree</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
@@ -61,11 +61,11 @@
         <category>prefix sum</category>
         <category>LIS</category>
         <category>LDS</category>
-        <category>two pointers</category>
         <category>union find</category>
         <category>Minimum cost</category>
         <category>dijkstra</category>
         <category>priority queue</category>
+        <category>two pointers</category>
         <category>Kadane&#39;s Algorithm</category>
         <category>articulation point</category>
         <category>bridge</category>
@@ -82,20 +82,20 @@
         <category>list</category>
         <category>deque</category>
         <category>search</category>
-        <category>date</category>
         <category>segment tree</category>
+        <category>date</category>
         <category>LCM</category>
         <category>bitmask</category>
         <category>BIT</category>
-        <category>Paper Reading</category>
-        <category>VR</category>
-        <category>Information Security</category>
-        <category>Big Data</category>
         <category>A=B</category>
         <category>steam</category>
-        <category>LeetCode</category>
         <category>LARP</category>
+        <category>Paper Reading</category>
+        <category>VR</category>
+        <category>LeetCode</category>
         <category>Gobang</category>
+        <category>Information Security</category>
+        <category>Big Data</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/UVa-10296-Jogging-Trails/</guid>
             <title>UVa 10296 - Jogging Trails</title>
@@ -106,8 +106,8 @@
             <category>Python 3</category>
             <category>UVa</category>
             <category>CPE</category>
-            <category>DP</category>
             <category>graph</category>
+            <category>DP</category>
             <category>bitwise</category>
             <category>Floyd-Warshall</category>
             <pubDate>Thu, 24 Dec 2026 09:38:03 +0800</pubDate>
@@ -539,8 +539,8 @@
             <category>Python 3</category>
             <category>UVa</category>
             <category>CPE</category>
-            <category>DP</category>
             <category>graph</category>
+            <category>DP</category>
             <category>bitwise</category>
             <category>Floyd-Warshall</category>
             <pubDate>Wed, 23 Dec 2026 23:55:08 +0800</pubDate>
@@ -1725,24 +1725,21 @@ Python 先把列跟欄照蓋回去的順序排好，這樣每次就可以直接�
             <pubDate>Fri, 02 Apr 2021 15:12:47 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-821-page-hopping&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-821-page-hopping&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/8/821.pdf&#34;&gt;UVa 821 - Page Hopping&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
-&lt;p&gt;求&lt;code&gt;u與v最短路徑&lt;/code&gt;的加總，再除以&lt;code&gt;u與v的組合數&lt;/code&gt;&lt;br /&gt;
-(&lt;code&gt;u與v&lt;/code&gt;屬於&lt;code&gt;G&lt;/code&gt;中任意兩點)&lt;/p&gt;
+&lt;p&gt;從一個網頁到另一個網頁，最少要點幾次連結？題目保證從任一頁都能到達其他頁，要求所有相異起終點的平均最短距離。&lt;/p&gt;
 &lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;INPUT:&lt;/strong&gt;&lt;br /&gt;
-每次輸入兩個整數&lt;code&gt;u&lt;/code&gt;與&lt;code&gt;v&lt;/code&gt;，代表&lt;code&gt;u&lt;/code&gt;連到&lt;code&gt;v&lt;/code&gt;，直到&lt;code&gt;u&lt;/code&gt;與&lt;code&gt;v&lt;/code&gt;為&lt;code&gt;0&lt;/code&gt;&lt;br /&gt;
-若&lt;code&gt;u&lt;/code&gt;與&lt;code&gt;v&lt;/code&gt;的第一次輸入皆為&lt;code&gt;0&lt;/code&gt;，結束程式&lt;/p&gt;
+每對整數 &lt;code&gt;u v&lt;/code&gt; 代表從網頁 &lt;code&gt;u&lt;/code&gt; 指向網頁 &lt;code&gt;v&lt;/code&gt; 的連結。讀到 &lt;code&gt;0 0&lt;/code&gt; 表示這筆測資結束。如果一筆測資一開始就讀到 &lt;code&gt;0 0&lt;/code&gt;，則結束程式。&lt;/p&gt;
 &lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;OUTPUT:&lt;/strong&gt;&lt;br /&gt;
-輸出&lt;code&gt;u與v最短路徑&lt;/code&gt;的加總，再除以&lt;code&gt;u與v的組合數&lt;/code&gt;&lt;/p&gt;
+輸出測資編號和平均點擊次數，取到小數點後三位。&lt;/p&gt;
 &lt;h1 id=&#34;解題方法&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#解題方法&#34;&gt;#&lt;/a&gt; 解題方法&lt;/h1&gt;
-&lt;p&gt;定義一個&lt;code&gt;vector&amp;lt;vector&amp;lt;int&amp;gt;&amp;gt; G&lt;/code&gt;，&lt;code&gt;G[i][j]&lt;/code&gt;代表從&lt;code&gt;i&lt;/code&gt;到&lt;code&gt;j&lt;/code&gt;的最短路徑&lt;br /&gt;
-先將&lt;code&gt;G&lt;/code&gt;中所有元素設為&lt;code&gt;101&lt;/code&gt;，相當於無限大 (題目限制範圍為&lt;code&gt;1 ~ 100&lt;/code&gt;)&lt;br /&gt;
-將&lt;code&gt;G[u][v]&lt;/code&gt;設為&lt;code&gt;1&lt;/code&gt;，代表&lt;code&gt;weight&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;接下來跑&lt;code&gt;Floyd-Warshall algorithm&lt;/code&gt; (佛洛依德演算法)&lt;br /&gt;
-轉移方程為: &lt;code&gt;G[i][j] = min(G[i][j], G[i][k] + G[k][j])&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;最後將&lt;code&gt;u與v最短路徑&lt;/code&gt;加總&lt;br /&gt;
-並算出&lt;code&gt;u與v的組合數&lt;/code&gt; = &lt;code&gt;不重複元素的size * (不重複元素的size - 1)&lt;/code&gt;&lt;br /&gt;
-相除後即可輸出&lt;/p&gt;
+&lt;p&gt;從 A 能直接點到 B，從 B 回到 A 卻可能得繞路，所以兩個方向要分開算。假設輸入中出現了 &lt;code&gt;n&lt;/code&gt; 個不同的網頁，每個起點都有 &lt;code&gt;n - 1&lt;/code&gt; 個終點可以選，總共有 &lt;code&gt;n * (n - 1)&lt;/code&gt; 個&lt;strong&gt;有序對&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;例如，只有 &lt;code&gt;A → B → C → A&lt;/code&gt; 這三條連結時，順著箭頭走到下一頁只要點一次，反方向則要點兩次。各有三對，所以平均是 &lt;code&gt;(3 × 1 + 3 × 2) ÷ 6 = 1.500&lt;/code&gt; 次。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;C++、C 和 Java 版&lt;/strong&gt;使用 Floyd–Warshall。以 C++ 為例，&lt;code&gt;G[i][j]&lt;/code&gt; 記錄從 &lt;code&gt;i&lt;/code&gt; 到 &lt;code&gt;j&lt;/code&gt; 的最短距離。網頁編號最多到 100，所以先用 &lt;code&gt;101&lt;/code&gt; 表示還沒找到路徑。讀到 &lt;code&gt;u v&lt;/code&gt; 時，只設定 &lt;code&gt;G[u][v] = 1&lt;/code&gt;。&lt;/p&gt;
+&lt;p&gt;依序讓每個網頁 &lt;code&gt;k&lt;/code&gt; 當中繼點，看看繞經 &lt;code&gt;k&lt;/code&gt; 能不能縮短距離。&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;G[i][j] = min(G[i][j], G[i][k] + G[k][j])&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Python 版&lt;/strong&gt;從每個網頁各跑一次廣度優先搜尋（BFS）。每條連結都只需要點一次，所以第一次走到某個網頁時，就能把它的最短距離加進總和。&lt;/p&gt;
+&lt;p&gt;最後只計算實際出現且起終點不同的網頁對，將最短距離總和除以 &lt;code&gt;n * (n - 1)&lt;/code&gt;。&lt;/p&gt;
 &lt;h1 id=&#34;參考程式碼&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考程式碼&#34;&gt;#&lt;/a&gt; 參考程式碼&lt;/h1&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-cpp&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;#&lt;/span&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;include&lt;/span&gt;&lt;span style=&#34;color:#B5695977;--shiki-dark:#C98A7D77&#34;&gt; &amp;#x3C;&lt;/span&gt;&lt;span style=&#34;color:#B56959;--shiki-dark:#C98A7D&#34;&gt;iostream&lt;/span&gt;&lt;span style=&#34;color:#B5695977;--shiki-dark:#C98A7D77&#34;&gt;&gt;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;#&lt;/span&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;include&lt;/span&gt;&lt;span style=&#34;color:#B5695977;--shiki-dark:#C98A7D77&#34;&gt; &amp;#x3C;&lt;/span&gt;&lt;span style=&#34;color:#B56959;--shiki-dark:#C98A7D&#34;&gt;vector&lt;/span&gt;&lt;span style=&#34;color:#B5695977;--shiki-dark:#C98A7D77&#34;&gt;&gt;&lt;/span&gt;&lt;/span&gt;
@@ -1927,7 +1924,7 @@ Python 先把列跟欄照蓋回去的順序排好，這樣每次就可以直接�
         </item>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/UVa-12319-Edgetown-s-Traffic-Jams/</guid>
-            <title>UVa 12319 - Edgetown&#39;s Traffic Jams&#39;</title>
+            <title>UVa 12319 - Edgetown&#39;s Traffic Jams</title>
             <link>https://www.pinghenotes.com/UVa-12319-Edgetown-s-Traffic-Jams/</link>
             <category>C++</category>
             <category>C</category>
@@ -1938,26 +1935,24 @@ Python 先把列跟欄照蓋回去的順序排好，這樣每次就可以直接�
             <category>vector</category>
             <category>Floyd-Warshall</category>
             <pubDate>Sun, 24 Jan 2021 21:23:27 +0800</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-12319-edgetowns-traffic-jams&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-12319-edgetowns-traffic-jams&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/123/12319.pdf&#34;&gt;UVa 12319 - Edgetown&#39;s Traffic Jams&#39;&lt;/a&gt;&lt;/h2&gt;
+            <description><![CDATA[ &lt;h2 id=&#34;題目-uva-12319-edgetowns-traffic-jams&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-12319-edgetowns-traffic-jams&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/123/12319.pdf&#34;&gt;UVa 12319 - Edgetown&#39;s Traffic Jams&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
-&lt;p&gt;給一張無向圖，一張有像圖&lt;br /&gt;
-求有像圖中任兩點的距離不能大於無向圖中任兩點距離的&lt;code&gt;a&lt;/code&gt;倍+&lt;code&gt;b&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;把部分雙向道路改成單行道後，從每個路口出發，還能到達其他所有路口嗎？每趟路的最短距離都不能超過原本的 &lt;code&gt;A&lt;/code&gt; 倍再加上 &lt;code&gt;B&lt;/code&gt;。&lt;/p&gt;
 &lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;INPUT:&lt;/strong&gt;&lt;br /&gt;
-第一行輸入一個整數&lt;code&gt;N&lt;/code&gt;，代表無向圖及有像圖的大小&lt;br /&gt;
-重複以下步驟兩次，分別為無向圖及有像圖&lt;/p&gt;
-&lt;p&gt;接下來有&lt;code&gt;N&lt;/code&gt;行，每行至少有2個數字&lt;br /&gt;
-設第1個數字為&lt;code&gt;u&lt;/code&gt;、其後任一數字為&lt;code&gt;v&lt;/code&gt;，則&lt;code&gt;u&lt;/code&gt;連通至&lt;code&gt;v&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;最後有兩個數字&lt;code&gt;a&lt;/code&gt;和&lt;code&gt;b&lt;/code&gt;&lt;/p&gt;
+每筆測資先輸入路口數量 &lt;code&gt;N&lt;/code&gt;，讀到 &lt;code&gt;0&lt;/code&gt; 時結束。&lt;br /&gt;
+接著的 &lt;code&gt;N&lt;/code&gt; 行描述改道前的路網，再接下來的 &lt;code&gt;N&lt;/code&gt; 行描述改道後的路網。&lt;/p&gt;
+&lt;p&gt;每行第一個編號是出發路口 &lt;code&gt;u&lt;/code&gt;，後面列出所有能直接開到的路口 &lt;code&gt;v&lt;/code&gt;。如果這行只有 &lt;code&gt;u&lt;/code&gt;，就沒有路可以從這裡開出去。&lt;/p&gt;
+&lt;p&gt;最後一行給兩個整數 &lt;code&gt;A&lt;/code&gt; 和 &lt;code&gt;B&lt;/code&gt;。&lt;/p&gt;
 &lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;OUTPUT:&lt;/strong&gt;&lt;br /&gt;
-符合條件則輸出&lt;code&gt;Yes&lt;/code&gt;，反之輸出&lt;code&gt;No&lt;/code&gt;&lt;/p&gt;
+所有起終點都符合條件就輸出 &lt;code&gt;Yes&lt;/code&gt;，否則輸出 &lt;code&gt;No&lt;/code&gt;。&lt;/p&gt;
 &lt;h1 id=&#34;解題方法&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#解題方法&#34;&gt;#&lt;/a&gt; 解題方法&lt;/h1&gt;
-&lt;p&gt;先將&lt;code&gt;g1&lt;/code&gt;(無向圖)、&lt;code&gt;g2&lt;/code&gt;(有像圖)建圖&lt;br /&gt;
-將值設為&lt;code&gt;101&lt;/code&gt;是因為&lt;code&gt;N&lt;/code&gt;最多&lt;code&gt;100&lt;/code&gt;，&lt;code&gt;101&lt;/code&gt;對於&lt;code&gt;N&lt;/code&gt;即為無限大&lt;/p&gt;
-&lt;p&gt;讀取連通的點，將連通的點設為&lt;code&gt;1&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;之後跑&lt;code&gt;Floyd-Warshall&lt;/code&gt;演算法，找出每個點間的最短路徑&lt;br /&gt;
-最後判斷是否符合題目要求&lt;/p&gt;
+&lt;p&gt;改道前就可能有單行道，所以&lt;strong&gt;兩張圖都要按照輸入方向建邊&lt;/strong&gt;。例如讀到 &lt;code&gt;1 2 3&lt;/code&gt;，就加上 &lt;code&gt;1 → 2&lt;/code&gt; 和 &lt;code&gt;1 → 3&lt;/code&gt;。能不能從 2 直接開回 1，要看以 2 開頭的那行有沒有列出 1。&lt;/p&gt;
+&lt;p&gt;每走一段路，距離就增加 1。C++、C 和 Java 版對兩張圖各跑一次 Floyd–Warshall，求出每對路口之間的最短距離。Python 版則從每個起點出發，分別在兩張圖上跑廣度優先搜尋（BFS）。&lt;/p&gt;
+&lt;p&gt;最後逐一檢查起點 &lt;code&gt;i&lt;/code&gt; 和終點 &lt;code&gt;j&lt;/code&gt; 不同的有序對。假設改道前的最短距離是 &lt;code&gt;g1[i][j]&lt;/code&gt;，改道後就必須仍然可達，而且滿足以下條件。&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;g2[i][j] &amp;lt;= A * g1[i][j] + B&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;例如，原本只要走一段路，&lt;code&gt;A = 1&lt;/code&gt;、&lt;code&gt;B = 2&lt;/code&gt; 時，改道後走三段路剛好符合條件。只要有一個方向需要走四段路或根本到不了，整個方案就得輸出 &lt;code&gt;No&lt;/code&gt;。&lt;/p&gt;
 &lt;h1 id=&#34;參考程式碼&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考程式碼&#34;&gt;#&lt;/a&gt; 參考程式碼&lt;/h1&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-cpp&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;#&lt;/span&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;include&lt;/span&gt;&lt;span style=&#34;color:#B5695977;--shiki-dark:#C98A7D77&#34;&gt; &amp;#x3C;&lt;/span&gt;&lt;span style=&#34;color:#B56959;--shiki-dark:#C98A7D&#34;&gt;iostream&lt;/span&gt;&lt;span style=&#34;color:#B5695977;--shiki-dark:#C98A7D77&#34;&gt;&gt;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;#&lt;/span&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;include&lt;/span&gt;&lt;span style=&#34;color:#B5695977;--shiki-dark:#C98A7D77&#34;&gt; &amp;#x3C;&lt;/span&gt;&lt;span style=&#34;color:#B56959;--shiki-dark:#C98A7D&#34;&gt;string&lt;/span&gt;&lt;span style=&#34;color:#B5695977;--shiki-dark:#C98A7D77&#34;&gt;&gt;&lt;/span&gt;&lt;/span&gt;

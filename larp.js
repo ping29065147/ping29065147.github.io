@@ -164,7 +164,10 @@
         if (scores.length) summary.append(make('span','lr-score',scores.map(localized).join(ui('／',' / '))))
         const toggle = make('span','lr-toggle',ui('心得','Review'))
         summary.append(toggle)
-        detail.addEventListener('toggle',()=>{toggle.textContent=detail.open?ui('收合','Close'):ui('心得','Review')})
+        detail.addEventListener('toggle',()=>{
+          toggle.textContent=detail.open?ui('收合','Close'):ui('心得','Review')
+          if (!detail.open) hideSpoilers(detail)
+        })
         const body = make('div','lr-body')
         const footer = make('div','lr-end')
         const close = button(ui('收合心得 ↑','Close review ↑'),()=>{
@@ -188,7 +191,6 @@
         }
         footer.append(close)
         body.append(...item.childNodes,...rest,footer)
-        if (body.querySelector('.bulr')) body.querySelector('.lr-facts').after(make('div','lr-note',ui('模糊處含劇透，請斟酌閱讀。','Blurred text contains spoilers.')))
         detail.append(summary,body)
         list.append(detail)
       }
@@ -241,7 +243,10 @@
         if (group.length>2) {
           const more = button('',()=>display(more.getAttribute('aria-expanded')!=='true'))
           function display(expanded) {
-            for (const item of group.slice(2)) item.hidden = !expanded
+            for (const item of group.slice(2)) {
+              item.hidden = !expanded
+              if (!expanded) hideSpoilers(item)
+            }
             more.setAttribute('aria-expanded',String(expanded))
             more.textContent = expanded?ui('收合名單','Show less'):ui('顯示更多（+','Show more (+')+(group.length-2)+ui('）',')')
           }
@@ -305,11 +310,45 @@
     window.addEventListener('hashchange',openTable)
     openTable()
   }
+  // A cast entry can mask both the relationship and the name surrounding
+  // a public game title. Reveal those two spans together, never the whole list.
+  const spoilerControls = new Map()
+  function hideSpoilers(scope) {
+    for (const [control,show] of spoilerControls) {
+      if (scope.contains(control)) show(false)
+    }
+  }
+  function installSpoilers() {
+    const groups = new Map()
+    let serial = 0
+    for (const mask of article.querySelectorAll('.bulr')) {
+      const row = mask.matches('span') ? mask.parentElement : mask
+      if (!groups.has(row)) groups.set(row,[])
+      mask.id ||= 'lr-spoiler-'+(++serial)
+      groups.get(row).push(mask)
+    }
+    for (const [row,masks] of groups) {
+      const control = button('',()=>show(masks[0].hidden))
+      control.className = 'lr-spoiler-toggle'
+      control.setAttribute('aria-controls',masks.map(mask=>mask.id).join(' '))
+      function show(expanded) {
+        for (const mask of masks) mask.hidden = !expanded
+        control.setAttribute('aria-expanded',String(expanded))
+        control.textContent = expanded ? ui('收起劇透','Hide spoiler') : ui('顯示劇透','Show spoiler')
+      }
+      show(false)
+      spoilerControls.set(control,show)
+      if (row === masks[0]) row.before(control)
+      else row.prepend(control)
+    }
+    // Do not restore an exposed passage from the browser's back/forward cache.
+    window.addEventListener('pagehide',()=>hideSpoilers(article))
+  }
   foldCast()
   foldExtras()
   foldTable()
   foldRankings()
-  for (const el of article.querySelectorAll(".bulr")) el.tabIndex = 0
+  installSpoilers()
   function menu(parent, label, choices, all) {
     const box = make('label','lr-field',label)
     const select = make('select','')

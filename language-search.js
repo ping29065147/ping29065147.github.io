@@ -17,31 +17,44 @@
     count:n=>'找到 '+n+' 篇文章',none:'找不到符合的文章，請試試其他關鍵字或調整語言篩選。',
     more:'顯示更多結果',failed:'目前無法載入搜尋結果，請稍後再試。'
   }
+  function problemQuery(term){
+    // A title must have both a platform and a separator. Leave ordinary
+    // queries like "2026-12", "100 days" and "UVa 100.5" alone.
+    const named=term.match(/^(uva|leetcode)\s*(?:[-–—]\s*)?(?:#\s*)?(\d{1,6})(?:\s*(?:[-–—:]|\.(?=\s))\s*(\S.*))?$/i)
+    if(named)return {
+      platform:named[1].toLowerCase()==='uva'?'UVa':'LeetCode',
+      id:String(Number(named[2])),title:named[3]
+    }
+    const bare=term.match(/^(#?)\s*(\d{1,6})$/)
+    return bare&&{id:bare[1]?String(Number(bare[2])):bare[2]}
+  }
   function searchTerm(raw){
+    const normalized=raw.normalize('NFKC').trim()
     // Bare A=B otherwise matches hundreds of unrelated code snippets.
-    if(/^a\s*=\s*b$/i.test(raw.normalize('NFKC')))return 'A = B Steam'
+    if(/^a\s*=\s*b$/i.test(normalized))return 'A = B Steam'
+    const problem=problemQuery(normalized)
+    if(problem){
+      const {platform,id,title}=problem
+      if(!platform)return id
+      const separator=platform==='UVa'?' - ':'. '
+      raw=platform+' '+id+(title?separator+title:'')
+    }
     // Match the shared zh-TW index's word boundaries on English pages, too.
     if(en&&/\p{Script=Han}/u.test(raw)&&typeof Intl.Segmenter==='function'){
       const words=new Intl.Segmenter('zh-TW',{granularity:'word'})
       return Array.from(words.segment(raw),word=>word.segment).join(' ')
     }
-    // Match copied problem slugs and zero-padded IDs, without altering
-    // arbitrary queries like dates, negative numbers or titles with digits.
-    const number=raw.normalize('NFKC').trim().match(/^(?:(uva|leetcode)\s*[-–—]?\s*)?(#?)\s*(\d{1,6})$/i)
-    if(number){
-      const platform=number[1]?.toLowerCase()
-      const prefix=platform==='uva'?'UVa ':platform==='leetcode'?'LeetCode ':''
-      return prefix+(platform||number[2]?String(Number(number[3])):number[3])
-    }
     return raw
   }
   async function rankedResults(index,term,language){
     const order=language?[language]:en?['en','zh']:['zh','en']
-    const number=term.match(/^(?:(UVa|LeetCode) )?(\d{1,6})$/)
+    // Keep the full title in both searches. A facet only promotes an exact
+    // match already present in the full-text results for that language.
+    const problem=problemQuery(term)
+    const exact=problem?(problem.platform?[problem.platform.toLowerCase()]:['uva','leetcode']):[]
     const groups=await Promise.all(order.map(async lang=>{
-      const query=problem=>index.search(term,{filters:problem?{Language:lang,Problem:problem}:{Language:lang}})
-      const exact=number?(number[1]?[number[1].toLowerCase()]:['uva','leetcode']):[]
-      const hits=await Promise.all([...exact.map(platform=>query(platform+'-'+number[2])),query()])
+      const query=key=>index.search(term,{filters:key?{Language:lang,Problem:key}:{Language:lang}})
+      const hits=await Promise.all([...exact.map(platform=>query(platform+'-'+problem.id)),query()])
       const rows=new Map()
       for(const group of hits){
         for(const result of group.results)if(!rows.has(result.id))rows.set(result.id,{lang,result})

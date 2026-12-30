@@ -35,8 +35,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "DP",
                 "graph",
+                "DP",
                 "bitwise",
                 "Floyd-Warshall"
             ]
@@ -127,8 +127,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "DP",
                 "graph",
+                "DP",
                 "bitwise",
                 "Floyd-Warshall"
             ]
@@ -286,8 +286,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "vector",
-                "bitwise"
+                "bitwise",
+                "vector"
             ]
         }
     ]
