@@ -24,10 +24,16 @@
     }
     const menu=document.querySelector('.ph-jump details[open]')
     if(menu&&!e.target.closest('.ph-jump summary'))menu.open=false
-    const link=e.target.closest('.ph-jump a[href^="#"],.ph-heading a[href^="#"]')
-    if(!link||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return
-    const target=document.getElementById(decodeURIComponent(link.hash.slice(1)))
+    const drawerLink=e.target.closest('#sidebar.on a.toc-link[href^="#"]')
+    const link=drawerLink||e.target.closest('.ph-jump a[href^="#"],.ph-heading a[href^="#"]')
+    if(!link||e.defaultPrevented||e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return
+    let id
+    try{id=decodeURIComponent(link.hash.slice(1))}catch{return}
+    const target=document.getElementById(id)
     if(!target)return
+    // The mobile drawer otherwise covers the heading after a native jump.
+    // Use the theme's close action so its dimmer and navigation stay in sync.
+    if(drawerLink)document.querySelector('#nav .toggle.close')?.click()
     if(target.id==='cpe歷屆考題-參考解答'){
       const list=document.querySelector('.cp-original')
       if(list)list.open=true

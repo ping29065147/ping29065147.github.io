@@ -89,8 +89,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "greedy",
                 "array",
+                "greedy",
                 "binary search"
             ]
         },
@@ -142,8 +142,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "greedy",
-                "array"
+                "array",
+                "greedy"
             ]
         },
         {
@@ -160,8 +160,8 @@
                 "UVa",
                 "math",
                 "CPE",
-                "greedy",
                 "array",
+                "greedy",
                 "enumeration"
             ]
         },
@@ -234,8 +234,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "DP",
                 "sort",
+                "DP",
                 "greedy"
             ]
         },
@@ -252,8 +252,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "greedy",
-                "bitwise"
+                "bitwise",
+                "greedy"
             ]
         },
         {
@@ -322,8 +322,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "greedy",
-                "array"
+                "array",
+                "greedy"
             ]
         },
         {
@@ -339,8 +339,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "sort",
                 "geometry",
+                "sort",
                 "greedy"
             ]
         },
@@ -357,8 +357,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "greedy",
-                "array"
+                "array",
+                "greedy"
             ]
         }
     ]

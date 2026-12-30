@@ -18,26 +18,26 @@
         <category>BFS</category>
         <category>搜尋</category>
         <category>string</category>
-        <category>DP</category>
+        <category>DFS</category>
+        <category>geometry</category>
         <category>sort</category>
+        <category>DP</category>
         <category>simulation</category>
         <category>prime</category>
         <category>Josephus</category>
-        <category>DFS</category>
-        <category>geometry</category>
         <category>bit manipulation</category>
-        <category>greedy</category>
         <category>knapsack</category>
         <category>bitwise</category>
         <category>array</category>
+        <category>greedy</category>
         <category>vector</category>
-        <category>probability</category>
         <category>enumeration</category>
+        <category>probability</category>
         <category>stack</category>
         <category>gcd</category>
         <category>recursion</category>
-        <category>queue</category>
         <category>Floyd-Warshall</category>
+        <category>queue</category>
         <category>binary search</category>
         <category>binary</category>
         <category>combinatorics</category>
@@ -52,20 +52,20 @@
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
-        <category>permutation</category>
         <category>MST</category>
         <category>Prim</category>
         <category>game theory</category>
+        <category>permutation</category>
+        <category>two pointers</category>
         <category>unordered set</category>
         <category>bellman</category>
-        <category>prefix sum</category>
         <category>LIS</category>
         <category>LDS</category>
+        <category>prefix sum</category>
         <category>union find</category>
         <category>Minimum cost</category>
         <category>dijkstra</category>
         <category>priority queue</category>
-        <category>two pointers</category>
         <category>Kadane&#39;s Algorithm</category>
         <category>articulation point</category>
         <category>bridge</category>
@@ -82,20 +82,20 @@
         <category>list</category>
         <category>deque</category>
         <category>search</category>
-        <category>segment tree</category>
         <category>date</category>
+        <category>segment tree</category>
         <category>LCM</category>
         <category>bitmask</category>
         <category>BIT</category>
-        <category>A=B</category>
-        <category>steam</category>
-        <category>LARP</category>
         <category>Paper Reading</category>
         <category>VR</category>
         <category>LeetCode</category>
-        <category>Gobang</category>
         <category>Information Security</category>
         <category>Big Data</category>
+        <category>A=B</category>
+        <category>steam</category>
+        <category>LARP</category>
+        <category>Gobang</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/UVa-11030-Predator-II/</guid>
             <title>UVa 11030 - Predator II</title>
@@ -335,8 +335,8 @@
             <category>Python 3</category>
             <category>UVa</category>
             <category>CPE</category>
-            <category>sort</category>
             <category>geometry</category>
+            <category>sort</category>
             <category>union find</category>
             <pubDate>Wed, 23 Dec 2026 23:18:02 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-12882-city-park&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-12882-city-park&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/128/12882.pdf&#34;&gt;UVa 12882 - City Park&lt;/a&gt;&lt;/h2&gt;
@@ -1000,8 +1000,8 @@
             <category>Python 3</category>
             <category>UVa</category>
             <category>CPE</category>
-            <category>sort</category>
             <category>geometry</category>
+            <category>sort</category>
             <category>greedy</category>
             <pubDate>Wed, 23 Dec 2026 22:08:01 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10382-watering-grass&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10382-watering-grass&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/103/10382.pdf&#34;&gt;UVa 10382 - Watering Grass&lt;/a&gt;&lt;/h2&gt;
@@ -1238,8 +1238,8 @@
             <category>Python 3</category>
             <category>UVa</category>
             <category>CPE</category>
-            <category>sort</category>
             <category>geometry</category>
+            <category>sort</category>
             <category>greedy</category>
             <pubDate>Wed, 23 Dec 2026 21:06:06 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-1193-radar-installation&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-1193-radar-installation&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/11/1193.pdf&#34;&gt;UVa 1193 - Radar Installation&lt;/a&gt;&lt;/h2&gt;
@@ -2215,8 +2215,8 @@
             <category>Python 3</category>
             <category>UVa</category>
             <category>CPE</category>
-            <category>sort</category>
             <category>geometry</category>
+            <category>sort</category>
             <pubDate>Wed, 23 Dec 2026 18:21:00 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-1587-box&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-1587-box&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/15/1587.pdf&#34;&gt;UVa 1587 - Box&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/problemPdf/1587.pdf&#34;&gt;CPE 2016/10/04 第二題&lt;/a&gt;&lt;/p&gt;
