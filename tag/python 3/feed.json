@@ -16,9 +16,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "math",
                 "CPE",
                 "DP",
-                "math",
                 "array",
                 "big number"
             ]
@@ -37,8 +37,8 @@
                 "UVa",
                 "CPE",
                 "DP",
-                "knapsack",
-                "array"
+                "array",
+                "knapsack"
             ]
         },
         {
@@ -53,9 +53,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "math",
                 "CPE",
                 "string",
-                "math",
                 "greedy"
             ]
         },
@@ -89,8 +89,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "math",
+                "CPE",
                 "prime",
                 "enumeration"
             ]
@@ -125,9 +125,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "math",
                 "CPE",
                 "geometry",
-                "math",
                 "array"
             ]
         },
@@ -143,9 +143,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "math",
                 "CPE",
                 "DP",
-                "math",
                 "big number"
             ]
         },
@@ -161,8 +161,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "math",
+                "CPE",
                 "combinatorics"
             ]
         },
@@ -180,8 +180,8 @@
                 "UVa",
                 "CPE",
                 "DP",
-                "knapsack",
-                "array"
+                "array",
+                "knapsack"
             ]
         },
         {
@@ -196,8 +196,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "math",
+                "CPE",
                 "prime",
                 "array",
                 "binary search"
@@ -233,10 +233,10 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "math",
                 "CPE",
                 "string",
                 "simulation",
-                "math",
                 "recursion"
             ]
         },
@@ -252,10 +252,10 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "graph",
-                "BFS",
                 "CPE",
-                "string"
+                "string",
+                "graph",
+                "BFS"
             ]
         },
         {
@@ -271,8 +271,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "bitwise",
                 "array",
+                "bitwise",
                 "enumeration"
             ]
         },
@@ -288,8 +288,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "math",
+                "CPE",
                 "gcd",
                 "recursion"
             ]
@@ -306,9 +306,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "CPE",
                 "graph",
                 "BFS",
-                "CPE",
                 "tree"
             ]
         },
@@ -324,9 +324,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "graph",
                 "CPE",
                 "DP",
+                "graph",
                 "bitwise",
                 "Floyd-Warshall"
             ]
@@ -361,9 +361,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "math",
                 "CPE",
                 "string",
-                "math",
                 "array"
             ]
         }

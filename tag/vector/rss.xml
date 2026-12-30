@@ -12,43 +12,43 @@
         <category>Java</category>
         <category>Python 3</category>
         <category>UVa</category>
-        <category>graph</category>
-        <category>BFS</category>
+        <category>math</category>
         <category>CPE</category>
         <category>DP</category>
+        <category>搜尋</category>
         <category>string</category>
-        <category>sort</category>
         <category>DFS</category>
         <category>geometry</category>
-        <category>搜尋</category>
-        <category>simulation</category>
-        <category>math</category>
+        <category>sort</category>
+        <category>graph</category>
+        <category>BFS</category>
         <category>prime</category>
         <category>Josephus</category>
+        <category>simulation</category>
         <category>bit manipulation</category>
         <category>greedy</category>
         <category>vector</category>
+        <category>array</category>
         <category>knapsack</category>
         <category>bitwise</category>
-        <category>array</category>
-        <category>probability</category>
         <category>enumeration</category>
+        <category>probability</category>
         <category>stack</category>
         <category>queue</category>
         <category>gcd</category>
         <category>recursion</category>
-        <category>binary search</category>
         <category>Floyd-Warshall</category>
-        <category>combinatorics</category>
+        <category>binary search</category>
         <category>binary</category>
+        <category>combinatorics</category>
         <category>map</category>
         <category>Fibonacci</category>
         <category>Closest Pair</category>
         <category>DNC</category>
         <category>big number</category>
+        <category>Coin Change</category>
         <category>topological sort</category>
         <category>tree</category>
-        <category>Coin Change</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
@@ -63,9 +63,9 @@
         <category>LIS</category>
         <category>LDS</category>
         <category>union find</category>
+        <category>Minimum cost</category>
         <category>dijkstra</category>
         <category>priority queue</category>
-        <category>Minimum cost</category>
         <category>Kadane&#39;s Algorithm</category>
         <category>articulation point</category>
         <category>bridge</category>
@@ -81,21 +81,21 @@
         <category>unordered_map</category>
         <category>list</category>
         <category>deque</category>
-        <category>date</category>
-        <category>LCM</category>
-        <category>segment tree</category>
-        <category>bitmask</category>
         <category>search</category>
+        <category>date</category>
+        <category>segment tree</category>
+        <category>LCM</category>
+        <category>bitmask</category>
         <category>BIT</category>
         <category>A=B</category>
         <category>steam</category>
-        <category>Paper Reading</category>
-        <category>VR</category>
         <category>LeetCode</category>
-        <category>Gobang</category>
         <category>LARP</category>
+        <category>Paper Reading</category>
         <category>Information Security</category>
         <category>Big Data</category>
+        <category>Gobang</category>
+        <category>VR</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/UVa-10020-Minimal-Coverage/</guid>
             <title>UVa 10020 - Minimal Coverage</title>
@@ -1045,8 +1045,8 @@
             <pubDate>Sat, 02 Apr 2022 15:33:44 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-118-mutant-flatworld-explorers&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-118-mutant-flatworld-explorers&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/1/118.pdf&#34;&gt;UVa 118 - Mutant Flatworld Explorers&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
-&lt;p&gt;給一個&lt;code&gt;x * y&lt;/code&gt;大小的棋盤與機器人的位置與朝向&lt;br /&gt;
-再經過一連串的指令後，求機器人最後的位置與朝向&lt;br /&gt;
+&lt;p&gt;棋盤的左下角是 &lt;code&gt;(0, 0)&lt;/code&gt;，右上角是 &lt;code&gt;(x, y)&lt;/code&gt;，邊界上的位置也能走。題目也會給定機器人的起始位置與朝向。&lt;br /&gt;
+執行一連串指令後，機器人會在哪裡？面向哪個方向？&lt;br /&gt;
 指令一共有3種&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;&lt;code&gt;L&lt;/code&gt; : 左轉&lt;code&gt;90&lt;/code&gt;度&lt;/li&gt;
@@ -1055,11 +1055,11 @@
 &lt;/ol&gt;
 &lt;div class=&#34;note info&#34;&gt;
 &lt;p&gt;當機器人移動超出棋盤時，它就會永遠&lt;code&gt;LOST&lt;/code&gt;&lt;br /&gt;
-每當機器人在一個地方&lt;code&gt;LOST&lt;/code&gt;後，它會在原地留下一個記號，避免未來的機器人在同樣的地方&lt;code&gt;LOST&lt;/code&gt;&lt;/p&gt;
+機器人掉出棋盤前會在最後一個位置留下記號。後來的機器人若從這裡再往外走，就忽略這一步，繼續執行下一個指令。&lt;/p&gt;
 &lt;/div&gt;
 &lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;INPUT:&lt;/strong&gt;&lt;br /&gt;
-先輸入兩個整數&lt;code&gt;x&lt;/code&gt;、&lt;code&gt;y&lt;/code&gt;，代表棋盤的大小為&lt;code&gt;x * y&lt;/code&gt;&lt;br /&gt;
+先讀入右上角的座標 x 和 y。橫座標為 0 到 x，縱座標為 0 到 y，共有 &lt;code&gt;(x + 1) * (y + 1)&lt;/code&gt; 個位置。&lt;br /&gt;
 每筆測資輸入兩個整數與一個字元，代表一開始的位置與朝向&lt;br /&gt;
 接著輸入一個字串，代表移動&lt;/p&gt;
 &lt;hr /&gt;

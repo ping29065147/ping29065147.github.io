@@ -1445,6 +1445,7 @@
   const techniqueColumn=['zh-cn','ja','ko','es'].indexOf(key)
   // Controls which only appear in the compact archive.
   const controls=[
+    ['改搜全站文章','Search all articles','搜索全站文章','サイト全体を検索','사이트 전체 검색','Buscar en todo el sitio'],
     ['題號、題名、日期或解法','ID, title, date or topic','题号、题名、日期或解法','問題番号・題名・日付・解法','번호, 제목, 날짜, 풀이','N.º, título, fecha o tema'],
     ['進階篩選','Filters','高级筛选','絞り込み','상세 필터','Filtros'],
     ['跳到結果','Jump to results','跳到结果','結果へ移動','결과로 이동','Ir a resultados'],
@@ -1463,6 +1464,34 @@
   const position=n=>ui('第 {n} 題',n)
   // Include all labels so a shared query still matches after switching languages.
   const positionAliases=n=>variants('第 {n} 題').map(label=>label.replace('{n}',n))
+  // Parse dates and position labels before splitting words, including labels
+  // copied from another language's archive. Leave bare years and IDs alone.
+  function archiveQuery(value){
+    let text=value.normalize('NFKC').trim().replace(/^CPE\s+/i,'')
+      .replace(/^(c\+\+|cpp|c|java|python(?:\s*3)?|py3?)\s+((?:uva\s*[-–—]?\s*#?|#)?\s*\d{1,6})$/i,'$2 $1')
+    let date='',number=0,panel=''
+    text=text.replace(/\b(\d{4})\s*(?:[年./–—-]|\s)\s*(\d{1,2})\s*(?:[月./–—-]|\s)\s*(\d{1,2})(?!\d)日?/,(_,y,m,d)=>{
+      date=y+'/'+m.padStart(2,'0')+'/'+d.padStart(2,'0')
+      return ' '
+    })
+    text=text.replace(/第\s*([1-7一二三四五六七])\s*[題题問]|\b(?:Q(?:uestion)?|P(?:roblem(?:a)?)?)\s*([1-7])\b|\b([1-7])\s*번(?:\s*문제)?/i,(_,cn,other,ko)=>{
+      number=Number(cn||other||ko)||'一二三四五六七'.indexOf(cn)+1
+      return ' '
+    }).trim()
+    if(date&&!number&&/^[1-7]$/.test(text)){
+      number=Number(text)
+      text=''
+    }
+    // All CPE problems have the four solution tabs. Only interpret a
+    // language as a tab choice alongside a complete UVa ID.
+    const code=text.match(/^((?:uva\s*[-–—]?\s*#?|#)?\s*\d{1,6})\s+(c\+\+|c|cpp|java|python(?:\s*3)?|py3?)$/i)
+    if(code){
+      text=code[1]
+      const lang=code[2].toLowerCase()
+      panel=lang.startsWith('py')?'python':lang==='c++'?'cpp':lang
+    }
+    return {date,number,panel,text}
+  }
   const records = []
   const exactPositions = new Map()
   const original = []
@@ -1662,18 +1691,18 @@
   once.onchange=refresh
   window.addEventListener('popstate',load)
   window.addEventListener('pageshow',e=>{if(e.persisted)load()})
-  function row(r) {
+  function row(r,panel) {
     const line=make('div','','cp-row')
     const info=make('div','','cp-info')
     const title=make('a',r.title,'cp-name')
-    title.href=r.path
+    title.href=r.path+(panel?'#solution-'+panel:'')
     const meta=make('div',r.date+' · '+position(r.number),'cp-meta')
     meta.prepend(make('span','UVa '+r.id,'cp-id'))
     const times=appearances.get(r.id)
     if(times>1)meta.append(make('span',ui('歷年考過 {n} 次',times),'cp-repeat'))
     info.append(title,meta)
     const link=make('a',ui('看題解')+' →','cp-link')
-    link.href=r.path
+    link.href=title.href
     link.setAttribute('aria-label',ui('查看 UVa {n} 題解',r.id))
     line.append(info,make('span',r.topic,'cp-topic'),link)
     return line
@@ -1682,7 +1711,7 @@
     const selected=boxes.filter(box=>box.checked).map(box=>Number(box.value))
     const single=once.checked
     for(const b of pills.children)b.setAttribute('aria-pressed',String(year===b.dataset.filter))
-    const text=query.value.trim().normalize('NFKC')
+    const {text,date,number,panel}=archiveQuery(query.value)
     // Compact title matching would find DSU inside "Odd Sum" and LIS in
     // "List". Match algorithm abbreviations as words. Lowercase "bit" still
     // searches for bit operations, while uppercase BIT names a Fenwick tree.
@@ -1694,6 +1723,7 @@
     const exactPosition=exactPositions.get(norm(text))
     const preferred=/^\d+$/.test(text)?text:null
     let matches=records.filter(r=>r.date.startsWith(year) && (!session.value||session.value===r.date)
+      && (!date||date===r.date) && (!number||number===r.number)
       && (!selected.length||selected.includes(r.number))
       && (!kind.value||r.category===kind.value)
       && (exact?r.id===exact:exactPosition?r.number===exactPosition:terms.every(({value,abbreviation})=>abbreviation&&r.methods
@@ -1722,8 +1752,22 @@
     $('.cp-tools strong').textContent=single?
       ui('{n} 題',matches.length)+' · '+ui('{n} 筆',total):
       matches.length+' / '+ui('{n} 筆',records.length)
-    $('.cp-results').replaceChildren(...matches.slice(page*limit,(page+1)*limit).map(row))
-    if (!matches.length) $('.cp-results').append(make('div',ui('找不到符合的題目，試試其他關鍵字或清除篩選。'),'cp-empty'))
+    $('.cp-results').replaceChildren(...matches.slice(page*limit,(page+1)*limit).map(r=>row(r,panel)))
+    if (!matches.length){
+      const empty=make('div',ui('找不到符合的題目，試試其他關鍵字或清除篩選。'),'cp-empty')
+      if(query.value.trim()){
+        const search=make('button',ui('改搜全站文章'),'cp-site-search')
+        search.type='button'
+        // The archive can initialize from a shared URL before the deferred
+        // site search has mounted. Avoid exposing a dead button on failure.
+        const ready=()=>{search.hidden=!document.getElementById('ps-query')}
+        ready()
+        if(search.hidden)document.addEventListener('DOMContentLoaded',ready,{once:true})
+        search.onclick=()=>window.dispatchEvent(new CustomEvent('ph:search',{detail:query.value.trim()}))
+        empty.append(search)
+      }
+      $('.cp-results').append(empty)
+    }
     pager.hidden=count<2
     pager.firstElementChild.disabled=page===0
     pager.lastElementChild.disabled=page>=count-1

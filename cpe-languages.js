@@ -7,11 +7,12 @@
   const panels = [...group.querySelectorAll('.solution-panel')]
   const key = 'cpe-solution-language'
   const valid = lang => buttons.some(b => b.dataset.lang === lang)
-  const fromHash = () => {
+  const hashTarget = () => {
     let id = location.hash.slice(1)
     try { id = decodeURIComponent(id) } catch {}
-    return document.getElementById(id)?.closest('.solution-panel')?.dataset.lang
+    return document.getElementById(id)
   }
+  const fromHash = () => hashTarget()?.closest('.solution-panel')?.dataset.lang
   function show(lang) {
     for (const panel of panels) panel.hidden = panel.dataset.lang !== lang
     for (const b of buttons) b.setAttribute('aria-pressed', String(b.dataset.lang === lang))
@@ -23,14 +24,30 @@
   show(valid(initial) ? initial : 'cpp')
   group.classList.add('ready')
   bar.hidden = false
+  // A shared URL targets the selected panel. Keep the controls above it
+  // visible even if they wrap to a second line on a narrow screen.
+  function alignBar() {
+    group.style.setProperty('--solution-bar', bar.offsetHeight + 'px')
+  }
+  alignBar()
+  if (window.ResizeObserver) new ResizeObserver(alignBar).observe(bar)
+  function revealControls() {
+    const bounds = bar.getBoundingClientRect()
+    const top = document.querySelector('#nav')?.offsetHeight || 0
+    if (bounds.top < top || bounds.bottom > innerHeight)
+      bar.scrollIntoView({block: 'start', behavior: 'instant'})
+  }
+  bar.addEventListener('focusin', revealControls)
   for (const b of buttons) {
     b.addEventListener('click', () => {
       show(b.dataset.lang)
       try { localStorage.setItem(key, b.dataset.lang) } catch {}
-      if (fromHash()) {
-        history.replaceState(null, '', '#參考程式碼')
+      const hash = '#solution-' + b.dataset.lang
+      if (location.hash !== hash) {
+        history.replaceState(history.state, '', hash)
         window.dispatchEvent(new Event('ph:state'))
       }
+      revealControls()
     })
   }
   bar.addEventListener('keydown', e => {
@@ -41,14 +58,15 @@
       Home: 0, End: buttons.length - 1 }[e.key]
     if (target == null) return
     e.preventDefault()
-    buttons[target].focus()
+    buttons[target].focus({preventScroll:true})
     buttons[target].click()
   })
   window.addEventListener('hashchange', () => {
     const lang = fromHash()
     if (valid(lang)) {
       show(lang)
-      document.querySelector('.solution-panel:not([hidden])').scrollIntoView()
+      const target = hashTarget()?.closest('.solution-variant') || bar
+      target.scrollIntoView({block: 'start'})
     }
   })
 })()

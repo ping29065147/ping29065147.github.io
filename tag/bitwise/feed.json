@@ -17,8 +17,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "bitwise",
                 "array",
+                "bitwise",
                 "enumeration"
             ]
         },
@@ -34,9 +34,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "graph",
                 "CPE",
                 "DP",
+                "graph",
                 "bitwise",
                 "Floyd-Warshall"
             ]
@@ -55,8 +55,8 @@
                 "UVa",
                 "CPE",
                 "DP",
-                "bitwise",
-                "array"
+                "array",
+                "bitwise"
             ]
         },
         {
@@ -73,9 +73,9 @@
                 "UVa",
                 "CPE",
                 "DP",
+                "array",
                 "knapsack",
-                "bitwise",
-                "array"
+                "bitwise"
             ]
         },
         {
@@ -90,8 +90,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "math",
+                "CPE",
                 "bitwise"
             ]
         },
@@ -108,8 +108,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "sort",
                 "DFS",
+                "sort",
                 "bitwise",
                 "recursion"
             ]
@@ -126,9 +126,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "graph",
                 "CPE",
                 "DP",
+                "graph",
                 "bitwise",
                 "Floyd-Warshall"
             ]
@@ -145,8 +145,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "math",
+                "CPE",
                 "bitwise",
                 "Fibonacci"
             ]
@@ -181,9 +181,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "math",
                 "CPE",
                 "DP",
-                "math",
                 "bitwise"
             ]
         },
@@ -199,8 +199,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "math",
+                "CPE",
                 "bitwise",
                 "combination"
             ]
@@ -234,8 +234,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "math",
+                "CPE",
                 "bitwise"
             ]
         },
@@ -251,8 +251,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "math",
+                "CPE",
                 "bitwise"
             ]
         },
@@ -268,8 +268,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "math",
+                "CPE",
                 "bitwise",
                 "combination"
             ]

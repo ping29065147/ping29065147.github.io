@@ -55,6 +55,7 @@
 #cpe-db .cp-pages select {width:auto}
 #cpe-db button:disabled {opacity:.45;cursor:default}
 #cpe-db .cp-empty {text-align:center;color:var(--soft);padding:2.5rem 1rem}
+#cpe-db .cp-site-search:not([hidden]) {display:block;max-width:100%;min-height:44px;margin:.8rem auto 0;padding:.45rem .85rem;white-space:normal}
 .md details.cp-original summary {cursor:pointer;padding:.8rem;color:var(--primary-color);background:var(--grey-2);border-radius:8px}
 @container (max-width:600px) {
   #cpe-db .cp-fields {grid-template-columns:repeat(2,minmax(0,1fr))}

@@ -16,9 +16,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "math",
                 "CPE",
                 "DP",
-                "math",
                 "array",
                 "big number"
             ]
@@ -37,8 +37,8 @@
                 "UVa",
                 "CPE",
                 "DP",
-                "knapsack",
-                "array"
+                "array",
+                "knapsack"
             ]
         },
         {
@@ -71,9 +71,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "math",
                 "CPE",
                 "DP",
-                "math",
                 "big number"
             ]
         },
@@ -91,8 +91,8 @@
                 "UVa",
                 "CPE",
                 "DP",
-                "knapsack",
-                "array"
+                "array",
+                "knapsack"
             ]
         },
         {
@@ -125,9 +125,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "graph",
                 "CPE",
                 "DP",
+                "graph",
                 "bitwise",
                 "Floyd-Warshall"
             ]
@@ -163,8 +163,8 @@
                 "UVa",
                 "CPE",
                 "DP",
-                "knapsack",
-                "array"
+                "array",
+                "knapsack"
             ]
         },
         {
@@ -179,9 +179,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "math",
                 "CPE",
                 "DP",
-                "math",
                 "array",
                 "prefix sum"
             ]
@@ -200,8 +200,8 @@
                 "UVa",
                 "CPE",
                 "DP",
-                "bitwise",
-                "array"
+                "array",
+                "bitwise"
             ]
         },
         {
@@ -218,9 +218,9 @@
                 "UVa",
                 "CPE",
                 "DP",
+                "array",
                 "knapsack",
-                "bitwise",
-                "array"
+                "bitwise"
             ]
         },
         {
@@ -237,8 +237,8 @@
                 "UVa",
                 "CPE",
                 "DP",
-                "knapsack",
-                "array"
+                "array",
+                "knapsack"
             ]
         },
         {
@@ -288,9 +288,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "graph",
                 "CPE",
                 "DP",
+                "graph",
                 "array",
                 "tree"
             ]
@@ -307,9 +307,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "graph",
                 "CPE",
                 "DP",
+                "graph",
                 "bitwise",
                 "Floyd-Warshall"
             ]
@@ -326,9 +326,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "math",
                 "CPE",
                 "DP",
-                "math",
                 "array"
             ]
         },

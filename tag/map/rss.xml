@@ -12,43 +12,43 @@
         <category>Java</category>
         <category>Python 3</category>
         <category>UVa</category>
-        <category>graph</category>
-        <category>BFS</category>
+        <category>math</category>
         <category>CPE</category>
         <category>DP</category>
+        <category>搜尋</category>
         <category>string</category>
-        <category>sort</category>
         <category>DFS</category>
         <category>geometry</category>
-        <category>搜尋</category>
-        <category>simulation</category>
-        <category>math</category>
+        <category>sort</category>
+        <category>graph</category>
+        <category>BFS</category>
         <category>prime</category>
         <category>Josephus</category>
+        <category>simulation</category>
         <category>bit manipulation</category>
         <category>greedy</category>
         <category>vector</category>
+        <category>array</category>
         <category>knapsack</category>
         <category>bitwise</category>
-        <category>array</category>
-        <category>probability</category>
         <category>enumeration</category>
+        <category>probability</category>
         <category>stack</category>
         <category>queue</category>
         <category>gcd</category>
         <category>recursion</category>
-        <category>binary search</category>
         <category>Floyd-Warshall</category>
-        <category>combinatorics</category>
+        <category>binary search</category>
         <category>binary</category>
+        <category>combinatorics</category>
         <category>map</category>
         <category>Fibonacci</category>
         <category>Closest Pair</category>
         <category>DNC</category>
         <category>big number</category>
+        <category>Coin Change</category>
         <category>topological sort</category>
         <category>tree</category>
-        <category>Coin Change</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
@@ -63,9 +63,9 @@
         <category>LIS</category>
         <category>LDS</category>
         <category>union find</category>
+        <category>Minimum cost</category>
         <category>dijkstra</category>
         <category>priority queue</category>
-        <category>Minimum cost</category>
         <category>Kadane&#39;s Algorithm</category>
         <category>articulation point</category>
         <category>bridge</category>
@@ -81,21 +81,21 @@
         <category>unordered_map</category>
         <category>list</category>
         <category>deque</category>
-        <category>date</category>
-        <category>LCM</category>
-        <category>segment tree</category>
-        <category>bitmask</category>
         <category>search</category>
+        <category>date</category>
+        <category>segment tree</category>
+        <category>LCM</category>
+        <category>bitmask</category>
         <category>BIT</category>
         <category>A=B</category>
         <category>steam</category>
-        <category>Paper Reading</category>
-        <category>VR</category>
         <category>LeetCode</category>
-        <category>Gobang</category>
         <category>LARP</category>
+        <category>Paper Reading</category>
         <category>Information Security</category>
         <category>Big Data</category>
+        <category>Gobang</category>
+        <category>VR</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/UVa-12096-The-SetStack-Computer/</guid>
             <title>UVa 12096 - The SetStack Computer</title>
@@ -1865,17 +1865,17 @@
             <pubDate>Fri, 04 Dec 2020 02:03:14 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10226-hardwood-species&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10226-hardwood-species&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/102/10226.pdf&#34;&gt;UVa 10226 - Hardwood Species&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
-&lt;p&gt;計算每種樹的出現比例&lt;/p&gt;
+&lt;p&gt;計算每種樹占全部樹木的百分比。&lt;/p&gt;
 &lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;INPUT:&lt;/strong&gt;&lt;br /&gt;
-第一行有一個整數&lt;code&gt;n&lt;/code&gt;，代表共有幾個cases&lt;br /&gt;
-接著空一行，之後重複讀取字串&lt;code&gt;name&lt;/code&gt;，代表樹的名稱，直到空行&lt;/p&gt;
+第一行給定測資筆數 &lt;code&gt;n&lt;/code&gt;，下一行是空行。&lt;br /&gt;
+接下來每行是一棵樹的名稱。兩筆測資之間有一個空行，最後一筆可能直接讀到檔案結尾。&lt;/p&gt;
 &lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;OUTPUT:&lt;/strong&gt;&lt;br /&gt;
-輸出樹的名稱及出現比例，順序為英文字母升冪，位數到小數點後四位&lt;br /&gt;
+依樹種名稱的字典序由小到大輸出名稱和百分比。用該樹種的棵數除以總棵數再乘以 100，固定印出小數點後四位，不加百分號。&lt;br /&gt;
 每筆資料以空行隔開&lt;/p&gt;
 &lt;h1 id=&#34;解題方法&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#解題方法&#34;&gt;#&lt;/a&gt; 解題方法&lt;/h1&gt;
-&lt;p&gt;由於用到&lt;code&gt;cin&lt;/code&gt;又用到&lt;code&gt;getline&lt;/code&gt;，所以需要先呼叫&lt;code&gt;cin.ignore()&lt;/code&gt;清空緩衝區&lt;br /&gt;
+&lt;p&gt;用 &lt;code&gt;cin&lt;/code&gt; 讀完測資筆數後，這裡先呼叫 &lt;code&gt;cin.ignore()&lt;/code&gt; 跳過留下的一個換行字元，再用 &lt;code&gt;getline&lt;/code&gt; 逐行讀取。&lt;br /&gt;
 用&lt;code&gt;map&lt;/code&gt;去累積每種樹出現的數量&lt;/p&gt;
 &lt;h1 id=&#34;參考程式碼&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考程式碼&#34;&gt;#&lt;/a&gt; 參考程式碼&lt;/h1&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-cpp&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;#&lt;/span&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;include&lt;/span&gt;&lt;span style=&#34;color:#B5695977;--shiki-dark:#C98A7D77&#34;&gt; &amp;#x3C;&lt;/span&gt;&lt;span style=&#34;color:#B56959;--shiki-dark:#C98A7D&#34;&gt;iostream&lt;/span&gt;&lt;span style=&#34;color:#B5695977;--shiki-dark:#C98A7D77&#34;&gt;&gt;&lt;/span&gt;&lt;/span&gt;

@@ -44,6 +44,21 @@
     }
   }
   const text=messages[current.key]||{...messages.en,all:'All · '+current.label+' first'}
+  const larpIntro={
+    zh:'依類型與評分找劇本，遊玩心得可自行展開閱讀。',
+    'zh-cn':'按类型和评分查找剧本，游玩心得可自行展开阅读。',
+    en:'Browse games by genre and rating. Open a review when you’re ready to read it.',
+    ja:'ジャンルや評価で作品を絞り込めます。感想は読みたいときに開いてください。',
+    ko:'장르와 평점으로 작품을 찾아보세요. 후기는 원할 때 펼쳐 볼 수 있습니다.',
+    es:'Busca partidas por género y puntuación. Abre las reseñas cuando quieras leerlas.'
+  }
+  const missing={
+    zh:'本站尚未收錄這個題號，請確認平台與題號。', 'zh-cn':'本站尚未收录该题号，请确认平台和题号。',
+    en:'This problem is not in the archive. Check the platform and number.',
+    ja:'この問題は未収録です。サイト名と問題番号をご確認ください。',
+    ko:'아직 수록되지 않은 문제입니다. 사이트와 문제 번호를 확인해 주세요.',
+    es:'Este problema no está en el archivo. Comprueba la plataforma y el número.'
+  }
   function problemQuery(term){
     // A title must have both a platform and a separator. Leave ordinary
     // queries like "2026-12", "100 days" and "UVa 100.5" alone.
@@ -55,20 +70,29 @@
     const bare=term.match(/^(#?)\s*(\d{1,6})$/)
     return bare&&{id:bare[1]?String(Number(bare[2])):bare[2]}
   }
-  // Only a complete number and a recognized programming language qualify.
-  // Keep actual titles, dates, decimals and unrelated free text searchable.
+  // A language may precede the platform or follow the problem's name.
+  // Keep ordinary prose, decimals and partial numbers in full-text search.
   function codeQuery(term){
-    const parts=term.match(/^((?:(?:uva|leetcode)\s*[-–—]?\s*)?#?\s*\d{1,6})\s+(c\+\+|cpp|c|java|python(?:\s*3)?|py3?)$/i)
-    if(!parts)return null
-    const key=parts[2].toLowerCase()
-    return {...problemQuery(parts[1]),panel:key.startsWith('py')?'python':key==='c++'?'cpp':key}
+    const lang=term.match(/(?:^|[\s(.])((?:c\+\+|cpp|c|java|python(?:\s*3)?|py3?|파이썬))(?=$|[\s)]|[解題题程范範풀이])/i)
+    if(!lang)return null
+    const stripped=term.replace(lang[0],' ').replace(/[()]/g,' ').trim()
+    const parsed=problemQuery(stripped)||embeddedProblem(stripped)
+    if(!parsed)return null
+    const key=lang[1].toLowerCase()
+    return {...parsed,panel:key.startsWith('py')||key==='파이썬'?'python':key==='c++'?'cpp':key}
+  }
+  function embeddedProblem(term){
+    // When an explicit platform and number occur in a question, adjacent
+    // words (including a localized title) need not occur verbatim in the index.
+    const named=term.match(/(?:^|[^\p{L}\d]|[\p{Script=Han}])(uva|leetcode|lc)\s*[-–—]?\s*#?\s*(\d{1,6})(?![\da-z]|[./-]\d)/iu)
+    return named&&{platform:named[1].toLowerCase()==='uva'?'UVa':'LeetCode',id:String(Number(named[2]))}
   }
   function guideQuery(term){
     const name=term.match(/^(?:steam\s+)?a\s*=\s*b(.*)$/i)
     if(!name)return null
     const rest=name[1].trim().replace(/^(?:攻略法?|解答|線上攻略|线上攻略|공략|gu[ií]a|guide|walkthrough|solutions?|game|steam)\s*/i,'')
     if(!rest)return {level:null}
-    const level=rest.match(/^(?:(?:level|stage|chapter|nivel|關卡|关卡|ステージ|레벨)\s*)?#?(\d{1,2})\s*[-–—−]\s*(\d{1,2})(?:\s*(?:攻略|解答|공략|gu[ií]a|guide|walkthrough|solution))?$/i)
+    const level=rest.match(/^(?:(?:level|stage|chapter|nivel|puzzle|關卡|关卡|第|ステージ|레벨)\s*)?#?(\d{1,2})\s*(?:[-–—−.]|章\s*第?)\s*(\d{1,2})(?!\d|[.-]\d)/i)
     return level&&{level:Number(level[1])+'-'+Number(level[2])}
   }
   function searchTerm(raw){
@@ -76,14 +100,19 @@
     // Bare A=B otherwise matches hundreds of unrelated code snippets.
     const guide=guideQuery(normalized)
     if(guide)return guide.level?'A=B '+guide.level:'A = B Steam'
-    const request=normalized.replace(/(?:題解|题解|解題|解题|解答|解説|풀이|solutions?|soluci[oó]n)$/i,'').trimEnd()
+    const request=normalized.replace(/(?:題解|题解|解題|解题|解答|解法|解説|풀이|solutions?|soluci[oó]n)$/i,'').trimEnd()
+    if(/^(?:(?:lc|leetcode)\s*)?[兩两][數数]之和$/i.test(normalized))return 'LeetCode 1'
     if(codeQuery(request))return request
-    if(/^cpe\s*(?:歷屆|历届)?\s*(?:考題|考题|試題|试题|題庫|题库|考古題|考古题|past exams?|(?:problem )?archive|過去問|기출문제|exámenes anteriores)$/i.test(normalized))return 'CPE'
+    if(/(?:^|\s)cpe(?![a-z])/i.test(normalized)&&!embeddedProblem(normalized)){
+      const date=normalized.match(/\b(\d{4})[.年/\s-]+(\d{1,2})[.月/\s-]+(\d{1,2})(?!\d)/)
+      return date?'CPE '+date.slice(1).map(n=>n.padStart(2,'0')).join('/'):'CPE'
+    }
+    if(/劇本殺|剧本杀|(?:情感|推理|恐怖|機制|机制)本排名|谋杀之谜|謀殺之謎|\blarp\b|murder mystery games?|マーダーミステリー|머더\s*미스터리|juegos de rol en vivo/i.test(normalized))return 'LARP'
     const short=request!==normalized&&problemQuery(request)
     const problem=short?.platform&&!short.title?short:problemQuery(normalized)
     if(problem){
       const {platform,id,title}=problem
-      if(!platform)return id
+      if(!platform)return normalized.startsWith('#')?'#'+id:id
       const separator=platform==='UVa'?' - ':'. '
       raw=platform+' '+id+(title?separator+title:'')
     }
@@ -96,17 +125,25 @@
     return raw
   }
   let editions,methods
-  async function methodIds(term){
-    const word=term.trim().normalize('NFKC')
-    const key=word==='BIT'?'fenwick':word.toLowerCase().replace(/[\s_./–—’'-]+/g,'')
-    if(!key||key.length>96)return []
+  async function dictionary(){
     // These keys come from the CPE archive. Don't make every visitor load
     // the archive itself, and keep ordinary full-text search working offline.
     if(!methods)methods=fetch('/pagefind/methods.json',{cache:'no-cache'})
       .then(response=>response.ok?response.json():null).catch(()=>null)
     const dict=await methods
-    if(!dict){methods=null;return []}
-    return Object.hasOwn(dict,key)&&Array.isArray(dict[key])?dict[key]:[]
+    if(!dict)methods=null
+    return dict||{}
+  }
+  async function lookup(term){
+    const word=term.trim().normalize('NFKC')
+    const key=word==='BIT'?'fenwick':word.toLowerCase().replace(/[\s_./–—’'-]+/g,'')
+    if(!key||key.length>200)return {}
+    const dict=await dictionary()
+    const title=word.toLowerCase().replace(/\s+/g,' ')
+    return {
+      titles:Object.hasOwn(dict.$titles||{},title)?dict.$titles[title]:[],
+      methods:Object.hasOwn(dict,key)&&Array.isArray(dict[key])?dict[key]:[]
+    }
   }
   function anchored(fragment,anchor){
     if(!anchor)return fragment
@@ -118,7 +155,7 @@
     return {...fragment,url:fragment.url+'#'+encodeURIComponent(anchor.id),
       meta:{...fragment.meta,title},excerpt:chapter?fragment.meta.title:fragment.excerpt,sub_results:[]}
   }
-  async function findLevel(index,level,language){
+  async function findLevel(index,level,language,heading){
     // Consult actual translated headings. Never guess a slug or manufacture a
     // link for a missing level. The original English URL is kept by Pagefind.
     const lang=language||current.key
@@ -129,6 +166,7 @@
     if(window.PH_I18N.original(fragment.url)!==window.PH_I18N.zhGuide)return []
     const anchor=fragment.anchors.find(a=>a.element==='h3'&&a.id.startsWith(level+'-'))
     if(!anchor)return []
+    if(heading&&anchor.text.replace(/^#\s*/,'').toLowerCase()!==heading.toLowerCase())return []
     const ids=await editionMap()
     return [{lang,id:ids?.[hit.id]?.[0]??hit.id,result:{...hit,data:async()=>anchored(fragment,anchor)}}]
   }
@@ -143,11 +181,24 @@
   async function rankedResults(index,term,language){
     const level=guideQuery(term)?.level
     if(level)return findLevel(index,level,language)
+    // A heading copied without the game name must match the entire title.
+    const chapter=term.match(/^(\d{1,2}-\d{1,2})\s+\S/)
+    if(chapter){
+      const hit=await findLevel(index,chapter[1],language,term)
+      if(hit.length)return hit
+    }
+    const date=term.match(/^CPE (\d{4}\/\d{2}\/\d{2})$/)?.[1]
+    if(date){
+      const {$exams}=await dictionary()
+      if($exams?.length&&!$exams.includes(date))return []
+      term='CPE'
+    }
     const code=codeQuery(term)
-    const problem=code||problemQuery(term)
+    const problem=code||problemQuery(term)||embeddedProblem(term)
     const exact=problem?(problem.platform?[problem.platform.toLowerCase()]:['uva','leetcode']):[]
-    const idsByMethod=problem||term==='A = B Steam'||/^cpe$/i.test(term)?[]:await methodIds(term)
+    const {methods:idsByMethod=[],titles=[]}=problem||term==='A = B Steam'||term==='CPE'||term==='LARP'?{}:await lookup(term)
     const facets=exact.map(platform=>platform+'-'+problem.id)
+    if(titles.length)facets.push({any:titles})
     if(idsByMethod.length)facets.push({any:idsByMethod.map(id=>'uva-'+id)})
     // For full titles require a text match as before. A language suffix or
     // algorithm alias needn't occur verbatim in the article. In all cases
@@ -157,17 +208,27 @@
       const filters={}
       if(lang)filters.Language=lang
       if(key)filters.Problem=key
-      return index.search(key&&(code||idsByMethod.length)?null:term,{filters})
+      return index.search(key&&(!problem?.title||code)?null:term,{filters})
     }))
     function collect(groups,language,ids){
       const rows=new Map()
+      // A different problem number is not a substitute for a missing one.
+      if(problem?.platform&&!problem.title&&!groups[0].results.length)return []
+      if(/^#\d+$/.test(term)&&!groups.slice(0,exact.length).some(group=>group.results.length))return []
       for(const [i,{results}] of groups.entries()){
         const preferred=[],other=[]
         for(const result of results){
           const [id,lang]=ids?ids[result.id]:[result.id,language]
           const bucket=lang===current.key?preferred:other
           let hit=result
-          if(code&&facets[i]){
+          if(term==='LARP'){
+            // A recommendation shortcut should never quote a review.
+            hit={...result,data:async()=>{
+              const fragment=await result.data()
+              return window.PH_I18N.original(fragment.url)==='/game/LARP/'?
+                {...fragment,excerpt:larpIntro[lang],sub_results:[]}:fragment
+            }}
+          }else if(code&&facets[i]){
             hit={...result,data:async()=>{
               const fragment=await result.data()
               return anchored(fragment,fragment.anchors.find(a=>a.id==='solution-'+code.panel))
@@ -281,7 +342,9 @@
         const batch=await Promise.all(results.slice(shown,shown+5).map(async ({lang,result})=>
           ({lang,fragment:await result.data()})))
         if(id!==version)return
-        status.textContent=results.length?text.count(results.length):text.none
+        const term=searchTerm(input.value.trim())
+        status.textContent=results.length?text.count(results.length):
+          (embeddedProblem(term)||/^#\d+$/.test(term)?missing[current.key]:text.none)
         const cards=batch.map(render)
         list.append(...cards)
         shown+=cards.length
@@ -322,10 +385,18 @@
     trigger.setAttribute('aria-controls',dialog.id)
     trigger.setAttribute('aria-haspopup','dialog')
     trigger.setAttribute('aria-expanded','false')
-    trigger.addEventListener('click',()=>{
+    function open(){
       dialog.showModal()
       trigger.setAttribute('aria-expanded','true')
       input.focus()
+    }
+    trigger.addEventListener('click',open)
+    window.addEventListener('ph:search',event=>{
+      if(typeof event.detail!=='string'||dialog.open)return
+      filter.value=''
+      input.value=event.detail
+      open()
+      refresh()
     })
   }
   install()

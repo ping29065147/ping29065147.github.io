@@ -16,9 +16,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "math",
                 "CPE",
                 "geometry",
-                "math",
                 "array"
             ]
         },
@@ -35,8 +35,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "sort",
                 "geometry",
+                "sort",
                 "union find"
             ]
         },
@@ -52,9 +52,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "math",
                 "CPE",
-                "geometry",
-                "math"
+                "geometry"
             ]
         },
         {
@@ -69,9 +69,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "graph",
                 "CPE",
                 "geometry",
+                "graph",
                 "dijkstra"
             ]
         },
@@ -88,8 +88,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "sort",
                 "geometry",
+                "sort",
                 "greedy"
             ]
         },
@@ -106,8 +106,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "sort",
                 "geometry",
+                "sort",
                 "greedy"
             ]
         },
@@ -123,9 +123,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "math",
                 "CPE",
-                "geometry",
-                "math"
+                "geometry"
             ]
         },
         {
@@ -140,9 +140,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "math",
                 "CPE",
-                "geometry",
-                "math"
+                "geometry"
             ]
         },
         {
@@ -174,9 +174,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "math",
                 "CPE",
-                "geometry",
-                "math"
+                "geometry"
             ]
         },
         {
@@ -192,8 +192,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "sort",
-                "geometry"
+                "geometry",
+                "sort"
             ]
         },
         {
@@ -208,9 +208,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "math",
                 "CPE",
-                "geometry",
-                "math"
+                "geometry"
             ]
         },
         {

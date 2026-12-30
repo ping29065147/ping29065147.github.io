@@ -805,7 +805,7 @@ for _ in range(int(input())):
     <id>https://www.pinghenotes.com/es/UVa-10042-Smith-Numbers/</id>
     <link href="https://www.pinghenotes.com/es/UVa-10042-Smith-Numbers/" rel="alternate"/>
     <published>2026-12-24T02:21:06.000Z</published>
-    <summary>Consulta el código de «UVa 10042 - Smith Numbers».</summary>
+    <summary>Encuentra el primer número de Smith mayor que n comparando la suma de sus dígitos con la de los dígitos de sus factores primos, con repeticiones.</summary>
     <title>UVa 10042 - Smith Numbers</title>
     <updated>2026-12-24T07:54:55.000Z</updated>
   </entry>
@@ -1472,7 +1472,7 @@ for line in sys.stdin:
     <id>https://www.pinghenotes.com/es/UVa-10177-2-3-4-D-Sqr-Rects-Cubes-Boxes/</id>
     <link href="https://www.pinghenotes.com/es/UVa-10177-2-3-4-D-Sqr-Rects-Cubes-Boxes/" rel="alternate"/>
     <published>2026-12-24T02:21:02.000Z</published>
-    <summary>Consulta el código de «UVa 10177 - (2/3/4)-D Sqr/Rects/Cubes/Boxes?».</summary>
+    <summary>Cuenta los rectángulos de una cuadrícula de lado n y sus equivalentes en tres y cuatro dimensiones. Separa las figuras que tienen todos los lados iguales.</summary>
     <title>UVa 10177 - (2/3/4)-D Sqr/Rects/Cubes/Boxes?</title>
     <updated>2026-12-24T07:54:55.000Z</updated>
   </entry>

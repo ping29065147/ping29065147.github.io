@@ -623,7 +623,7 @@ for line in sys.stdin:
     <item>
       <title>UVa 10042 - Smith Numbers</title>
       <link>https://www.pinghenotes.com/es/UVa-10042-Smith-Numbers/</link>
-      <description>Consulta el código de «UVa 10042 - Smith Numbers».</description>
+      <description>Encuentra el primer número de Smith mayor que n comparando la suma de sus dígitos con la de los dígitos de sus factores primos, con repeticiones.</description>
       <guid isPermaLink="true">https://www.pinghenotes.com/es/UVa-10042-Smith-Numbers/</guid>
       <pubDate>Thu, 24 Dec 2026 02:21:06 GMT</pubDate>
       <content:encoded>
@@ -1363,7 +1363,7 @@ for line in sys.stdin:
     <item>
       <title>UVa 10177 - (2/3/4)-D Sqr/Rects/Cubes/Boxes?</title>
       <link>https://www.pinghenotes.com/es/UVa-10177-2-3-4-D-Sqr-Rects-Cubes-Boxes/</link>
-      <description>Consulta el código de «UVa 10177 - (2/3/4)-D Sqr/Rects/Cubes/Boxes?».</description>
+      <description>Cuenta los rectángulos de una cuadrícula de lado n y sus equivalentes en tres y cuatro dimensiones. Separa las figuras que tienen todos los lados iguales.</description>
       <guid isPermaLink="true">https://www.pinghenotes.com/es/UVa-10177-2-3-4-D-Sqr-Rects-Cubes-Boxes/</guid>
       <pubDate>Thu, 24 Dec 2026 02:21:02 GMT</pubDate>
       <content:encoded>

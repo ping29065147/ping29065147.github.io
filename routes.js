@@ -5,6 +5,33 @@
   // The highlighter replaces each pre with a custom element, including on
   // PJAX navigation. Page styles cannot reach the tokens in its shadow root.
   window.customElements?.whenDefined('code-block').then(()=>{
+    const t=label=>window.PH_UI?.t(label)||label
+    function setupCopy(root,button){
+      button.type='button'
+      button.title=t('複製程式碼')
+      button.setAttribute('aria-label',button.title)
+      const status=document.createElement('span')
+      status.className='copy-status'
+      status.setAttribute('role','status')
+      status.setAttribute('aria-atomic','true')
+      button.before(status)
+      let clear
+      // The theme only changes the icon on success and throws on denial.
+      // Handle the write once, with visible and spoken feedback in both cases.
+      button.addEventListener('click',async event=>{
+        event.stopImmediatePropagation()
+        const pre=root.querySelector('.codeblock pre')
+        clearTimeout(clear)
+        status.textContent=''
+        try{
+          await navigator.clipboard.writeText(pre.textContent)
+          status.textContent=t('已複製')
+        }catch{
+          status.textContent=t('複製失敗，請手動複製')
+        }
+        clear=setTimeout(()=>{status.textContent=''},4000)
+      },true)
+    }
     function styleCode(block){
       const root=block.shadowRoot
       if(!root||root.querySelector('style[data-code-scroll]'))return
@@ -15,8 +42,16 @@
         .codeblock pre,.codeblock pre *{white-space:pre;line-break:auto;overflow-wrap:normal;word-break:normal}
         .codeblock pre code{width:max-content;min-width:100%}
         .codeblock pre:focus-visible{outline:2px solid currentColor;outline-offset:-2px}
+        .codeblock .header{display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding:0 .25rem 0 0;min-height:44px}
+        .codeblock .header .float-left>div{margin-top:0}
+        .codeblock .header .float-right{padding:0;align-items:center;min-width:0}
+        .codeblock .header button{width:44px;height:44px;flex:none;mask-size:18px 18px;mask-position:center;scroll-margin-top:4.5rem}
+        .codeblock .header .float-right:has(button:focus-visible){outline:2px solid currentColor;outline-offset:-3px;border-radius:.5rem}
+        .codeblock .header .copy-status{font:500 .84rem/1.4 system-ui,sans-serif;word-break:normal;overflow-wrap:anywhere;padding-block:.3rem}
       `
       root.append(style)
+      const copy=root.querySelector('.codeblock .header button')
+      if(copy)setupCopy(root,copy)
     }
     document.querySelectorAll('code-block').forEach(styleCode)
     // ShokaX mounts one replacement directly for each source code block.
@@ -36,6 +71,29 @@
     syncTheme()
   }
   if(toggle&&sidebar){
+    // ShokaX creates the sidebar controls dynamically. Keep its panel
+    // activation and icons, and give each control a native keyboard target.
+    function syncTabs(){
+      for(const item of sidebar.querySelectorAll('.tab .item')){
+        let button=item.querySelector('button')
+        if(!button){
+          const label=item.querySelector('span')
+          if(!label)continue
+          button=document.createElement('button')
+          button.type='button'
+          button.title=label.textContent
+          button.setAttribute('aria-label',label.textContent)
+          label.setAttribute('aria-hidden','true')
+          item.append(button)
+        }
+        button.setAttribute('aria-pressed',String(item.classList.contains('active')))
+      }
+    }
+    const inner=sidebar.querySelector('.inner')
+    if(inner)new MutationObserver(changes=>{
+      if(changes.some(c=>c.target===inner||c.target.matches('.tab .item')))syncTabs()
+    }).observe(inner,{childList:true,subtree:true,attributeFilter:['class']})
+    syncTabs()
     const syncDrawer=()=>{
       const open=sidebar.classList.contains('on')
       if(toggle.getAttribute('aria-expanded')===String(open))return
@@ -50,10 +108,21 @@
     new MutationObserver(syncDrawer).observe(sidebar,{attributeFilter:['class']})
     syncDrawer()
     document.addEventListener('keydown',event=>{
-      if(event.key!=='Escape'||!sidebar.classList.contains('on')||document.querySelector('dialog[open],.ph-language details[open]'))return
-      event.preventDefault()
-      toggle.click()
-      toggle.focus({preventScroll:true})
+      if(!sidebar.classList.contains('on')||document.querySelector('dialog[open],.ph-language details[open]'))return
+      if(event.key==='Escape'){
+        event.preventDefault()
+        toggle.click()
+        toggle.focus({preventScroll:true})
+      }else if(event.key==='Tab'&&!event.ctrlKey&&!event.altKey&&!event.metaKey){
+        const items=[...sidebar.querySelectorAll('a[href],button,summary,input,select,textarea,[tabindex]')]
+          .filter(el=>el.tabIndex>=0&&!el.disabled&&el.getClientRects().length&&getComputedStyle(el).visibility==='visible')
+        const i=items.indexOf(document.activeElement)
+        if(i<0||(event.shiftKey?i===0:i===items.length-1)){
+          event.preventDefault()
+          const target=(event.shiftKey?items.at(-1):items[0])||toggle
+          target.focus()
+        }
+      }
     })
   }
   function refresh(){

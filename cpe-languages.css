@@ -33,6 +33,15 @@
 }
 .solution-options button:focus-visible { outline: 2px solid var(--color-pink); outline-offset: 2px; }
 .solution-panel { min-width: 0; scroll-margin-top: 5rem; }
+/* The theme positions fragments using the panel's bounding box, ignoring
+   scroll-margin. Include the controls in that box without moving the code. */
+.solution-switch.ready .solution-panel {
+  --anchor-space: calc(var(--solution-bar, 3.25rem) + 1.5rem);
+  margin-top: calc(0px - var(--anchor-space));
+  padding-top: var(--anchor-space);
+}
+.solution-options { position: relative; z-index: 1; }
+.solution-options, .solution-options button { scroll-margin-top: 4.5rem; }
 .solution-panel pre { max-width: 100%; overflow-x: auto; }
 .solution-panel .solution-variant { display: block; margin: .85rem 0 .35rem; scroll-margin-top: 5rem; }
 @media (max-width: 540px) {
