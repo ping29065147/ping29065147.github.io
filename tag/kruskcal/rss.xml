@@ -14,25 +14,25 @@
         <category>UVa</category>
         <category>math</category>
         <category>CPE</category>
-        <category>DP</category>
-        <category>搜尋</category>
         <category>string</category>
-        <category>DFS</category>
-        <category>geometry</category>
         <category>sort</category>
         <category>graph</category>
         <category>BFS</category>
+        <category>搜尋</category>
         <category>prime</category>
         <category>Josephus</category>
         <category>simulation</category>
-        <category>bit manipulation</category>
+        <category>DFS</category>
+        <category>geometry</category>
         <category>greedy</category>
         <category>vector</category>
+        <category>DP</category>
         <category>array</category>
         <category>knapsack</category>
         <category>bitwise</category>
-        <category>enumeration</category>
+        <category>bit manipulation</category>
         <category>probability</category>
+        <category>enumeration</category>
         <category>stack</category>
         <category>queue</category>
         <category>gcd</category>
@@ -42,19 +42,19 @@
         <category>binary</category>
         <category>combinatorics</category>
         <category>map</category>
-        <category>Fibonacci</category>
         <category>Closest Pair</category>
         <category>DNC</category>
-        <category>big number</category>
-        <category>Coin Change</category>
+        <category>Fibonacci</category>
         <category>topological sort</category>
         <category>tree</category>
+        <category>big number</category>
+        <category>Coin Change</category>
+        <category>MST</category>
+        <category>Prim</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
         <category>permutation</category>
-        <category>MST</category>
-        <category>Prim</category>
         <category>game theory</category>
         <category>unordered set</category>
         <category>bellman</category>
@@ -63,39 +63,39 @@
         <category>LIS</category>
         <category>LDS</category>
         <category>union find</category>
-        <category>Minimum cost</category>
         <category>dijkstra</category>
         <category>priority queue</category>
+        <category>Minimum cost</category>
         <category>Kadane&#39;s Algorithm</category>
         <category>articulation point</category>
         <category>bridge</category>
         <category>merge sort</category>
         <category>set</category>
-        <category>bcc</category>
         <category>brute force</category>
-        <category>Convex Hull</category>
-        <category>Andrew&#39;s Monotone Chain</category>
+        <category>bcc</category>
         <category>combination</category>
         <category>kruskcal</category>
-        <category>scc</category>
+        <category>Convex Hull</category>
+        <category>Andrew&#39;s Monotone Chain</category>
         <category>unordered_map</category>
+        <category>scc</category>
         <category>list</category>
         <category>deque</category>
         <category>search</category>
-        <category>date</category>
         <category>segment tree</category>
+        <category>date</category>
         <category>LCM</category>
         <category>bitmask</category>
         <category>BIT</category>
         <category>A=B</category>
         <category>steam</category>
         <category>LeetCode</category>
+        <category>Gobang</category>
         <category>LARP</category>
         <category>Paper Reading</category>
+        <category>VR</category>
         <category>Information Security</category>
         <category>Big Data</category>
-        <category>Gobang</category>
-        <category>VR</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/UVa-11747-Heavy-Cycle-Edges/</guid>
             <title>UVa 11747 - Heavy Cycle Edges</title>
@@ -496,23 +496,23 @@
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;有一個國家，它有許多的城市，但這些城市間沒有道路相連&lt;br /&gt;
 政府想改變這個狀況，使一個城市可以到任意一個城市&lt;br /&gt;
-一般距離城市間以道路相連，但如果兩個城市間的距離大於&lt;code&gt;r&lt;/code&gt;，則視為不同state，以鐵路相連&lt;br /&gt;
-求這個國家總共有幾個state，需要建造多長的道路及鐵路&lt;/p&gt;
+距離不超過 &lt;code&gt;r&lt;/code&gt; 的兩座城市可以用公路直接相連。能經公路直接或間接到達的城市屬於同一州，各州之間用鐵路連接。&lt;br /&gt;
+要讓交通網的總長度最短，共有幾個州？公路和鐵路各要建多長？&lt;/p&gt;
 &lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;INPUT:&lt;/strong&gt;&lt;br /&gt;
 第一行有一個整數&lt;code&gt;T&lt;/code&gt;，代表有&lt;code&gt;T&lt;/code&gt;筆測資&lt;br /&gt;
 每筆測資第一行有兩個整數&lt;code&gt;n&lt;/code&gt;和&lt;code&gt;r&lt;/code&gt;&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;&lt;code&gt;n&lt;/code&gt;代表城市的數量&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;r&lt;/code&gt;代表同個state的最遠距離&lt;br /&gt;
+&lt;li&gt;單段公路的長度上限為 &lt;code&gt;r&lt;/code&gt;。&lt;br /&gt;
 接下來有&lt;code&gt;n&lt;/code&gt;行，代表城市的座標&lt;/li&gt;
 &lt;/ol&gt;
 &lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;OUTPUT:&lt;/strong&gt;&lt;br /&gt;
-輸出state的數量、公路長度、鐵路長度&lt;/p&gt;
+每筆先輸出 &lt;code&gt;Case #x:&lt;/code&gt;，接著輸出州數、公路總長和鐵路總長。兩種長度分別加總後再四捨五入到整數。&lt;/p&gt;
 &lt;h1 id=&#34;解題方法&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#解題方法&#34;&gt;#&lt;/a&gt; 解題方法&lt;/h1&gt;
-&lt;p&gt;先將所有的每兩個城市建一個邊並算出距離，&lt;br /&gt;
-接著以&lt;code&gt;kruskcal&lt;/code&gt;演算法，先對距離進行&lt;code&gt;sort&lt;/code&gt;，再用&lt;code&gt;union_find&lt;/code&gt;演算法判斷是否可連通&lt;/p&gt;
+&lt;p&gt;為每對城市建一條邊，邊的權重就是兩座城市的距離。&lt;br /&gt;
+用 Kruskal 演算法從短到長選邊，略過已連通的兩點。選到的邊長不超過 &lt;code&gt;r&lt;/code&gt; 就算公路，其餘算鐵路。州數等於鐵路邊數加一。&lt;/p&gt;
 &lt;h1 id=&#34;參考程式碼&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考程式碼&#34;&gt;#&lt;/a&gt; 參考程式碼&lt;/h1&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-cpp&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;#&lt;/span&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;include&lt;/span&gt;&lt;span style=&#34;color:#B5695977;--shiki-dark:#C98A7D77&#34;&gt; &amp;#x3C;&lt;/span&gt;&lt;span style=&#34;color:#B56959;--shiki-dark:#C98A7D&#34;&gt;iostream&lt;/span&gt;&lt;span style=&#34;color:#B5695977;--shiki-dark:#C98A7D77&#34;&gt;&gt;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;#&lt;/span&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;include&lt;/span&gt;&lt;span style=&#34;color:#B5695977;--shiki-dark:#C98A7D77&#34;&gt; &amp;#x3C;&lt;/span&gt;&lt;span style=&#34;color:#B56959;--shiki-dark:#C98A7D&#34;&gt;vector&lt;/span&gt;&lt;span style=&#34;color:#B5695977;--shiki-dark:#C98A7D77&#34;&gt;&gt;&lt;/span&gt;&lt;/span&gt;

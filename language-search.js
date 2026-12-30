@@ -68,7 +68,9 @@
       id:String(Number(named[2])),title:named[3]
     }
     const bare=term.match(/^(#?)\s*(\d{1,6})$/)
-    return bare&&{id:bare[1]?String(Number(bare[2])):bare[2]}
+    // Five-digit UVa filenames often supply the number without a prefix.
+    // Leave other bare strings (e.g. 0101) available for ordinary text lookup.
+    return bare&&{id:bare[1]||/^0\d{4}$/.test(bare[2])?String(Number(bare[2])):bare[2]}
   }
   // A language may precede the platform or follow the problem's name.
   // Keep ordinary prose, decimals and partial numbers in full-text search.
@@ -84,7 +86,7 @@
   function embeddedProblem(term){
     // When an explicit platform and number occur in a question, adjacent
     // words (including a localized title) need not occur verbatim in the index.
-    const named=term.match(/(?:^|[^\p{L}\d]|[\p{Script=Han}])(uva|leetcode|lc)\s*[-–—]?\s*#?\s*(\d{1,6})(?![\da-z]|[./-]\d)/iu)
+    const named=term.match(/(?:^|[^\p{L}\d]|[\p{Script=Han}])(uva|leet\s*code|lc|力扣)\s*(?:第|problem\s+)?[-–—]?\s*#?\s*(\d{1,6})(?![\da-z]|[./-]\d)/iu)
     return named&&{platform:named[1].toLowerCase()==='uva'?'UVa':'LeetCode',id:String(Number(named[2]))}
   }
   function guideQuery(term){
@@ -95,27 +97,35 @@
     const level=rest.match(/^(?:(?:level|stage|chapter|nivel|puzzle|關卡|关卡|第|ステージ|레벨)\s*)?#?(\d{1,2})\s*(?:[-–—−.]|章\s*第?)\s*(\d{1,2})(?!\d|[.-]\d)/i)
     return level&&{level:Number(level[1])+'-'+Number(level[2])}
   }
+  const examDate=/\b(\d{4})[.年/\s–—-]+(\d{1,2})[.月/\s–—-]+(\d{1,2})(?!\d)日?/
+  const examPosition=/^(?:第\s*[1-7一二三四五六七]\s*[題题問]|(?:Q(?:uestion)?|P(?:roblem(?:a)?|regunta)?)\s*[1-7]\b|[1-7]\s*번)/i
+  const archiveName=/(?:^|\s)cpe(?![a-z])/i
+  const cppIntro=/^(?:c\+\+\s*(?:教學|教学|入門|入门|輸入與?輸出|输入与?输出|(?:の)?入出力|入門編|입출력|입문|tutorials?|for beginners|input and output|cin cout)|(?:tutorial de|introducción a|entrada y salida en)\s+c\+\+)$/i
+  const intent=/(?:題解|题解|解題|解题|解答|解法|解説|풀이|\bsolutions?|\bsoluci[oó]n)$/i
   function searchTerm(raw){
     const normalized=raw.normalize('NFKC').trim()
+      .replace(/^((?:uva|leetcode|lc)\s*\d{1,6})(c\+\+|cpp|java|python(?:3)?|py3?)$/i,'$1 $2')
     // Bare A=B otherwise matches hundreds of unrelated code snippets.
     const guide=guideQuery(normalized)
     if(guide)return guide.level?'A=B '+guide.level:'A = B Steam'
-    const request=normalized.replace(/(?:題解|题解|解題|解题|解答|解法|解説|풀이|solutions?|soluci[oó]n)$/i,'').trimEnd()
-    if(/^(?:(?:lc|leetcode)\s*)?[兩两][數数]之和$/i.test(normalized))return 'LeetCode 1'
+    const request=normalized.replace(intent,'').trimEnd()
+    if(/^(?:(?:lc|leetcode)\s*)?[兩两][數数]之和$/i.test(request))return 'LeetCode 1'
+    if(cppIntro.test(normalized))return normalized
+    // Keep the archive's own query intact, even on non-CJK pages where
+    // Pagefind would otherwise insert spaces into Chinese and Japanese text.
+    if(!embeddedProblem(normalized)&&(archiveName.test(normalized)||examDate.test(normalized)))return normalized
     if(codeQuery(request))return request
-    if(/(?:^|\s)cpe(?![a-z])/i.test(normalized)&&!embeddedProblem(normalized)){
-      const date=normalized.match(/\b(\d{4})[.年/\s-]+(\d{1,2})[.月/\s-]+(\d{1,2})(?!\d)/)
-      return date?'CPE '+date.slice(1).map(n=>n.padStart(2,'0')).join('/'):'CPE'
-    }
     if(/劇本殺|剧本杀|(?:情感|推理|恐怖|機制|机制)本排名|谋杀之谜|謀殺之謎|\blarp\b|murder mystery games?|マーダーミステリー|머더\s*미스터리|juegos de rol en vivo/i.test(normalized))return 'LARP'
-    const short=request!==normalized&&problemQuery(request)
-    const problem=short?.platform&&!short.title?short:problemQuery(normalized)
+    // Trailing intent words can otherwise restrict an exact title to a
+    // translation containing that word (e.g. 解法 in Japanese headings).
+    const problem=problemQuery(request)||problemQuery(normalized)
     if(problem){
       const {platform,id,title}=problem
       if(!platform)return normalized.startsWith('#')?'#'+id:id
       const separator=platform==='UVa'?' - ':'. '
-      raw=platform+' '+id+(title?separator+title:'')
+      return platform+' '+id+(title?separator+title:'')
     }
+    if(embeddedProblem(normalized))return normalized
     // Pagefind only applies word segmentation automatically on CJK pages
     // whose browser locale requests it. A reader may search in any language.
     if(!/^(zh|ja)(-|$)/i.test(current.lang)&&/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u.test(raw)&&typeof Intl.Segmenter==='function'){
@@ -178,6 +188,42 @@
       .catch(()=>null)
     return editions
   }
+  // Resolve navigation searches in the chosen language. Verify the actual
+  // indexed page before appending any parameters or suppressing other hits.
+  async function shortcut(index,language,query,route,filter=''){
+    const lang=language||current.key
+    const {results}=await index.search(query,{filters:{Language:lang}})
+    const hit=results[0]
+    if(!hit)return null
+    const fragment=await hit.data()
+    if(window.PH_I18N.original(fragment.url)!==route)return null
+    const target=new URL(fragment.url,location.origin)
+    if(filter){
+      target.searchParams.set('cp_q',filter)
+      target.hash='cpe-db'
+    }
+    const ids=await editionMap()
+    const data={...fragment,url:resultPath(target),sub_results:[]}
+    if(filter)data.meta={...fragment.meta,title:fragment.meta.title+' · '+filter}
+    return [{lang,id:ids?.[hit.id]?.[0]??hit.id,result:{...hit,data:async()=>data}}]
+  }
+  async function archiveFilter(term){
+    const input=term.replace(archiveName,' ').trim()
+    const date=input.match(examDate)
+    if(date){
+      const value=date.slice(1).map(n=>n.padStart(2,'0')).join('/')
+      const {$exams}=await dictionary()
+      if($exams?.length&&!$exams.includes(value))return null
+      // Only the archive receives the date and position, never the generic
+      // words that introduced them (e.g. "CPE past papers 2026/12/8").
+      return examPosition.test(input)?input:input.slice(date.index)
+    }
+    const request=input.replace(intent,'').trimEnd()
+    if(/^20\d{2}$/.test(request))return request
+    if(/^\d{3,5}(?:\s+(?:python(?:\s*3)?|py3?|java|c\+\+|cpp|c|파이썬))?$/i.test(request))return 'UVa '+request
+    if(examPosition.test(request))return request
+    return input&&(await lookup(input)).methods?.length?input:''
+  }
   async function rankedResults(index,term,language){
     const level=guideQuery(term)?.level
     if(level)return findLevel(index,level,language)
@@ -187,28 +233,38 @@
       const hit=await findLevel(index,chapter[1],language,term)
       if(hit.length)return hit
     }
-    const date=term.match(/^CPE (\d{4}\/\d{2}\/\d{2})$/)?.[1]
-    if(date){
-      const {$exams}=await dictionary()
-      if($exams?.length&&!$exams.includes(date))return []
+    if(cppIntro.test(term)){
+      const intro=await shortcut(index,language,'cin cout','/cpp-tutorial/C-input-and-output/')
+      if(intro)return intro
+    }
+    if(!embeddedProblem(term)&&(archiveName.test(term)||examDate.test(term))){
+      const filter=await archiveFilter(term)
+      if(filter===null)return []
+      const archive=await shortcut(index,language,'CPE','/cpp-tutorial/CPE-Collections/',filter)
+      if(archive)return archive
       term='CPE'
     }
     const code=codeQuery(term)
     const problem=code||problemQuery(term)||embeddedProblem(term)
     const exact=problem?(problem.platform?[problem.platform.toLowerCase()]:['uva','leetcode']):[]
-    const {methods:idsByMethod=[],titles=[]}=problem||term==='A = B Steam'||term==='CPE'||term==='LARP'?{}:await lookup(term)
+    const {methods:idsByMethod=[],titles=[]}=problem||term==='A = B Steam'||term==='CPE'||term==='LARP'?{}:await lookup(term.replace(intent,'').trimEnd())
     const facets=exact.map(platform=>platform+'-'+problem.id)
+    // A translated label after punctuation is a hint, not part of the ID.
+    // Keep the full-text check for a conflicting known title such as
+    // "UVa 100 - Maximum Sum" (Maximum Sum is UVa 108).
+    const named=problem?.title&&!code
+    const titleIds=named?(await lookup(problem.title)).titles||[]:[]
+    const translated=named&&!titleIds.length&&/[\p{Script=Han}\p{Script=Hangul}\p{Script=Hiragana}\p{Script=Katakana}]/u.test(problem.title)
+    const requireTitle=named&&!translated&&!titleIds.includes(facets[0])
     if(titles.length)facets.push({any:titles})
     if(idsByMethod.length)facets.push({any:idsByMethod.map(id=>'uva-'+id)})
-    // For full titles require a text match as before. A language suffix or
-    // algorithm alias needn't occur verbatim in the article. In all cases
-    // keep other Pagefind hits below the exact results.
+    // Keep other Pagefind hits below the exact results.
     facets.push(null)
     const query=async lang=>Promise.all(facets.map(key=>{
       const filters={}
       if(lang)filters.Language=lang
       if(key)filters.Problem=key
-      return index.search(key&&(!problem?.title||code)?null:term,{filters})
+      return index.search(key&&!requireTitle?null:term,{filters})
     }))
     function collect(groups,language,ids){
       const rows=new Map()
@@ -256,9 +312,9 @@
     return []
   }
   function resultPath(raw){
-    const {pathname,hash}=new URL(raw,location.origin)
+    const {pathname,search,hash}=new URL(raw,location.origin)
     // Each indexed hit has its own article URL and language badge.
-    return pathname+hash
+    return pathname+search+hash
   }
   const make=(tag,content,css)=>{
     const el=document.createElement(tag)
@@ -344,7 +400,7 @@
         if(id!==version)return
         const term=searchTerm(input.value.trim())
         status.textContent=results.length?text.count(results.length):
-          (embeddedProblem(term)||/^#\d+$/.test(term)?missing[current.key]:text.none)
+          (!problemQuery(term)?.title&&(embeddedProblem(term)||/^#\d+$/.test(term))?missing[current.key]:text.none)
         const cards=batch.map(render)
         list.append(...cards)
         shown+=cards.length

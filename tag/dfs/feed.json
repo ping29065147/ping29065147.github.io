@@ -37,9 +37,9 @@
                 "UVa",
                 "CPE",
                 "string",
-                "DFS",
                 "graph",
-                "BFS"
+                "BFS",
+                "DFS"
             ]
         },
         {
@@ -55,8 +55,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "DFS",
                 "sort",
+                "DFS",
                 "bitwise",
                 "recursion"
             ]
@@ -93,8 +93,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "DP",
                 "DFS",
+                "DP",
                 "array",
                 "recursion"
             ]
@@ -146,8 +146,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "DFS",
                 "sort",
+                "DFS",
                 "array"
             ]
         },

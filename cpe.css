@@ -82,7 +82,8 @@
 #cpe-db .cp-options .cp-once{display:flex;align-items:center;gap:.4rem;cursor:pointer;min-height:40px;color:var(--ink)}
 #cpe-db .cp-share{background:none;color:var(--rose);font-size:.8rem;border:none}
 #cpe-db .cp-copy:not([hidden]){display:block;width:100%;font-size:16px}
-#cpe-db .cp-note{font-size:.8rem;color:var(--soft)}
+#cpe-db .cp-note{font-size:.8rem;color:var(--soft);overflow-wrap:anywhere}
+#cpe-db .cp-note:not(:empty){padding:0 3.5% .6rem}
 #cpe-db .cp-repeat{font-size:.78rem;color:var(--soft)}
 #cpe-db .cp-pills{margin:.65rem 0}
 html:not([lang="zh-TW"]) #cpe-db .cp-topic {max-width:15rem;overflow-wrap:anywhere}
@@ -106,10 +107,12 @@ html:not([lang="zh-TW"]) #cpe-db .cp-topic {max-width:15rem;overflow-wrap:anywhe
 @container (max-width:460px) {
   #cpe-db .cp-range {display:block}
   #cpe-db .cp-range::before {content:none}
-  #cpe-db .cp-bar .cp-tools {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,auto);gap:0 .4rem}
-  #cpe-db .cp-tools label {max-width:min(8.2rem,100%);justify-self:end;margin-left:0}
-  #cpe-db .cp-tools select {max-width:100%}
-  #cpe-db .cp-share {justify-self:start;text-align:left;padding-inline:0}
-  #cpe-db .cp-reset {justify-self:end;padding-inline:0}
+  /* A native select's longest option must not squeeze the count or share button. */
+  #cpe-db .cp-bar .cp-tools {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 .4rem}
+  #cpe-db .cp-tools :is(strong,label) {grid-column:1/-1}
+  #cpe-db .cp-tools label {margin-left:0}
+  #cpe-db .cp-tools select {width:100%}
+  #cpe-db .cp-share {justify-self:end;padding-inline:0}
+  #cpe-db .cp-reset {justify-self:start;padding-inline:0}
   #cpe-db .cp-quick button {padding-inline:.35rem}
 }

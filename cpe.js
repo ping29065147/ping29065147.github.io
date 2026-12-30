@@ -1464,31 +1464,50 @@
   const position=n=>ui('第 {n} 題',n)
   // Include all labels so a shared query still matches after switching languages.
   const positionAliases=n=>variants('第 {n} 題').map(label=>label.replace('{n}',n))
+  const examLabel=r=>r.date+' · '+position(r.number)
+  const repeatLabels=variants('歷年考過 {n} 次').map(t=>t.split('{n}'))
   // Parse dates and position labels before splitting words, including labels
   // copied from another language's archive. Leave bare years and IDs alone.
   function archiveQuery(value){
-    let text=value.normalize('NFKC').trim().replace(/^CPE\s+/i,'')
-      .replace(/^(c\+\+|cpp|c|java|python(?:\s*3)?|py3?)\s+((?:uva\s*[-–—]?\s*#?|#)?\s*\d{1,6})$/i,'$2 $1')
+    let text=value.normalize('NFKC').trim().replace(/^CPE(?=\s|\d)\s*/i,'')
     let date='',number=0,panel=''
     text=text.replace(/\b(\d{4})\s*(?:[年./–—-]|\s)\s*(\d{1,2})\s*(?:[月./–—-]|\s)\s*(\d{1,2})(?!\d)日?/,(_,y,m,d)=>{
       date=y+'/'+m.padStart(2,'0')+'/'+d.padStart(2,'0')
       return ' '
     })
-    text=text.replace(/第\s*([1-7一二三四五六七])\s*[題题問]|\b(?:Q(?:uestion)?|P(?:roblem(?:a)?)?)\s*([1-7])\b|\b([1-7])\s*번(?:\s*문제)?/i,(_,cn,other,ko)=>{
+    // A copied exam label includes the middle dot. Its repeat badge is
+    // descriptive, not another search condition, even after changing locale.
+    if(date){
+      text=text.replace(/[·・]/g,' ').trim()
+      for(const [before,after] of repeatLabels){
+        const start=text.lastIndexOf(before)
+        if(start>=0&&text.endsWith(after)&&/^\d+$/.test(text.slice(start+before.length,text.length-after.length))){
+          text=text.slice(0,start).trim()
+          break
+        }
+      }
+    }
+    text=text.replace(/第\s*([1-7一二三四五六七])\s*[題题問]|\b(?:Q(?:uestion)?|P(?:roblem(?:a)?|regunta)?)\s*([1-7])\b|\b([1-7])\s*번(?:\s*문제)?/i,(_,cn,other,ko)=>{
       number=Number(cn||other||ko)||'一二三四五六七'.indexOf(cn)+1
       return ' '
     }).trim()
-    if(date&&!number&&/^[1-7]$/.test(text)){
-      number=Number(text)
-      text=''
+    if(date&&!number){
+      text=text.replace(/^#?([1-7])(?=\s|$)/,(_,n)=>{number=Number(n);return ''}).trim()
     }
-    // All CPE problems have the four solution tabs. Only interpret a
-    // language as a tab choice alongside a complete UVa ID.
-    const code=text.match(/^((?:uva\s*[-–—]?\s*#?|#)?\s*\d{1,6})\s+(c\+\+|c|cpp|java|python(?:\s*3)?|py3?)$/i)
-    if(code){
-      text=code[1]
-      const lang=code[2].toLowerCase()
-      panel=lang.startsWith('py')?'python':lang==='c++'?'cpp':lang
+    // Only consume intent words and language names when we can identify
+    // a particular exam slot or problem. Preserve free text such as "DP".
+    if((date&&number)||/\d/.test(text)){
+      const words=text.replace(/(\d)\.(py|cpp|java|c)$/i,'$1 $2')
+        .replace(/(?:解法|題解|题解|解答|解説|풀이|soluci[oó]n|solution)\s*$/i,'').trim()
+      const code=words.match(/(?:^|\s)(c\+\+|c|cpp|java|python(?:\s*3)?|py3?|파이썬)(?=\s|$)/i)
+      const rest=code?words.replace(code[0],' ').trim():words
+      if((date&&number&&!rest)||/^(?:uva\s*[-–—]?\s*#?|#)?\s*\d{1,6}$/i.test(rest)){
+        text=rest
+        if(code){
+          const lang=code[1].toLowerCase()
+          panel=lang.startsWith('py')||lang==='파이썬'?'python':lang==='c++'?'cpp':lang
+        }
+      }
     }
     return {date,number,panel,text}
   }
@@ -1520,7 +1539,7 @@
       const names=localizedTechniques(detail)
       const localized=techniqueColumn<0?detail:names.map(row=>row[techniqueColumn]).join(' · ')
       const display=key==='zh'?topic:[categoryName(category),localized].filter(Boolean).join(' · ')
-      records.push({date,number,id,title,path,topic:display,category,
+      records.push({date,number,id,title,titleKey:norm(title),path,topic:display,category,
         methods:methodTerms(detail,variants(categoryKey(category))[1]),
         search:norm([date,'UVa',id,title,topic,...labels,...variants(categoryKey(category)),...names.flat(),
           id==='798'?'Title Puzzle':''].join(' '))})
@@ -1696,7 +1715,7 @@
     const info=make('div','','cp-info')
     const title=make('a',r.title,'cp-name')
     title.href=r.path+(panel?'#solution-'+panel:'')
-    const meta=make('div',r.date+' · '+position(r.number),'cp-meta')
+    const meta=make('div',examLabel(r),'cp-meta')
     meta.prepend(make('span','UVa '+r.id,'cp-id'))
     const times=appearances.get(r.id)
     if(times>1)meta.append(make('span',ui('歷年考過 {n} 次',times),'cp-repeat'))
@@ -1720,13 +1739,18 @@
       abbreviation:word==='BIT'||/^(DP|BFS|DFS|LIS|LCS|MST|DSU|PQ|APSP|MITM|GCD|LCM|EGCD|KMP|RLE)$/i.test(word)
     }))
     const exact=text.match(/^(?:uva(?:\s*[-–—])?(?:\s*#)?|#)\s*(\d+)$/i)?.[1].replace(/^0+(?=\d)/,'')
+    const title=text.match(/^uva\s*[-–—]?\s*#?\s*(\d{1,6})(?:\s*[-–—:.]\s*|\s+)(.+)$/i)
+    const titleKey=norm(title?title[2]:text)
+    const titleId=title&&String(Number(title[1]))
     const exactPosition=exactPositions.get(norm(text))
-    const preferred=/^\d+$/.test(text)?text:null
+    const preferred=/^\d+$/.test(text)?text.replace(/^0+(?=\d)/,''):null
+    const isTitle=r=>r.titleKey===titleKey&&(!titleId||r.id===titleId)
     let matches=records.filter(r=>r.date.startsWith(year) && (!session.value||session.value===r.date)
       && (!date||date===r.date) && (!number||number===r.number)
       && (!selected.length||selected.includes(r.number))
       && (!kind.value||r.category===kind.value)
-      && (exact?r.id===exact:exactPosition?r.number===exactPosition:terms.every(({value,abbreviation})=>abbreviation&&r.methods
+      && (exact?r.id===exact:exactPosition?r.number===exactPosition:
+        r.id===preferred||isTitle(r)||terms.every(({value,abbreviation})=>abbreviation&&r.methods
         ? r.methods.includes(' '+value+' ')
         : r.search.includes(value)||r.methods?.includes(' '+value))))
     matches.sort((a,b)=>{
@@ -1735,6 +1759,7 @@
         if(a.id===preferred)return -1
         if(b.id===preferred)return 1
       }
+      if(isTitle(a)!==isTitle(b))return isTitle(a)?-1:1
       if(order.selectedIndex===2)return a.id-b.id||b.date.localeCompare(a.date)
       return (order.selectedIndex===1?1:-1)*a.date.localeCompare(b.date)||a.number-b.number
     })

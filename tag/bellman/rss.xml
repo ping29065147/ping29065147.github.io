@@ -14,25 +14,25 @@
         <category>UVa</category>
         <category>math</category>
         <category>CPE</category>
-        <category>DP</category>
-        <category>搜尋</category>
         <category>string</category>
-        <category>DFS</category>
-        <category>geometry</category>
         <category>sort</category>
         <category>graph</category>
         <category>BFS</category>
+        <category>搜尋</category>
         <category>prime</category>
         <category>Josephus</category>
         <category>simulation</category>
-        <category>bit manipulation</category>
+        <category>DFS</category>
+        <category>geometry</category>
         <category>greedy</category>
         <category>vector</category>
+        <category>DP</category>
         <category>array</category>
         <category>knapsack</category>
         <category>bitwise</category>
-        <category>enumeration</category>
+        <category>bit manipulation</category>
         <category>probability</category>
+        <category>enumeration</category>
         <category>stack</category>
         <category>queue</category>
         <category>gcd</category>
@@ -42,19 +42,19 @@
         <category>binary</category>
         <category>combinatorics</category>
         <category>map</category>
-        <category>Fibonacci</category>
         <category>Closest Pair</category>
         <category>DNC</category>
-        <category>big number</category>
-        <category>Coin Change</category>
+        <category>Fibonacci</category>
         <category>topological sort</category>
         <category>tree</category>
+        <category>big number</category>
+        <category>Coin Change</category>
+        <category>MST</category>
+        <category>Prim</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
         <category>permutation</category>
-        <category>MST</category>
-        <category>Prim</category>
         <category>game theory</category>
         <category>unordered set</category>
         <category>bellman</category>
@@ -63,39 +63,39 @@
         <category>LIS</category>
         <category>LDS</category>
         <category>union find</category>
-        <category>Minimum cost</category>
         <category>dijkstra</category>
         <category>priority queue</category>
+        <category>Minimum cost</category>
         <category>Kadane&#39;s Algorithm</category>
         <category>articulation point</category>
         <category>bridge</category>
         <category>merge sort</category>
         <category>set</category>
-        <category>bcc</category>
         <category>brute force</category>
-        <category>Convex Hull</category>
-        <category>Andrew&#39;s Monotone Chain</category>
+        <category>bcc</category>
         <category>combination</category>
         <category>kruskcal</category>
-        <category>scc</category>
+        <category>Convex Hull</category>
+        <category>Andrew&#39;s Monotone Chain</category>
         <category>unordered_map</category>
+        <category>scc</category>
         <category>list</category>
         <category>deque</category>
         <category>search</category>
-        <category>date</category>
         <category>segment tree</category>
+        <category>date</category>
         <category>LCM</category>
         <category>bitmask</category>
         <category>BIT</category>
         <category>A=B</category>
         <category>steam</category>
         <category>LeetCode</category>
+        <category>Gobang</category>
         <category>LARP</category>
         <category>Paper Reading</category>
+        <category>VR</category>
         <category>Information Security</category>
         <category>Big Data</category>
-        <category>Gobang</category>
-        <category>VR</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/UVa-10888-Warehouse/</guid>
             <title>UVa 10888 - Warehouse</title>
@@ -656,21 +656,21 @@
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10557-xyzzy&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10557-xyzzy&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/105/10557.pdf&#34;&gt;UVa 10557 – XYZZY&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;給一張有向圖，每個點都有能量變化(可能正可能負)，起點為100能量&lt;br /&gt;
-求起點是否能走到終點&lt;/p&gt;
+每進入一間房間就加上該房間的能量值。能量一旦降到 0 或以下就無法繼續。問能否全程保持正能量走到終點？&lt;/p&gt;
 &lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;INPUT:&lt;/strong&gt;&lt;br /&gt;
 每筆測資第一行有一個整數&lt;code&gt;n&lt;/code&gt;，代表有&lt;code&gt;n&lt;/code&gt;個點，若&lt;code&gt;n = -1&lt;/code&gt;結束程式&lt;br /&gt;
 接下來有&lt;code&gt;n&lt;/code&gt;行，依序為&lt;code&gt;1 ~ n&lt;/code&gt;個點的資訊，每行至少有兩個整數&lt;code&gt;val&lt;/code&gt;、&lt;code&gt;j&lt;/code&gt;&lt;/p&gt;
 &lt;ol&gt;
-&lt;li&gt;&lt;code&gt;val&lt;/code&gt;代表該點的能量消耗&lt;/li&gt;
+&lt;li&gt;進入該房間時的能量變化量為 &lt;code&gt;val&lt;/code&gt;。&lt;/li&gt;
 &lt;li&gt;&lt;code&gt;j&lt;/code&gt;代表接下來有&lt;code&gt;j&lt;/code&gt;個整數，該點連接到這些整數&lt;/li&gt;
 &lt;/ol&gt;
 &lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;OUTPUT:&lt;/strong&gt;&lt;br /&gt;
 從起點(&lt;code&gt;1&lt;/code&gt;)能走到終點(&lt;code&gt;n&lt;/code&gt;)輸出&lt;code&gt;winnable&lt;/code&gt;，否則輸出&lt;code&gt;hopeless&lt;/code&gt;&lt;/p&gt;
 &lt;h1 id=&#34;解題方法&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#解題方法&#34;&gt;#&lt;/a&gt; 解題方法&lt;/h1&gt;
-&lt;p&gt;因為題目為能量消耗，所以我們要找最大路徑&lt;br /&gt;
-當有正環發生時，若該點能走到終點，則能量無限，直接輸出&lt;code&gt;winnable&lt;/code&gt;&lt;br /&gt;
+&lt;p&gt;每個房間只記錄目前能帶到這裡的最高能量。移動後能量必須大於 0，才算走得到。&lt;br /&gt;
+如果能活著走完一個能量增加的環，就能重複繞圈累積能量。只要從這個環有路通到終點，就可以輸出 &lt;code&gt;winnable&lt;/code&gt;。&lt;br /&gt;
 透過&lt;code&gt;dfs&lt;/code&gt;從終點反向找，終點是否能走到該點&lt;/p&gt;
 &lt;p&gt;先建圖，同時建一個反向的圖方便&lt;code&gt;dfs&lt;/code&gt;&lt;br /&gt;
 接著以&lt;code&gt;bellman&lt;/code&gt;演算法找到最大路徑，之後判斷正環&lt;br /&gt;
