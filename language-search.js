@@ -134,6 +134,16 @@
     }
     return raw
   }
+  // Only pass a category to analytics. Keep the query inside the search UI.
+  function searchType(term){
+    if(guideQuery(term)||term==='A = B Steam')return 'guide'
+    if(term==='LARP')return 'larp'
+    if(cppIntro.test(term))return 'cpp'
+    if(!embeddedProblem(term)&&(archiveName.test(term)||examDate.test(term)))return 'archive'
+    if(codeQuery(term))return 'code'
+    if(problemQuery(term)||embeddedProblem(term))return 'problem'
+    return 'text'
+  }
   let editions,methods
   async function dictionary(){
     // These keys come from the CPE archive. Don't make every visitor load
@@ -390,6 +400,7 @@
     dialog.append(header,status,pane)
     document.body.append(dialog)
     let timer,version=0,results=[],shown=0
+    let started,resultType
     const modulePath='/pagefind/pagefind.js?v=1.6.0-1'
     let pagefind,moduleUrl=modulePath,resetIndex=false
     async function startIndex(){
@@ -420,9 +431,11 @@
       more.disabled=true
       try{
         if(!append){
+          const term=searchTerm(input.value.trim())
+          if(window.PH_SEARCH_METRICS)resultType=searchType(term)
           const index=await prepareIndex()
           if(id!==version)return
-          const rows=await rankedResults(index,searchTerm(input.value.trim()),filter.value)
+          const rows=await rankedResults(index,term,filter.value)
           if(id!==version)return
           results=rows
           shown=0
@@ -438,6 +451,7 @@
         shown+=cards.length
         more.hidden=shown>=results.length
         if(append)cards[0]?.querySelector('a')?.focus()
+        else if(dialog.open)window.PH_SEARCH_METRICS?.results(resultType,results.length,Date.now()-started)
       }catch(error){
         if(id!==version)return
         // An open tab can outlive a deployment. Only a missing hashed file
@@ -448,6 +462,7 @@
           more.hidden=true
         }
         status.textContent=text.failed
+        if(!append&&dialog.open)window.PH_SEARCH_METRICS?.results(resultType,null)
       }finally{
         if(id===version)more.disabled=false
       }
@@ -461,6 +476,7 @@
       status.textContent=''
       if(!input.value.trim())return
       status.textContent=text.loading
+      started=Date.now()
       timer=setTimeout(()=>load(id),180)
     }
     input.addEventListener('input',e=>{if(!e.isComposing)refresh()})
@@ -468,7 +484,15 @@
     filter.addEventListener('change',refresh)
     more.addEventListener('click',()=>load(version,true))
     close.addEventListener('click',()=>dialog.close())
-    list.addEventListener('click',e=>{if(e.target.closest('a'))dialog.close()})
+    list.addEventListener('click',e=>{
+      const link=e.target.closest('a')
+      if(!link)return
+      if(!e.defaultPrevented&&window.PH_SEARCH_METRICS){
+        const rank=Array.prototype.indexOf.call(list.children,link.closest('li'))+1
+        if(rank)window.PH_SEARCH_METRICS.select(resultType,rank)
+      }
+      dialog.close()
+    })
     dialog.addEventListener('click',e=>{
       if(e.target!==dialog)return
       const box=dialog.getBoundingClientRect()

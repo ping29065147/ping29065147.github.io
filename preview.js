@@ -160,6 +160,99 @@ if(trigger){
       window.gtag('event',name,params)
     }
   }
+  // These aggregate events must not inherit the current article or referrer
+  // from the release tag. The local panel shows only the custom dimensions.
+  function aggregate(name,params){
+    try{
+      send(name,debug?params:{...params,page_location:'https://www.pinghenotes.com',page_title:'',page_referrer:''})
+    }catch{} // An unavailable analytics client must never break the UI.
+  }
+  const searchTypes=new Set(['problem','code','archive','cpp','guide','larp','text'])
+  window.PH_SEARCH_METRICS={
+    results(type,count,ms){
+      if(!searchTypes.has(type))return
+      const failed=count===null
+      if(!failed&&(!Number.isSafeInteger(count)||count<0||!Number.isFinite(ms)))return
+      aggregate('site_search_results',{
+        search_type:type,
+        result_count:failed?'error':!count?'zero':count===1?'one':count<=5?'2_5':count<=20?'6_20':'21_plus',
+        first_wait:failed?'unavailable':ms<500?'under_500ms':ms<1000?'500_999ms':ms<2000?'1000_1999ms':'2s_plus'
+      })
+    },
+    select(type,rank){
+      if(!searchTypes.has(type)||!Number.isSafeInteger(rank)||rank<1)return
+      aggregate('site_search_select',{
+        search_type:type,
+        result_position:rank===1?'first':rank<=3?'2_3':rank<=5?'4_5':rank<=10?'6_10':'11_plus'
+      })
+    }
+  }
+  function languageMetrics(site){
+    const key='ping-language-handoff'
+    const known=new Set(['zh','zh-cn','en','ja','ko','es'])
+    const current=site.current.key
+    if(!known.has(current))return
+    const seconds=()=>Math.floor(Date.now()/1000)
+    const article=document.querySelector('article[data-pagefind-body]')
+    const original=site.original(location.pathname)
+    document.addEventListener('click',event=>{
+      if(event.defaultPrevented||event.button||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return
+      const link=event.target.closest('.ph-language a[data-locale]')
+      const to=link?.dataset.locale
+      if(!known.has(to)||current===to||link.origin!==location.origin||link.target||link.hasAttribute('download'))return
+      if(link.pathname!==site.localize(original,to))return
+      let followup=article?'unavailable':'listing'
+      if(article)try{
+        // Never store the article, a query or a visitor identifier.
+        sessionStorage.setItem(key,JSON.stringify([current,to,seconds()]))
+        followup='article'
+      }catch{}
+      aggregate('language_switch',{from_locale:current,to_locale:to,followup})
+    })
+    // Consume on the very next page, even if validation fails. Compare the
+    // same-origin referring article locally, never in storage or event data.
+    let from,to,at
+    try{
+      const pending=sessionStorage.getItem(key)
+      if(!pending)return
+      sessionStorage.removeItem(key)
+      ;[from,to,at]=JSON.parse(pending)
+      const age=seconds()-at
+      if(!known.has(from)||from===current||to!==current||!Number.isSafeInteger(at)||age<0||age>30)return
+      if(!article||!window.IntersectionObserver||!document.referrer)return
+      const ref=new URL(document.referrer)
+      if(ref.origin!==location.origin||ref.pathname!==site.localize(original,from))return
+    }catch{return}
+    // One continuous ten-second view in the first two minutes. Time spent
+    // hidden or away from the article cannot qualify as continued reading.
+    let visible=false,timer,done=false
+    const observer=new IntersectionObserver(entries=>{
+      visible=entries[entries.length-1].isIntersecting
+      update()
+    })
+    const expiry=setTimeout(stop,120000)
+    function stop(){
+      done=true
+      clearTimeout(timer)
+      clearTimeout(expiry)
+      observer.disconnect()
+      document.removeEventListener('visibilitychange',update)
+      window.removeEventListener('pagehide',stop)
+    }
+    function update(){
+      clearTimeout(timer)
+      if(done||!visible||document.visibilityState!=='visible')return
+      timer=setTimeout(()=>{
+        if(done||!visible||document.visibilityState!=='visible')return
+        stop()
+        aggregate('language_read',{from_locale:from,to_locale:to})
+      },10000)
+    }
+    observer.observe(article)
+    document.addEventListener('visibilitychange',update)
+    window.addEventListener('pagehide',stop)
+  }
+  if(window.PH_I18N)languageMetrics(window.PH_I18N)
   function problem(path){
     const source=window.PH_I18N?.original(path) || path.replace(/^\/en\//,'/')
     return source.match(/^\/uva-(\d+)-/i)?.[1] || source.match(/^\/leetcode\/(LeetCode-\d+)-/i)?.[1]
