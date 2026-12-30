@@ -18,6 +18,8 @@
 #cpe-db .cp-title {font-size:1.16rem;font-weight:700;letter-spacing:.04em}
 #cpe-db svg {fill:none;stroke:var(--rose);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 #cpe-db :is(.cp-sub,.cp-meta) {color:var(--soft);font-size:.8rem;margin-top:.3rem}
+#cpe-db .cp-range {white-space:nowrap}
+#cpe-db .cp-range::before {content:" · "}
 #cpe-db .cp-bar {padding:1rem 3.5% 0}
 #cpe-db .cp-search {display:block;position:relative}
 #cpe-db .cp-search svg {position:absolute;left:.85rem;top:50%;transform:translateY(-50%)}
@@ -38,7 +40,8 @@
 #cpe-db .cp-reset {font-size:.8rem;border:none;color:var(--soft);text-decoration:underline;text-underline-offset:3px}
 #cpe-db .cp-tools label {margin-left:auto}
 #cpe-db .cp-tools select {width:auto;font-size:.8rem;border-color:transparent;background:var(--grey-2)}
-#cpe-db .cp-results {border-block:1px solid var(--edge)}
+#cpe-db .cp-results {border-block:1px solid var(--edge);scroll-margin-top:5rem}
+#cpe-db :is(.cp-quick,.cp-selected) {display:none}
 #cpe-db .cp-row {display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:.9rem;padding:.85rem 3.5%}
 #cpe-db .cp-row+.cp-row {border-top:1px solid var(--edge)}
 #cpe-db .cp-row:hover {background:var(--tint)}
@@ -85,8 +88,26 @@ html[lang=en] #cpe-db .cp-topic {max-width:15rem;overflow-wrap:anywhere}
 @container (max-width:410px) {
   html[lang=en] #cpe-db .cp-fields {grid-template-columns:minmax(0,1fr)}
 }
-@container(max-width:460px){
- #cpe-db .cp-tools label{margin-left:0}
- #cpe-db .cp-tools button{min-height:42px;padding:.4rem}
- #cpe-db .cp-positions label{min-height:42px}
+@container (max-width:600px) {
+  #cpe-db .cp-quick {display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.6rem}
+  #cpe-db .cp-quick button {display:flex;align-items:center;justify-content:center;gap:.45rem;flex:1 0 auto;font-size:.84rem}
+  #cpe-db .cp-toggle::after {content:"";width:.45rem;height:.45rem;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:translateY(-2px) rotate(45deg)}
+  #cpe-db .cp-toggle[aria-expanded=true]::after {transform:translateY(2px) rotate(225deg)}
+  #cpe-db .cp-jump, #cpe-db .cp-toggle[aria-expanded=true] {color:var(--rose);border-color:var(--rose);background:var(--tint)}
+  #cpe-db .cp-selected:not([hidden]) {display:block;margin-top:.5rem;font-size:.8rem;overflow-wrap:anywhere;color:var(--soft)}
+  #cpe-db .cp-quick:has([aria-expanded=false]) ~ #cp-advanced {display:none}
+  #cpe-db .cp-tools {padding:.25rem 0 .45rem;justify-content:space-between}
+  #cpe-db .cp-tools strong {font-size:.83rem;min-width:0;overflow-wrap:anywhere}
+  #cpe-db .cp-tools label {min-width:0;max-width:100%}
+  #cpe-db :is(.cp-pills button,.cp-quick button,.cp-tools button,.cp-tools select,.cp-positions label,.cp-link) {min-height:44px;padding:.4rem}
+  #cpe-db .cp-link {display:inline-flex;align-items:center}
+}
+@container (max-width:460px) {
+  #cpe-db .cp-range {display:block}
+  #cpe-db .cp-range::before {content:none}
+  #cpe-db .cp-bar .cp-tools {display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 .4rem}
+  #cpe-db .cp-tools label {max-width:8.2rem;justify-self:end}
+  #cpe-db .cp-share {justify-self:start;text-align:left;padding-inline:0}
+  #cpe-db .cp-reset {justify-self:end;padding-inline:0}
+  #cpe-db .cp-quick button {padding-inline:.35rem}
 }

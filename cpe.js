@@ -370,7 +370,460 @@
     11498:'數學 座標判斷', 10189:'模擬 踩地雷九宮格'
   }
 
-  const norm = text => text.normalize('NFKC').toLowerCase().replace(/[\s_./-]+/g,'')
+  const norm = text => text.normalize('NFKC').toLowerCase().replace(/[\s_./–—’'-]+/g,'')
+  // Translate whole techniques by problem, so phrases such as 第 k 小 and
+  // their existing Chinese keywords need not be split or guessed at runtime.
+  const methods = {
+    100:'3n+1 · Collatz cycle length',
+    105:'Skyline · range maximum · breakpoints',
+    108:'Maximum submatrix sum · Kadane’s algorithm',
+    111:'Rank mapping · longest increasing subsequence (LIS)',
+    118:'Headings and coordinates',
+    122:'Binary tree · level-order traversal (BFS) · string parsing',
+    141:'Board rotations · sets · repeated states',
+    145:'Time conversion · midnight rollover · call charges',
+    147:'Coin change · counting combinations · unbounded knapsack',
+    151:'Josephus problem · recursion',
+    160:'Primes in factorials · Legendre’s formula',
+    165:'DFS · backtracking',
+    166:'Coin change · bounded knapsack · unbounded knapsack',
+    240:'Multiway Huffman coding',
+    242:'Unbounded knapsack · consecutive postage values',
+    245:'Decompression · linked list · move to front',
+    255:'Chessboard coordinates · boundary checks',
+    256:'Perfect squares · digit splitting · zero padding',
+    263:'Digit chains · sorting · sets',
+    264:'Diagonal enumeration · fractions',
+    272:'Quotation marks · alternating states',
+    288:'Big integers · expression parsing · fast exponentiation · operator precedence',
+    294:'Prime factorization · divisor count · sieve of Eratosthenes',
+    297:'Quadtrees · preorder traversal · image merging',
+    299:'Inversions · adjacent swaps · bubble sort',
+    300:'Calendar conversion · cycles · modular arithmetic',
+    302:'Eulerian circuit · Hierholzer’s algorithm · lexicographic order',
+    315:'DFS · articulation points',
+    337:'Terminal commands · cursor movement · insert and overwrite',
+    340:'Digit frequencies · guessing game',
+    357:'Coin change · counting combinations',
+    374:'Binary exponentiation · modular arithmetic',
+    378:'Line intersections · cross product · parallel and coincident lines',
+    380:'Call forwarding · cycle detection · time intervals',
+    382:'Sum of proper divisors · perfect numbers',
+    389:'Base conversion',
+    392:'Polynomial formatting',
+    397:'Expression evaluation · operator precedence',
+    401:'Palindromes · mirror images · character mapping',
+    406:'Prime sieve · middle interval',
+    409:'Case-insensitive whole-word matching',
+    417:'Combinations · lexicographic rank',
+    437:'Memoized search · block stacking',
+    439:'Knight moves · BFS · shortest path',
+    441:'DFS · combinations',
+    442:'Stack · parentheses · matrix multiplication',
+    455:'Minimum period · repeated substrings',
+    458:'Character shifts',
+    476:'Point in rectangle · boundary checks',
+    482:'Index permutation · output formatting',
+    483:'Word reversal',
+    488:'Nested loops · pattern formatting',
+    490:'Clockwise rotation · 2D array · space padding',
+    494:'Word count · state tracking',
+    495:'Fibonacci numbers · big integer addition · precomputation',
+    496:'Sets · intersections · subsets',
+    499:'Letter frequencies · case sensitivity',
+    501:'Fenwick tree (BIT) · coordinate compression · kth smallest',
+    512:'Spreadsheet updates · coordinate tracking',
+    514:'Stack · train rearrangement',
+    516:'Prime factorization · prime powers',
+    532:'3D maze · BFS · shortest path',
+    534:'Minimax path · Dijkstra’s algorithm',
+    536:'Binary tree · preorder, inorder and postorder · DFS',
+    540:'Team queues',
+    541:'Matrix parity checks',
+    543:'Prime sieve · Goldbach’s conjecture',
+    544:'Widest path · Dijkstra’s algorithm',
+    572:'DFS · 8-way connected components',
+    573:'Climbing simulation · integer arithmetic',
+    579:'Angle between clock hands',
+    580:'Counting arrangements · runs of three',
+    591:'Average · minimum moves',
+    612:'Inversion count · stable sort',
+    615:'DFS · tree recognition',
+    630:'Anagrams · sorting letters',
+    657:'DFS · connected components · counting pips',
+    665:'Balance scales · counterfeit coin',
+    673:'Stack · matching brackets',
+    674:'Coin change · unbounded knapsack',
+    679:'Complete binary tree · parity',
+    686:'Goldbach’s conjecture · sieve of Eratosthenes',
+    696:'Knight placement · case analysis',
+    706:'Seven-segment display · ASCII art',
+    709:'Text justification · space distribution',
+    714:'Binary search on the answer · greedy partitioning',
+    719:'Lexicographically smallest rotation · two pointers',
+    722:'Lake size · BFS · connected components',
+    725:'Distinct digits',
+    737:'Cube intersection · volume',
+    748:'High-precision decimal exponentiation',
+    753:'Maximum bipartite matching · BFS · DFS · augmenting paths',
+    798:'DFS · backtracking · rectangular tiling',
+    815:'Sorting · water levels · volume and percentages',
+    820:'Maximum flow · Ford–Fulkerson',
+    821:'All-pairs shortest paths · Floyd–Warshall',
+    828:'Letter shifts · format validation',
+    834:'Continued fractions · Euclidean algorithm',
+    846:'Square roots · minimum steps',
+    855:'Median · Manhattan distance · sorting',
+    865:'Character mapping · line-by-line substitution',
+    907:'Minimize the maximum · binary search · greedy partitioning',
+    913:'Sum of odd numbers · arithmetic progression',
+    929:'Shortest path · Dijkstra’s algorithm',
+    941:'Permutations · factorials · lexicographic rank',
+    948:'Fibonacci representation · base conversion',
+    967:'Circular primes · sieve of Eratosthenes · prefix sums',
+    993:'Factorization · product of digits',
+    1056:'All-pairs shortest paths · Floyd–Warshall · graph diameter',
+    1062:'Container stacking · longest increasing subsequence (LIS)',
+    1101:'Greedy enumeration · base representation · lexicographic order',
+    1118:'Stirling numbers of the second kind · bitwise parity',
+    1193:'Interval stabbing · sorting · geometry',
+    1200:'Linear equation parsing · floor division',
+    1203:'Priority queue scheduling',
+    1207:'Levenshtein edit distance',
+    1208:'Minimum spanning tree (MST) · Kruskal · union-find',
+    1210:'Consecutive prime sums · sieve of Eratosthenes',
+    1225:'Digit frequencies · remainders',
+    1234:'Maximum spanning forest · Kruskal · union-find',
+    1237:'Linear search · interval containment',
+    1260:'Pair counting · nested loops',
+    1262:'Set intersection · lexicographic order · mixed radix',
+    1292:'Tree DP · minimum vertex cover',
+    1316:'Deadline scheduling · min-heap priority queue',
+    1366:'Prefix sums · grid paths',
+    1368:'Column frequencies · lexicographic order',
+    1371:'Edit distance · binary search · approximate periods',
+    1513:'Fenwick tree (BIT) · prefix sums · move to front',
+    1583:'Digit sum · search bounds',
+    1585:'Scoring consecutive answers',
+    1587:'Cuboids · pairing faces',
+    1594:'Circular array · absolute differences',
+    1632:'Interval DP · time limits · rolling array',
+    1640:'Digit counts · prefix sums · leading zeros',
+    1644:'Prime gaps · sieve of Eratosthenes',
+    1650:'Permutation ranks · prefix sums · increasing and decreasing runs',
+    1657:'Logical deduction · candidate pairs · sum and product',
+    1660:'Vertex connectivity · node splitting · max flow / min cut · Edmonds–Karp',
+    1714:'Virtual keyboard · BFS · minimum keystrokes',
+    1730:'Divisor sums · quotient grouping · LCM · arithmetic series',
+    1746:'Two pointers',
+    10004:'Bipartite graph · two-coloring · BFS',
+    10008:'Letter frequencies · sorting',
+    10010:'Eight-direction word search',
+    10012:'Circle tangency · DFS · permutations · pruning',
+    10015:'Josephus recurrence · prime sieve',
+    10018:'Palindromes · reversing digits',
+    10019:'Base conversion · binary and hexadecimal · bit count',
+    10020:'Interval covering · sorting segments',
+    10025:'Arithmetic series · parity · minimum number of terms',
+    10026:'Job scheduling · sorting · exchange argument',
+    10032:'Team partitioning · knapsack · bit operations',
+    10035:'Long addition · counting carries',
+    10036:'Divisibility · remainders · choosing signs',
+    10038:'Absolute differences · marking seen values',
+    10041:'Median · minimum sum of distances',
+    10042:'Prime factorization · digit sums · Smith numbers',
+    10050:'Marking strike days',
+    10056:'Probability · geometric series',
+    10062:'ASCII character frequencies · frequency sort',
+    10066:'Longest common subsequence (LCS)',
+    10071:'Displacement · constant acceleration',
+    10074:'Monotonic stack · histogram · largest rectangle of zeros',
+    10079:'Pizza cuts · arithmetic series',
+    10082:'Keyboard shifts · character mapping',
+    10085:'8-puzzle · BFS · state search · path reconstruction',
+    10090:'Extended Euclidean algorithm · linear Diophantine equation · minimum cost',
+    10093:'Base conversion · digit sums · divisibility',
+    10099:'Widest path · Floyd–Warshall',
+    10101:'Large number formatting · number names',
+    10104:'Extended Euclidean algorithm · greatest common divisor (GCD)',
+    10106:'Big integers · long multiplication',
+    10107:'Running median · insertion sort',
+    10110:'Perfect squares · divisor count',
+    10125:'Pair sums · sorting · binary search',
+    10130:'0/1 knapsack · multiple queries',
+    10137:'Expense sharing · averages · rounding',
+    10142:'Ranked ballots · elimination rounds · vote counts',
+    10150:'Word ladder · BFS · shortest path',
+    10154:'Sorting · stacking by weight and strength',
+    10161:'Grid coordinates · perfect squares',
+    10162:'Last digit of powers · cycles · prefix sums',
+    10170:'Arithmetic series · cumulative days · binary search',
+    10176:'Large binary integers · modular arithmetic',
+    10177:'Combinatorics · counting squares, rectangles and hypercubes',
+    10188:'Comparing program output',
+    10189:'Minesweeper · neighboring cells',
+    10190:'Repeated division · powers',
+    10191:'Time conversion · intervals · longest gap',
+    10193:'Binary strings · greatest common divisor (GCD)',
+    10200:'Primality testing · prefix sums · percentage rounding',
+    10221:'Arc and chord lengths · angle conversion',
+    10222:'Keyboard shifts · character mapping',
+    10226:'Map · species frequencies',
+    10229:'Fibonacci numbers · fast doubling · modular arithmetic',
+    10235:'Primality testing · reversed digits · trial division',
+    10242:'Parallelograms · vectors · coordinates',
+    10252:'Letter frequencies',
+    10254:'Four-peg Tower of Hanoi · big integers · differences',
+    10267:'Flood fill · DFS',
+    10268:'Polynomial derivative · Horner’s method',
+    10273:'Periodic sequences · least common multiple (LCM)',
+    10296:'Chinese postman problem · Eulerian circuit · Floyd–Warshall · bitmask DP',
+    10308:'Tree diameter · BFS · farthest vertex',
+    10309:'First-row enumeration · bit operations · XOR',
+    10326:'Polynomial expansion',
+    10327:'Inversions · adjacent swaps',
+    10336:'BFS · connected components · sorting',
+    10344:'DFS · permutations · backtracking · operators',
+    10355:'Segment–sphere intersection · dot product',
+    10364:'DFS · backtracking · pruning · bitmask',
+    10365:'Factors · cuboid surface area',
+    10369:'Minimum spanning tree (MST) · Prim · distances',
+    10377:'Maze navigation · directions and coordinates',
+    10382:'Interval covering · geometry · sorting',
+    10397:'Minimum spanning tree (MST) · Prim',
+    10404:'Game theory · winning and losing positions',
+    10405:'Longest common subsequence (LCS)',
+    10407:'Congruences · GCD of differences',
+    10409:'Die orientation · opposite faces',
+    10415:'Tracking key presses',
+    10420:'Map · counts by country · lexicographic order',
+    10436:'Shortest path · Floyd–Warshall · path reconstruction',
+    10443:'Grid simulation · simultaneous updates',
+    10465:'Unbounded knapsack',
+    10474:'Sorting · binary search · lower bound',
+    10487:'Two pointers · closest pair sum',
+    10530:'Guessing game · interval bounds',
+    10533:'Prime sieve · digit sums · prefix sums',
+    10534:'Bidirectional longest increasing subsequence (LIS)',
+    10539:'Prime powers · sieve · binary search',
+    10550:'Dial rotation · modular arithmetic',
+    10579:'Fibonacci numbers · big integer addition',
+    10583:'Union-find · connected components',
+    10591:'Sum of squared digits · cycle detection',
+    10603:'Shortest path · Dijkstra · priority queue · water jugs',
+    10617:'Interval DP · palindromic subsequences · inclusion-exclusion',
+    10626:'Coin change · memoization · state compression',
+    10633:'Quotient and remainder · last digit',
+    10635:'Longest common subsequence (LCS) via LIS · binary search',
+    10642:'Diagonal coordinates',
+    10664:'0/1 knapsack · subset sum · equal partition',
+    10665:'Lexicographic order · greedy counting',
+    10666:'Bit operations · tournament rankings · lowbit',
+    10672:'Tree · topological sort · moving marbles',
+    10684:'Maximum subarray sum · Kadane’s algorithm',
+    10690:'0/1 knapsack · subset sum with negatives · bitset',
+    10696:'Recurrence patterns',
+    10700:'Expression extrema · addition and multiplication',
+    10712:'Digit DP · substring matching · KMP',
+    10718:'Bitwise OR · masks · upper and lower bounds',
+    10721:'Counting combinations',
+    10740:'Kth shortest path · Dijkstra · priority queue',
+    10763:'Matching exchange pairs',
+    10783:'Sum of odd numbers in a range',
+    10789:'ASCII character frequencies · primality testing',
+    10800:'ASCII art',
+    10810:'Merge sort · inversion count · adjacent swaps',
+    10813:'Bingo · 2D array · line detection',
+    10815:'Word tokenization · set deduplication',
+    10856:'Prime factor counts in factorials · sieve · prefix sums · binary search',
+    10858:'DFS · factorization · lexicographic order',
+    10878:'Binary ASCII decoding',
+    10903:'Rock-paper-scissors · win ratio',
+    10905:'Custom sort · string concatenation · largest number',
+    10908:'Matrix · expanding squares from the center',
+    10921:'Telephone keypad mapping',
+    10922:'Digit sum · divisibility by 9',
+    10929:'Alternating sum · divisibility by 11',
+    10931:'Binary representation · bit count',
+    10935:'Queue · discarding cards',
+    10954:'Optimal merge · priority queue',
+    10994:'Last nonzero digit · prefix sums',
+    11000:'Population recurrence',
+    11001:'Optimal necklace length · disc count',
+    11003:'Box stacking · load limits · knapsack',
+    11005:'Base conversion · remainders · minimum cost',
+    11030:'Point in polygon · ray casting · cross product',
+    11039:'Alternating signs · sorting',
+    11040:'Triangular array · brick sums',
+    11054:'Prefix sums · minimum transport cost',
+    11063:'Pair sums · duplicate detection',
+    11067:'Counting shortest paths around obstacles',
+    11078:'Prefix maximum',
+    11085:'Eight queens · DFS · backtracking · minimum moves',
+    11094:'DFS · connected components · wraparound map',
+    11121:'Base conversion · negabinary · remainders',
+    11150:'Bottle exchange · greedy choice',
+    11157:'Round trip · minimizing the longest jump',
+    11175:'Directed graph · adjacency matrix · sets',
+    11192:'Reversing groups',
+    11219:'Comparing dates · age calculation',
+    11220:'Word splitting · indexing',
+    11233:'Pluralization · suffix rules · map',
+    11240:'Alternating subsequence · turning points',
+    11258:'String partitioning · leading zeros · maximum sum',
+    11264:'Coin selection · making change',
+    11284:'Bitmask DP · shortest paths · Floyd–Warshall',
+    11286:'Counting combinations · map',
+    11321:'Custom comparator · remainders',
+    11332:'Digit sums · digital root',
+    11336:'BFS · comparing road network connectivity',
+    11344:'Large integer remainders · LCM · divisibility',
+    11349:'Matrix · central symmetry',
+    11360:'Matrix operations',
+    11364:'Minimum and maximum · travel distance',
+    11389:'Sorted pairing · minimum overtime cost',
+    11401:'Counting triangles · triangle inequality · prefix sums',
+    11417:'Greatest common divisor (GCD) · prefix sums',
+    11455:'Quadrilateral classification · sorting',
+    11456:'Train arrangement · longest increasing subsequence (LIS)',
+    11461:'Counting perfect squares · square roots',
+    11472:'Bitmask DP · adjacent digits differing by one',
+    11475:'KMP · prefix function · longest palindromic suffix',
+    11481:'Inclusion-exclusion · permutations · fixed points · derangements',
+    11489:'Digit sum game',
+    11495:'Merge sort · inversion count',
+    11498:'Coordinate comparison',
+    11518:'Multi-source BFS · directed graph',
+    11526:'Integer division · lattice points · square roots · symmetry',
+    11536:'Sliding window',
+    11538:'Counting queen attacks · diagonals',
+    11541:'Run-length encoding (RLE)',
+    11576:'Prefix and suffix overlap',
+    11584:'Palindrome partitioning · center expansion',
+    11624:'Multi-source BFS · shortest path · fire escape',
+    11633:'Meal portion sizes',
+    11634:'Middle-square method · cycle detection',
+    11636:'Doubling · minimum paste operations',
+    11639:'Area of rectangle intersection',
+    11659:'Bitmask enumeration',
+    11677:'Time conversion · midnight rollover',
+    11678:'Set difference · deduplication',
+    11689:'Bottle exchange',
+    11713:'Vowels · character comparison',
+    11728:'Divisor sums · lookup table',
+    11730:'BFS · prime factors · sieve',
+    11743:'Luhn check digit · digit sum',
+    11747:'Kruskal · union-find',
+    11764:'Comparing adjacent heights',
+    11792:'BFS · shortest paths',
+    11806:'Inclusion-exclusion · combinations · bitmask enumeration',
+    11824:'Sorting prices · multiplication overflow',
+    11908:'Weighted interval scheduling',
+    11917:'Map · string lookup',
+    11934:'Quadratic polynomial · divisibility',
+    11942:'Monotonicity · increasing and decreasing order',
+    11956:'Circular array · hexadecimal output',
+    11957:'Counting paths on a checkerboard',
+    11960:'Prime factorization · divisor count',
+    11987:'Union-find · moving elements · virtual nodes',
+    11995:'Simulating a stack, queue and priority queue',
+    12015:'Maximum value · tied rankings',
+    12019:'Calendar dates · days of the week',
+    12041:'Binary Fibonacci strings · divide and conquer · substrings',
+    12063:'Binary digit DP · remainders',
+    12096:'Set stack · union and intersection',
+    12149:'Counting squares · sum of squares',
+    12195:'Musical notes · measure lengths · fractions',
+    12208:'Binary bit counts · prefix sums · cycles',
+    12218:'DFS · permutations · primes',
+    12223:'Tree DP · rerooting · sum of weighted distances',
+    12250:'Language identification · lookup table',
+    12319:'All-pairs shortest paths · Floyd–Warshall',
+    12335:'Lexicographic order · permutations · factorials',
+    12382:'Maximum flow · minimum cut · sorting · prefix sums',
+    12385:'Interval scheduling · earliest finish · repeated values',
+    12428:'Maximum number of bridges · complete graphs',
+    12439:'Leap years · date ranges',
+    12442:'DFS · counting reachable vertices',
+    12455:'0/1 knapsack · subset sum',
+    12503:'Robot instructions · array lookup',
+    12532:'Segment tree · point updates · range product signs',
+    12546:'Least common multiple (LCM) · prime factorization · rule of product',
+    12592:'Map · full-line string lookup',
+    12602:'Base conversion · base 26',
+    12627:'Divide and conquer · counting',
+    12650:'Marking values · finding missing numbers',
+    12654:'Circular intervals · two pointers',
+    12694:'Activity selection · interval scheduling',
+    12797:'BFS · bitmask enumeration · shortest path · letter case',
+    12820:'Letter frequencies · duplicate detection',
+    12869:'Trailing zeros in factorials · range counting',
+    12882:'Sorting segments · merging intervals · union-find · connected components',
+    12908:'Arithmetic series · cumulative sums',
+    12911:'Meet in the middle · subset sum · two pointers',
+    12918:'Arithmetic series · worst-case analysis',
+    12959:'Round scores · tie detection',
+    12970:'Reducing fractions · cross multiplication · GCD',
+    13055:'Stack · dream tracking',
+    13171:'Counting paint colors',
+    13185:'Proper divisors · perfect, deficient and abundant numbers',
+    13190:'Priority queue · min-heap scheduling',
+    13204:'Combinatorics · factorials · absolute differences · median',
+    13211:'Shortest paths · Floyd–Warshall · reverse vertex insertion',
+    13242:'Contiguous ranges · weighted averages',
+    13257:'Subsequence enumeration · deduplication'
+  }
+  // Expand only relevant techniques. Keep search synonyms out of the badges.
+  const aliases = [
+    [/\bBFS\b/, 'breadth-first search breadth first search 廣度優先搜尋 廣度優先搜索 廣搜'],
+    [/\bDFS\b/, 'depth-first search depth first search 深度優先搜尋 深度優先搜索 深搜'],
+    [/\bDP\b|dynamic programming/i, 'DP dynamic programming 動態規劃 動規'],
+    [/\bLCS\b/, 'longest common subsequence 最長共同子序列 最長公共子序列'],
+    [/\bLIS\b/, 'longest increasing subsequence 最長遞增子序列 最長上升子序列'],
+    [/\bMST\b/, 'minimum spanning tree 最小生成樹 最小展開樹'],
+    [/union-find/i, 'disjoint set union DSU union find 並查集 聯集查找 不相交集合'],
+    [/Fenwick/, 'binary indexed tree BIT Fenwick tree 樹狀陣列 順序統計'],
+    [/priority queue/i, 'priority_queue priority queue PQ 優先佇列 優先隊列'],
+    [/min-heap/i, 'min heap minimum heap 最小堆積'],
+    [/maximum flow|max flow/i, 'max flow maximum flow network flow 最大流 網路流'],
+    [/minimum cut|min cut/i, 'minimum cut min cut 最小割'],
+    [/Floyd/, 'Floyd Warshall APSP all pairs shortest paths 全點對最短路徑'],
+    [/Dijkstra/, 'shortest path 最短路徑'],
+    [/widest path/i, 'maximum bottleneck path 最大瓶頸路徑'],
+    [/connected components/i, '連通分量 連通塊 連通區塊'],
+    [/articulation point/i, 'cut vertex 割點'],
+    [/bitmask/i, 'bit mask state compression 位元遮罩 狀態壓縮'],
+    [/unbounded knapsack/i, 'complete knapsack unlimited knapsack 完全背包 無限背包'],
+    [/\bbounded knapsack/i, 'limited knapsack multiple knapsack 有限背包 多重背包'],
+    [/0\/1 knapsack/, 'zero one knapsack 0-1 knapsack 01背包'],
+    [/coin change/i, 'making change change counting 找零 零錢兌換'],
+    [/extended Euclidean/i, 'extended Euclid extended gcd extgcd exgcd EGCD 擴展歐幾里得 擴充歐幾里得 延伸歐幾里得'],
+    [/Euclidean algorithm|\bGCD\b/i, 'greatest common divisor GCD Euclid 歐幾里得 輾轉相除法 最大公因數 最大公約數'],
+    [/\bLCM\b/, 'least common multiple 最小公倍數'],
+    [/prime factorization/i, 'prime factorisation prime factors 質因數分解 質因子分解'],
+    [/sieve/i, 'prime sieve prime numbers 質數篩法 篩法'],
+    [/digit sum/i, 'sum of digits 位數和 數位和 各位數字和'],
+    [/bit count/i, 'popcount set bits 位元計數'],
+    [/exponentiation/i, 'binary exponentiation fast power 快速冪'],
+    [/big integer/i, 'arbitrary precision bignum 大數 高精度'],
+    [/Fibonacci/, '費氏數列 費波那契 斐波那契'],
+    [/binary search/i, 'bisection 二分搜尋 二分搜 二分查找'],
+    [/Kadane/, 'maximum contiguous sum max subarray 最大連續和'],
+    [/\bKMP\b/, 'Knuth Morris Pratt string matching 字串匹配'],
+    [/meet in the middle/i, 'meet-in-the-middle MITM 折半枚舉'],
+    [/divide and conquer/i, 'divide-and-conquer 分治法'],
+    [/two pointers/i, 'two-pointer 雙指標'],
+    [/prefix sums/i, 'prefix sum cumulative sum 前綴和 累積和']
+  ]
+  function methodTerms(detail,category) {
+    const text=[category,detail].filter(Boolean).join(' ')
+    const names=[text]
+    for(const [pattern,extra] of aliases)if(pattern.test(text))names.push(extra)
+    // Retain word starts so "bounded" won't also match "unbounded".
+    const words=names.join(' ').replace(/[·(),]/g,' ')
+    const tokens=words+' '+words.replace(/[-–—_/]/g,' ')
+    return ' '+tokens.split(/\s+/).map(norm).join(' ')+' '
+  }
   const en = document.documentElement.lang === 'en'
   if (en) root.lang='en'
   const ui = (zh,english) => en ? english : zh
@@ -405,9 +858,10 @@
       const title = a.textContent.trim().replace(/^UVa\s*\d+\s*[-–—]\s*/i,'')
       const topic = topics[id] || '未分類'
       const category = topic.split(' ')[0]
-      const tags = topic.split(' ').slice(1).filter(s=>/^[A-Za-z0-9_+-]+$/.test(s))
-      const display = en ? [categoryName(category),tags.join(' ')].filter(Boolean).join(' · ') : topic
+      const detail = methods[id]
+      const display = en ? [categoryName(category),detail].filter(Boolean).join(' · ') : topic
       records.push({date,number,id,title,path,topic:display,category,
+        methods:methodTerms(detail,categories[category]),
         search:norm([date,'UVa',id,title,topic,'第'+number+'題',categories[category]||'','Q'+number,
           id==='798'?'Title Puzzle':''].join(' '))})
     }
@@ -418,25 +872,32 @@
   root.innerHTML = `
     <div class="cp-head">
       <div><div class="cp-title"><svg viewBox="0 0 24 24" width="25" height="25" aria-hidden="true"><path d="M5 3h14v18H5zM8 8l1 1 2-2m2 1h3M8 13l1 1 2-2m2 1h3M8 17h8"/></svg>${ui('CPE 歷屆考題資料庫','CPE problem archive')}</div>
-        <div class="cp-sub">${dates.length} ${ui('場考試','exams')} · ${records.length} ${ui('筆紀錄','entries')} · ${unique('id').length} ${ui('篇題解','solutions')} · ${dates.at(-1).slice(0,7)} – ${dates[0].slice(0,7)}</div></div>
+        <div class="cp-sub">${dates.length} ${ui('場考試','exams')} · ${records.length} ${ui('筆紀錄','entries')} · ${unique('id').length} ${ui('篇題解','solutions')}<span class="cp-range">${dates.at(-1).slice(0,7)} – ${dates[0].slice(0,7)}</span></div></div>
       <a href="#cpe介紹">${ui('看考試介紹','About the exam')} ↓</a>
     </div>
     <div class="cp-bar">
       <label class="cp-search"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
-        <input type="search" aria-label="${searchLabel}" aria-describedby="cp-search-help" placeholder="${searchLabel}" autocomplete="off"></label>
+        <input type="search" aria-label="${searchLabel}" aria-describedby="cp-search-help" placeholder="${ui('題號、題名、日期或解法','ID, title, date or topic')}" autocomplete="off"></label>
       <div class="cp-sub" id="cp-search-help">${ui('輸入 #100 可只看 UVa 100。','Type #100 to see only UVa 100.')}</div>
-      <div class="cp-pills" role="group" aria-label="${ui('年份篩選','Filter by year')}"></div>
-      <div class="cp-options"><span>${ui('題序（可複選，未勾選時顯示全部）','Question numbers · Leave all unchecked to see every question.')}</span><label class="cp-once"><input type="checkbox">${ui('相同題目只列一次','Hide duplicate problems')}</label></div>
-      <div class="cp-positions" role="group" aria-label="${ui('題序（可複選）','Question numbers within the exam')}"></div>
-      <div class="cp-fields"></div>
+      <div class="cp-quick">
+        <button type="button" class="cp-toggle" aria-expanded="false" aria-controls="cp-advanced">${ui('進階篩選','Filters')}</button>
+        <button type="button" class="cp-jump" aria-controls="cp-results">${ui('跳到結果','Jump to results')} ↓</button>
+      </div>
+      <div class="cp-selected" hidden></div>
+      <div id="cp-advanced">
+        <div class="cp-pills" role="group" aria-label="${ui('年份篩選','Filter by year')}"></div>
+        <div class="cp-options"><span>${ui('題序（可複選，未勾選時顯示全部）','Question numbers · Leave all unchecked to see every question.')}</span><label class="cp-once"><input type="checkbox">${ui('相同題目只列一次','Hide duplicate problems')}</label></div>
+        <div class="cp-positions" role="group" aria-label="${ui('題序（可複選）','Question numbers within the exam')}"></div>
+        <div class="cp-fields"></div>
+      </div>
       <div class="cp-tools"><strong role="status"></strong><button class="cp-reset" type="button">${ui('清除篩選','Clear filters')}</button>
-        <button class="cp-share" type="button">${ui('複製篩選連結','Copy link to results')}</button>
+        <button class="cp-share" type="button" aria-label="${ui('複製篩選連結','Copy link to results')}">${ui('複製篩選連結','Copy link')}</button>
         <label>${ui('排序','Sort')}<select aria-label="${ui('排序','Sort')}"><option>${ui('最新場次','Newest first')}</option><option>${ui('最早場次','Oldest first')}</option><option>${ui('題號由小到大','Lowest UVa number first')}</option></select></label>
       </div>
     </div>
     <div class="cp-note" role="status"></div>
     <input type="text" readonly hidden class="cp-copy" aria-label="${ui('篩選連結','Link to current results')}">
-    <div class="cp-results"></div>
+    <div class="cp-results" id="cp-results" role="region" aria-label="${ui('題庫搜尋結果','Problem search results')}" tabindex="-1"></div>
     <div class="cp-pages"><button type="button">${ui('上一頁','Previous')}</button><select aria-label="${ui('選擇頁碼','Select page')}"></select><button type="button">${ui('下一頁','Next')}</button></div>`
   const $ = s => root.querySelector(s)
   const make = (name,text,cls) => {
@@ -486,6 +947,9 @@
   for(const y of new Set(dates.map(d=>d.slice(0,4)))) yearPill(y,records.filter(r=>r.date.startsWith(y)).length)
   const once=$('.cp-once input')
   const note=$('.cp-note'),copy=$('.cp-copy')
+  const toggle=$('.cp-toggle'),summary=$('.cp-selected')
+  toggle.onclick=()=>toggle.setAttribute('aria-expanded',String(toggle.getAttribute('aria-expanded')!=='true'))
+  $('.cp-jump').onclick=focusResults
   const appearances=new Map()
   for(const r of records)appearances.set(r.id,(appearances.get(r.id)||0)+1)
   const keys=['q','year','session','kind','pos','sort','once','page']
@@ -588,13 +1052,21 @@
     const single=once.checked
     for(const b of pills.children)b.setAttribute('aria-pressed',String(year===b.dataset.filter))
     const text=query.value.trim().normalize('NFKC')
-    const terms=text.split(/\s+/).map(norm)
-    const exact=text.match(/^(?:uva|#)\s*(\d+)$/i)?.[1]
+    // Compact title matching would find DSU inside "Odd Sum" and LIS in
+    // "List". Match algorithm abbreviations as words. Lowercase "bit" still
+    // searches for bit operations, while uppercase BIT names a Fenwick tree.
+    const terms=text.split(/\s+/).map(word=>({
+      value:word==='BIT'?'fenwick':norm(word),
+      abbreviation:word==='BIT'||/^(DP|BFS|DFS|LIS|LCS|MST|DSU|PQ|APSP|MITM|GCD|LCM|EGCD|KMP|RLE)$/i.test(word)
+    }))
+    const exact=text.match(/^(?:uva(?:\s*[-–—])?(?:\s*#)?|#)\s*(\d+)$/i)?.[1].replace(/^0+(?=\d)/,'')
     const preferred=/^\d+$/.test(text)?text:null
     let matches=records.filter(r=>r.date.startsWith(year) && (!session.value||session.value===r.date)
       && (!selected.length||selected.includes(r.number))
       && (!kind.value||r.category===kind.value)
-      && (exact?r.id===exact:terms.every(t=>r.search.includes(t))))
+      && (exact?r.id===exact:terms.every(({value,abbreviation})=>abbreviation&&r.methods
+        ? r.methods.includes(' '+value+' ')
+        : r.search.includes(value)||r.methods?.includes(' '+value))))
     matches.sort((a,b)=>{
       // Bare numbers may also be years or parts of titles. Keep those hits.
       if(preferred && a.id!==b.id){
@@ -610,6 +1082,10 @@
       matches=matches.filter(r=>!seen.has(r.id)&&seen.add(r.id))
     }
     const count=Math.ceil(matches.length/limit)
+    const active=[session.value||year,selected.map(position).join(', '),categoryName(kind.value),
+      single&&ui('不重複','Unique problems')].filter(Boolean)
+    summary.hidden=!active.length
+    summary.textContent=active.length?ui('已選 ','Selected ')+active.join(' · '):''
     page=Math.max(0,Math.min(page,count-1))
     $('.cp-tools strong').textContent=single?
       matches.length+ui(' 題 · ',matches.length===1?' problem · ':' problems · ')+total+ui(' 筆',total===1?' entry':' entries'):
@@ -624,12 +1100,17 @@
     pages.selectedIndex=page
   }
   function refresh(){page=0;draw();save()}
+  function focusResults(){
+    const list=$('.cp-results')
+    const first=list.querySelector('.cp-name')||list
+    list.scrollIntoView({block:'start'})
+    first.focus({preventScroll:true})
+  }
   function jump(i){
     page=i
     draw()
     save()
-    $('.cp-tools').scrollIntoView({block:'start'})
-    pages.focus({preventScroll:true})
+    focusResults()
   }
   pages.onchange=()=>jump(pages.selectedIndex)
   pager.firstElementChild.onclick=()=>jump(page-1)

@@ -8,60 +8,60 @@
         <pubDate>Thu, 24 Dec 2026 11:30:00 +0800</pubDate>
         <lastBuildDate>Thu, 24 Dec 2026 11:30:00 +0800</lastBuildDate>
         <category>C++</category>
+        <category>UVa</category>
+        <category>DP</category>
         <category>C</category>
         <category>Java</category>
         <category>Python 3</category>
-        <category>UVa</category>
-        <category>math</category>
-        <category>CPE</category>
         <category>graph</category>
         <category>BFS</category>
+        <category>CPE</category>
         <category>搜尋</category>
         <category>string</category>
+        <category>math</category>
+        <category>prime</category>
+        <category>Josephus</category>
+        <category>simulation</category>
         <category>DFS</category>
         <category>geometry</category>
         <category>sort</category>
-        <category>DP</category>
-        <category>simulation</category>
-        <category>prime</category>
-        <category>Josephus</category>
         <category>bit manipulation</category>
+        <category>greedy</category>
+        <category>vector</category>
         <category>knapsack</category>
         <category>bitwise</category>
         <category>array</category>
-        <category>greedy</category>
-        <category>vector</category>
         <category>enumeration</category>
-        <category>probability</category>
         <category>stack</category>
+        <category>probability</category>
+        <category>queue</category>
+        <category>Floyd-Warshall</category>
         <category>gcd</category>
         <category>recursion</category>
-        <category>Floyd-Warshall</category>
-        <category>queue</category>
         <category>binary search</category>
-        <category>binary</category>
         <category>combinatorics</category>
-        <category>map</category>
+        <category>binary</category>
         <category>Fibonacci</category>
+        <category>map</category>
+        <category>big number</category>
         <category>Closest Pair</category>
         <category>DNC</category>
-        <category>big number</category>
-        <category>topological sort</category>
-        <category>Coin Change</category>
         <category>tree</category>
-        <category>Maximum flow</category>
-        <category>Ford Fulkerson</category>
-        <category>Edmonds-Karp</category>
+        <category>Coin Change</category>
+        <category>topological sort</category>
+        <category>permutation</category>
         <category>MST</category>
         <category>Prim</category>
         <category>game theory</category>
-        <category>permutation</category>
-        <category>two pointers</category>
         <category>unordered set</category>
         <category>bellman</category>
+        <category>two pointers</category>
+        <category>prefix sum</category>
         <category>LIS</category>
         <category>LDS</category>
-        <category>prefix sum</category>
+        <category>Maximum flow</category>
+        <category>Ford Fulkerson</category>
+        <category>Edmonds-Karp</category>
         <category>union find</category>
         <category>Minimum cost</category>
         <category>dijkstra</category>
@@ -82,32 +82,32 @@
         <category>list</category>
         <category>deque</category>
         <category>search</category>
-        <category>date</category>
         <category>segment tree</category>
+        <category>date</category>
         <category>LCM</category>
         <category>bitmask</category>
         <category>BIT</category>
-        <category>Paper Reading</category>
-        <category>VR</category>
-        <category>LeetCode</category>
-        <category>Information Security</category>
-        <category>Big Data</category>
         <category>A=B</category>
         <category>steam</category>
+        <category>LeetCode</category>
         <category>LARP</category>
+        <category>Paper Reading</category>
+        <category>VR</category>
+        <category>Information Security</category>
+        <category>Big Data</category>
         <category>Gobang</category>
         <item>
             <guid isPermalink="true">https://www.pinghenotes.com/UVa-10579-Fibonacci-Numbers/</guid>
             <title>UVa 10579 - Fibonacci Numbers</title>
             <link>https://www.pinghenotes.com/UVa-10579-Fibonacci-Numbers/</link>
             <category>C++</category>
+            <category>UVa</category>
+            <category>DP</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
-            <category>DP</category>
+            <category>math</category>
             <category>array</category>
             <category>big number</category>
             <pubDate>Thu, 24 Dec 2026 11:30:00 +0800</pubDate>
@@ -248,12 +248,12 @@
             <title>UVa 166 - Making Change</title>
             <link>https://www.pinghenotes.com/UVa-166-Making-Change/</link>
             <category>C++</category>
+            <category>UVa</category>
+            <category>DP</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
-            <category>DP</category>
             <category>knapsack</category>
             <category>array</category>
             <pubDate>Thu, 24 Dec 2026 10:21:09 +0800</pubDate>
@@ -450,12 +450,12 @@
             <title>UVa 10404 - Bachet&#39;s Game</title>
             <link>https://www.pinghenotes.com/UVa-10404-Bachets-Game/</link>
             <category>C++</category>
+            <category>UVa</category>
+            <category>DP</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
-            <category>DP</category>
             <category>array</category>
             <category>game theory</category>
             <pubDate>Thu, 24 Dec 2026 10:21:07 +0800</pubDate>
@@ -582,13 +582,13 @@
             <title>UVa 10254 - The Priest Mathematician</title>
             <link>https://www.pinghenotes.com/UVa-10254-The-Priest-Mathematician/</link>
             <category>C++</category>
+            <category>UVa</category>
+            <category>DP</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
-            <category>DP</category>
+            <category>math</category>
             <category>big number</category>
             <pubDate>Thu, 24 Dec 2026 10:21:03 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10254-the-priest-mathematician&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10254-the-priest-mathematician&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/102/10254.pdf&#34;&gt;UVa 10254 - The Priest Mathematician&lt;/a&gt;&lt;/h2&gt;
@@ -757,12 +757,12 @@
             <title>UVa 147 - Dollars</title>
             <link>https://www.pinghenotes.com/UVa-147-Dollars/</link>
             <category>C++</category>
+            <category>UVa</category>
+            <category>DP</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
-            <category>DP</category>
             <category>knapsack</category>
             <category>array</category>
             <pubDate>Thu, 24 Dec 2026 10:21:01 +0800</pubDate>
@@ -873,12 +873,12 @@
             <title>UVa 12654 - Patches</title>
             <link>https://www.pinghenotes.com/UVa-12654-Patches/</link>
             <category>C++</category>
+            <category>UVa</category>
+            <category>DP</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
-            <category>DP</category>
             <category>array</category>
             <category>two pointers</category>
             <pubDate>Thu, 24 Dec 2026 09:38:09 +0800</pubDate>
@@ -1086,13 +1086,13 @@
             <title>UVa 10296 - Jogging Trails</title>
             <link>https://www.pinghenotes.com/UVa-10296-Jogging-Trails/</link>
             <category>C++</category>
+            <category>UVa</category>
+            <category>DP</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
-            <category>CPE</category>
             <category>graph</category>
-            <category>DP</category>
+            <category>CPE</category>
             <category>bitwise</category>
             <category>Floyd-Warshall</category>
             <pubDate>Thu, 24 Dec 2026 09:38:03 +0800</pubDate>
@@ -1346,12 +1346,12 @@
             <title>UVa 1632 - Alibaba</title>
             <link>https://www.pinghenotes.com/UVa-1632-Alibaba/</link>
             <category>C++</category>
+            <category>UVa</category>
+            <category>DP</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
-            <category>DP</category>
             <category>array</category>
             <pubDate>Thu, 24 Dec 2026 00:27:09 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-1632-alibaba&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-1632-alibaba&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/16/1632.pdf&#34;&gt;UVa 1632 - Alibaba&lt;/a&gt;&lt;/h2&gt;
@@ -1520,12 +1520,12 @@
             <title>UVa 242 - Stamps and Envelope Size</title>
             <link>https://www.pinghenotes.com/UVa-242-Stamps-and-Envelope-Size/</link>
             <category>C++</category>
+            <category>UVa</category>
+            <category>DP</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
-            <category>DP</category>
             <category>knapsack</category>
             <category>array</category>
             <pubDate>Thu, 24 Dec 2026 00:27:05 +0800</pubDate>
@@ -1774,13 +1774,13 @@
             <title>UVa 1650 - Number String</title>
             <link>https://www.pinghenotes.com/UVa-1650-Number-String/</link>
             <category>C++</category>
+            <category>UVa</category>
+            <category>DP</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
-            <category>DP</category>
+            <category>math</category>
             <category>array</category>
             <category>prefix sum</category>
             <pubDate>Thu, 24 Dec 2026 00:15:08 +0800</pubDate>
@@ -1946,12 +1946,12 @@
             <title>UVa 11472 - Beautiful Numbers</title>
             <link>https://www.pinghenotes.com/UVa-11472-Beautiful-Numbers/</link>
             <category>C++</category>
+            <category>UVa</category>
+            <category>DP</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
-            <category>DP</category>
             <category>bitwise</category>
             <category>array</category>
             <pubDate>Thu, 24 Dec 2026 00:15:04 +0800</pubDate>
@@ -2152,12 +2152,12 @@
             <title>UVa 10032 - Tug of War</title>
             <link>https://www.pinghenotes.com/UVa-10032-Tug-of-War/</link>
             <category>C++</category>
+            <category>UVa</category>
+            <category>DP</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
-            <category>DP</category>
             <category>knapsack</category>
             <category>bitwise</category>
             <category>array</category>
@@ -2311,12 +2311,12 @@
             <title>UVa 11003 - Boxes</title>
             <link>https://www.pinghenotes.com/UVa-11003-Boxes/</link>
             <category>C++</category>
+            <category>UVa</category>
+            <category>DP</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
-            <category>DP</category>
             <category>knapsack</category>
             <category>array</category>
             <pubDate>Thu, 24 Dec 2026 00:15:00 +0800</pubDate>
@@ -2478,12 +2478,12 @@
             <title>UVa 11908 - Skyscraper</title>
             <link>https://www.pinghenotes.com/UVa-11908-Skyscraper/</link>
             <category>C++</category>
+            <category>UVa</category>
+            <category>DP</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
-            <category>DP</category>
             <category>array</category>
             <pubDate>Thu, 24 Dec 2026 00:07:07 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11908-skyscraper&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11908-skyscraper&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/119/11908.pdf&#34;&gt;UVa 11908 - Skyscraper&lt;/a&gt;&lt;/h2&gt;
@@ -2669,12 +2669,12 @@
             <title>UVa 10074 - Take the Land</title>
             <link>https://www.pinghenotes.com/UVa-10074-Take-the-Land/</link>
             <category>C++</category>
+            <category>UVa</category>
+            <category>DP</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
-            <category>DP</category>
             <category>array</category>
             <category>stack</category>
             <pubDate>Thu, 24 Dec 2026 00:07:04 +0800</pubDate>
@@ -2849,13 +2849,13 @@
             <title>UVa 12223 - Moving to Nuremberg</title>
             <link>https://www.pinghenotes.com/UVa-12223-Moving-to-Nuremberg/</link>
             <category>C++</category>
+            <category>UVa</category>
+            <category>DP</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
-            <category>CPE</category>
             <category>graph</category>
-            <category>DP</category>
+            <category>CPE</category>
             <category>array</category>
             <category>tree</category>
             <pubDate>Thu, 24 Dec 2026 00:07:02 +0800</pubDate>
@@ -3202,13 +3202,13 @@
             <title>UVa 11284 - Shopping Trip</title>
             <link>https://www.pinghenotes.com/UVa-11284-Shopping-Trip/</link>
             <category>C++</category>
+            <category>UVa</category>
+            <category>DP</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
-            <category>CPE</category>
             <category>graph</category>
-            <category>DP</category>
+            <category>CPE</category>
             <category>bitwise</category>
             <category>Floyd-Warshall</category>
             <pubDate>Wed, 23 Dec 2026 23:55:08 +0800</pubDate>
@@ -3478,13 +3478,13 @@
             <title>UVa 10036 - Divisibility</title>
             <link>https://www.pinghenotes.com/UVa-10036-Divisibility/</link>
             <category>C++</category>
+            <category>UVa</category>
+            <category>DP</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
-            <category>DP</category>
+            <category>math</category>
             <category>array</category>
             <pubDate>Wed, 23 Dec 2026 23:55:05 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10036-divisibility&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10036-divisibility&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/100/10036.pdf&#34;&gt;UVa 10036 - Divisibility&lt;/a&gt;&lt;/h2&gt;
@@ -3640,13 +3640,13 @@
             <title>UVa 11584 - Partitioning by Palindromes</title>
             <link>https://www.pinghenotes.com/UVa-11584-Partitioning-by-Palindromes/</link>
             <category>C++</category>
+            <category>UVa</category>
+            <category>DP</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
             <category>string</category>
-            <category>DP</category>
             <category>array</category>
             <pubDate>Wed, 23 Dec 2026 23:46:09 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11584-partitioning-by-palindromes&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11584-partitioning-by-palindromes&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/115/11584.pdf&#34;&gt;UVa 11584 - Partitioning by Palindromes&lt;/a&gt;&lt;/h2&gt;
@@ -3799,12 +3799,12 @@
             <title>UVa 10635 - Prince and Princess</title>
             <link>https://www.pinghenotes.com/UVa-10635-Prince-and-Princess/</link>
             <category>C++</category>
+            <category>UVa</category>
+            <category>DP</category>
             <category>C</category>
             <category>Java</category>
             <category>Python 3</category>
-            <category>UVa</category>
             <category>CPE</category>
-            <category>DP</category>
             <category>array</category>
             <category>binary search</category>
             <category>LIS</category>

@@ -1,4 +1,11 @@
 /* The picker uses a native disclosure and real page links, including without JS. */
+.status .ph-feeds{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:0 .75rem;font-size:.88rem}
+.status .ph-feeds,.status .ph-feeds a{color:var(--grey-7)}
+.status .ph-feeds a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:.2em}
+.ph-feeds a:focus-visible,.ph-intro a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+#main .ph-intro{max-width:62ch;line-height:1.7;margin:.75rem 1rem 1.25rem}
+#main .collapse .item.header.ph-category{font-size:1.22rem}
+#main .ph-intro a{display:flex;width:fit-content;align-items:center;min-height:44px;font-weight:600;text-decoration:underline;text-underline-offset:.18em}
 #nav .right{flex-shrink:0;margin:0;padding:0}
 #nav .menu{min-width:0}
 #nav:has(.ph-language details[open]),#nav:focus-within{transform:translateY(0)}
