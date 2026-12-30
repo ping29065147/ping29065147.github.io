@@ -16,9 +16,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "string",
-                "CPE",
                 "math",
+                "CPE",
+                "string",
                 "simulation",
                 "recursion"
             ]
@@ -35,8 +35,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "math",
+                "CPE",
                 "gcd",
                 "recursion"
             ]
@@ -72,8 +72,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "sort",
                 "CPE",
+                "sort",
                 "DFS",
                 "bitwise",
                 "recursion"
@@ -110,8 +110,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "sort",
                 "CPE",
+                "sort",
                 "array",
                 "recursion",
                 "merge sort"
@@ -129,9 +129,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "string",
-                "CPE",
                 "math",
+                "CPE",
+                "string",
                 "recursion",
                 "Fibonacci"
             ]
@@ -184,8 +184,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "string",
                 "CPE",
+                "string",
                 "array",
                 "recursion"
             ]
@@ -202,8 +202,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "math",
+                "CPE",
                 "recursion"
             ]
         },
@@ -219,8 +219,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "math",
+                "CPE",
                 "recursion"
             ]
         }

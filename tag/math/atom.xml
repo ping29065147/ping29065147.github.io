@@ -9,43 +9,43 @@
     <category term="Java" />
     <category term="Python 3" />
     <category term="UVa" />
-    <category term="string" />
-    <category term="sort" />
+    <category term="math" />
     <category term="CPE" />
     <category term="DP" />
-    <category term="math" />
-    <category term="搜尋" />
     <category term="graph" />
     <category term="BFS" />
-    <category term="simulation" />
+    <category term="string" />
+    <category term="sort" />
+    <category term="搜尋" />
     <category term="prime" />
     <category term="Josephus" />
-    <category term="bit manipulation" />
     <category term="DFS" />
     <category term="geometry" />
     <category term="greedy" />
     <category term="vector" />
-    <category term="array" />
+    <category term="simulation" />
+    <category term="bit manipulation" />
     <category term="knapsack" />
     <category term="bitwise" />
-    <category term="probability" />
+    <category term="array" />
     <category term="enumeration" />
+    <category term="probability" />
     <category term="stack" />
     <category term="queue" />
     <category term="gcd" />
     <category term="recursion" />
     <category term="Floyd-Warshall" />
     <category term="binary search" />
-    <category term="binary" />
     <category term="combinatorics" />
+    <category term="binary" />
     <category term="map" />
     <category term="Fibonacci" />
+    <category term="big number" />
     <category term="Closest Pair" />
     <category term="DNC" />
-    <category term="big number" />
+    <category term="topological sort" />
     <category term="Coin Change" />
     <category term="tree" />
-    <category term="topological sort" />
     <category term="Maximum flow" />
     <category term="Ford Fulkerson" />
     <category term="Edmonds-Karp" />
@@ -56,22 +56,22 @@
     <category term="unordered set" />
     <category term="bellman" />
     <category term="two pointers" />
-    <category term="prefix sum" />
     <category term="LIS" />
     <category term="LDS" />
+    <category term="prefix sum" />
     <category term="union find" />
     <category term="dijkstra" />
     <category term="priority queue" />
     <category term="Minimum cost" />
     <category term="Kadane&#39;s Algorithm" />
-    <category term="merge sort" />
-    <category term="set" />
     <category term="articulation point" />
     <category term="bridge" />
+    <category term="merge sort" />
+    <category term="set" />
     <category term="bcc" />
-    <category term="brute force" />
     <category term="Convex Hull" />
     <category term="Andrew&#39;s Monotone Chain" />
+    <category term="brute force" />
     <category term="combination" />
     <category term="kruskcal" />
     <category term="scc" />
@@ -84,15 +84,15 @@
     <category term="LCM" />
     <category term="bitmask" />
     <category term="BIT" />
+    <category term="LeetCode" />
+    <category term="A=B" />
+    <category term="steam" />
+    <category term="LARP" />
     <category term="Gobang" />
     <category term="Paper Reading" />
     <category term="VR" />
     <category term="Information Security" />
     <category term="Big Data" />
-    <category term="LeetCode" />
-    <category term="A=B" />
-    <category term="steam" />
-    <category term="LARP" />
     <entry>
         <id>https://www.pinghenotes.com/UVa-10579-Fibonacci-Numbers/</id>
         <title>UVa 10579 - Fibonacci Numbers</title>
@@ -233,9 +233,9 @@
         <category term="Java" />
         <category term="Python 3" />
         <category term="UVa" />
+        <category term="math" />
         <category term="CPE" />
         <category term="DP" />
-        <category term="math" />
         <category term="array" />
         <category term="big number" />
         <updated>2026-12-24T03:30:00.000Z</updated>
@@ -407,9 +407,9 @@
         <category term="Java" />
         <category term="Python 3" />
         <category term="UVa" />
-        <category term="string" />
-        <category term="CPE" />
         <category term="math" />
+        <category term="CPE" />
+        <category term="string" />
         <category term="greedy" />
         <updated>2026-12-24T02:21:08.000Z</updated>
     </entry>
@@ -599,8 +599,8 @@
         <category term="Java" />
         <category term="Python 3" />
         <category term="UVa" />
-        <category term="CPE" />
         <category term="math" />
+        <category term="CPE" />
         <category term="prime" />
         <category term="enumeration" />
         <updated>2026-12-24T02:21:06.000Z</updated>
@@ -828,8 +828,8 @@
         <category term="Java" />
         <category term="Python 3" />
         <category term="UVa" />
-        <category term="CPE" />
         <category term="math" />
+        <category term="CPE" />
         <category term="geometry" />
         <category term="array" />
         <updated>2026-12-24T02:21:04.000Z</updated>
@@ -1003,9 +1003,9 @@
         <category term="Java" />
         <category term="Python 3" />
         <category term="UVa" />
+        <category term="math" />
         <category term="CPE" />
         <category term="DP" />
-        <category term="math" />
         <category term="big number" />
         <updated>2026-12-24T02:21:03.000Z</updated>
     </entry>
@@ -1118,8 +1118,8 @@
         <category term="Java" />
         <category term="Python 3" />
         <category term="UVa" />
-        <category term="CPE" />
         <category term="math" />
+        <category term="CPE" />
         <category term="combinatorics" />
         <updated>2026-12-24T02:21:02.000Z</updated>
     </entry>
@@ -1295,8 +1295,8 @@
         <category term="Java" />
         <category term="Python 3" />
         <category term="UVa" />
-        <category term="CPE" />
         <category term="math" />
+        <category term="CPE" />
         <category term="prime" />
         <category term="array" />
         <category term="binary search" />
@@ -1742,9 +1742,9 @@
         <category term="Java" />
         <category term="Python 3" />
         <category term="UVa" />
-        <category term="string" />
-        <category term="CPE" />
         <category term="math" />
+        <category term="CPE" />
+        <category term="string" />
         <category term="simulation" />
         <category term="recursion" />
         <updated>2026-12-24T01:38:08.000Z</updated>
@@ -1953,8 +1953,8 @@
         <category term="Java" />
         <category term="Python 3" />
         <category term="UVa" />
-        <category term="CPE" />
         <category term="math" />
+        <category term="CPE" />
         <category term="gcd" />
         <category term="recursion" />
         <updated>2026-12-24T01:38:05.000Z</updated>
@@ -2081,9 +2081,9 @@
         <category term="Java" />
         <category term="Python 3" />
         <category term="UVa" />
-        <category term="string" />
-        <category term="CPE" />
         <category term="math" />
+        <category term="CPE" />
+        <category term="string" />
         <category term="array" />
         <updated>2026-12-24T01:38:01.000Z</updated>
     </entry>
@@ -2239,9 +2239,9 @@
         <category term="Java" />
         <category term="Python 3" />
         <category term="UVa" />
-        <category term="string" />
-        <category term="CPE" />
         <category term="math" />
+        <category term="CPE" />
+        <category term="string" />
         <category term="array" />
         <updated>2026-12-24T01:38:00.000Z</updated>
     </entry>
@@ -2410,9 +2410,9 @@
         <category term="Java" />
         <category term="Python 3" />
         <category term="UVa" />
+        <category term="math" />
         <category term="CPE" />
         <category term="DP" />
-        <category term="math" />
         <category term="array" />
         <category term="prefix sum" />
         <updated>2026-12-23T16:15:08.000Z</updated>
@@ -2523,8 +2523,8 @@
         <category term="Java" />
         <category term="Python 3" />
         <category term="UVa" />
-        <category term="CPE" />
         <category term="math" />
+        <category term="CPE" />
         <category term="array" />
         <category term="prefix sum" />
         <updated>2026-12-23T16:15:07.000Z</updated>
@@ -2657,8 +2657,8 @@
         <category term="Java" />
         <category term="Python 3" />
         <category term="UVa" />
-        <category term="CPE" />
         <category term="math" />
+        <category term="CPE" />
         <category term="greedy" />
         <updated>2026-12-23T16:15:05.000Z</updated>
     </entry>
@@ -2846,9 +2846,9 @@
         <category term="Java" />
         <category term="Python 3" />
         <category term="UVa" />
-        <category term="sort" />
-        <category term="CPE" />
         <category term="math" />
+        <category term="CPE" />
+        <category term="sort" />
         <category term="greedy" />
         <updated>2026-12-23T16:15:03.000Z</updated>
     </entry>
@@ -3025,8 +3025,8 @@
         <category term="Java" />
         <category term="Python 3" />
         <category term="UVa" />
-        <category term="CPE" />
         <category term="math" />
+        <category term="CPE" />
         <category term="prime" />
         <category term="array" />
         <category term="prefix sum" />
@@ -3166,8 +3166,8 @@
         <category term="Java" />
         <category term="Python 3" />
         <category term="UVa" />
-        <category term="CPE" />
         <category term="math" />
+        <category term="CPE" />
         <category term="bitwise" />
         <updated>2026-12-23T16:07:09.000Z</updated>
     </entry>
@@ -3452,8 +3452,8 @@
         <category term="Java" />
         <category term="Python 3" />
         <category term="UVa" />
-        <category term="CPE" />
         <category term="math" />
+        <category term="CPE" />
         <category term="array" />
         <category term="segment tree" />
         <updated>2026-12-23T16:07:06.000Z</updated>
@@ -3614,9 +3614,9 @@
         <category term="Java" />
         <category term="Python 3" />
         <category term="UVa" />
+        <category term="math" />
         <category term="CPE" />
         <category term="DP" />
-        <category term="math" />
         <category term="array" />
         <updated>2026-12-23T15:55:05.000Z</updated>
     </entry>
@@ -3790,9 +3790,9 @@
         <category term="Java" />
         <category term="Python 3" />
         <category term="UVa" />
-        <category term="string" />
-        <category term="CPE" />
         <category term="math" />
+        <category term="CPE" />
+        <category term="string" />
         <category term="recursion" />
         <category term="Fibonacci" />
         <updated>2026-12-23T15:55:00.000Z</updated>

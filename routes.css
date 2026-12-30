@@ -65,6 +65,13 @@ body:not(.loaded) :is(.cards .item,.segments>.item){opacity:1}
   #main .article.wrap,#main .article.wrap article,#main .article.wrap .md{min-width:0}
 }
 
+/* Waline mounts near the end of a post. Reserve a row for long translated actions. */
+@media(max-width:480px){
+  #comments .wl-footer .wl-actions{flex-wrap:wrap}
+  #comments .wl-footer .wl-info{flex:1 1 100%;flex-wrap:wrap;gap:.5rem;margin-top:.5rem}
+  #comments .wl-info .wl-btn{max-width:100%;margin-inline-start:0;white-space:normal;overflow-wrap:anywhere}
+}
+
 /* Do not offer JS-only search if the database could not initialize. */
 .article.wrap:not(:has(#cpe-db:not([hidden]) input)) .ph-jump a[href="#cpe-db"],
 .article.wrap:not(:has(#larp-db input)) .ph-jump a[href="#larp-search"]{display:none}

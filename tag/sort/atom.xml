@@ -9,43 +9,43 @@
     <category term="Java" />
     <category term="Python 3" />
     <category term="UVa" />
-    <category term="string" />
-    <category term="sort" />
+    <category term="math" />
     <category term="CPE" />
     <category term="DP" />
-    <category term="math" />
-    <category term="搜尋" />
     <category term="graph" />
     <category term="BFS" />
-    <category term="simulation" />
+    <category term="string" />
+    <category term="sort" />
+    <category term="搜尋" />
     <category term="prime" />
     <category term="Josephus" />
-    <category term="bit manipulation" />
     <category term="DFS" />
     <category term="geometry" />
     <category term="greedy" />
     <category term="vector" />
-    <category term="array" />
+    <category term="simulation" />
+    <category term="bit manipulation" />
     <category term="knapsack" />
     <category term="bitwise" />
-    <category term="probability" />
+    <category term="array" />
     <category term="enumeration" />
+    <category term="probability" />
     <category term="stack" />
     <category term="queue" />
     <category term="gcd" />
     <category term="recursion" />
     <category term="Floyd-Warshall" />
     <category term="binary search" />
-    <category term="binary" />
     <category term="combinatorics" />
+    <category term="binary" />
     <category term="map" />
     <category term="Fibonacci" />
+    <category term="big number" />
     <category term="Closest Pair" />
     <category term="DNC" />
-    <category term="big number" />
+    <category term="topological sort" />
     <category term="Coin Change" />
     <category term="tree" />
-    <category term="topological sort" />
     <category term="Maximum flow" />
     <category term="Ford Fulkerson" />
     <category term="Edmonds-Karp" />
@@ -56,22 +56,22 @@
     <category term="unordered set" />
     <category term="bellman" />
     <category term="two pointers" />
-    <category term="prefix sum" />
     <category term="LIS" />
     <category term="LDS" />
+    <category term="prefix sum" />
     <category term="union find" />
     <category term="dijkstra" />
     <category term="priority queue" />
     <category term="Minimum cost" />
     <category term="Kadane&#39;s Algorithm" />
-    <category term="merge sort" />
-    <category term="set" />
     <category term="articulation point" />
     <category term="bridge" />
+    <category term="merge sort" />
+    <category term="set" />
     <category term="bcc" />
-    <category term="brute force" />
     <category term="Convex Hull" />
     <category term="Andrew&#39;s Monotone Chain" />
+    <category term="brute force" />
     <category term="combination" />
     <category term="kruskcal" />
     <category term="scc" />
@@ -84,15 +84,15 @@
     <category term="LCM" />
     <category term="bitmask" />
     <category term="BIT" />
+    <category term="LeetCode" />
+    <category term="A=B" />
+    <category term="steam" />
+    <category term="LARP" />
     <category term="Gobang" />
     <category term="Paper Reading" />
     <category term="VR" />
     <category term="Information Security" />
     <category term="Big Data" />
-    <category term="LeetCode" />
-    <category term="A=B" />
-    <category term="steam" />
-    <category term="LARP" />
     <entry>
         <id>https://www.pinghenotes.com/UVa-10905-Childrens-Game/</id>
         <title>UVa 10905 - Children&#39;s Game</title>
@@ -239,9 +239,9 @@
         <category term="Java" />
         <category term="Python 3" />
         <category term="UVa" />
+        <category term="CPE" />
         <category term="string" />
         <category term="sort" />
-        <category term="CPE" />
         <category term="greedy" />
         <updated>2026-12-24T01:38:02.000Z</updated>
     </entry>
@@ -425,9 +425,9 @@
         <category term="Java" />
         <category term="Python 3" />
         <category term="UVa" />
-        <category term="sort" />
         <category term="CPE" />
         <category term="graph" />
+        <category term="sort" />
         <category term="MST" />
         <category term="Prim" />
         <updated>2026-12-23T16:27:07.000Z</updated>
@@ -702,8 +702,8 @@
         <category term="Java" />
         <category term="Python 3" />
         <category term="UVa" />
-        <category term="sort" />
         <category term="CPE" />
+        <category term="sort" />
         <category term="array" />
         <category term="binary search" />
         <category term="BIT" />
@@ -893,9 +893,9 @@
         <category term="Java" />
         <category term="Python 3" />
         <category term="UVa" />
-        <category term="sort" />
-        <category term="CPE" />
         <category term="math" />
+        <category term="CPE" />
+        <category term="sort" />
         <category term="greedy" />
         <updated>2026-12-23T16:15:03.000Z</updated>
     </entry>
@@ -1119,8 +1119,8 @@
         <category term="Java" />
         <category term="Python 3" />
         <category term="UVa" />
-        <category term="sort" />
         <category term="CPE" />
+        <category term="sort" />
         <category term="DFS" />
         <category term="bitwise" />
         <category term="recursion" />
@@ -1343,9 +1343,9 @@
         <category term="Java" />
         <category term="Python 3" />
         <category term="UVa" />
-        <category term="sort" />
         <category term="CPE" />
         <category term="graph" />
+        <category term="sort" />
         <category term="MST" />
         <category term="union find" />
         <updated>2026-12-23T16:07:01.000Z</updated>
@@ -1551,8 +1551,8 @@
         <category term="Java" />
         <category term="Python 3" />
         <category term="UVa" />
-        <category term="sort" />
         <category term="CPE" />
+        <category term="sort" />
         <category term="array" />
         <category term="recursion" />
         <category term="merge sort" />
@@ -1806,8 +1806,8 @@
         <category term="Java" />
         <category term="Python 3" />
         <category term="UVa" />
-        <category term="sort" />
         <category term="CPE" />
+        <category term="sort" />
         <category term="array" />
         <category term="enumeration" />
         <category term="two pointers" />
@@ -2060,9 +2060,9 @@
         <category term="Java" />
         <category term="Python 3" />
         <category term="UVa" />
-        <category term="sort" />
         <category term="CPE" />
         <category term="graph" />
+        <category term="sort" />
         <category term="union find" />
         <updated>2026-12-23T15:18:07.000Z</updated>
     </entry>
@@ -2393,8 +2393,8 @@
         <category term="Java" />
         <category term="Python 3" />
         <category term="UVa" />
-        <category term="sort" />
         <category term="CPE" />
+        <category term="sort" />
         <category term="geometry" />
         <category term="union find" />
         <updated>2026-12-23T15:18:02.000Z</updated>
@@ -2569,10 +2569,10 @@
         <category term="Java" />
         <category term="Python 3" />
         <category term="UVa" />
+        <category term="math" />
+        <category term="CPE" />
         <category term="string" />
         <category term="sort" />
-        <category term="CPE" />
-        <category term="math" />
         <updated>2026-12-23T15:18:00.000Z</updated>
     </entry>
     <entry>
@@ -2744,9 +2744,9 @@
         <category term="Java" />
         <category term="Python 3" />
         <category term="UVa" />
-        <category term="sort" />
         <category term="CPE" />
         <category term="DP" />
+        <category term="sort" />
         <category term="greedy" />
         <updated>2026-12-23T15:08:07.000Z</updated>
     </entry>
@@ -3009,8 +3009,8 @@
         <category term="Java" />
         <category term="Python 3" />
         <category term="UVa" />
-        <category term="sort" />
         <category term="CPE" />
+        <category term="sort" />
         <category term="greedy" />
         <category term="vector" />
         <updated>2026-12-23T14:50:05.000Z</updated>
@@ -3170,9 +3170,9 @@
         <category term="Java" />
         <category term="Python 3" />
         <category term="UVa" />
-        <category term="sort" />
-        <category term="CPE" />
         <category term="math" />
+        <category term="CPE" />
+        <category term="sort" />
         <category term="greedy" />
         <updated>2026-12-23T14:50:02.000Z</updated>
     </entry>
@@ -3446,8 +3446,8 @@
         <category term="Java" />
         <category term="Python 3" />
         <category term="UVa" />
-        <category term="sort" />
         <category term="CPE" />
+        <category term="sort" />
         <category term="DFS" />
         <category term="array" />
         <updated>2026-12-23T14:41:05.000Z</updated>
@@ -3621,9 +3621,9 @@
         <category term="Java" />
         <category term="Python 3" />
         <category term="UVa" />
+        <category term="CPE" />
         <category term="string" />
         <category term="sort" />
-        <category term="CPE" />
         <updated>2026-12-23T14:41:04.000Z</updated>
     </entry>
     <entry>
@@ -3763,8 +3763,8 @@ Java 把兩個地點分別放在&lt;code&gt;long&lt;/code&gt;的前後&lt;code&g
         <category term="Java" />
         <category term="Python 3" />
         <category term="UVa" />
-        <category term="sort" />
         <category term="CPE" />
+        <category term="sort" />
         <category term="array" />
         <updated>2026-12-23T14:35:01.000Z</updated>
     </entry>
@@ -4000,8 +4000,8 @@ Java 把兩個地點分別放在&lt;code&gt;long&lt;/code&gt;的前後&lt;code&g
         <category term="Java" />
         <category term="Python 3" />
         <category term="UVa" />
-        <category term="sort" />
         <category term="CPE" />
+        <category term="sort" />
         <category term="geometry" />
         <category term="greedy" />
         <updated>2026-12-23T14:08:01.000Z</updated>
@@ -4180,9 +4180,9 @@ Java 把兩個地點分別放在&lt;code&gt;long&lt;/code&gt;的前後&lt;code&g
         <category term="Java" />
         <category term="Python 3" />
         <category term="UVa" />
-        <category term="sort" />
         <category term="CPE" />
         <category term="graph" />
+        <category term="sort" />
         <updated>2026-12-23T13:58:04.000Z</updated>
     </entry>
     <entry>
@@ -4356,8 +4356,8 @@ Java 把兩個地點分別放在&lt;code&gt;long&lt;/code&gt;的前後&lt;code&g
         <category term="Java" />
         <category term="Python 3" />
         <category term="UVa" />
-        <category term="sort" />
         <category term="CPE" />
+        <category term="sort" />
         <category term="simulation" />
         <updated>2026-12-23T13:17:08.000Z</updated>
     </entry>

@@ -16,9 +16,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "math",
                 "CPE",
                 "DP",
-                "math",
                 "array",
                 "big number"
             ]
@@ -37,8 +37,8 @@
                 "UVa",
                 "CPE",
                 "DP",
-                "array",
-                "knapsack"
+                "knapsack",
+                "array"
             ]
         },
         {
@@ -71,8 +71,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "math",
+                "CPE",
                 "geometry",
                 "array"
             ]
@@ -91,8 +91,8 @@
                 "UVa",
                 "CPE",
                 "DP",
-                "array",
-                "knapsack"
+                "knapsack",
+                "array"
             ]
         },
         {
@@ -107,8 +107,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "math",
+                "CPE",
                 "prime",
                 "array",
                 "binary search"
@@ -145,8 +145,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "array",
                 "bitwise",
+                "array",
                 "enumeration"
             ]
         },
@@ -162,9 +162,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "string",
-                "CPE",
                 "math",
+                "CPE",
+                "string",
                 "array"
             ]
         },
@@ -180,9 +180,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "string",
-                "CPE",
                 "math",
+                "CPE",
+                "string",
                 "array"
             ]
         },
@@ -235,8 +235,8 @@
                 "UVa",
                 "CPE",
                 "DP",
-                "array",
-                "knapsack"
+                "knapsack",
+                "array"
             ]
         },
         {
@@ -288,8 +288,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "sort",
                 "CPE",
+                "sort",
                 "array",
                 "binary search",
                 "BIT"
@@ -325,9 +325,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "string",
                 "CPE",
                 "BFS",
+                "string",
                 "array",
                 "tree"
             ]
@@ -344,9 +344,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
+                "math",
                 "CPE",
                 "DP",
-                "math",
                 "array",
                 "prefix sum"
             ]
@@ -363,8 +363,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "math",
+                "CPE",
                 "array",
                 "prefix sum"
             ]

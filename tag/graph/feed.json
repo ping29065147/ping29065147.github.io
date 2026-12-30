@@ -16,10 +16,10 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "string",
                 "CPE",
                 "graph",
-                "BFS"
+                "BFS",
+                "string"
             ]
         },
         {
@@ -71,9 +71,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "sort",
                 "CPE",
                 "graph",
+                "sort",
                 "MST",
                 "Prim"
             ]
@@ -108,10 +108,10 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "string",
                 "CPE",
                 "graph",
                 "BFS",
+                "string",
                 "DFS"
             ]
         },
@@ -200,9 +200,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "sort",
                 "CPE",
                 "graph",
+                "sort",
                 "MST",
                 "union find"
             ]
@@ -257,9 +257,9 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "string",
                 "CPE",
                 "graph",
+                "string",
                 "array",
                 "dijkstra"
             ]
@@ -313,8 +313,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "math",
+                "CPE",
                 "graph",
                 "MST",
                 "Prim"
@@ -368,8 +368,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "math",
+                "CPE",
                 "graph",
                 "greedy"
             ]
