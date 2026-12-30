@@ -12,43 +12,43 @@
         <category>Java</category>
         <category>Python 3</category>
         <category>UVa</category>
-        <category>math</category>
-        <category>CPE</category>
-        <category>DP</category>
         <category>graph</category>
         <category>BFS</category>
+        <category>CPE</category>
+        <category>DP</category>
         <category>string</category>
         <category>sort</category>
-        <category>搜尋</category>
-        <category>prime</category>
-        <category>Josephus</category>
         <category>DFS</category>
         <category>geometry</category>
+        <category>搜尋</category>
+        <category>simulation</category>
+        <category>math</category>
+        <category>prime</category>
+        <category>Josephus</category>
+        <category>bit manipulation</category>
         <category>greedy</category>
         <category>vector</category>
-        <category>simulation</category>
-        <category>bit manipulation</category>
         <category>knapsack</category>
         <category>bitwise</category>
         <category>array</category>
-        <category>enumeration</category>
         <category>probability</category>
+        <category>enumeration</category>
         <category>stack</category>
         <category>queue</category>
         <category>gcd</category>
         <category>recursion</category>
-        <category>Floyd-Warshall</category>
         <category>binary search</category>
+        <category>Floyd-Warshall</category>
         <category>combinatorics</category>
         <category>binary</category>
         <category>map</category>
         <category>Fibonacci</category>
-        <category>big number</category>
         <category>Closest Pair</category>
         <category>DNC</category>
+        <category>big number</category>
         <category>topological sort</category>
-        <category>Coin Change</category>
         <category>tree</category>
+        <category>Coin Change</category>
         <category>Maximum flow</category>
         <category>Ford Fulkerson</category>
         <category>Edmonds-Karp</category>
@@ -59,9 +59,9 @@
         <category>unordered set</category>
         <category>bellman</category>
         <category>two pointers</category>
+        <category>prefix sum</category>
         <category>LIS</category>
         <category>LDS</category>
-        <category>prefix sum</category>
         <category>union find</category>
         <category>dijkstra</category>
         <category>priority queue</category>
@@ -72,28 +72,28 @@
         <category>merge sort</category>
         <category>set</category>
         <category>bcc</category>
+        <category>brute force</category>
         <category>Convex Hull</category>
         <category>Andrew&#39;s Monotone Chain</category>
-        <category>brute force</category>
         <category>combination</category>
         <category>kruskcal</category>
         <category>scc</category>
         <category>unordered_map</category>
         <category>list</category>
         <category>deque</category>
-        <category>search</category>
         <category>date</category>
-        <category>segment tree</category>
         <category>LCM</category>
+        <category>segment tree</category>
         <category>bitmask</category>
+        <category>search</category>
         <category>BIT</category>
-        <category>LeetCode</category>
         <category>A=B</category>
         <category>steam</category>
-        <category>LARP</category>
-        <category>Gobang</category>
         <category>Paper Reading</category>
         <category>VR</category>
+        <category>LeetCode</category>
+        <category>Gobang</category>
+        <category>LARP</category>
         <category>Information Security</category>
         <category>Big Data</category>
         <item>
@@ -105,9 +105,9 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
             <category>geometry</category>
+            <category>math</category>
             <category>array</category>
             <pubDate>Thu, 24 Dec 2026 10:21:04 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11030-predator-ii&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11030-predator-ii&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/110/11030.pdf&#34;&gt;UVa 11030 - Predator II&lt;/a&gt;&lt;/h2&gt;
@@ -667,9 +667,9 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
             <category>geometry</category>
+            <category>math</category>
             <pubDate>Wed, 23 Dec 2026 22:35:08 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-378-intersecting-lines&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-378-intersecting-lines&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/3/378.pdf&#34;&gt;UVa 378 - Intersecting Lines&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/problemPdf/378.pdf&#34;&gt;CPE 2015/10/06 第五題&lt;/a&gt;&lt;/p&gt;
@@ -814,8 +814,8 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>CPE</category>
             <category>graph</category>
+            <category>CPE</category>
             <category>geometry</category>
             <category>dijkstra</category>
             <pubDate>Wed, 23 Dec 2026 22:35:04 +0800</pubDate>
@@ -1446,9 +1446,9 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
             <category>geometry</category>
+            <category>math</category>
             <pubDate>Wed, 23 Dec 2026 20:54:04 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10355-superman&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10355-superman&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/103/10355.pdf&#34;&gt;UVa 10355 - Superman&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/test_data/2024-10-15&#34;&gt;CPE 2024/10/15 第五題&lt;/a&gt;&lt;/p&gt;
@@ -1635,9 +1635,9 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
             <category>geometry</category>
+            <category>math</category>
             <pubDate>Wed, 23 Dec 2026 20:30:05 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-476-points-in-figures-rectangles&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-476-points-in-figures-rectangles&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/4/476.pdf&#34;&gt;UVa 476 - Points in Figures: Rectangles&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/problemPdf/476.pdf&#34;&gt;CPE 2011/05/25 第三題&lt;/a&gt;&lt;/p&gt;
@@ -2064,9 +2064,9 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
             <category>geometry</category>
+            <category>math</category>
             <pubDate>Wed, 23 Dec 2026 20:21:08 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-737-gleaming-the-cubes&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-737-gleaming-the-cubes&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/7/737.pdf&#34;&gt;UVa 737 - Gleaming the Cubes&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/problemPdf/737.pdf&#34;&gt;CPE 2013/03/26 第三題&lt;/a&gt;&lt;/p&gt;
@@ -2372,9 +2372,9 @@
             <category>Java</category>
             <category>Python 3</category>
             <category>UVa</category>
-            <category>math</category>
             <category>CPE</category>
             <category>geometry</category>
+            <category>math</category>
             <pubDate>Wed, 23 Dec 2026 16:33:07 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10221-satellites&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10221-satellites&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/102/10221.pdf&#34;&gt;UVa 10221 - Satellites&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&#34;https://cpe.mcu.edu.tw/cpe/problemPdf/10221.pdf&#34;&gt;CPE 2019/05/28 第三題&lt;/a&gt;&lt;/p&gt;

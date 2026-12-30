@@ -19,7 +19,7 @@
 <h2> Approach</h2><p>The first query asks for the third term. <code>1 + 1 = 2</code>. This is way too easy!<br>
 Then I looked at the second query. The <code>100</code>th term alone has <code>21</code> digits. Even a <code>long long</code> can't hold it XD</p>
 <p>This is a lot like <a href="https://www.pinghenotes.com/en/UVa-495-Fibonacci-Freeze/">UVa 495 - Fibonacci Freeze</a>, which I wrote about before. This time we only need the number, so we can leave out the whole English phrase in front.<br>
-Also, that <code>1000</code> at the end of the problem statement is the number of digits in the answer. An array that only goes up to the <code>1000</code>th term won't be big enough.<br>
+Also, that <code>1000</code> at the end of the problem statement is the maximum number of digits in the answer. An array that only goes up to the <code>1000</code>th term won't be big enough.<br>
 Keep adding Fibonacci numbers and the first one with <code>1000</code> digits is term <code>4782</code>. By term <code>4787</code> we're at <code>1001</code> digits, so calculating through term <code>4786</code> is enough.</p>
 <p>For <code>C++</code> and <code>C</code>, I use a two-dimensional array to add large numbers. For term <code>i</code>, <code>f[i][0]</code> holds the ones digit, <code>f[i][1]</code> holds the tens digit and <code>len[i]</code> records how many digits it has.<br>
 Take term <code>17</code>. The previous two terms are <code>610</code> and <code>987</code>.</p>
@@ -144,7 +144,7 @@ for line in sys.stdin:
     <content type="html">
       <![CDATA[<h2> Problem · <a href="https://onlinejudge.org/external/1/166.pdf">UVa 166 - Making Change</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/166.pdf">CPE 2012/09/25 Question 7</a></p>
-<h2> Problem statement</h2><p>You have a limited supply of coins for a purchase, while the shopkeeper has unlimited change. What's the fewest coins that need to change hands, including both payment and change?</p>
+<h2> Problem statement</h2><p>You have a limited supply of coins for a purchase, while the shopkeeper has unlimited change. What's the minimum total number of coins exchanged in payment and change?</p>
 <hr><p><strong>Input</strong></p><p>Each line gives your counts of <code>5, 10, 20, 50</code>-cent coins and <code>1, 2</code>-dollar coins, then the price. The price is less than <code>5</code> dollars and a multiple of <code>5</code> cents. You're guaranteed to have enough money. Stop when all six counts are <code>0</code>.</p>
 <hr><p><strong>Output</strong></p><p>Print the minimum number of coins for each case, right-aligned in a field of width three.</p>
 <h2> Approach</h2><p>The second sample costs <code>55</code> cents, but we don't have a <code>50</code>-cent coin.<br>
@@ -341,7 +341,7 @@ What if we add first? Then we get <code>(1 + 2) × 3 × (4 + 5) = 81</code>.</p>
 Doing <code>a + b</code> first gives <code>a × c + b × c</code>, which multiplies the original <code>a</code> by an extra factor of <code>c</code>.<br>
 The smallest input is <code>1</code>, and every intermediate result is at least <code>1</code> too. This change can only increase the result or leave it unchanged.<br>
 The same reasoning works with addition on the right. Moving all additions ahead of multiplication gives the maximum. Reversing the order gives the minimum.</p>
-<p>I calculate both answers in one pass. Keep adding into <code>sum</code> until a multiplication sign, then multiply it into <code>high</code>. Keep multiplying into <code>product</code> until a plus sign, then add it to <code>low</code>.<br>
+<p>I calculate both answers in one pass. Accumulate a running <code>sum</code>. At each multiplication sign, multiply <code>high</code> by that sum. Similarly, build up a running <code>product</code> and add it to <code>low</code> at each plus sign.<br>
 There's no operator after the last group, so remember to include it in both answers. Also, multiplying twelve <code>20</code>s together will overflow an <code>int</code>!</p>
 <h2> Reference code</h2>
 <div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
@@ -489,7 +489,7 @@ for _ in range(t):
     <content type="html">
       <![CDATA[<h2> Problem · <a href="https://onlinejudge.org/external/104/10404.pdf">UVa 10404 - Bachet's Game</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/10404.pdf">CPE 2012/05/29 Question 7</a></p>
-<h2> Problem statement</h2><p>There are <code>n</code> stones on a table. <code>Stan</code> and <code>Ollie</code> take turns removing stones, with <code>Stan</code> going first. Each move must remove one of the allowed quantities. Whoever takes the last stone wins. Who wins if both play optimally?</p>
+<h2> Problem statement</h2><p>There are <code>n</code> stones on a table. <code>Stan</code> and <code>Ollie</code> take turns removing stones, with <code>Stan</code> going first. On each turn, the player must take one of the permitted numbers of stones. Whoever takes the last stone wins. Who wins if both play optimally?</p>
 <hr><p><strong>Input</strong></p><p>Each line starts with the number of stones <code>n &lt;= 1000000</code> and the number of allowed moves <code>m &lt;= 10</code>. The next <code>m</code> positive integers give the allowed quantities, always including <code>1</code>. Read until <code>EOF</code>.</p>
 <hr><p><strong>Output</strong></p><p>Print <code>Stan wins</code> or <code>Ollie wins</code> for each case.</p>
 <h2> Approach</h2><p>Suppose we can take <code>1, 3, 8</code> stones as in the sample.<br>
@@ -787,7 +787,7 @@ Start at the fifth letter, read to the end and wrap around to the front. We get 
 <p>If we cut the string at every position and compare all those rotations, a string of nothing but <code>a</code>s will keep us busy for a while XD<br>
 I'm using the minimum rotation algorithm here. Start with two candidate positions <code>i, j</code>. Suppose the first <code>k</code> letters match and then we find that <code>s[i + k] &gt; s[j + k]</code>.</p>
 <p>We can rule out <code>i</code> and every position from <code>i + 1</code> through <code>i + k</code> in one go.<br>
-Shift both starts one place to the right. The first <code>k - 1</code> letters still match, and the next comparison is the very same one we just lost.<br>
+Shift both starts one place to the right. The first <code>k - 1</code> letters still match, and the same two mismatched letters decide the comparison again.<br>
 By the time we've shifted <code>k</code> places, we lose on the very first letter. So we can move <code>i</code> forward by <code>k + 1</code> positions. The same goes for <code>j</code> if it loses.</p>
 <p>If the two positions coincide, move the one we just advanced one more place. Start comparing again from the beginning, taking indices modulo <code>n</code> to wrap around the end of the string.<br>
 Stop when either candidate runs off the end or the two rotations match for a whole lap. Take the smaller position and add one.<br>
@@ -949,7 +949,7 @@ public class Main
       <![CDATA[<h2> Problem · <a href="https://onlinejudge.org/external/110/11030.pdf">UVa 11030 - Predator II</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/11030.pdf">CPE 2011/12/20 Question 6</a></p>
 <h2> Problem statement</h2><p>A room contains several polygonal enclosures. Their walls never intersect, but one enclosure can contain another. You can jump over one wall at a time. What's the minimum number of jumps needed to get from the start to the destination?</p>
-<hr><p><strong>Input</strong></p><p>The first line gives <code>T &lt;= 20</code> test cases. Each starts with the number of enclosures <code>n &lt;= 20</code>. Each enclosure gives its side count <code>s &lt;= 10</code> followed by <code>s</code> vertex coordinates in order. Then come <code>q</code> queries with start and destination coordinates. Coordinates range from <code>0</code> to <code>10000</code> and neither endpoint lies on a wall.</p>
+<hr><p><strong>Input</strong></p><p>The first line gives the number of test cases <code>T</code>, with <code>T &lt;= 20</code>. Each starts with the number of enclosures <code>n &lt;= 20</code>. Each enclosure gives its side count <code>s &lt;= 10</code> followed by <code>s</code> vertex coordinates in order. Then come <code>q</code> queries with start and destination coordinates. Coordinates range from <code>0</code> to <code>10000</code> and neither endpoint lies on a wall.</p>
 <hr><p><strong>Output</strong></p><p>For each case, print <code>Case</code>, the case number starting at <code>1</code> and a colon. Then print the minimum jump count for each query on its own line.</p>
 <h2> Approach</h2><p>In the first sample, <code>(3, 3)</code> is inside two squares and <code>(8, 9)</code> is inside the triangle in the upper right.<br>
 Jump out of the small square, then out of the big one and finally into the triangle. Exactly three jumps.</p>
@@ -1417,7 +1417,7 @@ for line in sys.stdin:
     <content type="html">
       <![CDATA[<h2> Problem · <a href="https://onlinejudge.org/external/1/147.pdf">UVa 147 - Dollars</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/147.pdf">CPE 2011/05/25 Question 7</a></p>
-<h2> Problem statement</h2><p>New Zealand has coins worth <code>5, 10, 20, 50</code> cents and coins or notes worth <code>1, 2, 5, 10, 20, 50, 100</code> dollars. With unlimited amounts of each denomination, how many ways can you make a given amount? Different orders count as the same way.</p>
+<h2> Problem statement</h2><p>New Zealand has coins worth <code>5, 10, 20, 50</code> cents and coins or notes worth <code>1, 2, 5, 10, 20, 50, 100</code> dollars. With an unlimited supply of each denomination, how many ways can you make a given amount? Different orders count as the same way.</p>
 <hr><p><strong>Input</strong></p><p>Each line gives an amount of at most <code>300.00</code> dollars, always a multiple of <code>5</code> cents. Stop at <code>0.00</code>.</p>
 <hr><p><strong>Output</strong></p><p>On each line, print the amount in a field of width six with two decimal places, then the number of ways in a field of width seventeen. Right-align both.</p>
 <h2> Approach</h2><p>For <code>20</code> cents in the first sample, we can use one <code>20</code>, two <code>10</code>s, one <code>10</code> and two <code>5</code>s, or four <code>5</code>s. That's four ways.</p>
@@ -1519,7 +1519,7 @@ for line in sys.stdin:
       <![CDATA[<h2> Problem · <a href="https://onlinejudge.org/external/108/10856.pdf">UVa 10856 - Recover Factorial</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/test_data/problems#:~:text=10856%3A%20Recover%20Factorial">CPE 2010/12/23 Question 6</a></p>
 <p>Why are there only five problems on <a href="https://cpe.mcu.edu.tw/cpe/test_data/2010-12-23">the exam page</a>? Look up 2010/12/23 in the archive linked above and you’ll find this one right after Sumsets.</p>
-<h2> Problem statement</h2><p>Factor <code>x!</code> into primes, counting repeated factors each time they occur. Given the total number of prime factors <code>n</code>, find the smallest possible <code>x</code>.</p>
+<h2> Problem statement</h2><p>Factor <code>x!</code> into primes, counting each factor as many times as it occurs. Given the total number of prime factors <code>n</code>, find the smallest possible <code>x</code>.</p>
 <hr><p><strong>Input</strong></p><p>Each line contains an integer <code>n</code>, where <code>0 &lt;= n &lt;= 10000001</code>. There are at most <code>1000</code> test cases. Stop at a negative number.</p>
 <hr><p><strong>Output</strong></p><p>Print the case number and answer, for example <code>Case 1: 4!</code>. If there's no answer, print <code>Case 1: Not possible.</code></p>
 <p>The last line of the sample in the problem statement is missing a period. I've kept it here to match the output instructions and the <a href="https://zerojudge.tw/ShowProblem?problemid=d423">sample on ZeroJudge</a>.</p>
@@ -1673,7 +1673,7 @@ for tc, n in enumerate(map(int, sys.stdin.read().split()), 1):
     <id>https://www.pinghenotes.com/en/UVa-10856-Recover-Factorial/</id>
     <link href="https://www.pinghenotes.com/en/UVa-10856-Recover-Factorial/" rel="alternate"/>
     <published>2026-12-24T02:21:00.000Z</published>
-    <summary>Factor x! into primes, counting repeated factors each time they occur. Given the total number of prime factors n, find the smallest possible x.</summary>
+    <summary>Factor x! into primes, counting each factor as many times as it occurs. Given the total number of prime factors n, find the smallest possible x.</summary>
     <title>UVa 10856 - Recover Factorial</title>
     <updated>2026-12-24T07:54:55.000Z</updated>
   </entry>
@@ -1686,7 +1686,7 @@ for tc, n in enumerate(map(int, sys.stdin.read().split()), 1):
 <hr><p><strong>Output</strong></p><p>Print the minimum total length for each case. A patch of length <code>k</code> can cover two holes exactly <code>k</code> apart.</p>
 <h2> Approach</h2><p>In the second sample the circumference is <code>20</code>, and the holes are at <code>1, 2, 3, 13</code>.<br>
 Start a patch of length <code>12</code> at <code>1</code> and it reaches exactly to <code>13</code>.<br>
-What if we start at <code>13</code> and go to the right? Going past the mark and on to <code>3</code> takes <code>20 - 13 + 3 = 10</code>, so a patch of length <code>9</code> falls just short. The answer is <code>12</code>.</p>
+What if we start at <code>13</code> and go clockwise? Going past the mark and on to <code>3</code> takes <code>20 - 13 + 3 = 10</code>, so a patch of length <code>9</code> falls just short. The answer is <code>12</code>.</p>
 <p>The tricky part is that the tire is round. If the holes are at <code>19</code> and <code>1</code>, a single patch of length <code>2</code> is enough.<br>
 So sort the positions, then append a copy of each position with one circumference added. Now we'll see <code>21</code> after <code>19</code>.</p>
 <p>Let's first work out how to handle a straight line.<br>
@@ -1885,10 +1885,10 @@ for n in data:
 <h2> Approach</h2><p>For <code>1-2**3+4*5</code>, evaluate the power first to get <code>1-8+4*5</code>. Multiplication leaves <code>1-8+20</code>, so the answer is <code>13</code>. This looks like a one-liner in Python, but I wanted to parse the expression myself.</p>
 <p>I use <code>pos</code> to track where I am in the expression. A function called <code>power</code> reads a run of digits. If two asterisks follow, it calls <code>power</code> again to evaluate the exponent. This makes consecutive powers associate to the right. In <code>2**3**2</code>, we calculate <code>3**2</code> first, giving us <code>2</code> to the ninth power, or <code>512</code>.</p>
 <p>If the base is <code>1</code>, the result is <code>1</code> for any positive exponent. We just need to consume the rest of the chain of powers.</p>
-<p>When the function returns, any remaining asterisk must mean multiplication. Read and multiply in the next factor until we reach a plus sign, a minus sign or the end. Remember that a minus sign subtracts the entire following term. In <code>3-2*5</code>, we're subtracting <code>10</code>.</p>
+<p>When the function returns, any remaining asterisk must mean multiplication. Keep reading factors and multiplying them together until we reach a plus sign, a minus sign or the end. Remember that a minus sign subtracts the entire following term. In <code>3-2*5</code>, we're subtracting <code>10</code>.</p>
 <p>Java has <code>BigInteger</code> and Python's integers already support large values. In C++ and C, I implement the arithmetic myself. I put the units digit at index <code>0</code>, the tens digit at index <code>1</code> and so on. When multiplying, add the product of digits <code>i</code> and <code>j</code> to position <code>i + j</code>, then propagate all the carries at the end.</p>
 <p>For powers I use exponentiation by squaring. If the exponent is odd, multiply the running result by the base. Then halve the exponent with integer division and square the base.</p>
-<p>To avoid handling signs on every addition and subtraction, I accumulate positive and negative terms separately. At the end, subtract the smaller total from the larger one, borrowing from the next position whenever needed. Print a minus sign first if the amount to subtract is larger. If the totals are equal, remember to leave one <code>0</code>.</p>
+<p>To avoid handling signs on every addition and subtraction, I accumulate positive and negative terms separately. At the end, subtract the smaller total from the larger one, borrowing from the next position whenever needed. Print a minus sign if the negative terms have the larger absolute total. If the totals are equal, remember to leave one <code>0</code>.</p>
 <p>The large integers in this problem have at most a thousand digits. For a base greater than <code>1</code>, any exponent that produces a result within that limit fits in an <code>int</code>.</p>
 <h2> Reference code</h2>
 <div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
@@ -2654,7 +2654,7 @@ for a in data:
     <content type="html">
       <![CDATA[<h2> Problem · <a href="https://onlinejudge.org/external/103/10309.pdf">UVa 10309 - Turn the Lights Off</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/10309.pdf">CPE 2013/10/01 Question 7</a></p>
-<h2> Problem statement</h2><p>There are <code>10 × 10</code> lights. Pressing a switch toggles its own light and the four above, below, left and right. Lit lights turn off and dark ones turn on. What's the minimum number of presses to turn them all off?</p>
+<h2> Problem statement</h2><p>There are <code>10 × 10</code> lights. Pressing a switch toggles its own light and the four above, below, left and right. Each affected light switches from on to off or vice versa. What's the minimum number of presses to turn them all off?</p>
 <hr><p><strong>Input</strong></p><p>Each case gives a name, then ten lines of ten characters. <code>O</code> means on and <code>#</code> means off. Stop when the name is <code>end</code>.</p>
 <hr><p><strong>Output</strong></p><p>Print the case name and the minimum count separated by one space. If you can't turn them all off or it would take more than <code>100</code> presses, print <code>-1</code> for the count.</p>
 <h2> Approach</h2><p>A hundred switches, each with a choice of pressing it or leaving it alone. Do we really have to try <code>2^100</code> possibilities? XD</p>
@@ -2837,7 +2837,7 @@ public class Main
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/10090.pdf">CPE 2013/05/28 Question 7</a></p>
 <h2> Problem statement</h2><p>There are <code>n</code> marbles and two types of boxes, each with its own price and capacity. Every box we buy must be exactly full. How many of each type should we buy to minimize the cost?</p>
 <hr><p><strong>Input</strong></p><p>Each case starts with <code>n</code>, where <code>1 &lt;= n &lt;= 2000000000</code>. The next two lines give the respective prices <code>c1, c2</code> and capacities <code>n1, n2</code> of the two box types, price first on each line. Stop when <code>n = 0</code>.</p>
-<hr><p><strong>Output</strong></p><p>Print the numbers of the two types of boxes to buy, in order. If a solution exists, the optimum is unique. Print <code>failed</code> if no exact fit is possible.</p>
+<hr><p><strong>Output</strong></p><p>Print the number of boxes to buy of each type, in the order given. If a solution exists, the optimum is unique. Print <code>failed</code> if no exact fit is possible.</p>
 <h2> Approach</h2><p>The first sample has <code>43</code> marbles. The first type costs one unit and holds three marbles. The second costs two and holds four.<br>
 The first type looks cheaper per marble, but buying only that type leaves one marble over. Take one box of the second type first. The remaining <code>39</code> marbles fit exactly in thirteen boxes.</p>
 <p>Suppose we buy <code>x, y</code> boxes of the two types. We need to solve <code>n1 × x + n2 × y = n</code>.<br>
@@ -3038,7 +3038,7 @@ Wait, why is the answer <code>22</code>? Starting at <code>5</code> adds a kilom
 <p>There's exactly one path between any two villages, so this graph is a tree and we're looking for its diameter.<br>
 Start at any village and use BFS to traverse the tree, accumulating road lengths on the unique path to each village. Start a second traversal at a village with the greatest accumulated distance. The largest distance in that traversal is the diameter.</p>
 <p>Why can we start anywhere?<br>
-Root the tree at the starting village. Suppose a longest path runs from <code>a</code> to <code>b</code>, and the first point where their paths upward meet is <code>p</code>.<br>
+Root the tree at the starting village. Suppose a longest path runs from <code>a</code> to <code>b</code>. Let <code>p</code> be their lowest common ancestor.<br>
 Let <code>x</code> be a vertex farthest from the root by total road length. If it is in the subtree rooted at <code>p</code>, use it in place of the endpoint on the same branch, keeping the other endpoint. The path through <code>p</code> cannot get shorter.<br>
 If <code>x</code> is outside that subtree, the path from <code>x</code> to <code>a</code> has to go above <code>p</code> before coming down. That path can't be shorter either.<br>
 So there's always a longest path starting at <code>x</code>.</p>
@@ -3283,7 +3283,7 @@ if graph:
 <hr><p><strong>Input</strong></p><p>Each case starts with the station count <code>n &lt;= 15</code> and trail count <code>m &lt; 1000</code>. Each of the next <code>m</code> lines gives two station IDs and a trail length. IDs start at <code>1</code>. Trails are bidirectional and several may connect the same pair of stations. Stop at <code>0</code>.</p>
 <hr><p><strong>Output</strong></p><p>Print the shortest total distance for each case.</p>
 <h2> Approach</h2><p>The five trails in the sample add up to <code>34</code>. Can we get back to the start using each trail exactly once?<br>
-Stations <code>1</code> and <code>3</code> each have three trails. Every time we enter a station we have to leave again, and even at the start we leave first and return later. Every vertex needs an even number of edge traversals.</p>
+Stations <code>1</code> and <code>3</code> each have three trails. Every time we enter a station we have to leave again, and even at the start we leave first and return later. In a closed walk, the number of times we enter and leave each vertex must add up to an even number.</p>
 <p>So run between <code>1</code> and <code>3</code> one extra time. The direct route costs <code>12</code>, but going via <code>2</code> takes only <code>3 + 4 = 7</code>. The answer is <code>34 + 7 = 41</code>.<br>
 Each intermediate vertex gains two incident edges, so only the endpoints change parity.<br>
 Pair up all the odd-degree vertices and make their degrees even. Since the original graph is connected, we can now follow an Euler circuit.</p>
@@ -3526,7 +3526,7 @@ for n in data:
 <h2> Problem statement</h2><p>Given several positive integers, arrange them in any order and concatenate them all. What's the largest number you can make?</p>
 <hr><p><strong>Input</strong></p><p>Each case begins with <code>n</code>, where <code>1 &lt;= n &lt;= 50</code>, followed by <code>n</code> positive integers. Stop when <code>n = 0</code>.</p>
 <hr><p><strong>Output</strong></p><p>Print the largest number you can form by concatenation.</p>
-<h2> Approach</h2><p>The first sample has <code>123, 124, 56, 90</code>. Sorting numerically in descending order would put <code>124</code> first, which already loses to <code>90</code> on the first digit.<br>
+<h2> Approach</h2><p>The first sample has <code>123, 124, 56, 90</code>. Sorting numerically in descending order would put <code>124</code> first, but <code>90</code> gives us a larger first digit.<br>
 What about sorting strings in descending order? The second sample adds <code>9</code>. String sorting puts <code>90</code> before <code>9</code> and gives us <code>909</code>, but the other way around gives <code>990</code>!</p>
 <p>All we need to do is compare <code>a + b</code> with <code>b + a</code>. Here the plus sign concatenates two strings.<br>
 If <code>a + b</code> is larger, put <code>a</code> first. If the two results are equal, as with <code>12</code> and <code>1212</code>, either order works.</p>
