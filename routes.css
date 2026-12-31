@@ -18,6 +18,10 @@
 #nav .right .item.theme{padding:0}
 #nav .theme button.ic{padding:.625rem .5rem;line-height:1.4;min-height:44px;width:calc(1.25em + 1rem)}
 #nav :is(button.lines,.theme button):focus-visible{outline:2px solid currentColor;outline-offset:-3px}
+/* Override ShokaX's hover rule only once the desktop disclosure is wired. */
+#nav .menu .item.dropdown > a[aria-expanded=false] + .submenu{display:none}
+#nav .menu .item.dropdown > a[aria-expanded=true] + .submenu{display:block}
+#nav .menu .dropdown a:focus-visible{outline:2px solid currentColor;outline-offset:1px;border-radius:.25rem}
 #sidebar .tab{box-sizing:border-box;max-width:100%;padding-inline:.35rem}
 #sidebar .tab .item{position:relative;min-width:36px;min-height:36px;box-sizing:border-box;align-items:center;justify-content:center;padding:.3rem .65rem}
 #sidebar .tab .item span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;display:none}

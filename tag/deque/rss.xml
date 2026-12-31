@@ -12,39 +12,40 @@
         <category>Java</category>
         <category>Python 3</category>
         <category>UVa</category>
-        <category>math</category>
-        <category>CPE</category>
         <category>graph</category>
         <category>BFS</category>
-        <category>DP</category>
-        <category>搜尋</category>
+        <category>CPE</category>
+        <category>math</category>
         <category>string</category>
-        <category>simulation</category>
         <category>sort</category>
+        <category>DP</category>
         <category>DFS</category>
         <category>geometry</category>
-        <category>greedy</category>
-        <category>vector</category>
+        <category>搜尋</category>
         <category>prime</category>
         <category>Josephus</category>
+        <category>simulation</category>
+        <category>bit manipulation</category>
+        <category>greedy</category>
+        <category>vector</category>
         <category>knapsack</category>
         <category>bitwise</category>
         <category>array</category>
         <category>enumeration</category>
         <category>probability</category>
-        <category>gcd</category>
-        <category>recursion</category>
-        <category>Floyd-Warshall</category>
-        <category>queue</category>
         <category>stack</category>
+        <category>queue</category>
+        <category>Floyd-Warshall</category>
+        <category>recursion</category>
+        <category>gcd</category>
         <category>binary search</category>
-        <category>combinatorics</category>
         <category>binary</category>
-        <category>Fibonacci</category>
+        <category>combinatorics</category>
         <category>map</category>
-        <category>big number</category>
+        <category>Fibonacci</category>
         <category>Closest Pair</category>
         <category>DNC</category>
+        <category>big number</category>
         <category>topological sort</category>
         <category>tree</category>
         <category>Coin Change</category>
@@ -57,21 +58,20 @@
         <category>game theory</category>
         <category>unordered set</category>
         <category>bellman</category>
-        <category>prefix sum</category>
         <category>two pointers</category>
         <category>LIS</category>
         <category>LDS</category>
+        <category>prefix sum</category>
+        <category>union find</category>
         <category>dijkstra</category>
         <category>priority queue</category>
-        <category>union find</category>
         <category>Minimum cost</category>
         <category>Kadane&#39;s Algorithm</category>
-        <category>set</category>
-        <category>merge sort</category>
-        <category>bit manipulation</category>
-        <category>bcc</category>
         <category>articulation point</category>
         <category>bridge</category>
+        <category>merge sort</category>
+        <category>set</category>
+        <category>bcc</category>
         <category>brute force</category>
         <category>Convex Hull</category>
         <category>Andrew&#39;s Monotone Chain</category>
@@ -87,13 +87,13 @@
         <category>LCM</category>
         <category>bitmask</category>
         <category>BIT</category>
-        <category>LeetCode</category>
+        <category>Gobang</category>
         <category>A=B</category>
         <category>steam</category>
         <category>LARP</category>
-        <category>Gobang</category>
         <category>Paper Reading</category>
         <category>VR</category>
+        <category>LeetCode</category>
         <category>Information Security</category>
         <category>Big Data</category>
         <item>
@@ -123,7 +123,7 @@
 &lt;/ul&gt;
 &lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;OUTPUT:&lt;/strong&gt;&lt;br /&gt;
-每遇到&lt;code&gt;N&lt;/code&gt;，輸出最前面的人&lt;/p&gt;
+每組先單獨輸出一行 &lt;code&gt;Case x:&lt;/code&gt;，x 是測資編號。之後每遇到一個 &lt;code&gt;N&lt;/code&gt; 指令，就另起一行輸出當時排在最前面的人的編號。&lt;/p&gt;
 &lt;h1 id=&#34;解題方法&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#解題方法&#34;&gt;#&lt;/a&gt; 解題方法&lt;/h1&gt;
 &lt;p&gt;利用&lt;code&gt;deque&lt;/code&gt;儲存資料，方便進行&lt;code&gt;push_back&lt;/code&gt;、&lt;code&gt;push_front&lt;/code&gt;與&lt;code&gt;pop_front&lt;/code&gt;&lt;br /&gt;
 注意&lt;code&gt;push&lt;/code&gt;及&lt;code&gt;pop&lt;/code&gt;的順序即可&lt;/p&gt;

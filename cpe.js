@@ -1472,7 +1472,7 @@
   function archiveQuery(value){
     let text=value.normalize('NFKC').trim().replace(/^CPE(?=\s|\d)\s*/i,'')
     let date='',number=0,panel=''
-    text=text.replace(/\b(\d{4})\s*(?:[年./–—-]|\s)\s*(\d{1,2})\s*(?:[月./–—-]|\s)\s*(\d{1,2})(?!\d)日?/,(_,y,m,d)=>{
+    text=text.replace(/\b(\d{4})\s*(?:[年./–—-]|\s)\s*(\d{1,2})\s*(?:[月./–—-]|\s)\s*(\d{1,2})(?!\d)(?:\s*日)?/,(_,y,m,d)=>{
       date=y+'/'+m.padStart(2,'0')+'/'+d.padStart(2,'0')
       return ' '
     })

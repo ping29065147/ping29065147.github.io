@@ -12,39 +12,40 @@
         <category>Java</category>
         <category>Python 3</category>
         <category>UVa</category>
-        <category>math</category>
-        <category>CPE</category>
         <category>graph</category>
         <category>BFS</category>
-        <category>DP</category>
-        <category>搜尋</category>
+        <category>CPE</category>
+        <category>math</category>
         <category>string</category>
-        <category>simulation</category>
         <category>sort</category>
+        <category>DP</category>
         <category>DFS</category>
         <category>geometry</category>
-        <category>greedy</category>
-        <category>vector</category>
+        <category>搜尋</category>
         <category>prime</category>
         <category>Josephus</category>
+        <category>simulation</category>
+        <category>bit manipulation</category>
+        <category>greedy</category>
+        <category>vector</category>
         <category>knapsack</category>
         <category>bitwise</category>
         <category>array</category>
         <category>enumeration</category>
         <category>probability</category>
-        <category>gcd</category>
-        <category>recursion</category>
-        <category>Floyd-Warshall</category>
-        <category>queue</category>
         <category>stack</category>
+        <category>queue</category>
+        <category>Floyd-Warshall</category>
+        <category>recursion</category>
+        <category>gcd</category>
         <category>binary search</category>
-        <category>combinatorics</category>
         <category>binary</category>
-        <category>Fibonacci</category>
+        <category>combinatorics</category>
         <category>map</category>
-        <category>big number</category>
+        <category>Fibonacci</category>
         <category>Closest Pair</category>
         <category>DNC</category>
+        <category>big number</category>
         <category>topological sort</category>
         <category>tree</category>
         <category>Coin Change</category>
@@ -57,21 +58,20 @@
         <category>game theory</category>
         <category>unordered set</category>
         <category>bellman</category>
-        <category>prefix sum</category>
         <category>two pointers</category>
         <category>LIS</category>
         <category>LDS</category>
+        <category>prefix sum</category>
+        <category>union find</category>
         <category>dijkstra</category>
         <category>priority queue</category>
-        <category>union find</category>
         <category>Minimum cost</category>
         <category>Kadane&#39;s Algorithm</category>
-        <category>set</category>
-        <category>merge sort</category>
-        <category>bit manipulation</category>
-        <category>bcc</category>
         <category>articulation point</category>
         <category>bridge</category>
+        <category>merge sort</category>
+        <category>set</category>
+        <category>bcc</category>
         <category>brute force</category>
         <category>Convex Hull</category>
         <category>Andrew&#39;s Monotone Chain</category>
@@ -87,13 +87,13 @@
         <category>LCM</category>
         <category>bitmask</category>
         <category>BIT</category>
-        <category>LeetCode</category>
+        <category>Gobang</category>
         <category>A=B</category>
         <category>steam</category>
         <category>LARP</category>
-        <category>Gobang</category>
         <category>Paper Reading</category>
         <category>VR</category>
+        <category>LeetCode</category>
         <category>Information Security</category>
         <category>Big Data</category>
         <item>
@@ -117,7 +117,7 @@
 每對整數 &lt;code&gt;u v&lt;/code&gt; 代表從網頁 &lt;code&gt;u&lt;/code&gt; 指向網頁 &lt;code&gt;v&lt;/code&gt; 的連結。讀到 &lt;code&gt;0 0&lt;/code&gt; 表示這筆測資結束。如果一筆測資一開始就讀到 &lt;code&gt;0 0&lt;/code&gt;，則結束程式。&lt;/p&gt;
 &lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;OUTPUT:&lt;/strong&gt;&lt;br /&gt;
-輸出測資編號和平均點擊次數，取到小數點後三位。&lt;/p&gt;
+每組輸出 &lt;code&gt;Case x: average length between pages = y clicks&lt;/code&gt;，x 是測資編號，y 是平均點擊次數，固定顯示到小數點後三位。&lt;/p&gt;
 &lt;h1 id=&#34;解題方法&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#解題方法&#34;&gt;#&lt;/a&gt; 解題方法&lt;/h1&gt;
 &lt;p&gt;從 A 能直接點到 B，從 B 回到 A 卻可能得繞路，所以兩個方向要分開算。假設輸入中出現了 &lt;code&gt;n&lt;/code&gt; 個不同的網頁，每個起點都有 &lt;code&gt;n - 1&lt;/code&gt; 個終點可以選，總共有 &lt;code&gt;n * (n - 1)&lt;/code&gt; 個&lt;strong&gt;有序對&lt;/strong&gt;。&lt;/p&gt;
 &lt;p&gt;例如，只有 &lt;code&gt;A → B → C → A&lt;/code&gt; 這三條連結時，順著箭頭走到下一頁只要點一次，反方向則要點兩次。各有三對，所以平均是 &lt;code&gt;(3 × 1 + 3 × 2) ÷ 6 = 1.500&lt;/code&gt; 次。&lt;/p&gt;

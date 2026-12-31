@@ -12,39 +12,40 @@
         <category>Java</category>
         <category>Python 3</category>
         <category>UVa</category>
-        <category>math</category>
-        <category>CPE</category>
         <category>graph</category>
         <category>BFS</category>
-        <category>DP</category>
-        <category>搜尋</category>
+        <category>CPE</category>
+        <category>math</category>
         <category>string</category>
-        <category>simulation</category>
         <category>sort</category>
+        <category>DP</category>
         <category>DFS</category>
         <category>geometry</category>
-        <category>greedy</category>
-        <category>vector</category>
+        <category>搜尋</category>
         <category>prime</category>
         <category>Josephus</category>
+        <category>simulation</category>
+        <category>bit manipulation</category>
+        <category>greedy</category>
+        <category>vector</category>
         <category>knapsack</category>
         <category>bitwise</category>
         <category>array</category>
         <category>enumeration</category>
         <category>probability</category>
-        <category>gcd</category>
-        <category>recursion</category>
-        <category>Floyd-Warshall</category>
-        <category>queue</category>
         <category>stack</category>
+        <category>queue</category>
+        <category>Floyd-Warshall</category>
+        <category>recursion</category>
+        <category>gcd</category>
         <category>binary search</category>
-        <category>combinatorics</category>
         <category>binary</category>
-        <category>Fibonacci</category>
+        <category>combinatorics</category>
         <category>map</category>
-        <category>big number</category>
+        <category>Fibonacci</category>
         <category>Closest Pair</category>
         <category>DNC</category>
+        <category>big number</category>
         <category>topological sort</category>
         <category>tree</category>
         <category>Coin Change</category>
@@ -57,21 +58,20 @@
         <category>game theory</category>
         <category>unordered set</category>
         <category>bellman</category>
-        <category>prefix sum</category>
         <category>two pointers</category>
         <category>LIS</category>
         <category>LDS</category>
+        <category>prefix sum</category>
+        <category>union find</category>
         <category>dijkstra</category>
         <category>priority queue</category>
-        <category>union find</category>
         <category>Minimum cost</category>
         <category>Kadane&#39;s Algorithm</category>
-        <category>set</category>
-        <category>merge sort</category>
-        <category>bit manipulation</category>
-        <category>bcc</category>
         <category>articulation point</category>
         <category>bridge</category>
+        <category>merge sort</category>
+        <category>set</category>
+        <category>bcc</category>
         <category>brute force</category>
         <category>Convex Hull</category>
         <category>Andrew&#39;s Monotone Chain</category>
@@ -87,13 +87,13 @@
         <category>LCM</category>
         <category>bitmask</category>
         <category>BIT</category>
-        <category>LeetCode</category>
+        <category>Gobang</category>
         <category>A=B</category>
         <category>steam</category>
         <category>LARP</category>
-        <category>Gobang</category>
         <category>Paper Reading</category>
         <category>VR</category>
+        <category>LeetCode</category>
         <category>Information Security</category>
         <category>Big Data</category>
         <item>
@@ -711,7 +711,7 @@
 每筆測資輸入一個字串&lt;/p&gt;
 &lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;OUTPUT:&lt;/strong&gt;&lt;br /&gt;
-使用&lt;code&gt;/&lt;/code&gt;、&lt;code&gt;\&lt;/code&gt;、&lt;code&gt;_&lt;/code&gt;畫出的圖表&lt;/p&gt;
+先輸出 &lt;code&gt;Case #x:&lt;/code&gt;，x 是測資編號。從下一行開始用 &lt;code&gt;/&lt;/code&gt;、&lt;code&gt;\&lt;/code&gt; 和 &lt;code&gt;_&lt;/code&gt; 畫圖，保留座標軸，行尾不留空格。每組圖表後空一行。&lt;/p&gt;
 &lt;h1 id=&#34;解題方法&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#解題方法&#34;&gt;#&lt;/a&gt; 解題方法&lt;/h1&gt;
 &lt;p&gt;先計算此圖表的最大高度，存入變數&lt;code&gt;len&lt;/code&gt;&lt;br /&gt;
 宣告一個二維陣列，將中點設為&lt;code&gt;len&lt;/code&gt;，上下各擁有&lt;code&gt;len&lt;/code&gt;個空間，長度則是輸入的字串長度+1&lt;br /&gt;
@@ -1626,7 +1626,7 @@
 接下來輸入&lt;code&gt;m&lt;/code&gt;個字串&lt;/p&gt;
 &lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;OUTPUT:&lt;/strong&gt;&lt;br /&gt;
-輸出執行完指令的矩陣&lt;/p&gt;
+先輸出 &lt;code&gt;Case #x&lt;/code&gt;，x 是測資編號，末尾沒有冒號。接著逐列輸出最終矩陣，數字間不加空格。每組結束後都要多印一個空白行，包括最後一組。&lt;/p&gt;
 &lt;h1 id=&#34;解題方法&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#解題方法&#34;&gt;#&lt;/a&gt; 解題方法&lt;/h1&gt;
 &lt;p&gt;先將矩陣的值存入二維陣列&lt;br /&gt;
 之後隨著指令及時更動矩陣內的值&lt;br /&gt;
@@ -2048,12 +2048,9 @@
             <pubDate>Fri, 02 Apr 2021 22:54:15 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11463-commandos&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11463-commandos&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/114/11463.pdf&#34;&gt;UVa 11463 - Commandos&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
-&lt;p&gt;有一群敢死隊，他們的目的是摧毀所有敵方建築&lt;br /&gt;
-給一個無向圖，所有&lt;code&gt;edge&lt;/code&gt;的&lt;code&gt;weight&lt;/code&gt;皆為&lt;code&gt;1&lt;/code&gt;&lt;br /&gt;
-求起點&lt;code&gt;s&lt;/code&gt;經過最遠的點後到終點&lt;code&gt;d&lt;/code&gt;的最短路徑&lt;/p&gt;
+&lt;p&gt;在無向圖中，每條邊通行時間都是 1。隊員可以同時從 &lt;code&gt;s&lt;/code&gt; 出發，分頭走訪所有建築，再到 &lt;code&gt;d&lt;/code&gt; 集合。最少需要多少時間？&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
-&lt;p&gt;題目原意為需要經過所有的點，但是同時有複數個人從起點出發&lt;br /&gt;
-所以可以改為從起點經過最遠的點最後到終點的問題&lt;/p&gt;
+&lt;p&gt;對每棟建築 &lt;code&gt;i&lt;/code&gt;，經過它再到集合點至少需要 &lt;code&gt;dist(s, i) + dist(i, d)&lt;/code&gt; 的時間。隊員可以分頭行動，因此取這些時間的最大值。&lt;/p&gt;
 &lt;/div&gt;
 &lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;INPUT:&lt;/strong&gt;&lt;br /&gt;
@@ -2063,7 +2060,7 @@
 最後有兩個整數&lt;code&gt;s&lt;/code&gt;與&lt;code&gt;d&lt;/code&gt;，代表起點與終點&lt;/p&gt;
 &lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;OUTPUT:&lt;/strong&gt;&lt;br /&gt;
-輸出&lt;code&gt;起點 -&amp;gt; 最遠的點 -&amp;gt; 終點&lt;/code&gt;的最短路徑&lt;/p&gt;
+每筆輸出 &lt;code&gt;Case x: ans&lt;/code&gt;，編號從 1 開始，答案為所有隊員完成任務並集合的最短時間。&lt;/p&gt;
 &lt;h1 id=&#34;解題方法&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#解題方法&#34;&gt;#&lt;/a&gt; 解題方法&lt;/h1&gt;
 &lt;p&gt;先建圖&lt;/p&gt;
 &lt;ol&gt;
@@ -2253,7 +2250,7 @@
 每對整數 &lt;code&gt;u v&lt;/code&gt; 代表從網頁 &lt;code&gt;u&lt;/code&gt; 指向網頁 &lt;code&gt;v&lt;/code&gt; 的連結。讀到 &lt;code&gt;0 0&lt;/code&gt; 表示這筆測資結束。如果一筆測資一開始就讀到 &lt;code&gt;0 0&lt;/code&gt;，則結束程式。&lt;/p&gt;
 &lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;OUTPUT:&lt;/strong&gt;&lt;br /&gt;
-輸出測資編號和平均點擊次數，取到小數點後三位。&lt;/p&gt;
+每組輸出 &lt;code&gt;Case x: average length between pages = y clicks&lt;/code&gt;，x 是測資編號，y 是平均點擊次數，固定顯示到小數點後三位。&lt;/p&gt;
 &lt;h1 id=&#34;解題方法&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#解題方法&#34;&gt;#&lt;/a&gt; 解題方法&lt;/h1&gt;
 &lt;p&gt;從 A 能直接點到 B，從 B 回到 A 卻可能得繞路，所以兩個方向要分開算。假設輸入中出現了 &lt;code&gt;n&lt;/code&gt; 個不同的網頁，每個起點都有 &lt;code&gt;n - 1&lt;/code&gt; 個終點可以選，總共有 &lt;code&gt;n * (n - 1)&lt;/code&gt; 個&lt;strong&gt;有序對&lt;/strong&gt;。&lt;/p&gt;
 &lt;p&gt;例如，只有 &lt;code&gt;A → B → C → A&lt;/code&gt; 這三條連結時，順著箭頭走到下一頁只要點一次，反方向則要點兩次。各有三對，所以平均是 &lt;code&gt;(3 × 1 + 3 × 2) ÷ 6 = 1.500&lt;/code&gt; 次。&lt;/p&gt;
@@ -2899,7 +2896,7 @@
 每筆測資輸入一個整數&lt;code&gt;N&lt;/code&gt;&lt;/p&gt;
 &lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;OUTPUT:&lt;/strong&gt;&lt;br /&gt;
-輸出&lt;code&gt;S&lt;/code&gt;(S贏)或&lt;code&gt;T&lt;/code&gt;(T贏)&lt;/p&gt;
+若 S 獲勝，輸出 &lt;code&gt;Case x: S&lt;/code&gt;，若 T 獲勝，輸出 &lt;code&gt;Case x: T&lt;/code&gt;。x 是從 1 開始的測資編號。&lt;/p&gt;
 &lt;h1 id=&#34;解題方法&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#解題方法&#34;&gt;#&lt;/a&gt; 解題方法&lt;/h1&gt;
 &lt;p&gt;先將&lt;code&gt;N&lt;/code&gt;存入一個&lt;code&gt;vector&amp;lt;int&amp;gt; num&lt;/code&gt;，每個字元一位&lt;br /&gt;
 設一個變數&lt;code&gt;sum&lt;/code&gt;為&lt;code&gt;num&lt;/code&gt;的數字合&lt;br /&gt;

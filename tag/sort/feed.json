@@ -34,8 +34,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "graph",
+                "CPE",
                 "sort",
                 "MST",
                 "Prim"
@@ -72,8 +72,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "math",
                 "CPE",
+                "math",
                 "sort",
                 "greedy"
             ]
@@ -109,8 +109,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "graph",
+                "CPE",
                 "sort",
                 "MST",
                 "union find"
@@ -166,8 +166,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "graph",
+                "CPE",
                 "sort",
                 "union find"
             ]
@@ -202,8 +202,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "math",
                 "CPE",
+                "math",
                 "string",
                 "sort"
             ]
@@ -221,8 +221,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "DP",
                 "sort",
+                "DP",
                 "greedy"
             ]
         },
@@ -256,8 +256,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "math",
                 "CPE",
+                "math",
                 "sort",
                 "greedy"
             ]
@@ -344,8 +344,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "graph",
+                "CPE",
                 "sort"
             ]
         },
@@ -362,8 +362,8 @@
                 "Python 3",
                 "UVa",
                 "CPE",
-                "simulation",
-                "sort"
+                "sort",
+                "simulation"
             ]
         }
     ]

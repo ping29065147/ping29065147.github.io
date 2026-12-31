@@ -16,8 +16,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "CPE",
                 "graph",
+                "CPE",
                 "array",
                 "stack"
             ]
@@ -71,8 +71,8 @@
                 "Java",
                 "Python 3",
                 "UVa",
-                "math",
                 "CPE",
+                "math",
                 "stack"
             ]
         },
@@ -149,8 +149,8 @@
                 "C++",
                 "UVa",
                 "vector",
-                "queue",
-                "stack"
+                "stack",
+                "queue"
             ]
         },
         {

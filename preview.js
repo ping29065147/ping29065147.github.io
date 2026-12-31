@@ -193,7 +193,7 @@ if(trigger){
     const current=site.current.key
     if(!known.has(current))return
     const seconds=()=>Math.floor(Date.now()/1000)
-    const article=document.querySelector('article[data-pagefind-body]')
+    const article=document.querySelector('article[data-pagefind-body] .body.md')
     const original=site.original(location.pathname)
     document.addEventListener('click',event=>{
       if(event.defaultPrevented||event.button||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return
@@ -225,7 +225,19 @@ if(trigger){
     }catch{return}
     // One continuous ten-second view in the first two minutes. Time spent
     // hidden or away from the article cannot qualify as continued reading.
-    let visible=false,timer,done=false
+    let visible=false,timer,done=false,searchObserver
+    // A modal obscures the article without changing its intersection.
+    // Watch the open attribute so Esc, backdrop clicks and result clicks all
+    // restart a full reading interval when the search dialog closes.
+    const canRead=()=>!done&&visible&&document.visibilityState==='visible'&&!document.querySelector('#pagefind[open]')
+    function watchSearch(){
+      const dialog=document.querySelector('#pagefind')
+      if(done||!dialog||!window.MutationObserver)return
+      searchObserver=new window.MutationObserver(update)
+      searchObserver.observe(dialog,{attributes:true,attributeFilter:['open']})
+    }
+    if(!document.querySelector('#pagefind')&&document.readyState!=='complete')document.addEventListener('DOMContentLoaded',watchSearch,{once:true})
+    else watchSearch()
     const observer=new IntersectionObserver(entries=>{
       visible=entries[entries.length-1].isIntersecting
       update()
@@ -236,14 +248,16 @@ if(trigger){
       clearTimeout(timer)
       clearTimeout(expiry)
       observer.disconnect()
+      searchObserver?.disconnect()
+      document.removeEventListener('DOMContentLoaded',watchSearch)
       document.removeEventListener('visibilitychange',update)
       window.removeEventListener('pagehide',stop)
     }
     function update(){
       clearTimeout(timer)
-      if(done||!visible||document.visibilityState!=='visible')return
+      if(!canRead())return
       timer=setTimeout(()=>{
-        if(done||!visible||document.visibilityState!=='visible')return
+        if(!canRead())return
         stop()
         aggregate('language_read',{from_locale:from,to_locale:to})
       },10000)

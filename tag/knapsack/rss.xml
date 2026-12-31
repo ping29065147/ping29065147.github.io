@@ -12,39 +12,40 @@
         <category>Java</category>
         <category>Python 3</category>
         <category>UVa</category>
-        <category>math</category>
-        <category>CPE</category>
         <category>graph</category>
         <category>BFS</category>
-        <category>DP</category>
-        <category>搜尋</category>
+        <category>CPE</category>
+        <category>math</category>
         <category>string</category>
-        <category>simulation</category>
         <category>sort</category>
+        <category>DP</category>
         <category>DFS</category>
         <category>geometry</category>
-        <category>greedy</category>
-        <category>vector</category>
+        <category>搜尋</category>
         <category>prime</category>
         <category>Josephus</category>
+        <category>simulation</category>
+        <category>bit manipulation</category>
+        <category>greedy</category>
+        <category>vector</category>
         <category>knapsack</category>
         <category>bitwise</category>
         <category>array</category>
         <category>enumeration</category>
         <category>probability</category>
-        <category>gcd</category>
-        <category>recursion</category>
-        <category>Floyd-Warshall</category>
-        <category>queue</category>
         <category>stack</category>
+        <category>queue</category>
+        <category>Floyd-Warshall</category>
+        <category>recursion</category>
+        <category>gcd</category>
         <category>binary search</category>
-        <category>combinatorics</category>
         <category>binary</category>
-        <category>Fibonacci</category>
+        <category>combinatorics</category>
         <category>map</category>
-        <category>big number</category>
+        <category>Fibonacci</category>
         <category>Closest Pair</category>
         <category>DNC</category>
+        <category>big number</category>
         <category>topological sort</category>
         <category>tree</category>
         <category>Coin Change</category>
@@ -57,21 +58,20 @@
         <category>game theory</category>
         <category>unordered set</category>
         <category>bellman</category>
-        <category>prefix sum</category>
         <category>two pointers</category>
         <category>LIS</category>
         <category>LDS</category>
+        <category>prefix sum</category>
+        <category>union find</category>
         <category>dijkstra</category>
         <category>priority queue</category>
-        <category>union find</category>
         <category>Minimum cost</category>
         <category>Kadane&#39;s Algorithm</category>
-        <category>set</category>
-        <category>merge sort</category>
-        <category>bit manipulation</category>
-        <category>bcc</category>
         <category>articulation point</category>
         <category>bridge</category>
+        <category>merge sort</category>
+        <category>set</category>
+        <category>bcc</category>
         <category>brute force</category>
         <category>Convex Hull</category>
         <category>Andrew&#39;s Monotone Chain</category>
@@ -87,13 +87,13 @@
         <category>LCM</category>
         <category>bitmask</category>
         <category>BIT</category>
-        <category>LeetCode</category>
+        <category>Gobang</category>
         <category>A=B</category>
         <category>steam</category>
         <category>LARP</category>
-        <category>Gobang</category>
         <category>Paper Reading</category>
         <category>VR</category>
+        <category>LeetCode</category>
         <category>Information Security</category>
         <category>Big Data</category>
         <item>
@@ -1202,8 +1202,8 @@ Python 用整數的第&lt;code&gt;k&lt;/code&gt;個位元代表&lt;code&gt;dp[j]
             <category>Python 3</category>
             <category>UVa</category>
             <category>CPE</category>
-            <category>DP</category>
             <category>string</category>
+            <category>DP</category>
             <category>knapsack</category>
             <pubDate>Wed, 23 Dec 2026 23:00:01 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10664-luggage&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10664-luggage&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/106/10664.pdf&#34;&gt;UVa 10664 - Luggage&lt;/a&gt;&lt;/h2&gt;
@@ -1901,7 +1901,7 @@ Python 用整數的第&lt;code&gt;k&lt;/code&gt;個位元代表&lt;code&gt;dp[j]
             <pubDate>Wed, 17 Mar 2021 00:55:21 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-10616-divisible-group-sums&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10616-divisible-group-sums&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/106/10616.pdf&#34;&gt;UVa 10616 - Divisible Group Sums&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
-&lt;p&gt;給一個有&lt;code&gt;N&lt;/code&gt;個數字的序列，取出&lt;code&gt;M&lt;/code&gt;個數字相加，使結果能整除&lt;code&gt;D&lt;/code&gt;，求總方法數&lt;/p&gt;
+&lt;p&gt;給定 &lt;code&gt;N&lt;/code&gt; 個整數，從中選出 &lt;code&gt;M&lt;/code&gt; 個，使它們的和能被 &lt;code&gt;D&lt;/code&gt; 整除。共有幾種選法？&lt;/p&gt;
 &lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;INPUT:&lt;/strong&gt;&lt;br /&gt;
 每筆測資第一行輸入兩個整數&lt;code&gt;N&lt;/code&gt;、&lt;code&gt;Q&lt;/code&gt;&lt;br /&gt;
@@ -1910,16 +1910,12 @@ Python 用整數的第&lt;code&gt;k&lt;/code&gt;個位元代表&lt;code&gt;dp[j]
 當&lt;code&gt;N&lt;/code&gt;、&lt;code&gt;Q&lt;/code&gt;為&lt;code&gt;0&lt;/code&gt;時結束程式&lt;/p&gt;
 &lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;OUTPUT:&lt;/strong&gt;&lt;br /&gt;
-輸出符合題目條件的總方法數&lt;/p&gt;
+每組資料先輸出 &lt;code&gt;SET x:&lt;/code&gt;。每次查詢另起一行輸出 &lt;code&gt;QUERY y: ans&lt;/code&gt;，其中答案為符合條件的選法數。兩種編號都從 1 開始，每組重新編排查詢編號。&lt;/p&gt;
 &lt;h1 id=&#34;解題方法&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#解題方法&#34;&gt;#&lt;/a&gt; 解題方法&lt;/h1&gt;
 &lt;div class=&#34;note info&#34;&gt;
 &lt;p&gt;此題為&lt;code&gt;knapsack problems&lt;/code&gt;(背包問題)&lt;/p&gt;
 &lt;/div&gt;
-&lt;p&gt;需要先將輸入的&lt;code&gt;N&lt;/code&gt;個數字(&lt;code&gt;num[i]&lt;/code&gt;)做處理&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;若為&lt;strong&gt;正數&lt;/strong&gt;，&lt;code&gt;num2[i] = num[i] % D&lt;/code&gt;，直接取&lt;code&gt;D&lt;/code&gt;的餘數&lt;/li&gt;
-&lt;li&gt;若為&lt;strong&gt;負數&lt;/strong&gt;，&lt;code&gt;num2[i] = num[i] % D + D&lt;/code&gt;，取&lt;code&gt;D&lt;/code&gt;的餘數後加&lt;code&gt;D&lt;/code&gt;，使之變正數&lt;/li&gt;
-&lt;/ol&gt;
+&lt;p&gt;先計算 &lt;code&gt;r = num[i] % D&lt;/code&gt;。若餘數為零或負數，就加上 &lt;code&gt;D&lt;/code&gt;。這樣每個值都介於 1 和除數之間，且不影響總和能否被整除。&lt;/p&gt;
 &lt;p&gt;定義一個&lt;code&gt;dp[j][k]&lt;/code&gt;&lt;br /&gt;
 &lt;code&gt;j&lt;/code&gt;為當前取到的數值&lt;br /&gt;
 &lt;code&gt;k&lt;/code&gt;為取幾個數&lt;/p&gt;

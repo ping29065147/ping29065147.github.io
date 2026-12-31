@@ -12,39 +12,40 @@
         <category>Java</category>
         <category>Python 3</category>
         <category>UVa</category>
-        <category>math</category>
-        <category>CPE</category>
         <category>graph</category>
         <category>BFS</category>
-        <category>DP</category>
-        <category>搜尋</category>
+        <category>CPE</category>
+        <category>math</category>
         <category>string</category>
-        <category>simulation</category>
         <category>sort</category>
+        <category>DP</category>
         <category>DFS</category>
         <category>geometry</category>
-        <category>greedy</category>
-        <category>vector</category>
+        <category>搜尋</category>
         <category>prime</category>
         <category>Josephus</category>
+        <category>simulation</category>
+        <category>bit manipulation</category>
+        <category>greedy</category>
+        <category>vector</category>
         <category>knapsack</category>
         <category>bitwise</category>
         <category>array</category>
         <category>enumeration</category>
         <category>probability</category>
-        <category>gcd</category>
-        <category>recursion</category>
-        <category>Floyd-Warshall</category>
-        <category>queue</category>
         <category>stack</category>
+        <category>queue</category>
+        <category>Floyd-Warshall</category>
+        <category>recursion</category>
+        <category>gcd</category>
         <category>binary search</category>
-        <category>combinatorics</category>
         <category>binary</category>
-        <category>Fibonacci</category>
+        <category>combinatorics</category>
         <category>map</category>
-        <category>big number</category>
+        <category>Fibonacci</category>
         <category>Closest Pair</category>
         <category>DNC</category>
+        <category>big number</category>
         <category>topological sort</category>
         <category>tree</category>
         <category>Coin Change</category>
@@ -57,21 +58,20 @@
         <category>game theory</category>
         <category>unordered set</category>
         <category>bellman</category>
-        <category>prefix sum</category>
         <category>two pointers</category>
         <category>LIS</category>
         <category>LDS</category>
+        <category>prefix sum</category>
+        <category>union find</category>
         <category>dijkstra</category>
         <category>priority queue</category>
-        <category>union find</category>
         <category>Minimum cost</category>
         <category>Kadane&#39;s Algorithm</category>
-        <category>set</category>
-        <category>merge sort</category>
-        <category>bit manipulation</category>
-        <category>bcc</category>
         <category>articulation point</category>
         <category>bridge</category>
+        <category>merge sort</category>
+        <category>set</category>
+        <category>bcc</category>
         <category>brute force</category>
         <category>Convex Hull</category>
         <category>Andrew&#39;s Monotone Chain</category>
@@ -87,13 +87,13 @@
         <category>LCM</category>
         <category>bitmask</category>
         <category>BIT</category>
-        <category>LeetCode</category>
+        <category>Gobang</category>
         <category>A=B</category>
         <category>steam</category>
         <category>LARP</category>
-        <category>Gobang</category>
         <category>Paper Reading</category>
         <category>VR</category>
+        <category>LeetCode</category>
         <category>Information Security</category>
         <category>Big Data</category>
         <item>
@@ -1491,7 +1491,7 @@
 接下來有&lt;code&gt;N&lt;/code&gt;行，先輸入一個整數&lt;code&gt;K&lt;/code&gt;，接下來再輸入&lt;code&gt;K&lt;/code&gt;個字&lt;/p&gt;
 &lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;OUTPUT:&lt;/strong&gt;&lt;br /&gt;
-按順序輸出每種不重複字首字母的字&lt;/p&gt;
+先輸出 &lt;code&gt;Case #x:&lt;/code&gt;，x 是從 1 開始的測資編號。接著按字母順序輸出選定的名字，每行一個，首字母大寫，其餘小寫。&lt;/p&gt;
 &lt;h1 id=&#34;解題方法&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#解題方法&#34;&gt;#&lt;/a&gt; 解題方法&lt;/h1&gt;
 &lt;div class=&#34;note info&#34;&gt;
 &lt;p&gt;此題的解題概念為&lt;code&gt;Maximum flow&lt;/code&gt;、&lt;code&gt;Ford Fulkerson&lt;/code&gt;&lt;/p&gt;

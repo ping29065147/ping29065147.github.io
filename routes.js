@@ -63,6 +63,67 @@
   const toggle=document.querySelector('#nav button.lines')
   const sidebar=document.getElementById('sidebar')
   const theme=document.querySelector('#rightNav .theme button')
+  // ShokaX clones the sidebar links into the desktop bar after startup.
+  // Enhance only the cloned disclosure, leaving the mobile drawer alone.
+  const navMenu=document.querySelector('#nav .menu')
+  if(navMenu){
+    let serial=0
+    function prepareDropdowns(){
+      for(const item of navMenu.querySelectorAll(':scope > .dropdown')){
+        const trigger=item.querySelector(':scope > a')
+        const list=item.querySelector(':scope > .submenu')
+        if(!trigger||!list||trigger.hasAttribute('aria-controls'))continue
+        list.id||='ph-nav-submenu-'+(++serial)
+        trigger.setAttribute('role','button')
+        trigger.setAttribute('aria-controls',list.id)
+        const expanded=()=>trigger.getAttribute('aria-expanded')==='true'
+        const show=value=>trigger.setAttribute('aria-expanded',String(value))
+        show(false)
+        let hover=false
+        item.addEventListener('pointerenter',event=>{
+          if(event.pointerType!=='mouse')return
+          hover=true
+          show(true)
+        })
+        item.addEventListener('pointerleave',()=>{
+          hover=false
+          if(!list.contains(document.activeElement))show(false)
+        })
+        trigger.addEventListener('click',event=>{
+          event.preventDefault()
+          // A mouse entering the title has already opened the list.
+          show((hover&&event.detail>0)||!expanded())
+        })
+        item.addEventListener('keydown',event=>{
+          if(event.altKey||event.metaKey||event.ctrlKey)return
+          if(event.key==='Escape'&&expanded()){
+            event.preventDefault()
+            show(false)
+            trigger.focus()
+          }else if(event.key===' '&&event.target===trigger){
+            event.preventDefault()
+            if(!event.repeat)show(!expanded())
+          }else if(event.key==='ArrowDown'||event.key==='ArrowUp'){
+            const links=[...list.querySelectorAll('a[href]')]
+            if(!links.length)return
+            event.preventDefault()
+            const index=links.indexOf(document.activeElement)
+            const next=event.key==='ArrowDown'?index+1:(index<=0?links.length:index)-1
+            show(true)
+            links[next%links.length].focus()
+          }
+        })
+        const dismiss=event=>{
+          if(expanded()&&!item.contains(event.target))show(false)
+        }
+        document.addEventListener('focusin',dismiss)
+        document.addEventListener('pointerdown',dismiss)
+        matchMedia('(max-width:820px)').addEventListener('change',()=>show(false))
+      }
+    }
+    new MutationObserver(prepareDropdowns).observe(navMenu,{childList:true})
+    prepareDropdowns()
+  }
   // ShokaX also changes these states after transitions, on resize and when
   // the OS changes its colour scheme. Mirror the real state, not the click.
   if(theme){
@@ -173,6 +234,12 @@
       target.setAttribute('tabindex','-1')
       target.focus({preventScroll:true})
     }
+  })
+  // Tab can leave the last chapter without a click. Do not leave the
+  // absolute-positioned list covering the newly focused article link.
+  document.addEventListener('focusin',event=>{
+    const menu=document.querySelector('.ph-jump details[open]')
+    if(menu&&!menu.contains(event.target))menu.open=false
   })
   document.addEventListener('keydown',e=>{
     const menu=document.querySelector('.ph-jump details[open]')

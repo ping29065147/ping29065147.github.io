@@ -12,39 +12,40 @@
         <category>Java</category>
         <category>Python 3</category>
         <category>UVa</category>
-        <category>math</category>
-        <category>CPE</category>
         <category>graph</category>
         <category>BFS</category>
-        <category>DP</category>
-        <category>搜尋</category>
+        <category>CPE</category>
+        <category>math</category>
         <category>string</category>
-        <category>simulation</category>
         <category>sort</category>
+        <category>DP</category>
         <category>DFS</category>
         <category>geometry</category>
-        <category>greedy</category>
-        <category>vector</category>
+        <category>搜尋</category>
         <category>prime</category>
         <category>Josephus</category>
+        <category>simulation</category>
+        <category>bit manipulation</category>
+        <category>greedy</category>
+        <category>vector</category>
         <category>knapsack</category>
         <category>bitwise</category>
         <category>array</category>
         <category>enumeration</category>
         <category>probability</category>
-        <category>gcd</category>
-        <category>recursion</category>
-        <category>Floyd-Warshall</category>
-        <category>queue</category>
         <category>stack</category>
+        <category>queue</category>
+        <category>Floyd-Warshall</category>
+        <category>recursion</category>
+        <category>gcd</category>
         <category>binary search</category>
-        <category>combinatorics</category>
         <category>binary</category>
-        <category>Fibonacci</category>
+        <category>combinatorics</category>
         <category>map</category>
-        <category>big number</category>
+        <category>Fibonacci</category>
         <category>Closest Pair</category>
         <category>DNC</category>
+        <category>big number</category>
         <category>topological sort</category>
         <category>tree</category>
         <category>Coin Change</category>
@@ -57,21 +58,20 @@
         <category>game theory</category>
         <category>unordered set</category>
         <category>bellman</category>
-        <category>prefix sum</category>
         <category>two pointers</category>
         <category>LIS</category>
         <category>LDS</category>
+        <category>prefix sum</category>
+        <category>union find</category>
         <category>dijkstra</category>
         <category>priority queue</category>
-        <category>union find</category>
         <category>Minimum cost</category>
         <category>Kadane&#39;s Algorithm</category>
-        <category>set</category>
-        <category>merge sort</category>
-        <category>bit manipulation</category>
-        <category>bcc</category>
         <category>articulation point</category>
         <category>bridge</category>
+        <category>merge sort</category>
+        <category>set</category>
+        <category>bcc</category>
         <category>brute force</category>
         <category>Convex Hull</category>
         <category>Andrew&#39;s Monotone Chain</category>
@@ -87,13 +87,13 @@
         <category>LCM</category>
         <category>bitmask</category>
         <category>BIT</category>
-        <category>LeetCode</category>
+        <category>Gobang</category>
         <category>A=B</category>
         <category>steam</category>
         <category>LARP</category>
-        <category>Gobang</category>
         <category>Paper Reading</category>
         <category>VR</category>
+        <category>LeetCode</category>
         <category>Information Security</category>
         <category>Big Data</category>
         <item>
@@ -742,11 +742,7 @@
             <pubDate>Tue, 09 Mar 2021 20:52:38 +0800</pubDate>
             <description><![CDATA[ &lt;h2 id=&#34;題目-uva-11790-murcias-skyline&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-11790-murcias-skyline&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/117/11790.pdf&#34;&gt;UVa 11790 - Murcia&#39;s Skyline&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
-&lt;p&gt;有&lt;code&gt;N&lt;/code&gt;棟建築，每棟建築有&lt;code&gt;高度h&lt;/code&gt;與&lt;code&gt;寬度n&lt;/code&gt;&lt;br /&gt;
-你需要依照高度找出從左至右的&lt;code&gt;longest increasing subsequence&lt;/code&gt;與&lt;code&gt;longest decreasing subsequence&lt;/code&gt;&lt;br /&gt;
-將這些&lt;code&gt;subsequence&lt;/code&gt;的&lt;code&gt;w&lt;/code&gt;加總，各找出某一個序列的最大&lt;code&gt;w&lt;/code&gt;合，稱為&lt;code&gt;w(in)&lt;/code&gt;與&lt;code&gt;w(de)&lt;/code&gt;&lt;br /&gt;
-若&lt;code&gt;w(in)&lt;/code&gt;比&lt;code&gt;w(de)&lt;/code&gt;大，則先輸出&lt;code&gt;longest increasing subsequence&lt;/code&gt;&lt;br /&gt;
-反之則先輸出&lt;code&gt;longest decreasing subsequence&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;每棟建築都有高度和寬度。請由左到右選出高度嚴格遞增的子序列，使總寬度最大。再求一次高度嚴格遞減時的最大總寬度。&lt;/p&gt;
 &lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;INPUT:&lt;/strong&gt;&lt;br /&gt;
 第一行有一個整數&lt;code&gt;S&lt;/code&gt;，代表測資數&lt;br /&gt;
@@ -755,7 +751,7 @@
 最後有&lt;code&gt;N&lt;/code&gt;個整數，代表建築的寬度&lt;/p&gt;
 &lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;OUTPUT:&lt;/strong&gt;&lt;br /&gt;
-依照大小輸出&lt;code&gt;Increasing subsequence&lt;/code&gt;的最大&lt;code&gt;w&lt;/code&gt;合與&lt;code&gt;decreasing subsequence&lt;/code&gt;最大&lt;code&gt;w&lt;/code&gt;合&lt;/p&gt;
+設 x 為測資編號，A、B 分別為遞增與遞減子序列的最大總寬度。若 A 大於或等於 B，輸出 &lt;code&gt;Case x. Increasing (A). Decreasing (B).&lt;/code&gt;，否則輸出 &lt;code&gt;Case x. Decreasing (B). Increasing (A).&lt;/code&gt;。&lt;/p&gt;
 &lt;h1 id=&#34;解題方法&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#解題方法&#34;&gt;#&lt;/a&gt; 解題方法&lt;/h1&gt;
 &lt;p&gt;標準的動態規劃題&lt;br /&gt;
 採用&lt;code&gt;DP&lt;/code&gt;時間複雜度為&lt;code&gt;O(N^2)&lt;/code&gt;的解法&lt;br /&gt;
