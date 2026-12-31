@@ -112,12 +112,29 @@
   const cppIntro=/^(?:c\+\+\s*(?:教學|教学|入門|入门|輸入與?輸出|输入与?输出|(?:の)?入出力|入門編|입출력|입문|tutorials?|for beginners|input and output|cin cout)|(?:tutorial de|introducción a|entrada y salida en)\s+c\+\+)$/i
   const intent=/(?:題解|题解|解題|解题|解答|解法|解説|풀이|\bsolutions?|\bsoluci[oó]n)$/i
   const twoSum=/^(?:(?:lc|leetcode|力扣)\s*)?[兩两][數数]之和$/i
-  const spoilerFree=/(?:無雷|无雷|無劇透|无剧透|spoiler[- ]free|no spoilers|ネタバレなし|스포 없이|sin spoilers)$/i
+  const spoilerWords=/(?:無雷|无雷|無劇透|无剧透|spoiler[- ]free|no spoilers|ネタバレなし|스포 없이|sin spoilers)/
+  const spoilerFree=new RegExp('^'+spoilerWords.source+'|'+spoilerWords.source+'$','i')
+  // Exact labels only. A query mentioning a topic and a level, technique
+  // or problem number must still go through the more specific resolver.
+  const topicLabels={
+    zh:['程式入門','遊戲攻略','瀏覽遊戲攻略和遊玩心得。'],
+    'zh-cn':['程序入门','游戏攻略','浏览游戏攻略和游玩心得。'],
+    en:['Learn to code','Game guides','Browse game walkthroughs and reviews.'],
+    ja:['プログラミング入門','ゲーム攻略','ゲームの攻略記事や感想を一覧で見る。'],
+    ko:['프로그래밍 입문','게임 공략','게임 공략과 후기를 모아 보세요.'],
+    es:['Aprende a programar','Guías de juegos','Explora las guías y reseñas de juegos.']
+  }
+  const topics=new Map(Object.values(topicLabels).flatMap(([intro,games])=>
+    [[intro.toLowerCase(),'cpp'],[games.toLowerCase(),'games']]))
+  const topicFor=term=>topics.get(term.toLowerCase().replace(/\s+/g,' '))
   function archiveRequest(term){
     return examDate.test(term)||(archiveName.test(term)&&!embeddedProblem(term))
   }
   function searchTerm(raw){
     const normalized=raw.normalize('NFKC').trim()
+    if(topicFor(normalized))return normalized
+    if(/^rol en vivo$/i.test(normalized))return 'LARP'
+    if(/^guía de a=b$/i.test(normalized))return 'A = B Steam'
     // Bare A=B otherwise matches hundreds of unrelated code snippets.
     const guide=guideQuery(normalized)
     if(guide)return guide.level?'A=B '+guide.level:'A = B Steam'
@@ -157,7 +174,7 @@
   function searchType(term){
     if(guideQuery(term)||term==='A = B Steam')return 'guide'
     if(term==='LARP')return 'larp'
-    if(cppIntro.test(term))return 'cpp'
+    if(cppIntro.test(term)||topicFor(term)==='cpp')return 'cpp'
     if(archiveRequest(term))return 'archive'
     if(codeQuery(term))return 'code'
     if(problemQuery(term)||embeddedProblem(term))return 'problem'
@@ -252,18 +269,42 @@
       // Only the archive receives the date and position, never the generic
       // words that introduced them (e.g. "CPE past papers 2026/12/8").
       const before=input.slice(0,date.index).trim()
-      return examPosition.test(before)||/^#[1-7]$/.test(before)||languagePart(before)?input:input.slice(date.index)
+      return examPosition.test(before)||/^#[1-7]$/.test(before)||languagePart(before)||
+        (before&&(await lookup(before)).methods?.length)?input:input.slice(date.index)
     }
     if(/^20\d{2}$/.test(input)||examPosition.test(input))return input
     // The archive understands the position in either order and accepts
     // exact UVa IDs. Preserve that intent for filenames and leading languages.
     const lang=languagePart(input)
+    if(lang&&/^20\d{2}$/.test(lang.text))return input
     const id=(lang?.text||input).match(/^#?(\d{3,5})$/)?.[1]
     if(id)return 'UVa '+id+(lang?' '+({python:'Python',cpp:'C++',java:'Java',c:'C'})[lang.panel]:'')
-    const method=input.replace(/\b20\d{2}\b/,'').trim()
+    // Look up just the topic, then forward all recognized conditions to the
+    // archive in their original order. Unknown languages must not silently
+    // drop an otherwise recognized topic or number.
+    const other=/(?:^|\s)(?:javascript|typescript|js|rust|kotlin|c#|golang|ruby)(?=\s|$)/i
+    const method=(lang?lang.text:input.replace(other,' ')).replace(/\b20\d{2}\b/,'').trim()
+    if(other.test(input)&&/^#?\d{3,5}$/.test(method))return input
     return method&&(await lookup(method)).methods?.length?input:''
   }
   async function rankedResults(index,term,language){
+    const topic=topicFor(term)
+    if(!topic)return articleResults(index,term,language)
+    const lang=language||current.key
+    const rows=await articleResults(index,term,language)
+    if(topic==='cpp'){
+      const intro=await shortcut(index,lang,'cin cout','/cpp-tutorial/C-input-and-output/')
+      if(!intro)return rows
+      return intro.concat(rows.filter(row=>row.id!==intro[0].id&&row.result.id!==intro[0].result.id))
+    }
+    // Category pages are deliberately absent from the article-only index.
+    const [,title,excerpt]=topicLabels[lang]
+    const id='/categories/game/'
+    const url=window.PH_I18N.localize(id,lang)
+    const fragment={url,meta:{title},filters:{Language:[lang]},excerpt,sub_results:[]}
+    return [{lang,id,result:{id,data:async()=>fragment}},...rows]
+  }
+  async function articleResults(index,term,language){
     const level=guideQuery(term)?.level
     if(level)return findLevel(index,level,language)
     const namedLevel=term.match(/^a\s*=\s*b\s+(.+)$/i)
@@ -291,6 +332,12 @@
       if(name){
         const reviews=await shortcut(index,language,name,'/game/LARP/')
         if(reviews)return reviews
+        // The qualifier could instead be part of a title. Reject matches
+        // based on the qualifier alone when the public title is unknown.
+        const full=await shortcut(index,language,term,'/game/LARP/')
+        if(!full)return []
+        const content=(await full[0].result.data()).content
+        return content?.normalize('NFKC').includes(term)?full:[]
       }
     }
     if(archiveRequest(term)){

@@ -1453,6 +1453,8 @@
     ['複製連結','Copy link','复制链接','リンクをコピー','링크 복사','Copiar enlace'],
     ['題庫搜尋結果','Problem search results','题库搜索结果','問題の検索結果','문제 검색 결과','Resultados de la búsqueda de problemas'],
     ['不重複','Unique problems','不重复','重複なし','중복 제외','Sin duplicados'],
+    ['沒有符合條件的程式碼，請換個語言或減少篩選條件。','No code matches these filters. Try another language or fewer filters.','没有符合条件的代码，请更换语言或减少筛选条件。','条件に合うコードがありません。言語を変えるか、条件を減らしてください。','조건에 맞는 코드가 없습니다. 언어를 바꾸거나 필터를 줄여 보세요.','No hay código que coincida. Prueba con otro lenguaje o con menos filtros.'],
+    ['支援 C++、C、Java 和 Python。','Available languages are C++, C, Java and Python.','支持 C++、C、Java 和 Python。','対応言語は C++、C、Java、Python です。','C++, C, Java, Python을 지원합니다.','Los lenguajes disponibles son C++, C, Java y Python.'],
     ['已選 ','Selected ','已选 ','選択中　','선택한 조건　','Filtros activos · ']
   ]
   const column=['zh','en','zh-cn','ja','ko','es'].indexOf(key)
@@ -1495,21 +1497,17 @@
     if(date&&!number){
       text=text.replace(/^#?([1-7])(?=\s|$)/,(_,n)=>{number=Number(n);return ''}).trim()
     }
-    // Only consume intent words and language names when we can identify
-    // a particular exam slot or problem. Preserve free text such as "DP".
-    if((date&&number)||/\d/.test(text)){
-      const words=text.replace(/(\d)\.(py|cpp|java|c)$/i,'$1 $2')
-        .replace(/(?:解法|題解|题解|解答|解説|풀이|soluci[oó]n|solution)\s*$/i,'').trim()
-      const code=words.match(/(?:^|\s)(c\+\+|c|cpp|java|python(?:\s*3)?|py3?|파이썬)(?=\s|$)/i)
-      const rest=code?words.replace(code[0],' ').trim():words
-      if((date&&number&&!rest)||/^(?:uva\s*[-–—]?\s*#?|#)?\s*\d{1,6}$/i.test(rest)){
-        text=rest
-        if(code){
-          const lang=code[1].toLowerCase()
-          panel=lang.startsWith('py')||lang==='파이썬'?'python':lang==='c++'?'cpp':lang
-        }
-      }
-    }
+    // A language selects a solution tab, not a word in the problem title.
+    // Remove it only as a separate token alongside a search condition.
+    const words=text.replace(/(\d)\.(py|cpp|java|c)$/i,'$1 $2')
+      .replace(/(?:解法|題解|题解|解答|解説|풀이|\bsoluci[oó]n|\bsolutions?)\s*$/i,'').trim()
+    const code=words.match(/(?:^|\s)(c\+\+(?:11|14|17|20|23)?|c(?:語言|语言|言語)?|cpp|java|python(?:\s*3)?|py3?|파이썬)(?=\s|$)/i)
+    const rest=code?words.replace(code[0],' ').trim():words
+    if(code&&(date||number||rest)){
+      const lang=code[1].toLowerCase()
+      panel=lang.startsWith('py')||lang==='파이썬'?'python':lang.startsWith('c++')||lang==='cpp'?'cpp':lang==='java'?'java':'c'
+      text=rest
+    }else if(date||number||words)text=words
     return {date,number,panel,text}
   }
   const records = []
@@ -1540,7 +1538,7 @@
       const names=localizedTechniques(detail)
       const localized=techniqueColumn<0?detail:names.map(row=>row[techniqueColumn]).join(' · ')
       const display=key==='zh'?topic:[categoryName(category),localized].filter(Boolean).join(' · ')
-      records.push({date,number,id,title,titleKey:norm(title),path,topic:display,category,
+      records.push({date,number,id,title,titleKey:norm(title),path,topic:display,category,panels:a.dataset?.panels?.split(' '),
         methods:methodTerms(detail,variants(categoryKey(category))[1]),
         search:norm([date,'UVa',id,title,topic,...labels,...variants(categoryKey(category)),...names.flat(),
           id==='798'?'Title Puzzle':''].join(' '))})
@@ -1722,9 +1720,10 @@
     const times=appearances.get(r.id)
     if(times>1)meta.append(make('span',ui('歷年考過 {n} 次',times),'cp-repeat'))
     info.append(title,meta)
-    const link=make('a',ui('看題解')+' →','cp-link')
+    const language=panel?({python:'Python',cpp:'C++',java:'Java',c:'C'})[panel]:''
+    const link=make('a',(language||ui('看題解'))+' →','cp-link')
     link.href=title.href
-    link.setAttribute('aria-label',ui('查看 UVa {n} 題解',r.id))
+    link.setAttribute('aria-label',ui('查看 UVa {n} 題解',r.id)+(language?' · '+language:''))
     line.append(info,make('span',r.topic,'cp-topic'),link)
     return line
   }
@@ -1748,6 +1747,7 @@
     const preferred=/^\d+$/.test(text)?text.replace(/^0+(?=\d)/,''):null
     const isTitle=r=>r.titleKey===titleKey&&(!titleId||r.id===titleId)
     let matches=records.filter(r=>r.date.startsWith(year) && (!session.value||session.value===r.date)
+      && (!panel||!r.panels||r.panels.includes(panel))
       && (!date||date===r.date) && (!number||number===r.number)
       && (!selected.length||selected.includes(r.number))
       && (!kind.value||r.category===kind.value)
@@ -1781,7 +1781,9 @@
       matches.length+' / '+ui('{n} 筆',records.length)
     $('.cp-results').replaceChildren(...matches.slice(page*limit,(page+1)*limit).map(r=>row(r,panel)))
     if (!matches.length){
-      const empty=make('div',ui('找不到符合的題目，試試其他關鍵字或清除篩選。'),'cp-empty')
+      const unsupported=/(?:^|\s)(?:javascript|typescript|js|rust|kotlin|c#|golang|ruby)(?=\s|$)/i.test(text)
+      const empty=make('div',ui(unsupported?'支援 C++、C、Java 和 Python。':panel?
+        '沒有符合條件的程式碼，請換個語言或減少篩選條件。':'找不到符合的題目，試試其他關鍵字或清除篩選。'),'cp-empty')
       if(query.value.trim()){
         const search=make('button',ui('改搜全站文章'),'cp-site-search')
         search.type='button'
