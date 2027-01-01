@@ -93,6 +93,10 @@
 #larp-db .lr-badge[data-color=rainbow] {background:linear-gradient(115deg,#ffdeda,#fff0be,#c6f5ed,#e4daff);color:#92426a}
 #larp-db [data-color=none] {color:var(--soft);background:none;font-weight:400}
 #larp-db .lr-links {display:grid;justify-items:end;gap:.25rem}
+#larp-db .lr-links a {display:inline-flex;align-items:center;justify-content:center;min-height:2rem;min-width:2rem;text-underline-offset:.18em}
+@media (pointer:coarse) {
+  #larp-db .lr-links a {min-height:44px}
+}
 #larp-db .lr-pager {font-size:.82rem;gap:.35rem}
 #larp-db .lr-pager select {width:auto}
 #larp-db button:disabled {opacity:.45;cursor:default}

@@ -5,19 +5,19 @@
     <link>https://www.pinghenotes.com</link>
     <description>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</description>
     <language>zh-TW</language>
-    <lastBuildDate>Wed, 30 Dec 2026 11:15:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 15:31:59 GMT</lastBuildDate>
     <atom:link href="https://www.pinghenotes.com/tag/kadane's%20algorithm/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>UVa 10684 - The jackpot</title>
       <link>https://www.pinghenotes.com/UVa-10684-The-jackpot/</link>
       <description>UVa 10684 The jackpot｜給你每一場下注贏或輸的金額，要從中間挑連續的幾場，問最多可以贏多少錢。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
-      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>CPE</category>
+      <category>DP</category>
       <category>Kadane's Algorithm</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10684-The-jackpot/</guid>
       <pubDate>Wed, 23 Dec 2026 14:50:07 GMT</pubDate>
@@ -142,7 +142,7 @@ while (n := next(data)):
     <item>
       <title>UVa 10755 - Garbage Heap</title>
       <link>https://www.pinghenotes.com/UVa-10755-Garbage-Heap/</link>
-      <description>UVa 10755 Garbage Heap｜求一個A * B * C大小矩陣的最大子矩陣合。提供 C++ 參考程式碼。</description>
+      <description>UVa 10755 Garbage Heap｜求一個A * B * C大小矩陣的最大子矩陣和。提供 C++ 參考程式碼。</description>
       <category>C++</category>
       <category>UVa</category>
       <category>DP</category>
@@ -152,7 +152,7 @@ while (n := next(data)):
       <content:encoded>
         <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/107/10755.pdf">UVa 10755 - Garbage Heap</a></h2>
 <h2> 題目說明</h2>
-<p>求一個<code>A * B * C</code>大小矩陣的最大子矩陣合</p>
+<p>求一個<code>A * B * C</code>大小矩陣的最大子矩陣和</p>
 <hr>
 <p><strong>INPUT:</strong><br>
 第一行輸入一個整數<code>T</code>，代表測資數<br>
@@ -160,12 +160,12 @@ while (n := next(data)):
 接下來有<code>A * B * C</code>個整數，代表矩陣的值</p>
 <hr>
 <p><strong>OUTPUT:</strong><br>
-輸出<code>A * B * C</code>大小矩陣的最大子矩陣合</p>
+輸出<code>A * B * C</code>大小矩陣的最大子矩陣和</p>
 <h2> 解題方法</h2>
 <p>先建表儲存矩陣的值</p>
-<p>將<code>3D最大子矩陣合</code>透過2層迴圈壓縮成<code>2D最大子矩陣合</code>的問題<br>
-再將<code>2D最大子矩陣合</code>透過2層迴圈壓縮成<code>1D最大子矩陣合</code>的問題<br>
-<code>1D最大子矩陣合</code>問題直接跑<code>Kadane's Algorithm</code>即可</p>
+<p>將<code>3D最大子矩陣和</code>透過2層迴圈壓縮成<code>2D最大子矩陣和</code>的問題<br>
+再將<code>2D最大子矩陣和</code>透過2層迴圈壓縮成<code>1D最大子矩陣和</code>的問題<br>
+<code>1D最大子矩陣和</code>問題直接跑<code>Kadane's Algorithm</code>即可</p>
 <h2> 參考程式碼</h2>
 <pre><code>#include &lt;iostream&gt;
 #include &lt;memory.h&gt;

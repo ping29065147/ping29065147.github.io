@@ -12,10 +12,10 @@
       <link>https://www.pinghenotes.com/UVa-1660-Cable-TV-Network/</link>
       <description>UVa 1660 Cable TV Network｜有n個中繼站跟m條雙向的線路，問最少要移掉幾個站才會讓整個網路不連通。如果怎麼移都還是連通的就印n，只剩一個站或是整個移光也算連通。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>CPE</category>
       <category>graph</category>
       <category>Maximum flow</category>

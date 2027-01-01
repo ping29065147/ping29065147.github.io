@@ -12,10 +12,10 @@
       <link>https://www.pinghenotes.com/UVa-719-Glass-Beads/</link>
       <description>UVa 719 Glass Beads｜一條項鍊上的每顆珠子都用一個小寫英文字母表示，選一顆當開頭，照原本的方向繞一圈，問從第幾顆開始得到的字串字典序最小。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>CPE</category>
       <category>string</category>
       <category>greedy</category>
@@ -195,12 +195,12 @@ public class Main
       <link>https://www.pinghenotes.com/UVa-12654-Patches/</link>
       <description>UVa 12654 Patches｜腳踏車的輪胎被釘子刺了好幾個洞，有兩種長度的補胎片可以用，每種都有無限多片，不過不能剪開，問補完全部的洞最少需要多長的補胎片。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
-      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>CPE</category>
+      <category>DP</category>
       <category>array</category>
       <category>two pointers</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-12654-Patches/</guid>
@@ -407,10 +407,10 @@ for n in data:
       <link>https://www.pinghenotes.com/UVa-12911-Subset-sum/</link>
       <description>UVa 12911 Subset sum｜給你n個整數，問有幾個非空的子集合加起來剛好等於t。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>CPE</category>
       <category>sort</category>
       <category>array</category>
@@ -661,10 +661,10 @@ for n in data:
       <link>https://www.pinghenotes.com/UVa-10487-Closest-Sums/</link>
       <description>UVa 10487 Closest Sums｜給你n個整數，接下來會有幾次查詢，每次給你一個數字q，請你從原本的數字中挑出兩個不同位置的數字，讓它們的和最接近q。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>CPE</category>
       <category>sort</category>
       <category>two pointers</category>

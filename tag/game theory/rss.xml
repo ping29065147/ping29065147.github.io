@@ -12,12 +12,12 @@
       <link>https://www.pinghenotes.com/UVa-10404-Bachets-Game/</link>
       <description>UVa 10404 Bachet's Game｜桌上有n顆石頭，Stan跟Ollie輪流拿，Stan先拿，每次只能拿題目指定的數量，拿走最後一顆的人贏，問兩個人都很聰明的話誰會贏。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
-      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>CPE</category>
+      <category>DP</category>
       <category>array</category>
       <category>game theory</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10404-Bachets-Game/</guid>

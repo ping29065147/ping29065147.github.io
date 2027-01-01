@@ -12,10 +12,10 @@
       <link>https://www.pinghenotes.com/UVa-10056-What-is-the-Probability/</link>
       <description>UVa 10056 What is the Probability?｜有N個人依序輪流擲骰子，每次成功的機率皆為p，第一個成功的人就贏了，如果這一輪都沒有人成功，就回到第一個人繼續，請問第I個人獲勝的機率是多少？提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
       <category>probability</category>

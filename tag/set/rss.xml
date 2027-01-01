@@ -12,10 +12,10 @@
       <link>https://www.pinghenotes.com/UVa-12096-The-SetStack-Computer/</link>
       <description>UVa 12096 The SetStack Computer｜有一個一開始是空的堆疊，裡面放的東西都是集合，集合裡面的元素也都是集合。給你一串指令，每做完一個指令就要回答最上面的集合裡面有幾個元素。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>CPE</category>
       <category>simulation</category>
       <category>stack</category>
@@ -252,10 +252,10 @@ public class Main
       <link>https://www.pinghenotes.com/UVa-11175-From-D-to-E-and-back/</link>
       <description>UVa 11175 From D to E and back｜把有向圖D的每條邊當成新圖E的一個點，如果前一條邊的終點是下一條邊的起點，就在E從前者連到後者。現在給你E，問能不能找到一張這樣的D，D可以有重邊跟自己連自己的邊。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>CPE</category>
       <category>graph</category>
       <category>array</category>
@@ -455,10 +455,10 @@ for tc in range(1, next(data) + 1):
       <link>https://www.pinghenotes.com/UVa-141-The-Spot-Game/</link>
       <description>UVa 141 The Spot Game｜有一個n * n的空棋盤，兩個人輪流在空格放一顆棋子或是將一顆棋子拿掉，如果做完這一步的棋盤跟之前出現過的一樣，做這一步的人就輸了，棋盤轉90、180或270度後一樣也算重複。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>CPE</category>
       <category>simulation</category>
       <category>set</category>
@@ -687,10 +687,10 @@ for size in data:
       <link>https://www.pinghenotes.com/UVa-409-Excuses-Excuses/</link>
       <description>UVa 409 Excuses, Excuses!｜給你幾個關鍵字及一堆藉口，請你找出裡面出現最多次關鍵字的藉口，比對的時候不分大小寫，同一個關鍵字出現好幾次就要算好幾次。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>CPE</category>
       <category>string</category>
       <category>set</category>
@@ -892,10 +892,10 @@ for line in data:
       <link>https://www.pinghenotes.com/UVa-496-Simply-Subsets/</link>
       <description>UVa 496 Simply Subsets｜給你兩個集合A跟B，請你判斷這兩個集合之間的關係。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>CPE</category>
       <category>string</category>
       <category>set</category>
@@ -1122,10 +1122,10 @@ for s, t in zip(sys.stdin, sys.stdin):
       <link>https://www.pinghenotes.com/UVa-11678-Cards-Exchange/</link>
       <description>UVa 11678 Cards' Exchange｜Alice 跟 Betty 想要交換卡片，兩個人拿出來的張數要一樣，而且不能拿到自己已經有的卡片，也不能一次拿到兩張一樣的，請問兩個人最多可以各拿幾張卡片跟對方交換？提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>CPE</category>
       <category>set</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11678-Cards-Exchange/</guid>
@@ -1259,10 +1259,10 @@ for n in data:
       <link>https://www.pinghenotes.com/UVa-10815-Andys-First-Dictionary/</link>
       <description>UVa 10815 Andy's First Dictionary｜Andy 想要做一本自己的字典，請你幫他把文章裡面出現過的單字找出來，只要是連續的英文字母就算一個單字，不分大小寫，只有一個字母也算。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>CPE</category>
       <category>string</category>
       <category>set</category>

@@ -8,15 +8,15 @@
   <link href="https://www.pinghenotes.com/tag/kadane's%20algorithm/atom.xml" rel="self" type="application/atom+xml"/>
   <subtitle>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</subtitle>
   <title>Ping's notes • All posts by &quot;kadane's algorithm&quot; tag</title>
-  <updated>2026-12-30T11:15:00.000Z</updated>
+  <updated>2027-01-01T15:31:59.000Z</updated>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
-    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
+    <category term="DP"/>
     <category term="Kadane's Algorithm"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/106/10684.pdf">UVa 10684 - The jackpot</a></h2>
@@ -150,7 +150,7 @@ while (n := next(data)):
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/107/10755.pdf">UVa 10755 - Garbage Heap</a></h2>
 <h2> 題目說明</h2>
-<p>求一個<code>A * B * C</code>大小矩陣的最大子矩陣合</p>
+<p>求一個<code>A * B * C</code>大小矩陣的最大子矩陣和</p>
 <hr>
 <p><strong>INPUT:</strong><br>
 第一行輸入一個整數<code>T</code>，代表測資數<br>
@@ -158,12 +158,12 @@ while (n := next(data)):
 接下來有<code>A * B * C</code>個整數，代表矩陣的值</p>
 <hr>
 <p><strong>OUTPUT:</strong><br>
-輸出<code>A * B * C</code>大小矩陣的最大子矩陣合</p>
+輸出<code>A * B * C</code>大小矩陣的最大子矩陣和</p>
 <h2> 解題方法</h2>
 <p>先建表儲存矩陣的值</p>
-<p>將<code>3D最大子矩陣合</code>透過2層迴圈壓縮成<code>2D最大子矩陣合</code>的問題<br>
-再將<code>2D最大子矩陣合</code>透過2層迴圈壓縮成<code>1D最大子矩陣合</code>的問題<br>
-<code>1D最大子矩陣合</code>問題直接跑<code>Kadane's Algorithm</code>即可</p>
+<p>將<code>3D最大子矩陣和</code>透過2層迴圈壓縮成<code>2D最大子矩陣和</code>的問題<br>
+再將<code>2D最大子矩陣和</code>透過2層迴圈壓縮成<code>1D最大子矩陣和</code>的問題<br>
+<code>1D最大子矩陣和</code>問題直接跑<code>Kadane's Algorithm</code>即可</p>
 <h2> 參考程式碼</h2>
 <pre><code>#include &lt;iostream&gt;
 #include &lt;memory.h&gt;
@@ -253,9 +253,9 @@ int main()
     <id>https://www.pinghenotes.com/UVa-10755-Garbage-Heap/</id>
     <link href="https://www.pinghenotes.com/UVa-10755-Garbage-Heap/" rel="alternate"/>
     <published>2021-03-29T16:53:50.000Z</published>
-    <summary>UVa 10755 Garbage Heap｜求一個A * B * C大小矩陣的最大子矩陣合。提供 C++ 參考程式碼。</summary>
+    <summary>UVa 10755 Garbage Heap｜求一個A * B * C大小矩陣的最大子矩陣和。提供 C++ 參考程式碼。</summary>
     <title>UVa 10755 - Garbage Heap</title>
-    <updated>2025-02-26T14:15:15.000Z</updated>
+    <updated>2027-01-01T15:31:59.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>

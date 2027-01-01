@@ -159,3 +159,20 @@ body:not(.loaded) :is(.cards .item,.segments>.item){opacity:1}
 #main .breadcrumb span.current:hover{background:color-mix(in srgb,var(--ph-text-accent) 11%,var(--grey-0))}
 #main .index.wrap .segments .btn{--color-pink:#ae315c;--color-orange:#b4442c;color:#fff}
 [data-theme=dark] #main .index.wrap .segments .btn{--color-pink:#ff9cb7;--color-orange:#ffa389;color:#221820}
+
+/* Keep dates and edition hints legible against the list's paper surface. */
+#main .collapse.wrap small,
+#main .collapse.wrap .item.normal .meta time{color:var(--grey-6)}
+#main .collapse.wrap .item.normal .title a{display:inline-block;max-width:100%;min-height:1.5rem;overflow-wrap:anywhere;color:var(--ph-text-accent)}
+#main .collapse.wrap .title a:is(:hover,:focus-visible){text-decoration:underline;text-underline-offset:.18em}
+
+/* Limit the prose treatment to ordinary links. Keep controls and note palettes. */
+#main .md :is(p,li,td,th,h1,h2,h3,h4,h5,h6) a[href]:not([class],.note a,details a,#cpe-db a,#larp-db a){
+  color:var(--ph-text-accent);text-decoration:underline;text-underline-offset:.18em
+}
+#main .md :is(p,li,td,th) a[href]:not([class]):is(:hover,:focus-visible){text-decoration-thickness:.13em}
+/* The theme positions the H-number on the heading, so keep the anchor static. */
+#main .md .anchor{color:var(--grey-6);min-width:2rem;min-height:2rem;margin-left:.25rem;text-align:center}
+#main .article .md .anchor::before,#main .article .md .anchor::after{color:var(--grey-6)}
+#main .md .anchor:is(:hover,:focus-visible){color:var(--ph-text-accent);background:var(--grey-2);border-radius:.25rem}
+#main .md .anchor:focus-visible,#main .collapse.wrap .title a:focus-visible{outline:2px solid var(--ph-text-accent);outline-offset:2px}

@@ -114,10 +114,10 @@ int main()
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="string"/>
     <category term="DFS"/>
     <category term="vector"/>

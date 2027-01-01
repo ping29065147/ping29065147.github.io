@@ -1475,7 +1475,10 @@
   const positionAliases=n=>variants('第 {n} 題').map(label=>label.replace('{n}',n))
   const examLabel=r=>r.date+' · '+position(r.number)
   const repeatLabels=variants('歷年考過 {n} 次').map(t=>t.split('{n}'))
-  const archiveQuery=value=>window.PH_ARCHIVE_QUERY.parse(value,repeatLabels)
+  // A pasted title or technique can itself end with a number (e.g. UVa 11472).
+  const literalKeys=new Set()
+  const literalKey=text=>norm(text).replace(/[·・,、]/g,'')
+  const archiveQuery=value=>window.PH_ARCHIVE_QUERY.parse(value,repeatLabels,text=>literalKeys.has(literalKey(text)))
   const records = []
   const exactPositions = new Map()
   const original = []
@@ -1496,6 +1499,7 @@
       const id = (site?.original(path) || path).match(/^\/UVa-(\d+)-/i)?.[1]
       if (!id) continue
       const title = a.textContent.trim().replace(/^UVa\s*\d+\s*[-–—]\s*/i,'')
+      literalKeys.add(literalKey(title))
       const topic = topics[id] || '未分類'
       const category = topic.split(' ')[0]
       const labels=positionAliases(number)
@@ -1504,6 +1508,7 @@
       const names=localizedTechniques(detail)
       const localized=techniqueColumn<0?detail:names.map(row=>row[techniqueColumn]).join(' · ')
       const display=key==='zh'?topic:[categoryName(category),localized].filter(Boolean).join(' · ')
+      for(const term of [display,...names.flat()])literalKeys.add(literalKey(term))
       records.push({date,number,id,title,titleKey:norm(title),path,topic:display,category,panels:a.dataset?.panels?.split(' '),
         methods:methodTerms(detail,variants(categoryKey(category))[1]),
         search:norm([date,'UVa',id,title,topic,...labels,...variants(categoryKey(category)),...names.flat(),

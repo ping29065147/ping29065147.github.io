@@ -12,10 +12,10 @@
       <link>https://www.pinghenotes.com/UVa-245-Uncompress/</link>
       <description>UVa 245 Uncompress｜一篇文章裡面第一次出現的單字會直接寫出來，重複出現的單字就用它在清單裡面的位置代替，現在要把壓縮過的文章還原。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>CPE</category>
       <category>string</category>
       <category>simulation</category>

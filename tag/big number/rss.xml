@@ -12,13 +12,13 @@
       <link>https://www.pinghenotes.com/UVa-10579-Fibonacci-Numbers/</link>
       <description>UVa 10579 Fibonacci Numbers｜給你一個整數n，請你印出第n個費氏數，第一項跟第二項都是1，從第三項開始每一項都是前面兩項相加。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
-      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
+      <category>DP</category>
       <category>array</category>
       <category>big number</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10579-Fibonacci-Numbers/</guid>
@@ -158,13 +158,13 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-10254-The-Priest-Mathematician/</link>
       <description>UVa 10254 The Priest Mathematician｜平常河內塔只有三根柱子，現在多給你一根，先用四根柱子把上面幾個盤子移到旁邊，接著用三根柱子把剩下的移到目的地，最後再用四根柱子把剛剛那幾個移過去，問照這個方法最少要搬幾次。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
-      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
+      <category>DP</category>
       <category>big number</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10254-The-Priest-Mathematician/</guid>
       <pubDate>Thu, 24 Dec 2026 02:21:03 GMT</pubDate>

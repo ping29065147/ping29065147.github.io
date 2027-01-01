@@ -11,13 +11,13 @@
   <updated>2026-12-24T07:54:55.000Z</updated>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
-    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="math"/>
     <category term="CPE"/>
+    <category term="DP"/>
     <category term="array"/>
     <category term="big number"/>
     <content type="html">
@@ -158,12 +158,12 @@ for line in sys.stdin:
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
-    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
+    <category term="DP"/>
     <category term="knapsack"/>
     <category term="array"/>
     <content type="html">
@@ -360,10 +360,10 @@ for line in sys.stdin:
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="math"/>
     <category term="CPE"/>
     <category term="string"/>
@@ -533,12 +533,12 @@ for _ in range(t):
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
-    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
+    <category term="DP"/>
     <category term="array"/>
     <category term="game theory"/>
     <content type="html">
@@ -665,10 +665,10 @@ for line in sys.stdin:
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="math"/>
     <category term="CPE"/>
     <category term="prime"/>
@@ -857,10 +857,10 @@ for _ in range(int(input())):
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
     <category term="string"/>
     <category term="greedy"/>
@@ -1041,10 +1041,10 @@ public class Main
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="math"/>
     <category term="CPE"/>
     <category term="geometry"/>
@@ -1270,13 +1270,13 @@ for tc in range(1, next(data) + 1):
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
-    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="math"/>
     <category term="CPE"/>
+    <category term="DP"/>
     <category term="big number"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/102/10254.pdf">UVa 10254 - The Priest Mathematician</a></h2>
@@ -1445,10 +1445,10 @@ for line in sys.stdin:
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="math"/>
     <category term="CPE"/>
     <category term="combinatorics"/>
@@ -1559,12 +1559,12 @@ for line in sys.stdin:
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
-    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
+    <category term="DP"/>
     <category term="knapsack"/>
     <category term="array"/>
     <content type="html">
@@ -1675,14 +1675,14 @@ for line in sys.stdin:
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="math"/>
     <category term="CPE"/>
-    <category term="prime"/>
     <category term="array"/>
+    <category term="prime"/>
     <category term="binary search"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/108/10856.pdf">UVa 10856 - Recover Factorial</a></h2>
@@ -1854,12 +1854,12 @@ for tc, n in enumerate(map(int, sys.stdin.read().split()), 1):
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
-    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
+    <category term="DP"/>
     <category term="array"/>
     <category term="two pointers"/>
     <content type="html">
@@ -2067,10 +2067,10 @@ for n in data:
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="math"/>
     <category term="CPE"/>
     <category term="string"/>
@@ -2514,10 +2514,10 @@ for line in sys.stdin:
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
     <category term="string"/>
     <category term="graph"/>
@@ -2880,10 +2880,10 @@ for a in data:
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
     <category term="bitwise"/>
     <category term="array"/>
@@ -3076,10 +3076,10 @@ public class Main
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="math"/>
     <category term="CPE"/>
     <category term="gcd"/>
@@ -3286,10 +3286,10 @@ for n in data:
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
     <category term="graph"/>
     <category term="BFS"/>
@@ -3550,12 +3550,12 @@ if graph:
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
-    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
+    <category term="DP"/>
     <category term="graph"/>
     <category term="bitwise"/>
     <category term="Floyd-Warshall"/>
@@ -3810,10 +3810,10 @@ for n in data:
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
     <category term="string"/>
     <category term="sort"/>
@@ -3962,10 +3962,10 @@ for token in data:
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="math"/>
     <category term="CPE"/>
     <category term="string"/>

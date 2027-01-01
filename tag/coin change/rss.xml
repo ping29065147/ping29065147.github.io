@@ -167,11 +167,11 @@ int main()
       <link>https://www.pinghenotes.com/UVa-357-Let-Me-Count-The-Ways/</link>
       <description>UVa 357 Let Me Count The Ways｜用 1、5、10、25、50 美分的硬幣湊出指定金額，若每種都能重複使用，且不區分順序，共有幾種組合？提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
-      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
+      <category>DP</category>
       <category>Coin Change</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-357-Let-Me-Count-The-Ways/</guid>
       <pubDate>Mon, 05 Apr 2021 08:24:47 GMT</pubDate>

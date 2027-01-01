@@ -12,10 +12,10 @@
       <link>https://www.pinghenotes.com/UVa-501-Black-Box/</link>
       <description>UVa 501 Black Box｜有一個一開始是空的黑盒子，依序把數字放進去，第一次問要回答目前最小的數，第二次問要回答目前第二小的數，依此類推，問完不會把數字拿出來。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>CPE</category>
       <category>sort</category>
       <category>array</category>
@@ -288,10 +288,10 @@ for case in range(next(data)):
       <link>https://www.pinghenotes.com/UVa-1513-Movie-collection/</link>
       <description>UVa 1513 Movie collection｜有n部電影從上到下依序疊好，最上面是1號，最下面是n號，每次抽出一部看完都會放回最上面，問每次抽出來之前上面有幾部電影。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>CPE</category>
       <category>simulation</category>
       <category>array</category>

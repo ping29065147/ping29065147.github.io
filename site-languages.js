@@ -20,16 +20,18 @@
   const gameCategory=new RegExp('^'+categoryWords.source+'|'+categoryWords.source+'$','i')
   const reviewWords=/(?:遊玩心得|游玩心得|心得|評價|评价|評分|评分|推薦|推荐|\b(?:reviews?|ratings?|recommendations?)\b|感想|評価|レビュー|おすすめ|후기|평가|추천|reseñas?|valoraci[oó]n(?:es)?|recomendaci[oó]n(?:es)?)/
   const qualifier='(?:'+[categoryWords,spoilerWords,reviewWords].map(r=>r.source).join('|')+')'
-  const front=new RegExp('^'+qualifier,'i'),back=new RegExp(qualifier+'$','i')
+    const wrapped='\\(\\s*'+qualifier+'(?:\\s*'+qualifier+')?\\s*\\)'
+    const edge='(?:'+qualifier+'|'+wrapped+')'
+    const front=new RegExp('^'+edge,'i'),back=new RegExp(edge+'$','i')
   const gameIntent=term=>front.test(term)||back.test(term)
   function gameQuery(raw,titles){
     const clean=s=>s.normalize('NFKC').toLowerCase().replace(/[《》\s:·・]/g,'')
     const term=raw.normalize('NFKC').trim().replace(/\s+/g,' ')
     if(!term)return null
-    // Prefer literal public titles, then drop up to three edge qualifiers in
+      // Prefer literal public titles, then drop up to four edge qualifiers in
     // either order. Never treat a character name or review text as a title.
     const variants=new Set([term])
-    for(let i=0;i<3;i++){
+      for(let i=0;i<4;i++){
       const size=variants.size
       for(const value of [...variants]){
         variants.add(value.replace(front,'').trim())
@@ -62,6 +64,10 @@
   // The localized badges separate techniques with a middle dot. Some English
   // labels use commas. Keep +, / and version numbers in the individual tokens.
   const terms=text=>text.split(/[\s·・,、]+/).filter(Boolean)
+  // Keep the accepted language/version combinations identical for direct
+  // problem links, CPE shortcuts and the archive's own search box.
+  const joined=/(^|\s)((?:(?:uva|leetcode|lc|力扣)\s*[-–—]?\s*)?#?\d{1,6})(?=(?:c\+\+(?:11|14|17|20|23)?|cpp|c|java|python3?|py3?|파이썬)(?:\s|$))/i
+  const separateCode=value=>value.replace(joined,'$1$2 ')
   function languagePart(term,expectPosition=false){
     const lang=term.match(/(?:^|[\s./:–—-]|\(\s*)(c\+\+(?:11|14|17|20|23)?|cpp|c(?:語言|语言|言語)?|java|python(?:\s*3)?|py3?|파이썬)(?=$|[\s)]|[解題题程范範풀이版の])/i)
     if(!lang)return null
@@ -76,15 +82,14 @@
     const panel=key.startsWith('py')||key==='파이썬'?'python':key.startsWith('c++')||key==='cpp'?'cpp':key==='java'?'java':'c'
     return {text,panel}
   }
-  function parse(value,repeatLabels=[]){
+  function parse(value,repeatLabels=[],isLiteral=()=>false){
     const raw=value.normalize('NFKC').trim()
-    const input=raw.replace(name,' ').trim().replace(intro,'').trim().replace(intent,'').trimEnd()
-      .replace(/(^|\s)((?:uva\s*)?#?\d{3,6})(?=(?:c\+\+(?:11|14|17|20|23)?|cpp|c|java|python3?|py3?|파이썬)(?:\s|$))/i,'$1$2 ')
+    const input=separateCode(raw.replace(name,' ').trim().replace(intro,'').trim().replace(intent,'').trimEnd())
     let text=input,date='',number=0,panel=''
     const when=text.match(datePattern)||text.match(monthPattern)
     if(when){
       date=when.slice(1).map(part=>part.padStart(2,'0')).join('/')
-      text=text.replace(when[0],' ').replace(/[·・]/g,' ').trim()
+      text=text.replace(when[0],' ').replace(/[·・,、]/g,' ').trim()
       for(const [before,after] of repeatLabels){
         const start=text.lastIndexOf(before)
         if(start>=0&&text.endsWith(after)&&/^\d+$/.test(text.slice(start+before.length,text.length-after.length))){
@@ -109,13 +114,14 @@
       panel=code.panel
       text=code.text
     }
-    // A full exam date makes a leading single digit a position even with
-    // more filters. Do not consume a numeric title or part of a fraction.
-    if(date.length===10&&!number&&!/^2\s+the\s+9s\b/i.test(text)){
-      const slot=text.match(/^#?([1-7])(?:\s+|$)/)
+    // A full date allows a position before or after the other terms.
+    // Preserve numeric titles ("2 the 9s", "Dominos 2"), decimals and fractions.
+    if(date.length===10&&!number&&!isLiteral(text)&&!/^2\s+the\s+9s\b/i.test(text)){
+      const slot=text.match(/^#?([1-7])(?:\.(?!\d)\s*|\s+|$)/)||
+        (!/^uva\s*#?\d$/i.test(text)&&text.match(/\s+#?([1-7])\.?$/))
       if(slot){
         number=Number(slot[1])
-        text=text.slice(slot[0].length)
+        text=(text.slice(0,slot.index)+' '+text.slice(slot.index+slot[0].length)).trim()
       }
     }
     const id=text.match(/^(?:uva(?:\s*[-–—])?(?:\s*#)?|#)\s*(\d+)$/i)?.[1]
@@ -132,5 +138,5 @@
     const exact=id?id.replace(/^0+(?=\d)/,''):numeric&&(date||number||name.test(raw))?String(Number(text)):''
     return {input,date,number,panel,text,exact}
   }
-  return {name,datePattern,monthPattern,position,intent,format,languagePart,terms,parse}
+  return {name,datePattern,monthPattern,position,intent,format,separateCode,languagePart,terms,parse}
 })();window.PH_I18N=api})();

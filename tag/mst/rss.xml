@@ -12,13 +12,13 @@
       <link>https://www.pinghenotes.com/UVa-10369-Arctic-Network/</link>
       <description>UVa 10369 Arctic Network｜北極有p個基地，每個基地都有無線電，距離不超過D就可以直接通訊。另外有s個基地可以裝衛星設備，有裝的彼此之間不受距離限制，問要讓所有基地都可以直接或間接通訊，D最小要多少。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>CPE</category>
-      <category>sort</category>
       <category>graph</category>
+      <category>sort</category>
       <category>MST</category>
       <category>Prim</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10369-Arctic-Network/</guid>
@@ -198,13 +198,13 @@ for _ in range(next(data)):
       <link>https://www.pinghenotes.com/UVa-1208-Oreon/</link>
       <description>UVa 1208 Oreon｜城市之間有一些隧道，每條隧道都需要派人保護，希望所有城市都可以直接或間接到達彼此，問要保護哪些隧道才可以讓總人數最少。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>CPE</category>
-      <category>sort</category>
       <category>graph</category>
+      <category>sort</category>
       <category>MST</category>
       <category>union find</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-1208-Oreon/</guid>
@@ -421,10 +421,10 @@ for tc in range(1, next(data) + 1):
       <link>https://www.pinghenotes.com/UVa-10397-Connect-the-Campus/</link>
       <description>UVa 10397 Connect the Campus｜校園裡有好幾棟大樓，有些大樓之間已經接好纜線了，現在希望所有大樓都可以直接或間接連通，問最少還要拉多長的纜線。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
       <category>graph</category>

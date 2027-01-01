@@ -11,10 +11,10 @@
   <updated>2027-01-01T11:53:58.000Z</updated>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
     <category term="string"/>
     <category term="sort"/>
@@ -163,13 +163,13 @@ for token in data:
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
-    <category term="sort"/>
     <category term="graph"/>
+    <category term="sort"/>
     <category term="MST"/>
     <category term="Prim"/>
     <content type="html">
@@ -350,10 +350,10 @@ for _ in range(next(data)):
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
     <category term="sort"/>
     <category term="array"/>
@@ -627,10 +627,10 @@ for case in range(next(data)):
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="math"/>
     <category term="CPE"/>
     <category term="sort"/>
@@ -817,10 +817,10 @@ for case in range(next(data)):
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
     <category term="sort"/>
     <category term="DFS"/>
@@ -1044,13 +1044,13 @@ for _ in range(next(data)):
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
-    <category term="sort"/>
     <category term="graph"/>
+    <category term="sort"/>
     <category term="MST"/>
     <category term="union find"/>
     <content type="html">
@@ -1268,10 +1268,10 @@ for tc in range(1, next(data) + 1):
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
     <category term="sort"/>
     <category term="array"/>
@@ -1476,10 +1476,10 @@ for n in data:
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
     <category term="sort"/>
     <category term="array"/>
@@ -1731,13 +1731,13 @@ for n in data:
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
-    <category term="sort"/>
     <category term="graph"/>
+    <category term="sort"/>
     <category term="union find"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/12/1234.pdf">UVa 1234 - RACING</a></h2>
@@ -1984,10 +1984,10 @@ for _ in range(next(data)):
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
     <category term="sort"/>
     <category term="geometry"/>
@@ -2317,10 +2317,10 @@ for n in data:
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="math"/>
     <category term="CPE"/>
     <category term="string"/>
@@ -2493,12 +2493,12 @@ for _ in range(int(input())):
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
-    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
+    <category term="DP"/>
     <category term="sort"/>
     <category term="greedy"/>
     <content type="html">
@@ -2668,10 +2668,10 @@ print(ans)</code></pre></div></div>
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
     <category term="sort"/>
     <category term="greedy"/>
@@ -2933,10 +2933,10 @@ for case in range(next(data)):
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="math"/>
     <category term="CPE"/>
     <category term="sort"/>
@@ -3094,10 +3094,10 @@ for word in data:
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
     <category term="sort"/>
     <category term="DFS"/>
@@ -3370,10 +3370,10 @@ while True:
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
     <category term="string"/>
     <category term="sort"/>
@@ -3544,10 +3544,10 @@ for case in range(int(next(data))):
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
     <category term="sort"/>
     <category term="array"/>
@@ -3686,10 +3686,10 @@ while (n := int(read())):
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
     <category term="sort"/>
     <category term="geometry"/>
@@ -4075,13 +4075,13 @@ for n in data:
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
-    <category term="sort"/>
     <category term="graph"/>
+    <category term="sort"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/123/12382.pdf">UVa 12382 - Grid of Lamps</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/12382.pdf">CPE 2017/12/19 第五題</a></p>
@@ -4254,10 +4254,10 @@ for _ in range(next(data)):
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
     <category term="sort"/>
     <category term="simulation"/>

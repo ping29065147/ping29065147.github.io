@@ -80,7 +80,7 @@
     return bare&&{id:bare[1]||/^0\d{4}$/.test(bare[2])?String(Number(bare[2])):bare[2]}
   }
   const {name:archiveName,datePattern,monthPattern,position:examPosition,
-    languagePart,intent,parse:archiveQuery,terms:archiveTerms,format}=window.PH_ARCHIVE_QUERY
+    separateCode,languagePart,intent,parse:archiveQuery,terms:archiveTerms,format}=window.PH_ARCHIVE_QUERY
   function codeQuery(term){
     const lang=languagePart(term)
     if(!lang)return null
@@ -104,12 +104,17 @@
   function guideQuery(term){
     if(!/a\s*=\s*b/i.test(term))return null
     const choice=guideLanguages.find(([,pattern])=>pattern.test(term))
-    if(choice)term=term.replace(choice[1],' ').trim()
+    if(choice){
+      const match=term.match(choice[1])
+      const before=term.slice(0,match.index).replace(/\b(?:in|en)\s+$/i,'')
+      term=(before+' '+term.slice(match.index+match[0].length)).trim()
+    }
     term=term.replace(/^(?:攻略法?|공략|guide|walkthrough|gu[ií]a(?: de)?)\s*/i,'').trim()
     const name=term.match(/^(?:steam\s+)?a\s*=\s*b(.*)$/i)
     if(!name)return null
     const rest=name[1].trim().replace(/^:\s*/,'')
       .replace(/^(?:攻略法?|解答|解法|題解|题解|解説|線上攻略|线上攻略|공략|풀이|gu[ií]a|soluci[oó]n|guide|walkthrough|solutions?|game|steam)\s*:?\s*/i,'')
+      .replace(/(?:攻略法?|解答|解法|題解|题解|解説|線上攻略|线上攻略|공략|풀이|\b(?:gu[ií]a|soluci[oó]n|guide|walkthrough|solutions?))$/i,'').trim()
       .replace(/^\((.+)\)$/,'$1').trim()
       .replace(/十[一二三四五六七八九]?|[一二三四五六七八九]/g,n=>{
         const units=n.replace('十','')
@@ -157,10 +162,8 @@
     const guide=guideQuery(normalized)
     if(guide?.language||guide?.heading)return normalized
     if(guide)return guide.level?'A=B '+guide.level:'A = B Steam'
-    const request=normalized.replace(intent,'').trimEnd()
-      .replace(/^第\s*(\d{3,5})\s*[題题問]/,'#$1 ')
-      .replace(/^((?:(?:uva|leetcode|lc|力扣)\s*)?#?\d{1,6})(c\+\+|cpp|c|java|python3?|py3?)$/i,'$1 $2')
-      .trimEnd()
+    const request=separateCode(normalized.replace(intent,'').trimEnd()
+      .replace(/^第\s*(\d{3,5})\s*[題题問]/,'#$1 ').trimEnd())
     if(twoSum.test(request))return 'LeetCode 1'
     const lang=languagePart(request)
     if(lang&&twoSum.test(lang.text))return 'LeetCode 1 '+lang.panel

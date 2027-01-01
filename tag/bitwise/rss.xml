@@ -12,10 +12,10 @@
       <link>https://www.pinghenotes.com/UVa-10309-Turn-the-Lights-Off/</link>
       <description>UVa 10309 Turn the Lights Off｜有10 × 10盞燈，按一個開關會讓自己跟上下左右的燈都改變狀態，亮的變暗，暗的變亮，問最少要按幾次才可以把全部的燈關掉。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>CPE</category>
       <category>bitwise</category>
       <category>array</category>
@@ -207,12 +207,12 @@ public class Main
       <link>https://www.pinghenotes.com/UVa-10296-Jogging-Trails/</link>
       <description>UVa 10296 Jogging Trails｜公園裡有很多條慢跑的路線連接各個供水站，從任一個供水站出發，每條路至少要跑過一次，最後還要回到原本出發的地方，問最短要跑多遠。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
-      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>CPE</category>
+      <category>DP</category>
       <category>graph</category>
       <category>bitwise</category>
       <category>Floyd-Warshall</category>
@@ -466,12 +466,12 @@ for n in data:
       <link>https://www.pinghenotes.com/UVa-11472-Beautiful-Numbers/</link>
       <description>UVa 11472 Beautiful Numbers｜一個n進位的數字如果0到n - 1每個數字都至少出現一次，而且相鄰兩位的差的絕對值都是1，就叫做美麗數。不能有前導零，問最多m位的美麗數有幾個。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
-      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>CPE</category>
+      <category>DP</category>
       <category>bitwise</category>
       <category>array</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11472-Beautiful-Numbers/</guid>
@@ -671,12 +671,12 @@ for _ in range(int(input())):
       <link>https://www.pinghenotes.com/UVa-10032-Tug-of-War/</link>
       <description>UVa 10032 Tug of War｜要把所有人分成兩隊拔河，兩隊人數最多只能差一個人，希望兩邊的體重總和越接近越好，問最後兩隊各有多重。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
-      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>CPE</category>
+      <category>DP</category>
       <category>knapsack</category>
       <category>bitwise</category>
       <category>array</category>
@@ -829,10 +829,10 @@ for case in range(next(data)):
       <link>https://www.pinghenotes.com/UVa-12208-How-Many-Ones-Needed/</link>
       <description>UVa 12208 How Many Ones Needed?｜把a到b之間的每個整數都轉成二進位，問全部寫出來總共會用到幾個1，a跟b都要算進去。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
       <category>bitwise</category>
@@ -967,10 +967,10 @@ while True:
       <link>https://www.pinghenotes.com/UVa-10364-Square/</link>
       <description>UVa 10364 Square｜給你幾根木棒，每根都要用到而且不能折斷，可以把好幾根接成一條邊，問能不能排成一個正方形。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>CPE</category>
       <category>sort</category>
       <category>DFS</category>
@@ -1193,12 +1193,12 @@ for _ in range(next(data)):
       <link>https://www.pinghenotes.com/UVa-11284-Shopping-Trip/</link>
       <description>UVa 11284 Shopping Trip｜Daniel 想買幾片DVD，每一片都有一家店賣得比網路上便宜，不過開車去也要花油錢。從家裡出發，想買的可以到店裡買，其他的就直接網購，最後還要開回家，問最多可以省多少錢。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
-      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>CPE</category>
+      <category>DP</category>
       <category>graph</category>
       <category>bitwise</category>
       <category>Floyd-Warshall</category>
@@ -1468,10 +1468,10 @@ for _ in range(int(next(data))):
       <link>https://www.pinghenotes.com/UVa-10229-Modular-Fibonacci/</link>
       <description>UVa 10229 Modular Fibonacci｜費氏數列從F(0) = 0、F(1) = 1開始，後面每一項都是前面兩項的和，給你n跟m，問F(n)除以2^m的餘數。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
       <category>bitwise</category>
@@ -1606,12 +1606,12 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-10690-Expression-Again/</link>
       <description>UVa 10690 Expression Again｜給你n + m個整數，其中n個放在左邊的括號相加，剩下m個放在右邊的括號相加，問兩個括號乘起來最大跟最小各是多少。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
-      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>CPE</category>
+      <category>DP</category>
       <category>knapsack</category>
       <category>bitwise</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10690-Expression-Again/</guid>
@@ -1803,13 +1803,13 @@ for n in data:
       <link>https://www.pinghenotes.com/UVa-12063-Zeros-and-Ones/</link>
       <description>UVa 12063 Zeros and Ones｜問有幾個剛好N位的正二進位數字，0跟1的數量一樣多，而且是K的倍數，最前面不能是0。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
-      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
+      <category>DP</category>
       <category>bitwise</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-12063-Zeros-and-Ones/</guid>
       <pubDate>Wed, 23 Dec 2026 15:08:03 GMT</pubDate>
@@ -1991,10 +1991,10 @@ for tc in range(1, int(input()) + 1):
       <link>https://www.pinghenotes.com/UVa-11806-Cheerleaders/</link>
       <description>UVa 11806 Cheerleaders｜要把K個啦啦隊員放在M × N的場地上，每一格最多放一個人，上下左右四條邊都至少要有一個人，問有幾種放法。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
       <category>bitwise</category>
@@ -2155,10 +2155,10 @@ for tc in range(1, int(input()) + 1):
       <link>https://www.pinghenotes.com/UVa-10718-Bit-Mask/</link>
       <description>UVa 10718 Bit Mask｜給你三個32位元的無號整數N、L、U，找一個介於L跟U之間的M，讓N OR M最大，如果有好幾個答案就取最小的M。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>CPE</category>
       <category>greedy</category>
       <category>bitwise</category>
@@ -2287,10 +2287,10 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-374-Big-Mod/</link>
       <description>UVa 374 Big Mod｜給你三個整數B、P、M，求B的P次方除以M的餘數。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
       <category>bitwise</category>
@@ -2405,10 +2405,10 @@ for b in data:
       <link>https://www.pinghenotes.com/UVa-10666-The-Eurocup-is-Here/</link>
       <description>UVa 10666 The Eurocup is Here!｜有2^N支隊伍參加單淘汰賽，編號從0開始，每一輪照順序兩兩比賽，編號小的會贏，只看比賽的勝負關係跟可以推得出來的結果，問編號X的隊伍最好跟最差可以排第幾名。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
       <category>bitwise</category>
@@ -2516,10 +2516,10 @@ public class Main
       <link>https://www.pinghenotes.com/UVa-1118-Binary-Stirling-Numbers/</link>
       <description>UVa 1118 Binary Stirling Numbers｜將n個不同的東西分成m組，每一組都要有東西，組別之間沒有順序，總共有幾種分法就是第二類 Stirling 數S(n, m)，這題只要輸出答案除以2的餘數。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
       <category>bitwise</category>
@@ -2657,10 +2657,10 @@ for i in range(next(data)):
       <link>https://www.pinghenotes.com/UVa-11659-Informants/</link>
       <description>UVa 11659 Informants｜題目給n個線人，並給a條規則，求最大可信賴的線人數。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>vector</category>
       <category>bitwise</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11659-Informants/</guid>
