@@ -132,8 +132,11 @@
     [[intro.toLowerCase(),'cpp'],[games.toLowerCase(),'games']]))
   const topicFor=term=>topics.get(term.toLowerCase().replace(/\s+/g,' '))
   function archiveRequest(term){
-    return datePattern.test(term)||monthPattern.test(term)||
-      (archiveName.test(term)&&(!embeddedProblem(term)||examPosition.test(term)||!!archiveQuery(term).date))
+    if(datePattern.test(term)||monthPattern.test(term))return true
+    if(!archiveName.test(term))return false
+    if(!embeddedProblem(term)||examPosition.test(term))return true
+    const {date,qualifier}=archiveQuery(term)
+    return !!(date||qualifier)
   }
   function searchTerm(raw){
     const normalized=raw.normalize('NFKC').trim()
@@ -266,14 +269,14 @@
     return [{lang,id:ids?.[hit.id]?.[0]??hit.id,result:{...hit,data:async()=>data}}]
   }
   async function archiveFilter(term){
-    const {input,date,number,text,panel,exact}=archiveQuery(term)
+    const {input,date,number,text,panel,exact,qualifier}=archiveQuery(term)
     if(date.length===10){
       const {$exams}=await dictionary()
       if($exams?.length&&!$exams.includes(date))return null
     }
     // Preserve conditions on both sides of the date. In particular, an
     // explicit UVa ID and an exam position must BOTH match the same row.
-    if(date||number)return input
+    if(date||number||qualifier)return input
     if(exact)return 'UVa '+exact+(panel?' '+format[panel]:'')
     if(!input)return ''
     if(!text&&panel)return 'CPE '+format[panel]

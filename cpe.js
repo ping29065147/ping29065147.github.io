@@ -1458,6 +1458,8 @@
     ['搜尋範例','Search example','搜索示例','例','예','Ejemplo'],
     ['這場考試的指定題序與題號不符。','The problem ID does not match this position in this exam.','本场考试的指定题序与题号不符。','この試験の出題順と問題 ID が一致しません。','이 시험의 문제 순서와 문제 번호가 일치하지 않습니다.','El número del problema no corresponde a esa posición en el examen.'],
     ['移除題號','Remove problem ID','移除题号','問題 ID を外す','문제 번호 지우기','Quitar el número del problema'],
+    ['此題未符合其餘搜尋條件。','This problem does not match the other search terms.','此题未满足其他搜索条件。','この問題は他の検索条件に一致しません。','이 문제가 다른 검색 조건과 일치하지 않습니다.','Este problema no coincide con los demás criterios de búsqueda.'],
+    ['只看這一題','Show this problem only','只看这道题','この問題だけを表示','이 문제만 보기','Ver solo este problema'],
     ['已選 ','Selected ','已选 ','選択中　','선택한 조건　','Filtros activos · ']
   ]
   const column=['zh','en','zh-cn','ja','ko','es'].indexOf(key)
@@ -1694,7 +1696,7 @@
     const selected=boxes.filter(box=>box.checked).map(box=>Number(box.value))
     const single=once.checked
     for(const b of pills.children)b.setAttribute('aria-pressed',String(year===b.dataset.filter))
-    const {text,date,number,panel,exact}=archiveQuery(query.value)
+    const {text,date,number,panel,exact,qualifier}=archiveQuery(query.value)
     // Compact title matching would find DSU inside "Odd Sum" and LIS in
     // "List". Match algorithm abbreviations as words. Lowercase "bit" still
     // searches for bit operations, while uppercase BIT names a Fenwick tree.
@@ -1713,7 +1715,8 @@
       && (!date||r.date.startsWith(date)) && (!number||number===r.number)
       && (!selected.length||selected.includes(r.number))
       && (!kind.value||r.category===kind.value)
-      && (exact?r.id===exact:exactPosition?r.number===exactPosition:
+      && (!exact||r.id===exact)
+      && (exact&&!qualifier?true:exactPosition?r.number===exactPosition:
         r.id===preferred||isTitle(r)||terms.every(({value,abbreviation})=>abbreviation&&r.methods
         ? r.methods.includes(' '+value+' ')
         : r.search.includes(value)||r.methods?.includes(' '+value))))
@@ -1733,7 +1736,7 @@
       matches=matches.filter(r=>!seen.has(r.id)&&seen.add(r.id))
     }
     const count=Math.ceil(matches.length/limit)
-    const parsed=[date,number&&position(number),exact&&'UVa '+exact,
+    const parsed=[date,number&&position(number),exact&&'UVa '+exact,qualifier,
       window.PH_ARCHIVE_QUERY.format[panel]].filter(Boolean).join(' · ')
     $('#cp-search-help').textContent=parsed?ui('已選 ')+parsed:
       ui('輸入 #100 可只看 UVa 100。')+' '+ui('搜尋範例')+' '+dates[0]+' Q1 Python'
@@ -1760,6 +1763,17 @@
           query.focus()
         }
         empty.append(remove)
+      }else if(qualifier&&!unsupported&&records.some(r=>r.id===exact)){
+        empty.textContent='UVa '+exact+' — '+ui('此題未符合其餘搜尋條件。')
+        const only=make('button',ui('只看這一題'),'cp-site-search')
+        only.type='button'
+        only.onclick=()=>{
+          clear()
+          query.value=['UVa '+exact,window.PH_ARCHIVE_QUERY.format[panel]].filter(Boolean).join(' ')
+          refresh()
+          query.focus()
+        }
+        empty.append(only)
       }else if(query.value.trim()){
         const search=make('button',ui('改搜全站文章'),'cp-site-search')
         search.type='button'

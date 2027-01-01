@@ -49,7 +49,7 @@
     // In "date Python 3" the 3 is an exam position. Python3, (Python 3)
     // and "date Q1 Python 3" are explicit language/version expressions.
     if(lang[0].startsWith('(')&&/^\s*\)/.test(tail))end+=tail.indexOf(')')+1
-    else if(expectPosition&&/^python\s+3$/.test(key)&&!tail.trim())end--
+    else if(expectPosition&&/^python\s+3$/.test(key)&&!tail.trim()&&!term.slice(0,lang.index).trim())end--
     const text=(term.slice(0,lang.index)+' '+term.slice(end)).trim()
     const panel=key.startsWith('py')||key==='파이썬'?'python':key.startsWith('c++')||key==='cpp'?'cpp':key==='java'?'java':'c'
     return {text,panel}
@@ -94,6 +94,15 @@
     }
     const id=text.match(/^(?:uva(?:\s*[-–—])?(?:\s*#)?|#)\s*(\d+)$/i)?.[1]
     const numeric=/^\d{3,5}$/.test(text)&&!/^20\d\d$/.test(text)
+    // Match a standalone problem ID separately from the remaining words.
+    // Digits embedded in titles such as "498-bis" are not problem IDs.
+    if(!id&&!numeric){
+      const token=text.match(/(?:^|\s)(?:uva\s*[-–—]?\s*#?\s*|#\s*)?(\d{3,5})(?=$|\s)/i)
+      if(token){
+        const qualifier=text.replace(token[0],' ').trim().replace(/^[-–—:.]\s*/,'')
+        if(qualifier)return {input,date,number,panel,text:qualifier,exact:String(Number(token[1])),qualifier}
+      }
+    }
     const exact=id?id.replace(/^0+(?=\d)/,''):numeric&&(date||number||name.test(raw))?String(Number(text)):''
     return {input,date,number,panel,text,exact}
   }
