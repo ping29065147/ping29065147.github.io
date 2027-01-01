@@ -1450,6 +1450,7 @@
     ['題號、題名、日期或解法','ID, title, date or topic','题号、题名、日期或解法','問題番号・題名・日付・解法','번호, 제목, 날짜, 풀이','N.º, título, fecha o tema'],
     ['進階篩選','Filters','高级筛选','絞り込み','상세 필터','Filtros'],
     ['跳到結果','Jump to results','跳到结果','結果へ移動','결과로 이동','Ir a resultados'],
+    ['連結會包含搜尋文字與篩選條件。','The link includes your search text and filters.','链接会包含搜索文字与筛选条件。','リンクには検索語と絞り込み条件が含まれます。','링크에 검색어와 필터가 포함됩니다.','El enlace incluye el texto de búsqueda y los filtros.'],
     ['複製連結','Copy link','复制链接','リンクをコピー','링크 복사','Copiar enlace'],
     ['題庫搜尋結果','Problem search results','题库搜索结果','問題の検索結果','문제 검색 결과','Resultados de la búsqueda de problemas'],
     ['不重複','Unique problems','不重复','重複なし','중복 제외','Sin duplicados'],
@@ -1535,11 +1536,12 @@
         <div class="cp-fields"></div>
       </div>
       <div class="cp-tools"><strong role="status"></strong><button class="cp-reset" type="button">${ui('清除篩選')}</button>
-        <button class="cp-share" type="button" aria-label="${ui('複製篩選連結')}">${ui('複製連結')}</button>
+        <button class="cp-share" type="button" aria-describedby="cp-share-help" aria-label="${ui('複製篩選連結')}">${ui('複製連結')}</button>
         <label>${ui('排序')}<select aria-label="${ui('排序')}"><option>${ui('最新場次')}</option><option>${ui('最早場次')}</option><option>${ui('題號由小到大')}</option></select></label>
       </div>
     </div>
     <div class="cp-note" role="status"></div>
+    <div class="cp-note" id="cp-share-help" hidden>${ui('連結會包含搜尋文字與篩選條件。')}</div>
     <input type="text" readonly hidden class="cp-copy" aria-label="${ui('篩選連結')}">
     <div class="cp-results" id="cp-results" role="region" aria-label="${ui('題庫搜尋結果')}" tabindex="-1"></div>
     <div class="cp-pages"><button type="button">${ui('上一頁')}</button><select aria-label="${ui('選擇頁碼')}"></select><button type="button">${ui('下一頁')}</button></div>`
@@ -1622,7 +1624,7 @@
     }
     resetCopy()
   }
-  function load(){
+  function load(event){
     const params=new URLSearchParams(location.search)
     const get=key=>params.get('cp_'+key)||''
     for(const [key,field] of [['session',session],['kind',kind]]){
@@ -1635,7 +1637,7 @@
     for(const box of boxes)box.checked=get('pos').split(',').includes(box.value)
     order.selectedIndex=/^[12]$/.test(get('sort'))?Number(get('sort')):0
     page=/^\d{1,6}$/.test(get('page'))?Math.max(0,Number(get('page'))-1):0
-    draw()
+    renderFilters(event?'restore':'initial')
     if(params.has('cp_path'))save()
   }
   $('.cp-results').addEventListener('click',event=>{
@@ -1674,7 +1676,7 @@
   }
   once.onchange=refresh
   window.addEventListener('popstate',load)
-  window.addEventListener('pageshow',e=>{if(e.persisted)load()})
+  window.addEventListener('pageshow',e=>{if(e.persisted)load(e)})
   function row(r,panel) {
     const line=make('div','','cp-row')
     const info=make('div','','cp-info')
@@ -1793,8 +1795,21 @@
     pages.replaceChildren()
     for(let i=0;i<count;i++) pages.add(new Option((i+1)+' / '+count,i))
     pages.selectedIndex=page
+    const filtered=!!(query.value.trim()||year||session.value||selected.length||kind.value||single)
+    $('#cp-share-help').hidden=!filtered&&!page&&!order.selectedIndex
+    const conflict=!matches.length&&exact&&records.some(r=>r.id===exact)
+    const result=!filtered?'all':conflict?'conflict':!matches.length?'zero':matches.length===1?'one':'many'
+    return {result,code:panel||'article'}
   }
-  function refresh(){page=0;draw();save()}
+  function renderFilters(reason){
+    const {result,code}=draw()
+    if(reason)window.PH_CPE_METRICS?.results(result,code,reason)
+  }
+  function refresh(event){
+    page=0
+    renderFilters(event?.target===order?null:'edit')
+    save()
+  }
   function focusResults(){
     const list=$('.cp-results')
     const first=list.querySelector('.cp-name')||list

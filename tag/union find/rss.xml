@@ -985,8 +985,8 @@ for _ in range(next(data)):
       <category>Python 3</category>
       <category>UVa</category>
       <category>CPE</category>
-      <category>geometry</category>
       <category>sort</category>
+      <category>geometry</category>
       <category>union find</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-12882-City-Park/</guid>
       <pubDate>Wed, 23 Dec 2026 15:18:02 GMT</pubDate>

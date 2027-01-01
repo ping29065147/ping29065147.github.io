@@ -3628,8 +3628,8 @@ for _ in range(next(data)):
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="geometry"/>
     <category term="sort"/>
+    <category term="geometry"/>
     <category term="greedy"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/103/10382.pdf">UVa 10382 - Watering Grass</a></h2>

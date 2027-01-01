@@ -3068,8 +3068,8 @@ public class Main
       <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
-      <category>gcd</category>
       <category>recursion</category>
+      <category>gcd</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10090-Marbles/</guid>
       <pubDate>Thu, 24 Dec 2026 01:38:05 GMT</pubDate>
       <content:encoded>
@@ -3539,8 +3539,8 @@ if graph:
       <category>Python 3</category>
       <category>UVa</category>
       <category>CPE</category>
-      <category>DP</category>
       <category>graph</category>
+      <category>DP</category>
       <category>bitwise</category>
       <category>Floyd-Warshall</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10296-Jogging-Trails/</guid>

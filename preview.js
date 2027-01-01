@@ -159,6 +159,92 @@ scheduleComments()
       send(name,debug?params:{...params,page_location:'https://www.pinghenotes.com',page_title:'',page_referrer:''})
     }catch{} // An unavailable analytics client must never break the UI.
   }
+  // Preserve only a short-lived navigation category, never a URL, problem
+  // number, filter value, query, or visitor ID. Return links use their own
+  // independent storage and must keep working if measurement is disabled.
+  const allowedCodes=new Set(['cpp','c','java','python'])
+  const locales=new Set(['zh','zh-cn','en','ja','ko','es'])
+  const locale=window.PH_I18N?.current?.key
+  const source=path=>window.PH_I18N?.original(path)||path
+  function archiveMetrics(){
+    const home='/cpp-tutorial/CPE-Collections/'
+    const here=source(location.pathname)
+    const marker='ping-cpe-flow'
+    const entries=new Set(['home_search','site_search','home_topic','link','widget'])
+    const outcomes=new Set(['zero','one','many','conflict','all'])
+    const validCode=code=>code==='article'||allowedCodes.has(code)
+    const fresh=!['back_forward','reload'].includes(window.performance?.getEntriesByType?.('navigation')[0]?.type)
+    const localeData=locales.has(locale)?{site_locale:locale}:{}
+    const now=()=>Math.floor(Date.now()/1000)
+    function remember(...state){
+      try{sessionStorage.setItem(marker,JSON.stringify([now(),...state]))}catch{}
+    }
+    let next=[]
+    try{
+      const raw=sessionStorage.getItem(marker)
+      if(raw){
+        sessionStorage.removeItem(marker)
+        const [at,...state]=JSON.parse(raw)
+        const age=now()-at
+        if(fresh&&Number.isSafeInteger(at)&&age>=0&&age<=30)next=state
+      }
+    }catch{}
+    const [action,entry,outcome,requested]=next
+    const incoming=action==='entry'&&entries.has(entry)?entry:'link'
+    let current={...localeData,entry_point:incoming,result_count:'all',code_lang:'article'}
+    let pending,timer
+    function cancel(){
+      clearTimeout(timer)
+      pending=null
+    }
+    function flush(){
+      if(pending)aggregate('cpe_results',pending)
+      cancel()
+    }
+    if(here===home){
+      window.addEventListener('pagehide',cancel)
+      window.PH_CPE_METRICS={
+        results(status,code,reason){
+          if(!outcomes.has(status)||!validCode(code)||!['initial','restore','edit'].includes(reason))return
+          cancel()
+          current={...localeData,entry_point:reason==='edit'?'widget':incoming,result_count:status,code_lang:code}
+          if(reason==='restore'||status==='all'||reason==='initial'&&(!fresh||action==='return'))return
+          pending=current
+          // Settle a burst of keystrokes as one request. If the visitor
+          // chooses a result immediately, flush it before the selection.
+          timer=setTimeout(flush,450)
+        }
+      }
+    }
+    document.addEventListener('click',e=>{
+      if(e.defaultPrevented||e.button||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return
+      const a=e.target.closest('a')
+      if(!a||a.origin!==location.origin||a.target||a.hasAttribute('download'))return
+      if(source(a.pathname)===home){
+        const point=a.matches('#pagefind .ps-title')?(here==='/'?'home_search':'site_search'):
+          a.matches('.ph-topics a')?'home_topic':''
+        if(!point){
+          if(here===home||problem(location.pathname))remember('return')
+          return
+        }
+        aggregate('cpe_entry',{...localeData,entry_point:point})
+        remember('entry',point)
+      }else if(here===home&&a.matches('.cp-results a')&&problem(a.pathname)){
+        flush()
+        aggregate('cpe_solution',current)
+        remember('open',current.entry_point,current.result_count,current.code_lang)
+      }
+    })
+    if(action==='open'&&entries.has(entry)&&outcomes.has(outcome)&&validCode(requested)&&problem(location.pathname)){
+      document.addEventListener('DOMContentLoaded',()=>{
+        const selected=document.querySelector('.solution-options [aria-pressed="true"]')?.dataset.lang
+        const confirmed=requested!=='article'&&selected===requested&&location.hash==='#solution-'+requested
+        aggregate('cpe_open',{...localeData,entry_point:entry,result_count:outcome,
+          code_lang:requested,open_kind:requested==='article'?'article':confirmed?'panel':'unavailable'})
+      },{once:true})
+    }
+  }
+  if(window.PH_I18N)archiveMetrics()
   const searchTypes=new Set(['problem','code','archive','cpp','guide','larp','text'])
   window.PH_SEARCH_METRICS={
     results(type,count,ms){
@@ -273,28 +359,27 @@ scheduleComments()
       const selected=bar.querySelector('[aria-pressed="true"]')
       if(!selected)return
       seen.disconnect()
-      send('code_view',{problem_id:problem(location.pathname),code_lang:selected.dataset.lang})
+      if(allowedCodes.has(selected.dataset.lang))aggregate('code_view',{code_lang:selected.dataset.lang})
     })
     seen.observe(bar)
   },{once:true})
   function filter(name,value){
-    send('cpe_filter',{filter_type:name,filter_value:value||'all'})
+    const type=name==='sort'||name==='distinct'
+    const choice=!value||value==='all'?'all':type&&['on','off','latest','oldest','number'].includes(value)?value:'selected'
+    aggregate('cpe_filter',{filter_type:name,filter_value:choice})
   }
   document.addEventListener('click',e=>{
     const el=e.target.closest('a,button')
     if(!el)return
     if(el.matches('.ph-topics a')){
       const topic=['cpe','larp','cpp','game'][[...el.parentNode.children].indexOf(el)]
-      if(topic)send('home_topic',{topic})
-    }else if(el.matches('.cp-results a,.cp-related a')){
-      const next=problem(el.pathname)
-      if(!next)return
-      if(el.matches('.cp-results a'))send('cpe_solution',{problem_id:next})
-      else send('cpe_related',{problem_id:problem(location.pathname),target_id:next})
+      if(topic)aggregate('home_topic',{topic})
+    }else if(el.matches('.cp-related a')){
+      if(problem(el.pathname))aggregate('cpe_related',{})
     }else if(el.matches('.solution-options button[data-lang]')&&el.getAttribute('aria-pressed')!=='true'){
-      send('code_language',{problem_id:problem(location.pathname),code_lang:el.dataset.lang})
+      if(allowedCodes.has(el.dataset.lang))aggregate('code_language',{code_lang:el.dataset.lang})
     }else if(el.matches('#larp-db .lr-types button')){
-      send('larp_filter',{filter_type:'genre',filter_value:el.dataset.genre||'all'})
+      aggregate('larp_filter',{filter_type:'genre',filter_value:el.dataset.genre?'selected':'all'})
     }else if(el.matches('.cp-reset'))filter('reset','all')
     else if(el.matches('.cp-pills button')){
       const value=el.dataset.filter
@@ -309,9 +394,9 @@ scheduleComments()
     else if(el.matches('.cp-tools select'))filter('sort',['latest','oldest','number'][el.selectedIndex])
     else if(el.matches('.lr-filters select,.lr-tools select')){
       const field=['rating','role','venue','record','sort'][[...document.querySelectorAll('.lr-filters select,.lr-tools select')].indexOf(el)]
-      if(field)send('larp_filter',{filter_type:field,filter_value:field==='venue'?(el.value?'selected':'all'):el.value||'all'})
+      if(field)aggregate('larp_filter',{filter_type:field,filter_value:el.value?'selected':'all'})
     }else if(el.matches('.cp-search input,.lr-search input')&&el.value.trim()){
-      send('database_search',{database:el.closest('#cpe-db')?'cpe':'larp'})
+      aggregate('database_search',{database:el.closest('#cpe-db')?'cpe':'larp'})
     }
   },true)
   // Count actual opens, not closes, initial deep links, or clicks that did not open a review.
@@ -325,7 +410,6 @@ scheduleComments()
   document.addEventListener('toggle',e=>{
     const el=e.target
     if(!requested.delete(el)||!el.open||!el.matches('details.lr-review[id^="lr-review-"]'))return
-    const title=el.querySelector('summary .lr-book')?.textContent.trim()
-    if(title)send('larp_review',{review_title:title.slice(0,90)})
+    aggregate('larp_review',{})
   },true)
 })()

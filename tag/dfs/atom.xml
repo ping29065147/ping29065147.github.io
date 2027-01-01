@@ -676,8 +676,8 @@ for case in range(int(next(data))):
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="DFS"/>
     <category term="sort"/>
+    <category term="DFS"/>
     <category term="bitwise"/>
     <category term="recursion"/>
     <content type="html">
@@ -1685,8 +1685,8 @@ for rows in data:
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="DFS"/>
     <category term="sort"/>
+    <category term="DFS"/>
     <category term="array"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/6/657.pdf">UVa 657 - The Die is Cast</a></h2>
