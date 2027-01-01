@@ -11,10 +11,10 @@
   <updated>2026-12-24T07:54:55.000Z</updated>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="sort"/>
     <category term="array"/>
@@ -288,10 +288,10 @@ for case in range(next(data)):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="simulation"/>
     <category term="array"/>

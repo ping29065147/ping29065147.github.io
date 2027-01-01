@@ -12,10 +12,10 @@
       <link>https://www.pinghenotes.com/UVa-11747-Heavy-Cycle-Edges/</link>
       <description>UVa 11747 Heavy Cycle Edges｜給一張無向加權圖，整張圖不一定連通。在每個連通分量中選取一些邊，讓該分量的頂點仍然互通，且選取的邊權總和最小。求建立最小生成森林時，為了避免形成環而捨棄的邊權。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>vector</category>
       <category>union find</category>
       <category>Kruskal</category>

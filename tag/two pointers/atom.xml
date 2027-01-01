@@ -11,10 +11,10 @@
   <updated>2026-12-24T07:54:55.000Z</updated>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="string"/>
     <category term="greedy"/>
@@ -195,12 +195,12 @@ public class Main
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
+    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
-    <category term="DP"/>
     <category term="array"/>
     <category term="two pointers"/>
     <content type="html">
@@ -408,10 +408,10 @@ for n in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="sort"/>
     <category term="array"/>
@@ -663,10 +663,10 @@ for n in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="sort"/>
     <category term="two pointers"/>

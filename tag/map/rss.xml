@@ -12,10 +12,10 @@
       <link>https://www.pinghenotes.com/UVa-12096-The-SetStack-Computer/</link>
       <description>UVa 12096 The SetStack Computer｜有一個一開始是空的堆疊，裡面放的東西都是集合，集合裡面的元素也都是集合。給你一串指令，每做完一個指令就要回答最上面的集合裡面有幾個元素。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>simulation</category>
       <category>stack</category>
@@ -252,10 +252,10 @@ public class Main
       <link>https://www.pinghenotes.com/UVa-11917-Do-Your-Own-Homework/</link>
       <description>UVa 11917 Do Your Own Homework!｜給你幾個科目及各自需要花幾天才能寫完作業，假設現在還有D天要交作業，最多可以晚交五天，請你判斷這次的作業來不來得及寫完。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>string</category>
       <category>map</category>
@@ -408,10 +408,10 @@ for k in range(1, int(next(data)) + 1):
       <link>https://www.pinghenotes.com/UVa-10420-List-of-Conquests/</link>
       <description>UVa 10420 List of Conquests｜給你一份名單，每行最前面是國家，後面是人名，請你統計每個國家各有幾個人。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>string</category>
       <category>map</category>
@@ -531,10 +531,10 @@ for country in sorted(cnt):
       <link>https://www.pinghenotes.com/UVa-12592-Slogan-Learning-of-Princess/</link>
       <description>UVa 12592 Slogan Learning of Princess｜每個口號都由兩句話組成，一個人先喊第一句，其他人接著喊第二句，現在先教你幾組口號，之後每次給你第一句，請你回答對應的第二句。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>string</category>
       <category>map</category>
@@ -668,10 +668,10 @@ for _ in range(int(input())):
       <link>https://www.pinghenotes.com/UVa-11233-Deli-Deli/</link>
       <description>UVa 11233 Deli Deli｜有一家店的帳單上面忘記把商品名稱改成複數了，給你一些單數的英文單字，請你依照題目的規則將它們改成複數。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>string</category>
       <category>map</category>
@@ -825,10 +825,10 @@ for _ in range(n):
       <link>https://www.pinghenotes.com/UVa-165-Stamps/</link>
       <description>UVa 165 Stamps｜有k種面額郵票，每張明信片上最多能貼h張郵票，n(h, k)代表從k種面額中選擇至多h張郵票，使得可以組成面額為1 2 3 4 ... n的連續整數明信片。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>vector</category>
       <category>map</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-165-Stamps/</guid>
@@ -1100,10 +1100,10 @@ for h in data:
       <link>https://www.pinghenotes.com/UVa-615-Is-It-A-Tree/</link>
       <description>UVa 615 Is It A Tree｜給你一串node的連結關係，求是否為一個tree。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>DFS</category>
       <category>vector</category>
       <category>map</category>
@@ -1334,10 +1334,10 @@ while True:
       <link>https://www.pinghenotes.com/UVa-10415-Eb-Alto-Saxophone-Player/</link>
       <description>UVa 10415 Eb Alto Saxophone Player｜給定一段旋律，依照每個音的薩克斯風指法，統計十根手指各自按下幾次。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>string</category>
       <category>vector</category>
       <category>map</category>
@@ -1521,10 +1521,10 @@ for _ in range(int(input())):
       <link>https://www.pinghenotes.com/UVa-11286-Conformity/</link>
       <description>UVa 11286 Conformity｜Waterloo大學的新生因為興趣不同，而選擇不同的課，但學校希望他們選的課能盡量一樣，所以設置了一個獎項。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>map</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11286-Conformity/</guid>
       <pubDate>Fri, 04 Dec 2020 18:10:09 GMT</pubDate>
@@ -1761,10 +1761,10 @@ int main()
       <link>https://www.pinghenotes.com/UVa-10226-Hardwood-Species/</link>
       <description>UVa 10226 Hardwood Species｜統計每種樹占全部樹木的百分比，依樹種名稱排序，輸出到小數點後四位。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>map</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10226-Hardwood-Species/</guid>
       <pubDate>Thu, 03 Dec 2020 18:03:14 GMT</pubDate>

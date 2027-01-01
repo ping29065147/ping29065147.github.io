@@ -11,13 +11,13 @@
   <updated>2026-12-24T07:54:55.000Z</updated>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
+    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="math"/>
     <category term="CPE"/>
-    <category term="DP"/>
     <category term="array"/>
     <category term="big number"/>
     <content type="html">
@@ -158,12 +158,12 @@ for line in sys.stdin:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
+    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
-    <category term="DP"/>
     <category term="knapsack"/>
     <category term="array"/>
     <content type="html">
@@ -360,12 +360,12 @@ for line in sys.stdin:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
+    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
-    <category term="DP"/>
     <category term="array"/>
     <category term="game theory"/>
     <content type="html">
@@ -492,10 +492,10 @@ for line in sys.stdin:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="math"/>
     <category term="CPE"/>
     <category term="geometry"/>
@@ -721,12 +721,12 @@ for tc in range(1, next(data) + 1):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
+    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
-    <category term="DP"/>
     <category term="knapsack"/>
     <category term="array"/>
     <content type="html">
@@ -837,10 +837,10 @@ for line in sys.stdin:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="math"/>
     <category term="CPE"/>
     <category term="prime"/>
@@ -1016,12 +1016,12 @@ for tc, n in enumerate(map(int, sys.stdin.read().split()), 1):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
+    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
-    <category term="DP"/>
     <category term="array"/>
     <category term="two pointers"/>
     <content type="html">
@@ -1229,10 +1229,10 @@ for n in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="bitwise"/>
     <category term="array"/>
@@ -1425,10 +1425,10 @@ public class Main
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="math"/>
     <category term="CPE"/>
     <category term="string"/>
@@ -1553,10 +1553,10 @@ for line in sys.stdin:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="math"/>
     <category term="CPE"/>
     <category term="string"/>
@@ -1711,12 +1711,12 @@ for tc in range(1, int(next(data)) + 1):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
+    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
-    <category term="DP"/>
     <category term="array"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/16/1632.pdf">UVa 1632 - Alibaba</a></h2>
@@ -1885,10 +1885,10 @@ for n in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="greedy"/>
     <category term="array"/>
@@ -2141,12 +2141,12 @@ for _ in range(next(data)):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
+    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
-    <category term="DP"/>
     <category term="knapsack"/>
     <category term="array"/>
     <content type="html">
@@ -2395,10 +2395,10 @@ for s in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="graph"/>
     <category term="array"/>
@@ -2709,10 +2709,10 @@ for x in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="DFS"/>
     <category term="array"/>
@@ -3008,10 +3008,10 @@ for W in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="sort"/>
     <category term="array"/>
@@ -3285,10 +3285,10 @@ for case in range(next(data)):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="graph"/>
     <category term="array"/>
@@ -3458,13 +3458,13 @@ for n in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
-    <category term="BFS"/>
     <category term="string"/>
+    <category term="BFS"/>
     <category term="array"/>
     <category term="tree"/>
     <content type="html">
@@ -3728,13 +3728,13 @@ for line in sys.stdin:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
+    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="math"/>
     <category term="CPE"/>
-    <category term="DP"/>
     <category term="array"/>
     <category term="prefix sum"/>
     <content type="html">
@@ -3900,10 +3900,10 @@ for line in sys.stdin:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="math"/>
     <category term="CPE"/>
     <category term="array"/>

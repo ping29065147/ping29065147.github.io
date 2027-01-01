@@ -11,10 +11,10 @@
   <updated>2027-01-01T06:33:07.000Z</updated>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="sort"/>
     <category term="greedy"/>
@@ -276,10 +276,10 @@ for case in range(next(data)):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="vector"/>
     <category term="queue"/>
     <category term="dijkstra"/>
@@ -600,10 +600,10 @@ for _ in range(next(data)):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="string"/>
     <category term="vector"/>
     <content type="html">
@@ -819,10 +819,10 @@ public class Main
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="vector"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/110/11078.pdf">UVa 11078 - Open Credit System</a></h2>
@@ -945,10 +945,10 @@ for _ in range(next(data)):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="string"/>
     <category term="vector"/>
     <category term="unordered_map"/>
@@ -1150,10 +1150,10 @@ for start in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="vector"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/12/1260.pdf">UVa 1260 - Sales</a></h2>
@@ -1268,10 +1268,10 @@ for _ in range(next(data)):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="vector"/>
     <category term="bitwise"/>
     <content type="html">
@@ -1511,10 +1511,10 @@ for n in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="vector"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/113/11360.pdf">UVa 11360 - Have Fun with Matrices</a></h2>
@@ -1776,10 +1776,10 @@ public class Main
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="vector"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/103/10326.pdf">UVa 10326 - The Polynomial Equation</a></h2>
@@ -2157,10 +2157,10 @@ int main()
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="vector"/>
     <category term="Floyd-Warshall"/>
     <category term="unordered set"/>
@@ -2369,10 +2369,10 @@ while True:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="vector"/>
     <category term="merge sort"/>
     <content type="html">
@@ -2572,9 +2572,9 @@ for n in data:
     a = [next(data) for _ in range(n)]
     print('Marcelo' if inversions(a) % 2 else 'Carlos')</code></pre></div></div><p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/">回到 CPE 歷屆考題資料庫</a></p>
 <h2> 參考資料</h2>
-<p><a href="https://blog.csdn.net/mobius_strip/article/details/8217669">https://blog.csdn.net/mobius_strip/article/details/8217669</a><br>
-<a href="https://alrightchiu.github.io/SecondRound/comparison-sort-merge-sorthe-bing-pai-xu-fa.html">https://alrightchiu.github.io/SecondRound/comparison-sort-merge-sorthe-bing-pai-xu-fa.html</a><br>
-<a href="https://sites.google.com/site/zsgititit/home/jin-jiec-cheng-shi-she-ji/uva-11495---bubbles-and-buckets">https://sites.google.com/site/zsgititit/home/jin-jiec-cheng-shi-she-ji/uva-11495---bubbles-and-buckets</a></p>]]>
+<p><a href="https://blog.csdn.net/mobius_strip/article/details/8217669">UVa 11495 題解（CSDN）</a><br>
+<a href="https://alrightchiu.github.io/SecondRound/comparison-sort-merge-sorthe-bing-pai-xu-fa.html">合併排序圖解（繁體中文）</a><br>
+<a href="https://sites.google.com/site/zsgititit/home/jin-jiec-cheng-shi-she-ji/uva-11495---bubbles-and-buckets">UVa 11495 參考筆記（可能需要登入 Google）</a></p>]]>
     </content>
     <id>https://www.pinghenotes.com/UVa-11495-Bubbles-and-Buckets/</id>
     <link href="https://www.pinghenotes.com/UVa-11495-Bubbles-and-Buckets/" rel="alternate"/>
@@ -2585,10 +2585,10 @@ for n in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="DFS"/>
     <category term="vector"/>
     <category term="unordered set"/>
@@ -2792,10 +2792,10 @@ for digits in cases:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="vector"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/114/11489.pdf">UVa 11489 - Integer Game</a></h2>
@@ -3046,10 +3046,10 @@ int main()
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="vector"/>
     <category term="map"/>
     <content type="html">
@@ -3322,10 +3322,10 @@ for h in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="vector"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/17/1746.pdf">UVa 1746 - String Theory</a></h2>
@@ -3540,10 +3540,10 @@ for n in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="DFS"/>
     <category term="vector"/>
     <category term="map"/>
@@ -3775,10 +3775,10 @@ while True:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="vector"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/116/11633.pdf">UVa 11633 - Food portion sizes</a></h2>

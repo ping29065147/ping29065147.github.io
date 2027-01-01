@@ -12,10 +12,10 @@
       <link>https://www.pinghenotes.com/UVa-12797-Letters/</link>
       <description>UVa 12797 Letters｜有一個N * N的地圖，每一格都有一個英文字母，只會出現a到j跟它們的大寫，從左上角走到右下角，每次只能上下左右走一格，同一條路上不能同時出現一個字母的大寫跟小寫。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>graph</category>
       <category>BFS</category>

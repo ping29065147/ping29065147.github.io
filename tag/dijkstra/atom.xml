@@ -11,13 +11,13 @@
   <updated>2027-01-01T04:22:02.000Z</updated>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
-    <category term="graph"/>
     <category term="string"/>
+    <category term="graph"/>
     <category term="array"/>
     <category term="dijkstra"/>
     <content type="html">
@@ -236,10 +236,10 @@ while True:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="graph"/>
     <category term="array"/>
@@ -537,10 +537,10 @@ for _ in range(int(input())):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="graph"/>
     <category term="dijkstra"/>
@@ -802,13 +802,13 @@ for n in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
-    <category term="graph"/>
     <category term="geometry"/>
+    <category term="graph"/>
     <category term="dijkstra"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/5/534.pdf">UVa 534 - Frogger</a></h2>
@@ -987,10 +987,10 @@ while (n := next(data)):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="vector"/>
     <category term="queue"/>
     <category term="dijkstra"/>
@@ -1550,10 +1550,10 @@ int main()
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="BFS"/>
     <category term="dijkstra"/>
     <category term="priority queue"/>

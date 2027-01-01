@@ -12,10 +12,10 @@
       <link>https://www.pinghenotes.com/UVa-821-Page-Hopping/</link>
       <description>UVa 821 Page Hopping｜用 Floyd–Warshall 或 BFS 求網頁間的最短距離，按照有序對分開計算兩個方向，算出平均需要點幾次連結。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>vector</category>
       <category>Floyd-Warshall</category>
       <category>unordered set</category>
@@ -223,10 +223,10 @@ while True:
       <link>https://www.pinghenotes.com/UVa-12218-An-Industrial-Spy/</link>
       <description>UVa 12218 An Industrial Spy｜給一個至多7位的數，求每個數字排列後，為質數的數量。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>DFS</category>
       <category>vector</category>
       <category>unordered set</category>

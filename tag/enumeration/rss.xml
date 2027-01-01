@@ -12,10 +12,10 @@
       <link>https://www.pinghenotes.com/UVa-10042-Smith-Numbers/</link>
       <description>UVa 10042 Smith Numbers｜一個合數的各位數字和如果剛好等於它所有質因數的各位數字和，就叫做Smith Number，給你一個正整數，找出比它大的第一個Smith Number。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
       <category>prime</category>
@@ -203,10 +203,10 @@ for _ in range(int(input())):
       <link>https://www.pinghenotes.com/UVa-10309-Turn-the-Lights-Off/</link>
       <description>UVa 10309 Turn the Lights Off｜有10 × 10盞燈，按一個開關會讓自己跟上下左右的燈都改變狀態，亮的變暗，暗的變亮，問最少要按幾次才可以把全部的燈關掉。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>bitwise</category>
       <category>array</category>
@@ -398,10 +398,10 @@ public class Main
       <link>https://www.pinghenotes.com/UVa-798-Tile-Puzzle/</link>
       <description>UVa 798 Tile Puzzle｜有一個長方形的板子跟好幾組長方形的磚塊，每組裡面的磚塊都一樣大，可以旋轉，問把磚塊全部用完剛好拼滿板子有幾種方法。同一組的磚塊互換位置算同一種。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>DFS</category>
       <category>array</category>
@@ -696,10 +696,10 @@ for W in data:
       <link>https://www.pinghenotes.com/UVa-11085-Back-to-the-8-Queens/</link>
       <description>UVa 11085 Back to the 8-Queens｜在8 × 8的棋盤上每一直行都放了一個皇后，一次可以把一個皇后在原本那一直行裡面往上或往下移任意格，問最少移動幾次可以讓八個皇后都不會互相攻擊。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>DFS</category>
       <category>array</category>
@@ -908,10 +908,10 @@ for tc, line in enumerate(sys.stdin, 1):
       <link>https://www.pinghenotes.com/UVa-1101-To-Add-or-to-Multiply/</link>
       <description>UVa 1101 To Add or to Multiply｜有兩種指令，A是加上a，M是乘上m。要寫一串指令，讓p到q之間的每一個整數執行完都落在r到s之間，問最短的指令是什麼，一樣短就選字典順序最小的。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
       <category>greedy</category>
@@ -1292,10 +1292,10 @@ while True:
       <link>https://www.pinghenotes.com/UVa-12911-Subset-sum/</link>
       <description>UVa 12911 Subset sum｜給你n個整數，問有幾個非空的子集合加起來剛好等於t。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>sort</category>
       <category>array</category>
@@ -1546,10 +1546,10 @@ for n in data:
       <link>https://www.pinghenotes.com/UVa-1657-Game/</link>
       <description>UVa 1657 Game｜主持人從1到N選兩個不同的數字，把和告訴第一個人，把乘積告訴第二個人。兩個人從知道和的那位開始輪流回答，總共說了M次不知道，下一個人就知道答案了，問原本選的數字可能是哪幾組。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>simulation</category>
       <category>array</category>
@@ -1773,10 +1773,10 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-1210-Sum-of-Consecutive-Prime-Numbers/</link>
       <description>UVa 1210 Sum of Consecutive Prime Numbers｜給你一個整數n，問有幾種方法可以把n寫成一個或多個連續質數的和。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
       <category>prime</category>
@@ -1938,10 +1938,10 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-13257-License-Plates/</link>
       <description>UVa 13257 License Plates｜給你一個只包含大寫英文字母的字串，從裡面依序挑出三個字母當作車牌，三個字母不用連在一起，問總共有幾種不同的車牌。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>string</category>
       <category>enumeration</category>
@@ -2104,10 +2104,10 @@ public class Main
       <link>https://www.pinghenotes.com/UVa-13242-Pool-Filling/</link>
       <description>UVa 13242 Pool Filling｜泳池旁邊排了一排水罐，每罐的水量跟溫度都不一樣，只能選連續幾罐全部倒進去，水量至少要到泳池的一半又不能滿出來，混合後跟目標溫度最多只能差5度。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
       <category>enumeration</category>
@@ -2329,10 +2329,10 @@ for _ in range(next(data)):
       <link>https://www.pinghenotes.com/UVa-665-False-coin/</link>
       <description>UVa 665 False coin｜有n個硬幣，其中有一個是假幣，其他的重量都一樣，假幣可能比較輕也可能比較重，給你幾次用天平秤的結果，問哪一個是假幣。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>simulation</category>
       <category>enumeration</category>
@@ -2554,10 +2554,10 @@ for case in range(int(next(data))):
       <link>https://www.pinghenotes.com/UVa-10365-Blocks/</link>
       <description>UVa 10365 Blocks｜有n個邊長為1的正方體積木，要把它們全部堆成一個實心的長方體，問最少需要多少面積的包裝紙才可以把它包起來。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
       <category>enumeration</category>
@@ -2700,10 +2700,10 @@ for _ in range(int(input())):
       <link>https://www.pinghenotes.com/UVa-11001-Necklace/</link>
       <description>UVa 11001 Necklace｜有total的黏土，要把它平均分成幾份做成圓盤，再把這些圓盤串成一條項鍊，假設每份黏土的體積為V，燒製的時候會消耗掉v，圓盤的直徑為0.3 * sqrt(V - v)。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
       <category>enumeration</category>
@@ -2839,10 +2839,10 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-256-Quirksome-Squares/</link>
       <description>UVa 256 Quirksome Squares｜3025這個數字很有趣，從中間切一半會變成30跟25，將這兩個數字相加再平方，(30 + 25) * (30 + 25) = 3025，又變回原本的數字了。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
       <category>enumeration</category>

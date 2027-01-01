@@ -12,10 +12,10 @@
       <link>https://www.pinghenotes.com/UVa-10019-Funny-Encryption-Method/</link>
       <description>UVa 10019 Funny Encryption Method｜給你一串數字，分別將它當成十進位及十六進位，再轉成二進位，請問這兩個二進位數字裡面分別有幾個1？提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
       <category>bit manipulation</category>

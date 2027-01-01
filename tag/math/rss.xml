@@ -12,13 +12,13 @@
       <link>https://www.pinghenotes.com/UVa-10579-Fibonacci-Numbers/</link>
       <description>UVa 10579 Fibonacci Numbers｜給你一個整數n，請你印出第n個費氏數，第一項跟第二項都是1，從第三項開始每一項都是前面兩項相加。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
+      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
-      <category>DP</category>
       <category>array</category>
       <category>big number</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10579-Fibonacci-Numbers/</guid>
@@ -158,10 +158,10 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-10700-Camel-trading/</link>
       <description>UVa 10700 Camel trading｜給你一個只有加法跟乘法的算式，可以自己加括號決定運算順序，問算出來最大跟最小分別是多少。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
       <category>string</category>
@@ -330,10 +330,10 @@ for _ in range(t):
       <link>https://www.pinghenotes.com/UVa-10042-Smith-Numbers/</link>
       <description>UVa 10042 Smith Numbers｜一個合數的各位數字和如果剛好等於它所有質因數的各位數字和，就叫做Smith Number，給你一個正整數，找出比它大的第一個Smith Number。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
       <category>prime</category>
@@ -521,10 +521,10 @@ for _ in range(int(input())):
       <link>https://www.pinghenotes.com/UVa-11030-Predator-II/</link>
       <description>UVa 11030 Predator II｜房間裡有好幾個多邊形的隔間，牆壁彼此不相交，不過一個隔間可以包住另一個隔間，每次只能跳過一道牆，問從起點走到終點最少要跳幾次。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
       <category>geometry</category>
@@ -749,13 +749,13 @@ for tc in range(1, next(data) + 1):
       <link>https://www.pinghenotes.com/UVa-10254-The-Priest-Mathematician/</link>
       <description>UVa 10254 The Priest Mathematician｜平常河內塔只有三根柱子，現在多給你一根，先用四根柱子把上面幾個盤子移到旁邊，接著用三根柱子把剩下的移到目的地，最後再用四根柱子把剛剛那幾個移過去，問照這個方法最少要搬幾次。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
+      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
-      <category>DP</category>
       <category>big number</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10254-The-Priest-Mathematician/</guid>
       <pubDate>Thu, 24 Dec 2026 02:21:03 GMT</pubDate>
@@ -923,10 +923,10 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-10177-2-3-4-D-Sqr-Rects-Cubes-Boxes/</link>
       <description>UVa 10177 (2/3/4)-D Sqr/Rects/Cubes/Boxes?｜給你一個每邊有n格的方格，問二維有幾個正方形跟長方形，三維有幾個正方體跟長方體，四維也一樣，各邊一樣長的要另外算，不能重複算進去。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
       <category>combinatorics</category>
@@ -1036,10 +1036,10 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-10856-Recover-Factorial/</link>
       <description>UVa 10856 Recover Factorial｜把x!做質因數分解，重複出現的也要算，現在告訴你總共有n個質因數，問最小的x是多少。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
       <category>prime</category>
@@ -1214,10 +1214,10 @@ for tc, n in enumerate(map(int, sys.stdin.read().split()), 1):
       <link>https://www.pinghenotes.com/UVa-288-Arithmetic-Operations-With-Large-Integers/</link>
       <description>UVa 288 Arithmetic Operations With Large Integers｜給你一串算式，裡面有加、減、乘跟次方，沒有括號，請你算出正確的答案。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
       <category>string</category>
@@ -1660,10 +1660,10 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-10090-Marbles/</link>
       <description>UVa 10090 Marbles｜有n顆彈珠跟兩種盒子，每種盒子都有自己的價錢跟容量，買來的每一個盒子都要剛好裝滿，問兩種盒子各買幾個最便宜。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
       <category>gcd</category>
@@ -1869,10 +1869,10 @@ for n in data:
       <link>https://www.pinghenotes.com/UVa-10162-Last-Digit/</link>
       <description>UVa 10162 Last Digit｜給你一個整數n，求1^1 + 2^2 + 3^3 + ... + n^n的個位數。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
       <category>string</category>
@@ -1996,10 +1996,10 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-12335-Lexicographic-Order/</link>
       <description>UVa 12335 Lexicographic Order｜外星人的字母跟英文小寫字母長得一樣，不過順序不一定一樣，現在給你照外星人的字典序排出來的第k個排列，請你找出他們原本的字母順序。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
       <category>string</category>
@@ -2153,13 +2153,13 @@ for tc in range(1, int(next(data)) + 1):
       <link>https://www.pinghenotes.com/UVa-1650-Number-String/</link>
       <description>UVa 1650 Number String｜把1到n + 1排成一列，後一個數字比前一個大就寫I，比較小就寫D。現在給你長度為n的字串，裡面的?可以是I也可以是D，問有幾種排列符合。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
+      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
-      <category>DP</category>
       <category>array</category>
       <category>prefix sum</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-1650-Number-String/</guid>
@@ -2324,10 +2324,10 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-11401-Triangle-Counting/</link>
       <description>UVa 11401 Triangle Counting｜有n根長度分別是1、2、3一直到n的棒子，從裡面挑三根來排三角形，問可以排出幾種不同的三角形。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
       <category>array</category>
@@ -2435,10 +2435,10 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-10025-The-1-2-n-k-problem/</link>
       <description>UVa 10025 The ? 1 ? 2 ? ... ? n = k problem｜從1到n的每一個數字前面都要放一個加號或減號，希望最後算出來剛好等於k，問最小的正整數n是多少。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
       <category>greedy</category>
@@ -2567,10 +2567,10 @@ for case in range(next(data)):
       <link>https://www.pinghenotes.com/UVa-10026-Shoemakers-Problem/</link>
       <description>UVa 10026 Shoemaker's Problem｜鞋匠一次只能做一件工作，每件工作都需要幾天才能做完，而且還沒開始做之前每等一天就要付罰金，問要照什麼順序做才可以讓總罰金最少。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
       <category>sort</category>
@@ -2756,10 +2756,10 @@ for case in range(next(data)):
       <link>https://www.pinghenotes.com/UVa-10533-Digit-Primes/</link>
       <description>UVa 10533 Digit Primes｜如果一個數字本身是質數，而且把它每一位加起來也還是質數，就叫做Digit Prime，給你一個範圍，問裡面有幾個這樣的數字。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
       <category>prime</category>
@@ -2935,10 +2935,10 @@ for _ in range(next(data)):
       <link>https://www.pinghenotes.com/UVa-12208-How-Many-Ones-Needed/</link>
       <description>UVa 12208 How Many Ones Needed?｜把a到b之間的每個整數都轉成二進位，問全部寫出來總共會用到幾個1，a跟b都要算進去。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
       <category>bitwise</category>
@@ -3073,10 +3073,10 @@ while True:
       <link>https://www.pinghenotes.com/UVa-12532-Interval-Product/</link>
       <description>UVa 12532 Interval Product｜有n個整數，接著會一直修改其中一個數字，或是問你某一段全部乘起來是正的、負的還是零。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
       <category>array</category>
@@ -3359,13 +3359,13 @@ for token in data:
       <link>https://www.pinghenotes.com/UVa-10036-Divisibility/</link>
       <description>UVa 10036 Divisibility｜給你n個整數，要在相鄰兩個數字之間放加號或減號，問有沒有一種放法可以讓最後算出來的數字被k整除。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
+      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
-      <category>DP</category>
       <category>array</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10036-Divisibility/</guid>
       <pubDate>Wed, 23 Dec 2026 15:55:05 GMT</pubDate>
@@ -3520,10 +3520,10 @@ for _ in range(next(data)):
       <link>https://www.pinghenotes.com/UVa-12041-BFS-Binary-Fibonacci-String/</link>
       <description>UVa 12041 BFS (Binary Fibonacci String)｜不必建立完整字串，如何取出第 n 個二進位費氏字串中第 i 到第 j 個位置的內容？位置從 0 開始計算。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
       <category>string</category>

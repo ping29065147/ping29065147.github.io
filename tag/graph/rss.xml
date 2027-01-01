@@ -12,14 +12,14 @@
       <link>https://www.pinghenotes.com/UVa-11336-DRM/</link>
       <description>UVa 11336 DRM｜一間公司要更新地圖，舊地圖裡的地點都要保留，每一條街在新地圖上可以拆成好幾段，不過中間經過的地點都要是新加進去的，問第二張地圖有沒有符合規定。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
+      <category>string</category>
       <category>graph</category>
       <category>BFS</category>
-      <category>string</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11336-DRM/</guid>
       <pubDate>Thu, 24 Dec 2026 01:38:07 GMT</pubDate>
       <content:encoded>
@@ -377,10 +377,10 @@ for a in data:
       <link>https://www.pinghenotes.com/UVa-10308-Roads-in-the-North/</link>
       <description>UVa 10308 Roads in the North｜北方有很多村莊，任兩個村莊之間都只有一條不會重複經過村莊的路，問距離最遠的兩個村莊相隔幾公里。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>graph</category>
       <category>BFS</category>
@@ -640,12 +640,12 @@ if graph:
       <link>https://www.pinghenotes.com/UVa-10296-Jogging-Trails/</link>
       <description>UVa 10296 Jogging Trails｜公園裡有很多條慢跑的路線連接各個供水站，從任一個供水站出發，每條路至少要跑過一次，最後還要回到原本出發的地方，問最短要跑多遠。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
+      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
-      <category>DP</category>
       <category>graph</category>
       <category>bitwise</category>
       <category>Floyd-Warshall</category>
@@ -899,13 +899,13 @@ for n in data:
       <link>https://www.pinghenotes.com/UVa-10369-Arctic-Network/</link>
       <description>UVa 10369 Arctic Network｜北極有p個基地，每個基地都有無線電，距離不超過D就可以直接通訊。另外有s個基地可以裝衛星設備，有裝的彼此之間不受距離限制，問要讓所有基地都可以直接或間接通訊，D最小要多少。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
-      <category>graph</category>
       <category>sort</category>
+      <category>graph</category>
       <category>MST</category>
       <category>Prim</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10369-Arctic-Network/</guid>
@@ -1085,10 +1085,10 @@ for _ in range(next(data)):
       <link>https://www.pinghenotes.com/UVa-302-Johns-trip/</link>
       <description>UVa 302 John's trip｜每條街道都有一個編號，John 想從家裡出發，每條街道都剛好走一次再回家，街道都是雙向的，如果有好幾種走法就選街道編號序列字典順序最小的。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>graph</category>
       <category>array</category>
@@ -1398,15 +1398,15 @@ for x in data:
       <link>https://www.pinghenotes.com/UVa-753-A-Plug-for-UNIX/</link>
       <description>UVa 753 A Plug for UNIX｜房間裡有一些插座跟好幾台電器，每台電器都要用一個插座，如果插頭不合可以用轉接頭，也可以串接好幾個轉接頭，每種轉接頭都有無限多個，問最少有幾台電器沒辦法插。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
-      <category>graph</category>
-      <category>BFS</category>
       <category>string</category>
       <category>DFS</category>
+      <category>graph</category>
+      <category>BFS</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-753-A-Plug-for-UNIX/</guid>
       <pubDate>Wed, 23 Dec 2026 16:27:01 GMT</pubDate>
       <content:encoded>
@@ -1758,10 +1758,10 @@ for case in range(int(next(data))):
       <link>https://www.pinghenotes.com/UVa-10099-The-Tourist-Guide/</link>
       <description>UVa 10099 The Tourist Guide｜導遊要帶一群遊客從一個城市到另一個城市，每條路的巴士都有可以搭乘的人數上限，中途可以換車，導遊每趟都要跟著遊客一起走，問最少要分幾趟才能把全部遊客帶過去。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>graph</category>
       <category>array</category>
@@ -1930,10 +1930,10 @@ for n in data:
       <link>https://www.pinghenotes.com/UVa-439-Knight-Moves/</link>
       <description>UVa 439 Knight Moves｜給你西洋棋盤上的兩個位置，問騎士從第一個位置走到第二個位置最少要走幾步，每一步都是一個方向走兩格，另外一個方向走一格。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>graph</category>
       <category>BFS</category>
@@ -2117,10 +2117,10 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-532-Dungeon-Master/</link>
       <description>UVa 532 Dungeon Master｜你被困在一個有好幾層的地下城裡面，每分鐘可以往前後左右或是樓上樓下走一格，不能斜著走，問最快幾分鐘可以從起點走到出口。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>graph</category>
       <category>BFS</category>
@@ -2359,12 +2359,12 @@ for token in data:
       <link>https://www.pinghenotes.com/UVa-12223-Moving-to-Nuremberg/</link>
       <description>UVa 12223 Moving to Nuremberg｜地鐵路線剛好是一棵樹，現在知道你一年要去哪幾站跟各去幾次，每次都從家裡出發，到目的地以後再回家，問住在哪一站可以讓一整年搭車的時間最短。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
+      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
-      <category>DP</category>
       <category>graph</category>
       <category>array</category>
       <category>tree</category>
@@ -2711,13 +2711,13 @@ for _ in range(next(data)):
       <link>https://www.pinghenotes.com/UVa-1208-Oreon/</link>
       <description>UVa 1208 Oreon｜城市之間有一些隧道，每條隧道都需要派人保護，希望所有城市都可以直接或間接到達彼此，問要保護哪些隧道才可以讓總人數最少。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
-      <category>graph</category>
       <category>sort</category>
+      <category>graph</category>
       <category>MST</category>
       <category>union find</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-1208-Oreon/</guid>
@@ -2934,10 +2934,10 @@ for tc in range(1, next(data) + 1):
       <link>https://www.pinghenotes.com/UVa-11730-Number-Transformation/</link>
       <description>UVa 11730 Number Transformation｜給你兩個整數s跟t，每次可以把目前的數字加上它的一個質因數，不能加1跟自己，問最少要加幾次可以從s變成t。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>graph</category>
       <category>BFS</category>
@@ -3129,12 +3129,12 @@ while True:
       <link>https://www.pinghenotes.com/UVa-11284-Shopping-Trip/</link>
       <description>UVa 11284 Shopping Trip｜Daniel 想買幾片DVD，每一片都有一家店賣得比網路上便宜，不過開車去也要花油錢。從家裡出發，想買的可以到店裡買，其他的就直接網購，最後還要開回家，問最多可以省多少錢。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
+      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
-      <category>DP</category>
       <category>graph</category>
       <category>bitwise</category>
       <category>Floyd-Warshall</category>
@@ -3404,13 +3404,13 @@ for _ in range(int(next(data))):
       <link>https://www.pinghenotes.com/UVa-544-Heavy-Cargo/</link>
       <description>UVa 544 Heavy Cargo｜城市之間有一些雙向道路，每條路都有載重限制，現在要從指定的城市運貨到另一個城市，問一趟最多可以載幾噸。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
-      <category>graph</category>
       <category>string</category>
+      <category>graph</category>
       <category>array</category>
       <category>dijkstra</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-544-Heavy-Cargo/</guid>
@@ -3628,10 +3628,10 @@ while True:
       <link>https://www.pinghenotes.com/UVa-11987-Almost-Union-Find/</link>
       <description>UVa 11987 Almost Union-Find｜一開始有n個集合，每個集合裡面只有自己的編號。現在除了可以合併兩個集合，還可以把其中一個數字搬到別的集合，或是詢問集合裡面有幾個數字跟它們的總和。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>graph</category>
       <category>array</category>
@@ -3905,10 +3905,10 @@ for n in data:
       <link>https://www.pinghenotes.com/UVa-10603-Fill/</link>
       <description>UVa 10603 Fill｜在三個水壺之間倒水，求湊出指定水量所需的最小總倒水量。若無法剛好湊出，就改找最接近且較小的水量。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>graph</category>
       <category>array</category>
@@ -4205,10 +4205,10 @@ for _ in range(int(input())):
       <link>https://www.pinghenotes.com/UVa-10397-Connect-the-Campus/</link>
       <description>UVa 10397 Connect the Campus｜校園裡有好幾棟大樓，有些大樓之間已經接好纜線了，現在希望所有大樓都可以直接或間接連通，問最少還要拉多長的纜線。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
       <category>graph</category>
@@ -4430,10 +4430,10 @@ for n in data:
       <link>https://www.pinghenotes.com/UVa-10583-Ubiquitous-Religions/</link>
       <description>UVa 10583 Ubiquitous Religions｜學校裡有n個學生，每個人只信一種宗教，現在知道某些學生跟某些學生信的是同一種，問學校裡最多可以有幾種不同的宗教。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>graph</category>
       <category>array</category>
@@ -4646,12 +4646,12 @@ for n in data:
       <link>https://www.pinghenotes.com/UVa-1292-Strategic-game/</link>
       <description>UVa 1292 Strategic game｜城裡的路剛好形成一棵樹，士兵站在一個點就可以看守所有跟這個點相連的路，問最少要派幾個士兵才可以看住全部的路。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
+      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
-      <category>DP</category>
       <category>graph</category>
       <category>tree</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-1292-Strategic-game/</guid>
@@ -4878,10 +4878,10 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-12428-Enemy-At-The-Gates/</link>
       <description>UVa 12428 Enemy At The Gates｜有n座城市跟m條雙向道路，任兩座城市都可以互相到達，兩座城市之間最多只有一條直接相連的路。如果拆掉一條路會讓某兩座城市無法互通，這條路就很重要，問最多可以有幾條這樣的路。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
       <category>graph</category>

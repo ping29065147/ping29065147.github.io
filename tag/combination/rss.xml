@@ -12,10 +12,10 @@
       <link>https://www.pinghenotes.com/UVa-13204-Count-these-Permutations/</link>
       <description>UVa 13204 Count these Permutations｜把1到n重新排列，每個數字跟它所在的位置相減取絕對值，全部加起來剛好是n² / 2無條件捨去的排列有幾種。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
       <category>combination</category>
@@ -132,13 +132,13 @@ for word in sys.stdin.read().split():
       <link>https://www.pinghenotes.com/UVa-11481-Arrange-the-Numbers/</link>
       <description>UVa 11481 Arrange the Numbers｜把1到N重新排列，問有幾種排法可以讓前M個位置裡面剛好有K個數字還在原本的位置。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
+      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
-      <category>DP</category>
       <category>combination</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11481-Arrange-the-Numbers/</guid>
       <pubDate>Wed, 23 Dec 2026 15:08:05 GMT</pubDate>
@@ -304,10 +304,10 @@ for tc in range(1, int(input()) + 1):
       <link>https://www.pinghenotes.com/UVa-11806-Cheerleaders/</link>
       <description>UVa 11806 Cheerleaders｜要把K個啦啦隊員放在M × N的場地上，每一格最多放一個人，上下左右四條邊都至少要有一個人，問有幾種放法。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
       <category>bitwise</category>
@@ -468,10 +468,10 @@ for tc in range(1, int(input()) + 1):
       <link>https://www.pinghenotes.com/UVa-11538-Chess-Queen/</link>
       <description>UVa 11538 Chess Queen｜在M × N的棋盤放一黑一白兩個皇后，問有幾種放法可以互相攻擊。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
       <category>combination</category>
@@ -584,10 +584,10 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-1118-Binary-Stirling-Numbers/</link>
       <description>UVa 1118 Binary Stirling Numbers｜將n個不同的東西分成m組，每一組都要有東西，組別之間沒有順序，總共有幾種分法就是第二類 Stirling 數S(n, m)，這題只要輸出答案除以2的餘數。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
       <category>bitwise</category>
@@ -725,10 +725,10 @@ for i in range(next(data)):
       <link>https://www.pinghenotes.com/UVa-417-Word-Index/</link>
       <description>UVa 417 Word Index｜只使用小寫英文字母，後面每個字母都要比前一個大，長度為1到5，將符合條件的字串先依照長度排序，長度相同的再依照字典序排序，問輸入的字串排在第幾個。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
       <category>string</category>

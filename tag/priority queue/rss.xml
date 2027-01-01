@@ -12,10 +12,10 @@
       <link>https://www.pinghenotes.com/UVa-10603-Fill/</link>
       <description>UVa 10603 Fill｜在三個水壺之間倒水，求湊出指定水量所需的最小總倒水量。若無法剛好湊出，就改找最接近且較小的水量。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>graph</category>
       <category>array</category>
@@ -312,10 +312,10 @@ for _ in range(int(input())):
       <link>https://www.pinghenotes.com/UVa-10740-Not-the-Best/</link>
       <description>UVa 10740 Not the Best｜給你一張有向圖，問從x到y第k短的走法長度是多少。可以重複經過同一個點，走法不同但是長度一樣也要分開算。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>graph</category>
       <category>dijkstra</category>
@@ -576,10 +576,10 @@ for n in data:
       <link>https://www.pinghenotes.com/UVa-1316-Supermarket/</link>
       <description>UVa 1316 Supermarket｜超市裡有n樣商品，每樣商品都有自己的利潤跟販售期限，賣掉一樣商品需要一個單位的時間，可以剛好在期限到的時候賣完，問要怎麼安排才可以讓總利潤最大。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>greedy</category>
       <category>priority queue</category>
@@ -785,10 +785,10 @@ for n in data:
       <link>https://www.pinghenotes.com/UVa-13190-Rockabye-Tobby/</link>
       <description>UVa 13190 Rockabye Tobby｜Tobby 生病了，題目給你n種藥的名稱及每隔多久要吃一次，請你依序列出前k次吃藥的時間及名稱，如果同一個時間有好幾種藥，就按照輸入的順序先後輸出。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>simulation</category>
       <category>priority queue</category>
@@ -970,11 +970,11 @@ for _ in range(int(next(data))):
       <link>https://www.pinghenotes.com/UVa-725-Division/</link>
       <description>UVa 725 Division｜輸入一個範圍2 ~ 79的整數N，找到 abcde / fghij = N，abcdefghij為0 ~ 9不重複數字。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
+      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>DP</category>
       <category>priority queue</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-725-Division/</guid>
       <pubDate>Wed, 24 Mar 2021 08:47:33 GMT</pubDate>
@@ -1381,10 +1381,10 @@ int main()
       <link>https://www.pinghenotes.com/UVa-929-Number-Maze/</link>
       <description>UVa 929 Number Maze｜給你一張N * M的map，每格都會有值，求起點到終點(左上到右下)的最小數字和。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>BFS</category>
       <category>dijkstra</category>
       <category>priority queue</category>
@@ -1652,10 +1652,10 @@ for _ in range(next(data)):
       <link>https://www.pinghenotes.com/UVa-11995-I-Can-Guess-the-Data-Structure/</link>
       <description>UVa 11995 I Can Guess the Data Structure!｜依序模擬堆疊、佇列和每次取出最大值的優先佇列，判斷哪些資料結構符合操作紀錄。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>priority queue</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11995-I-Can-Guess-the-Data-Structure/</guid>
       <pubDate>Sat, 05 Dec 2020 13:49:52 GMT</pubDate>
@@ -1881,10 +1881,10 @@ for n in data:
       <link>https://www.pinghenotes.com/UVa-10954-Add-All/</link>
       <description>UVa 10954 Add All｜每次合併兩個數字都要付出兩數之和的成本，如何讓最後的總成本最小？提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>priority queue</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10954-Add-All/</guid>
       <pubDate>Sat, 05 Dec 2020 13:36:02 GMT</pubDate>
@@ -2040,10 +2040,10 @@ for n in data:
       <link>https://www.pinghenotes.com/UVa-1203-Argus/</link>
       <description>UVa 1203 Argus｜我們在Argus註冊了很多Register，你的目標是找到錢K個Register。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>priority queue</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-1203-Argus/</guid>
       <pubDate>Sat, 05 Dec 2020 13:20:33 GMT</pubDate>

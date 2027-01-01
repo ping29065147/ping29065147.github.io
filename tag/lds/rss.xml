@@ -12,11 +12,11 @@
       <link>https://www.pinghenotes.com/UVa-10534-Wavio-Sequence/</link>
       <description>UVa 10534 Wavio Sequence｜給一個長度為n的整數序列，求此序列的LIS與LDS相連最長為多少。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
+      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>DP</category>
       <category>greedy</category>
       <category>LIS</category>
       <category>LDS</category>

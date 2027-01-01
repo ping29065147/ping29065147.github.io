@@ -15,6 +15,45 @@
       if(a.origin===location.origin && targets.has(a.pathname))alternatives.push(a)
     }
   }
+  function mappedHeading(id,locale,fallback){
+    const map=chapters?.[locale]
+    return id && map && Object.hasOwn(map,id)?'#'+encodeURIComponent(map[id]):fallback
+  }
+  function resumeSection(link){
+    // Only a normal choice in the language picker needs a layout read.
+    // Keep all reading state in the destination's native fragment.
+    if(scrollY<=0 || link===current || link.target || link.hasAttribute('download'))return
+    const body=document.querySelector('article[data-pagefind-body] .body.md[itemprop="articleBody"]')
+    if(!body || body.querySelector('#cpe-db,#larp-db'))return
+    const area=body.getBoundingClientRect()
+    const top=document.querySelector('#nav')?.offsetHeight || 0
+    const middle=(innerHeight+top)/2
+    if(area.height<=innerHeight || area.bottom<=top || area.top>middle)return
+
+    const selector='h2[id],h3[id],h4[id],h5[id],h6[id]'
+    let previous
+    if(location.hash){
+      try{previous=document.getElementById(decodeURIComponent(location.hash.slice(1)))}catch{return}
+      // Never exchange a code tab, comment or other explicit target for a heading.
+      if(!previous?.matches(selector) || !body.contains(previous))return
+      const bounds=previous.getBoundingClientRect()
+      if(bounds.bottom>top && bounds.top<=middle)return
+    }
+
+    let section
+    for(const heading of body.querySelectorAll(selector)){
+      if(heading.closest('details,[hidden],[data-nosnippet],.solution-switch'))continue
+      const bounds=heading.getBoundingClientRect()
+      if(!bounds.height)continue
+      if(bounds.top>middle)break
+      section=heading
+      // An aligned title takes precedence over a short subsection below it.
+      if(bounds.top>=top && Math.abs(bounds.top-parseFloat(getComputedStyle(heading).scrollMarginTop))<=2)break
+    }
+    if(section && section!==previous){
+      link.hash=mappedHeading(section.id,link.dataset.locale,'#'+encodeURIComponent(section.id))
+    }
+  }
   function sync(){
     let id
     if(chapters && location.hash){
@@ -26,9 +65,7 @@
     }
     for(const link of alternatives){
       link.search=location.search
-      const mapping=chapters?.[targets.get(link.pathname)]
-      link.hash=id && mapping && Object.hasOwn(mapping,id)?
-        '#'+encodeURIComponent(mapping[id]):location.hash
+      link.hash=mappedHeading(id,targets.get(link.pathname),location.hash)
     }
   }
   sync()
@@ -41,6 +78,7 @@
     // still determine the actual page language and never cause a redirect.
     if(choices.includes(a) && a.dataset.locale && !event.defaultPrevented &&
        !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey && !event.button){
+      resumeSection(a)
       try{localStorage.setItem('ping-notes-language',a.dataset.locale)}catch{}
     }
     if(a && a===current){

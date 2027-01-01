@@ -12,14 +12,14 @@
       <link>https://www.pinghenotes.com/UVa-11336-DRM/</link>
       <description>UVa 11336 DRM｜一間公司要更新地圖，舊地圖裡的地點都要保留，每一條街在新地圖上可以拆成好幾段，不過中間經過的地點都要是新加進去的，問第二張地圖有沒有符合規定。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
+      <category>string</category>
       <category>graph</category>
       <category>BFS</category>
-      <category>string</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11336-DRM/</guid>
       <pubDate>Thu, 24 Dec 2026 01:38:07 GMT</pubDate>
       <content:encoded>
@@ -377,10 +377,10 @@ for a in data:
       <link>https://www.pinghenotes.com/UVa-10308-Roads-in-the-North/</link>
       <description>UVa 10308 Roads in the North｜北方有很多村莊，任兩個村莊之間都只有一條不會重複經過村莊的路，問距離最遠的兩個村莊相隔幾公里。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>graph</category>
       <category>BFS</category>
@@ -640,15 +640,15 @@ if graph:
       <link>https://www.pinghenotes.com/UVa-753-A-Plug-for-UNIX/</link>
       <description>UVa 753 A Plug for UNIX｜房間裡有一些插座跟好幾台電器，每台電器都要用一個插座，如果插頭不合可以用轉接頭，也可以串接好幾個轉接頭，每種轉接頭都有無限多個，問最少有幾台電器沒辦法插。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
-      <category>graph</category>
-      <category>BFS</category>
       <category>string</category>
       <category>DFS</category>
+      <category>graph</category>
+      <category>BFS</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-753-A-Plug-for-UNIX/</guid>
       <pubDate>Wed, 23 Dec 2026 16:27:01 GMT</pubDate>
       <content:encoded>
@@ -1000,13 +1000,13 @@ for case in range(int(next(data))):
       <link>https://www.pinghenotes.com/UVa-122-Trees-on-the-level/</link>
       <description>UVa 122 Trees on the level｜給你一棵二元樹上各個節點的位置跟數字，請由上往下，同一層由左往右印出來。如果有節點漏填或同一個位置填了兩次就不能印。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
-      <category>BFS</category>
       <category>string</category>
+      <category>BFS</category>
       <category>array</category>
       <category>tree</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-122-Trees-on-the-level/</guid>
@@ -1269,10 +1269,10 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-439-Knight-Moves/</link>
       <description>UVa 439 Knight Moves｜給你西洋棋盤上的兩個位置，問騎士從第一個位置走到第二個位置最少要走幾步，每一步都是一個方向走兩格，另外一個方向走一格。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>graph</category>
       <category>BFS</category>
@@ -1456,10 +1456,10 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-532-Dungeon-Master/</link>
       <description>UVa 532 Dungeon Master｜你被困在一個有好幾層的地下城裡面，每分鐘可以往前後左右或是樓上樓下走一格，不能斜著走，問最快幾分鐘可以從起點走到出口。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>graph</category>
       <category>BFS</category>
@@ -1698,10 +1698,10 @@ for token in data:
       <link>https://www.pinghenotes.com/UVa-11730-Number-Transformation/</link>
       <description>UVa 11730 Number Transformation｜給你兩個整數s跟t，每次可以把目前的數字加上它的一個質因數，不能加1跟自己，問最少要加幾次可以從s變成t。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>graph</category>
       <category>BFS</category>
@@ -1893,14 +1893,14 @@ while True:
       <link>https://www.pinghenotes.com/UVa-1714-Keyboarding/</link>
       <description>UVa 1714 Keyboarding｜有一個虛擬鍵盤，游標從左上角開始，按方向鍵會跳到該方向第一格不同的按鍵，沒有的話就留在原地。按確認鍵會輸入目前的字元，問打完整串字再送出最少要按幾次。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
+      <category>string</category>
       <category>graph</category>
       <category>BFS</category>
-      <category>string</category>
       <category>greedy</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-1714-Keyboarding/</guid>
       <pubDate>Wed, 23 Dec 2026 15:33:02 GMT</pubDate>
@@ -2218,10 +2218,10 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-11624-Fire/</link>
       <description>UVa 11624 Fire!｜迷宮裡失火了，Joe每分鐘可以往上下左右走一格，火也會同時往四個方向蔓延，牆壁兩邊都不能穿過去，問Joe最快幾分鐘可以走出迷宮。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>graph</category>
       <category>BFS</category>
@@ -2536,10 +2536,10 @@ for _ in range(int(input())):
       <link>https://www.pinghenotes.com/UVa-10085-The-Most-Distant-State/</link>
       <description>UVa 10085 The Most Distant State｜給你一個3 × 3的數字拼圖，0代表空格，每次可以把空格跟上下左右其中一格交換。從目前的盤面出發，先算出到每個盤面最少要走幾步，再找出其中一個距離最遠的盤面，印出盤面跟走法。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>BFS</category>
       <category>array</category>
@@ -2880,10 +2880,10 @@ for case in range(1, next(data) + 1):
       <link>https://www.pinghenotes.com/UVa-722-Lakes/</link>
       <description>UVa 722 Lakes｜地圖上0代表水，1代表陸地，給你湖裡面其中一格的位置，問這個湖有多大，只有上下左右相鄰才算連在一起。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>BFS</category>
       <category>array</category>
@@ -3109,10 +3109,10 @@ for case in range(int(input())):
       <link>https://www.pinghenotes.com/UVa-10004-Bicoloring/</link>
       <description>UVa 10004 Bicoloring｜給你一張無向圖，現在只有兩種顏色可以用，問有沒有辦法把每個點都塗上顏色，而且有連線的兩個點顏色都不一樣。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>graph</category>
       <category>BFS</category>
@@ -3328,10 +3328,10 @@ for n in data:
       <link>https://www.pinghenotes.com/UVa-12797-Letters/</link>
       <description>UVa 12797 Letters｜有一個N * N的地圖，每一格都有一個英文字母，只會出現a到j跟它們的大寫，從左上角走到右下角，每次只能上下左右走一格，同一條路上不能同時出現一個字母的大寫跟小寫。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>graph</category>
       <category>BFS</category>
@@ -3633,14 +3633,14 @@ for size in data:
       <link>https://www.pinghenotes.com/UVa-10336-Rank-the-Languages/</link>
       <description>UVa 10336 Rank the Languages｜給你一張地圖，每個小寫英文字母代表一種語言，上下左右相連而且使用相同語言的地方算同一個國家，問每一種語言分別有幾個國家在使用。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
+      <category>sort</category>
       <category>graph</category>
       <category>BFS</category>
-      <category>sort</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10336-Rank-the-Languages/</guid>
       <pubDate>Wed, 23 Dec 2026 13:06:01 GMT</pubDate>
       <content:encoded>
@@ -3879,13 +3879,13 @@ for tc in range(1, int(input()) + 1):
       <link>https://www.pinghenotes.com/UVa-10150-Doublets/</link>
       <description>UVa 10150 Doublets｜給你一本字典跟兩個單字，每次只能改一個字母，改完的單字也要在字典裡面，問最少要怎麼改才可以從第一個單字變成第二個單字。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
-      <category>BFS</category>
       <category>string</category>
+      <category>BFS</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10150-Doublets/</guid>
       <pubDate>Wed, 23 Dec 2026 12:54:06 GMT</pubDate>
       <content:encoded>
@@ -4196,10 +4196,10 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-11518-Dominos-2/</link>
       <description>UVa 11518 Dominos 2｜有n張骨牌，推倒一張可能會連帶推倒其他的骨牌，給你骨牌之間的關係跟用手推倒的骨牌，問最後總共會倒幾張。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>graph</category>
       <category>BFS</category>
@@ -4894,10 +4894,10 @@ int main()
       <link>https://www.pinghenotes.com/UVa-929-Number-Maze/</link>
       <description>UVa 929 Number Maze｜給你一張N * M的map，每格都會有值，求起點到終點(左上到右下)的最小數字和。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>BFS</category>
       <category>dijkstra</category>
       <category>priority queue</category>

@@ -11,10 +11,10 @@
   <updated>2026-12-23T12:02:54.000Z</updated>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="math"/>
     <category term="CPE"/>
     <category term="brute force"/>
@@ -208,10 +208,10 @@ for k in range(1, next(data) + 1):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="math"/>
     <category term="CPE"/>
     <category term="brute force"/>

@@ -12,12 +12,12 @@
       <link>https://www.pinghenotes.com/UVa-166-Making-Change/</link>
       <description>UVa 166 Making Change｜買東西的時候你身上的零錢有限，老闆的零錢有無限多，問付出去的硬幣跟找回來的硬幣加起來最少有幾個。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
+      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
-      <category>DP</category>
       <category>knapsack</category>
       <category>array</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-166-Making-Change/</guid>
@@ -213,12 +213,12 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-147-Dollars/</link>
       <description>UVa 147 Dollars｜紐西蘭有5、10、20、50分的硬幣，還有1、2、5、10、20、50、100元的硬幣或鈔票，每種都可以一直拿，問湊出指定金額有幾種方法，順序不同算同一種。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
+      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
-      <category>DP</category>
       <category>knapsack</category>
       <category>array</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-147-Dollars/</guid>
@@ -328,12 +328,12 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-242-Stamps-and-Envelope-Size/</link>
       <description>UVa 242 Stamps and Envelope Size｜一個信封最多可以貼s張郵票，每種面額都有無限多張，現在有好幾組面額可以選，問哪一組可以從1開始連續湊到最大的金額，中間不能漏掉任何一個數字。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
+      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
-      <category>DP</category>
       <category>knapsack</category>
       <category>array</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-242-Stamps-and-Envelope-Size/</guid>
@@ -581,12 +581,12 @@ for s in data:
       <link>https://www.pinghenotes.com/UVa-10032-Tug-of-War/</link>
       <description>UVa 10032 Tug of War｜要把所有人分成兩隊拔河，兩隊人數最多只能差一個人，希望兩邊的體重總和越接近越好，問最後兩隊各有多重。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
+      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
-      <category>DP</category>
       <category>knapsack</category>
       <category>bitwise</category>
       <category>array</category>
@@ -739,12 +739,12 @@ for case in range(next(data)):
       <link>https://www.pinghenotes.com/UVa-11003-Boxes/</link>
       <description>UVa 11003 Boxes｜在不改變箱子順序、也不超過各箱負重上限的條件下，最多能疊幾個箱子？提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
+      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
-      <category>DP</category>
       <category>knapsack</category>
       <category>array</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11003-Boxes/</guid>
@@ -905,12 +905,12 @@ for n in data:
       <link>https://www.pinghenotes.com/UVa-10690-Expression-Again/</link>
       <description>UVa 10690 Expression Again｜給你n + m個整數，其中n個放在左邊的括號相加，剩下m個放在右邊的括號相加，問兩個括號乘起來最大跟最小各是多少。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
+      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
-      <category>DP</category>
       <category>knapsack</category>
       <category>bitwise</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10690-Expression-Again/</guid>
@@ -1102,12 +1102,12 @@ for n in data:
       <link>https://www.pinghenotes.com/UVa-10664-Luggage/</link>
       <description>UVa 10664 Luggage｜出去玩有兩台車，要把所有行李都放進去，問有沒有辦法讓兩台車載的行李一樣重，行李箱不能拆開來放。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
+      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
-      <category>DP</category>
       <category>string</category>
       <category>knapsack</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10664-Luggage/</guid>
@@ -1276,12 +1276,12 @@ public class Main
       <link>https://www.pinghenotes.com/UVa-12455-Bars/</link>
       <description>UVa 12455 Bars｜給你幾根長度不同或相同的金屬棒，可以選幾根焊在一起，但是不能切斷，問有沒有辦法剛好湊出長度n。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
+      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
-      <category>DP</category>
       <category>knapsack</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-12455-Bars/</guid>
       <pubDate>Wed, 23 Dec 2026 13:06:05 GMT</pubDate>
@@ -1404,12 +1404,12 @@ for _ in range(next(data)):
       <link>https://www.pinghenotes.com/UVa-10130-SuperSale/</link>
       <description>UVa 10130 SuperSale｜有一家人在大賣場買東西，每樣商品都有一個價錢跟重量，每個人可以拿的重量也不一樣，同一樣商品一個人最多只能拿一個，問全家人拿到的商品價錢加起來最多是多少。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
+      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
-      <category>DP</category>
       <category>knapsack</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10130-SuperSale/</guid>
       <pubDate>Wed, 23 Dec 2026 12:41:08 GMT</pubDate>
@@ -1547,12 +1547,12 @@ for _ in range(next(data)):
       <link>https://www.pinghenotes.com/UVa-10465-Homer-Simpson/</link>
       <description>UVa 10465 Homer Simpson｜有兩種漢堡，吃完一個分別需要m分鐘跟n分鐘，現在有t分鐘，希望剩下來喝啤酒的時間越少越好，在這個前提下最多可以吃幾個漢堡。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
+      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
-      <category>DP</category>
       <category>knapsack</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10465-Homer-Simpson/</guid>
       <pubDate>Wed, 23 Dec 2026 12:30:03 GMT</pubDate>

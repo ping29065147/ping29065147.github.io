@@ -11,10 +11,10 @@
   <updated>2026-12-24T07:54:55.000Z</updated>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="sort"/>
     <category term="array"/>
@@ -219,10 +219,10 @@ for n in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="vector"/>
     <category term="merge sort"/>
     <content type="html">
@@ -422,9 +422,9 @@ for n in data:
     a = [next(data) for _ in range(n)]
     print('Marcelo' if inversions(a) % 2 else 'Carlos')</code></pre></div></div><p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/">回到 CPE 歷屆考題資料庫</a></p>
 <h2> 參考資料</h2>
-<p><a href="https://blog.csdn.net/mobius_strip/article/details/8217669">https://blog.csdn.net/mobius_strip/article/details/8217669</a><br>
-<a href="https://alrightchiu.github.io/SecondRound/comparison-sort-merge-sorthe-bing-pai-xu-fa.html">https://alrightchiu.github.io/SecondRound/comparison-sort-merge-sorthe-bing-pai-xu-fa.html</a><br>
-<a href="https://sites.google.com/site/zsgititit/home/jin-jiec-cheng-shi-she-ji/uva-11495---bubbles-and-buckets">https://sites.google.com/site/zsgititit/home/jin-jiec-cheng-shi-she-ji/uva-11495---bubbles-and-buckets</a></p>]]>
+<p><a href="https://blog.csdn.net/mobius_strip/article/details/8217669">UVa 11495 題解（CSDN）</a><br>
+<a href="https://alrightchiu.github.io/SecondRound/comparison-sort-merge-sorthe-bing-pai-xu-fa.html">合併排序圖解（繁體中文）</a><br>
+<a href="https://sites.google.com/site/zsgititit/home/jin-jiec-cheng-shi-she-ji/uva-11495---bubbles-and-buckets">UVa 11495 參考筆記（可能需要登入 Google）</a></p>]]>
     </content>
     <id>https://www.pinghenotes.com/UVa-11495-Bubbles-and-Buckets/</id>
     <link href="https://www.pinghenotes.com/UVa-11495-Bubbles-and-Buckets/" rel="alternate"/>
