@@ -5,7 +5,7 @@
     <link>https://www.pinghenotes.com</link>
     <description>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</description>
     <language>zh-TW</language>
-    <lastBuildDate>Thu, 24 Dec 2026 07:54:55 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 15:49:54 GMT</lastBuildDate>
     <atom:link href="https://www.pinghenotes.com/tag/two%20pointers/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>UVa 719 - Glass Beads</title>
@@ -850,6 +850,100 @@ for t, n in enumerate(data, 1):
                 break
         print(f'Closest sum to {q} is {ans}.')</code></pre></div></div>
 <p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/">回到 CPE 歷屆考題資料庫</a></p>]]>
+      </content:encoded>
+    </item>
+    <item>
+      <title>UVa 11951 - Area</title>
+      <link>https://www.pinghenotes.com/UVa-11951-Area/</link>
+      <description>UVa 11951 Area｜在地價矩陣中，求總價不超過預算 K 的最大矩形面積，以及達到這個面積所需的最低總價。提供 C++ 參考程式碼。</description>
+      <category>C++</category>
+      <category>UVa</category>
+      <category>two pointers</category>
+      <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11951-Area/</guid>
+      <pubDate>Mon, 29 Mar 2021 14:49:33 GMT</pubDate>
+      <content:encoded>
+        <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/119/11951.pdf">UVa 11951 - Area</a></h2>
+<h2> 題目說明</h2>
+<p>給一個 <code>N * M</code> 的地價矩陣，求總價不超過 <code>K</code> 的最大矩形面積。面積相同時，選總價最低的那塊。</p>
+<hr>
+<p><strong>INPUT:</strong><br>
+第一行輸入一個整數<code>T</code>，代表測資數<br>
+每筆測資第一行有三個整數<code>N</code>、<code>M</code>、<code>K</code><br>
+接下來有<code>N * M</code>個整數，代表矩陣的值</p>
+<hr>
+<p><strong>OUTPUT:</strong><br>
+依 <code>Case #x: S P</code> 的格式輸出，編號從 1 開始。S 為最大面積，P 為該面積下的最低總價。</p>
+<h2> 解題方法</h2>
+<p>固定左欄，逐欄向右擴展。每加入一欄，就把這一欄的價格累加到各列的小計。寬度固定後，問題就變成找出總價不超過預算的最長連續列區間。</p>
+<p>用雙指標維護滑動視窗。每加入下一列，只要 <code>localsum &gt; K</code>，就扣掉最上面那一列的小計並把 <code>top</code> 下移。因為價格都非負，往下擴展不可能讓超支的區間變便宜，所以移除的列不必再放回來。</p>
+<p>題目先比面積，再比總價。面積更大時，同時更新面積和總價。面積相同時，只保留較低的總價。每組左右欄界都只需線性掃過所有列，時間複雜度為 <code>O(NM²)</code>。</p>
+<h2> 參考程式</h2>
+<pre><code>#include &lt;algorithm&gt;
+#include &lt;iostream&gt;
+#include &lt;climits&gt;
+#include &lt;cstring&gt;
+
+using namespace std;
+
+int T, N, M, K;
+int l, r, maxS, maxP;
+int G[101][101];
+int sum[101];
+
+// Sliding window over rows for a fixed column range.
+void max1d()
+{
+	int top = 0, localsum = 0;
+
+	for (int i = 0; i &lt; N; ++i)
+	{
+		localsum += sum[i];
+		while (localsum &gt; K) localsum -= sum[top++];
+
+		int localS = (r - l + 1) * (i - top + 1);
+		if (localS &gt; maxS) maxS = localS, maxP = localsum;
+		else if (localS == maxS) maxP = min(maxP, localsum);
+	}
+}
+
+int main()
+{
+	// fast io
+	ios::sync_with_stdio(false);
+	cout.tie(nullptr);
+	cin.tie(nullptr);
+
+	cin &gt;&gt; T;
+
+	for (int cases = 1; cases &lt;= T; ++cases)
+	{
+		cin &gt;&gt; N &gt;&gt; M &gt;&gt; K;
+		// init
+		memset(G, 0, sizeof(G));
+		maxS = 0;
+		maxP = INT_MAX;
+
+		// store data in graph
+		for (int i = 0; i &lt; N; ++i) for (int j = 0; j &lt; M; ++j) cin &gt;&gt; G[i][j];
+
+		for (l = 0; l &lt; M; ++l)
+		{
+			memset(sum, 0, sizeof(sum));
+
+			for (r = l; r &lt; M; ++r)
+			{
+				for (int i = 0; i &lt; N; ++i) sum[i] += G[i][r];
+				max1d();
+			}
+		}
+
+		cout &lt;&lt; "Case #" &lt;&lt; cases &lt;&lt; ": " &lt;&lt; maxS &lt;&lt; " " &lt;&lt; maxP &lt;&lt; "\n";
+	}
+
+	return 0;
+}</code></pre>
+<h2> 參考資料</h2>
+<p><a href="https://larrylai.dev/UVa-11951/">https://larrylai.dev/UVa-11951/</a></p>]]>
       </content:encoded>
     </item>
   </channel>

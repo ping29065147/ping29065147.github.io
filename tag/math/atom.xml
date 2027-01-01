@@ -1047,8 +1047,8 @@ for line in sys.stdin:
     <category term="UVa"/>
     <category term="math"/>
     <category term="CPE"/>
-    <category term="array"/>
     <category term="prime"/>
+    <category term="array"/>
     <category term="binary search"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/108/10856.pdf">UVa 10856 - Recover Factorial</a></h2>
@@ -1673,8 +1673,8 @@ for line in sys.stdin:
     <category term="UVa"/>
     <category term="math"/>
     <category term="CPE"/>
-    <category term="gcd"/>
     <category term="recursion"/>
+    <category term="gcd"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/100/10090.pdf">UVa 10090 - Marbles</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/10090.pdf">CPE 2013/05/28 第七題</a></p>
@@ -2586,8 +2586,8 @@ for case in range(next(data)):
     <category term="UVa"/>
     <category term="math"/>
     <category term="CPE"/>
-    <category term="sort"/>
     <category term="greedy"/>
+    <category term="sort"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/100/10026.pdf">UVa 10026 - Shoemaker's Problem</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/10026.pdf">CPE 2016/03/22 第六題</a></p>
@@ -2776,8 +2776,8 @@ for case in range(next(data)):
     <category term="UVa"/>
     <category term="math"/>
     <category term="CPE"/>
-    <category term="array"/>
     <category term="prime"/>
+    <category term="array"/>
     <category term="prefix sum"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/105/10533.pdf">UVa 10533 - Digit Primes</a></h2>

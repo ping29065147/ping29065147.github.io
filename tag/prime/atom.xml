@@ -209,8 +209,8 @@ for _ in range(int(input())):
     <category term="UVa"/>
     <category term="math"/>
     <category term="CPE"/>
-    <category term="array"/>
     <category term="prime"/>
+    <category term="array"/>
     <category term="binary search"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/108/10856.pdf">UVa 10856 - Recover Factorial</a></h2>
@@ -388,8 +388,8 @@ for tc, n in enumerate(map(int, sys.stdin.read().split()), 1):
     <category term="UVa"/>
     <category term="math"/>
     <category term="CPE"/>
-    <category term="array"/>
     <category term="prime"/>
+    <category term="array"/>
     <category term="prefix sum"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/105/10533.pdf">UVa 10533 - Digit Primes</a></h2>
@@ -569,8 +569,8 @@ for _ in range(next(data)):
     <category term="CPE"/>
     <category term="graph"/>
     <category term="BFS"/>
-    <category term="array"/>
     <category term="prime"/>
+    <category term="array"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/117/11730.pdf">UVa 11730 - Number Transformation</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/11730.pdf">CPE 2020/05/26 第六題</a></p>

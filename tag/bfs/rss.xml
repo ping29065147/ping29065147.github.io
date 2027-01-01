@@ -5,7 +5,7 @@
     <link>https://www.pinghenotes.com</link>
     <description>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</description>
     <language>zh-TW</language>
-    <lastBuildDate>Fri, 01 Jan 2027 04:22:02 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 15:49:54 GMT</lastBuildDate>
     <atom:link href="https://www.pinghenotes.com/tag/bfs/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>UVa 11336 - DRM</title>
@@ -1705,8 +1705,8 @@ for token in data:
       <category>CPE</category>
       <category>graph</category>
       <category>BFS</category>
-      <category>array</category>
       <category>prime</category>
+      <category>array</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11730-Number-Transformation/</guid>
       <pubDate>Wed, 23 Dec 2026 15:55:09 GMT</pubDate>
       <content:encoded>
@@ -4649,7 +4649,7 @@ int main()
 	}
 }</code></pre>
 <h2> 參考資料</h2>
-<p><a href="https://larrylai.dev/UVa-10888/">https://www.larrysprognotes.com/UVa-10888/</a></p>]]>
+<p><a href="https://larrylai.dev/UVa-10888/">https://larrylai.dev/UVa-10888/</a></p>]]>
       </content:encoded>
     </item>
     <item>
@@ -4686,14 +4686,14 @@ int main()
 <p><strong>OUTPUT:</strong><br>
 每組輸出 <code>Case #x: d</code>，x 是測資編號，d 是從伺服器 <code>s</code> 到伺服器 <code>t</code> 的最小延遲。若無法送達，輸出 <code>Case #x: unreachable</code>。</p>
 <h2> 解題方法</h2>
-<p>由於是無向圖，所以要建雙向的邊<br>
-以<code>dijkstra</code>演算法搭配<code>priority_queue</code>建出起點到每一個點的最小延遲<br>
-輸出終點的最小延遲</p>
+<p>每條纜線都能雙向傳送，建圖時兩個方向都要加入。一般 BFS 找的是經過最少條纜線的路徑。延遲非負且可能不同，所以用 Dijkstra 搭配最小優先佇列，先處理累計延遲最低的候選路徑。</p>
+<p>找到更短的路徑時，新的距離會入列，舊紀錄卻還留在佇列裡。第一次取出頂點 u 時，最短距離就已確定。之後若 <code>vis[u]</code> 為真，直接略過舊紀錄，避免重掃鄰邊。最後輸出終點的最小延遲，無法抵達時輸出 <code>unreachable</code>。</p>
 <h2> 參考程式碼</h2>
 <pre><code>#include &lt;iostream&gt;
+#include &lt;functional&gt;
 #include &lt;queue&gt;
 #include &lt;vector&gt;
-#include &lt;memory.h&gt;
+#include &lt;cstring&gt;
 
 using namespace std;
 typedef pair&lt;int, int&gt; p;
@@ -4712,6 +4712,7 @@ void dijkstra(int start)
 	{
 		auto [val, u] = pq.top();
 		pq.pop();
+		if (vis[u]) continue;
 		vis[u] = true;
 
 		for (auto&amp; [v, w] : edge[u]) if (!vis[v])
@@ -4766,7 +4767,7 @@ int main()
 	return 0;
 }</code></pre>
 <h2> 參考資料</h2>
-<p><a href="https://larrylai.dev/UVa-10986/">https://www.larrysprognotes.com/UVa%20-%2010986/</a></p>]]>
+<p><a href="https://larrylai.dev/UVa-10986/">https://larrylai.dev/UVa-10986/</a></p>]]>
       </content:encoded>
     </item>
     <item>
@@ -4806,9 +4807,8 @@ int main()
 <p>終點也算一個點</p>
 </div>
 <h2> 解題方法</h2>
-<p>如果從每個點開始走到終點，會很麻煩，所以改為從終點開始走(存<code>edge</code>的時候反向存)<br>
-以<code>dijkstra</code>演算法搭配<code>priority_queue</code>建出終點到每一個點的最小路徑<br>
-最後再判斷每個點的最小路徑有沒有在時間限制內</p>
+<p>把每條有向邊反過來，保留原來的通行時間。原圖中從任一格走到出口的路徑，倒過來就是反向圖中從出口走到該格的路徑，總時間完全相同。</p>
+<p>各段通行時間可能不同，普通 BFS 找到的最少步數未必對應最短時間。從出口用最小優先佇列跑一次 Dijkstra，就能算出各格到出口的最短時間。統計能在時限內抵達的格子，剛好用完時間也算。</p>
 <h2> 參考程式碼</h2>
 <pre><code>#include &lt;iostream&gt;
 #include &lt;queue&gt;
@@ -4886,7 +4886,7 @@ int main()
 	return 0;
 }</code></pre>
 <h2> 參考資料</h2>
-<p><a href="https://larrylai.dev/UVa-1112/">https://www.larrysprognotes.com/UVa%20-%201112/</a></p>]]>
+<p><a href="https://larrylai.dev/UVa-1112/">https://larrylai.dev/UVa-1112/</a></p>]]>
       </content:encoded>
     </item>
     <item>
@@ -4917,8 +4917,8 @@ int main()
 <p><strong>OUTPUT:</strong><br>
 輸出從起點到終點(左上到右下)的最小數字和</p>
 <h2> 解題方法</h2>
-<p>先建<code>map</code>，接著以<code>dijkstra</code>演算法搭配<code>priority_queue</code>建出起點到每一個點的最小路徑<br>
-最後輸出終點的值即可</p>
+<p>起點的數字也要算入總費用。每一步只能往上下左右相鄰的格子走，費用取決於進入哪一格。一般 BFS 只能保證步數最少，所以這裡用 Dijkstra，從最小優先佇列取出累計費用最低的格子。</p>
+<p>C++ 版在取出格子時標記。C、Java 和 Python 版第一次把格子放入佇列就標記，因為從哪個鄰格進入都付一樣的費用，最先取出的鄰格已能給出最低總價。若進入同一格的邊權不同，就不能沿用這個捷徑。</p>
 <h2> 參考程式碼</h2>
 <div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
 #include &lt;memory.h&gt;
@@ -5157,7 +5157,7 @@ for _ in range(next(data)):
                     seen[v] = 1
                     heappush(heap, (d+cost[v], v))</code></pre></div></div><p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/">回到 CPE 歷屆考題資料庫</a></p>
 <h2> 參考資料</h2>
-<p><a href="https://larrylai.dev/UVa-929/">https://www.larrysprognotes.com/UVa%20-%20929/</a></p>]]>
+<p><a href="https://larrylai.dev/UVa-929/">https://larrylai.dev/UVa-929/</a></p>]]>
       </content:encoded>
     </item>
   </channel>

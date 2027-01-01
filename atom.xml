@@ -1707,8 +1707,8 @@ for line in sys.stdin:
     <category term="UVa" scheme="https://www.pinghenotes.com/tags/UVa/"/>
     <category term="math" scheme="https://www.pinghenotes.com/tags/math/"/>
     <category term="CPE" scheme="https://www.pinghenotes.com/tags/CPE/"/>
-    <category term="array" scheme="https://www.pinghenotes.com/tags/array/"/>
     <category term="prime" scheme="https://www.pinghenotes.com/tags/prime/"/>
+    <category term="array" scheme="https://www.pinghenotes.com/tags/array/"/>
     <category term="binary search" scheme="https://www.pinghenotes.com/tags/binary-search/"/>
     <content type="html"><![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/108/10856.pdf">UVa 10856 - Recover Factorial</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/test_data/problems#:~:text=10856%3A%20Recover%20Factorial">CPE 2010/12/23 第六題</a></p>
@@ -3118,8 +3118,8 @@ public class Main
     <category term="UVa" scheme="https://www.pinghenotes.com/tags/UVa/"/>
     <category term="math" scheme="https://www.pinghenotes.com/tags/math/"/>
     <category term="CPE" scheme="https://www.pinghenotes.com/tags/CPE/"/>
-    <category term="gcd" scheme="https://www.pinghenotes.com/tags/gcd/"/>
     <category term="recursion" scheme="https://www.pinghenotes.com/tags/recursion/"/>
+    <category term="gcd" scheme="https://www.pinghenotes.com/tags/gcd/"/>
     <content type="html"><![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/100/10090.pdf">UVa 10090 - Marbles</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/10090.pdf">CPE 2013/05/28 第七題</a></p>
 <h2> 題目說明</h2>
@@ -3595,8 +3595,8 @@ if graph:
     <category term="Python 3" scheme="https://www.pinghenotes.com/tags/Python-3/"/>
     <category term="UVa" scheme="https://www.pinghenotes.com/tags/UVa/"/>
     <category term="CPE" scheme="https://www.pinghenotes.com/tags/CPE/"/>
-    <category term="DP" scheme="https://www.pinghenotes.com/tags/DP/"/>
     <category term="graph" scheme="https://www.pinghenotes.com/tags/graph/"/>
+    <category term="DP" scheme="https://www.pinghenotes.com/tags/DP/"/>
     <category term="bitwise" scheme="https://www.pinghenotes.com/tags/bitwise/"/>
     <category term="Floyd-Warshall" scheme="https://www.pinghenotes.com/tags/Floyd-Warshall/"/>
     <content type="html"><![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/102/10296.pdf">UVa 10296 - Jogging Trails</a></h2>
@@ -3858,8 +3858,8 @@ for n in data:
     <category term="UVa" scheme="https://www.pinghenotes.com/tags/UVa/"/>
     <category term="CPE" scheme="https://www.pinghenotes.com/tags/CPE/"/>
     <category term="string" scheme="https://www.pinghenotes.com/tags/string/"/>
-    <category term="sort" scheme="https://www.pinghenotes.com/tags/sort/"/>
     <category term="greedy" scheme="https://www.pinghenotes.com/tags/greedy/"/>
+    <category term="sort" scheme="https://www.pinghenotes.com/tags/sort/"/>
     <content type="html"><![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/109/10905.pdf">UVa 10905 - Children's Game</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/10905.pdf">CPE 2012/12/18 第六題</a></p>
 <h2> 題目說明</h2>

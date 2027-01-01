@@ -3248,8 +3248,8 @@ while True:
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="sort"/>
     <category term="simulation"/>
+    <category term="sort"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/8/815.pdf">UVa 815 - Flooded!</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/815.pdf">CPE 2022/10/18 第五題</a></p>

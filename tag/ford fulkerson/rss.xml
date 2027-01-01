@@ -5,7 +5,7 @@
     <link>https://www.pinghenotes.com</link>
     <description>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</description>
     <language>zh-TW</language>
-    <lastBuildDate>Fri, 01 Jan 2027 06:33:07 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 15:49:54 GMT</lastBuildDate>
     <atom:link href="https://www.pinghenotes.com/tag/ford%20fulkerson/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>UVa 10888 - Warehouse</title>
@@ -236,7 +236,7 @@ int main()
 	}
 }</code></pre>
 <h2> 參考資料</h2>
-<p><a href="https://larrylai.dev/UVa-10888/">https://www.larrysprognotes.com/UVa-10888/</a></p>]]>
+<p><a href="https://larrylai.dev/UVa-10888/">https://larrylai.dev/UVa-10888/</a></p>]]>
       </content:encoded>
     </item>
     <item>
@@ -1034,7 +1034,7 @@ int main()
 	}
 }</code></pre>
 <h2> 參考資料</h2>
-<p><a href="https://larrylai.dev/UVa-11380/">https://www.larrysprognotes.com/UVa-11380/</a></p>]]>
+<p><a href="https://larrylai.dev/UVa-11380/">https://larrylai.dev/UVa-11380/</a></p>]]>
       </content:encoded>
     </item>
     <item>
@@ -1172,7 +1172,7 @@ int main()
 	}
 }</code></pre>
 <h2> 參考資料</h2>
-<p><a href="https://larrylai.dev/UVa-10330/">https://www.larrysprognotes.com/UVa-10330/</a></p>]]>
+<p><a href="https://larrylai.dev/UVa-10330/">https://larrylai.dev/UVa-10330/</a></p>]]>
       </content:encoded>
     </item>
     <item>
@@ -1689,7 +1689,7 @@ int main()
 	}
 }</code></pre>
 <h2> 參考資料</h2>
-<p><a href="https://larrylai.dev/UVa-11418/">https://www.larrysprognotes.com/UVa-11418/</a><br>
+<p><a href="https://larrylai.dev/UVa-11418/">https://larrylai.dev/UVa-11418/</a><br>
 <a href="https://www.pinghenotes.com/Uva-820-Internet-Bandwidth/">https://www.pinghenotes.com/Uva-820-Internet-Bandwidth/</a><br>
 <a href="https://instant.1point3acres.com/thread/142145">https://instant.1point3acres.com/thread/142145</a></p>]]>
       </content:encoded>
@@ -1725,10 +1725,9 @@ int main()
 <div>
 <p>此題的解題概念為<code>Maximum flow</code>、<code>Ford Fulkerson</code></p>
 </div>
-<p>先建表，按題目要求存為雙向<br>
-接著跑<code>Ford Fulkerson</code>，每次用<code>dfs</code>找到一條<code>S</code>到<code>T</code>的路徑<br>
-並記錄其中最小的<code>capacity</code>，直到無法找到一條<code>S</code>到<code>T</code>的路徑為止<br>
-將這些<code>capacity</code>相加即為答案</p>
+<p>用矩陣記錄殘餘容量。每條線路的頻寬都要加到兩個方向，同一對節點之間有多條線路時要累加。</p>
+<p>兩份 C++ 都用 Ford–Fulkerson。第一份用 DFS 找一條從源點到匯點的增廣路徑，第二份用 BFS 找邊數最少的增廣路徑，這就是 Edmonds–Karp。C、Java 和 Python 也採用 BFS。</p>
+<p>每次最多能送出路徑上最小的殘餘容量。沿路扣掉本次流量，並把同樣的量加回反向邊，之後才有機會調整先前的分配。找不到增廣路徑時，累計流量就是最大流。</p>
 <h2> 參考程式碼</h2>
 <div><div><strong>C++</strong><strong>DFS</strong><pre><code>#include &lt;iostream&gt;
 #include &lt;memory.h&gt;

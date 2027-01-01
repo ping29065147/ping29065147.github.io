@@ -373,8 +373,8 @@ public class Main
       <category>UVa</category>
       <category>CPE</category>
       <category>string</category>
-      <category>sort</category>
       <category>greedy</category>
+      <category>sort</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10905-Childrens-Game/</guid>
       <pubDate>Thu, 24 Dec 2026 01:38:02 GMT</pubDate>
       <content:encoded>
@@ -1187,8 +1187,8 @@ for case in range(next(data)):
       <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
-      <category>sort</category>
       <category>greedy</category>
+      <category>sort</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10026-Shoemakers-Problem/</guid>
       <pubDate>Wed, 23 Dec 2026 16:15:03 GMT</pubDate>
       <content:encoded>
@@ -2574,8 +2574,8 @@ for line in sys.stdin:
       <category>UVa</category>
       <category>CPE</category>
       <category>DP</category>
-      <category>sort</category>
       <category>greedy</category>
+      <category>sort</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10154-Weights-and-Measures/</guid>
       <pubDate>Wed, 23 Dec 2026 15:08:07 GMT</pubDate>
       <content:encoded>
@@ -2879,8 +2879,8 @@ for line in sys.stdin:
       <category>Python 3</category>
       <category>UVa</category>
       <category>CPE</category>
-      <category>sort</category>
       <category>greedy</category>
+      <category>sort</category>
       <category>vector</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10020-Minimal-Coverage/</guid>
       <pubDate>Wed, 23 Dec 2026 14:50:05 GMT</pubDate>
@@ -3144,8 +3144,8 @@ for case in range(next(data)):
       <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
-      <category>sort</category>
       <category>greedy</category>
+      <category>sort</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10137-The-Trip/</guid>
       <pubDate>Wed, 23 Dec 2026 14:50:02 GMT</pubDate>
       <content:encoded>
@@ -3611,9 +3611,9 @@ for _ in range(next(data)):
       <category>Python 3</category>
       <category>UVa</category>
       <category>CPE</category>
-      <category>sort</category>
       <category>geometry</category>
       <category>greedy</category>
+      <category>sort</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10382-Watering-Grass/</guid>
       <pubDate>Wed, 23 Dec 2026 14:08:01 GMT</pubDate>
       <content:encoded>

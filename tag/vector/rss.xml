@@ -5,7 +5,7 @@
     <link>https://www.pinghenotes.com</link>
     <description>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</description>
     <language>zh-TW</language>
-    <lastBuildDate>Fri, 01 Jan 2027 06:33:07 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 15:49:54 GMT</lastBuildDate>
     <atom:link href="https://www.pinghenotes.com/tag/vector/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>UVa 10020 - Minimal Coverage</title>
@@ -17,8 +17,8 @@
       <category>Python 3</category>
       <category>UVa</category>
       <category>CPE</category>
-      <category>sort</category>
       <category>greedy</category>
+      <category>sort</category>
       <category>vector</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10020-Minimal-Coverage/</guid>
       <pubDate>Wed, 23 Dec 2026 14:50:05 GMT</pubDate>
@@ -299,14 +299,8 @@ for case in range(next(data)):
 <p><strong>OUTPUT:</strong><br>
 輸出哪一個<code>重點車站</code>到其他所有<code>重點車站</code>的距離最短</p>
 <h2> 解題方法</h2>
-<div>
-<p>此題為<code>dijkstra</code>演算法的應用</p>
-</div>
-<p>先建表，由於車站到車站是雙向的，屬於無向圖，所以需要建雙邊<br>
-使用<code>cross</code>紀錄車站是否為<code>重點車站</code><br>
-對每個<code>重點車站</code>跑<code>dijkstra</code>演算法，找尋此<code>重點車站</code>到其他每個<code>重點車站</code>的距離<br>
-因為所有車站到車站的距離都視為相同，所以不需要紀錄<code>weight</code>，<code>dijkstra</code>使用普通的<code>queue</code>即可，不需要使用<code>priority queue</code><br>
-最後再比對哪個<code>重點車站</code>到其他所有<code>重點車站</code>的距離最短</p>
+<p>把每條路線上相鄰的車站雙向連起來，出現在多條路線上的車站就是重點車站。從每個重點車站各跑一次 BFS，把它到其他重點車站的距離加總。選總和最小的車站，平手時選編號較小的。</p>
+<p>C++ 函式雖然取名為 <code>dijkstra</code>，實際用的是先進先出的佇列。相鄰車站的距離都是一，所以 BFS 逐層走訪就能求出最短距離。若各段距離不同且非負，則可以改用 Dijkstra 搭配最小優先佇列。</p>
 <h2> 參考程式碼</h2>
 <div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
 #include &lt;vector&gt;
@@ -3545,75 +3539,66 @@ for n in data:
 <p><strong>OUTPUT:</strong><br>
 輸出<code>Case x is a tree.</code>或<code>Case x is not a tree.</code></p>
 <h2> 解題方法</h2>
-<p>這邊要注意邊是有方向的，假設 1 跟 2 都連到 3，雖然沒有環，3 卻有兩個父節點，所以不是樹<br>
-先記錄每個點的入度，如果有一個點的入度大於 1 就不符合條件<br>
-接著用<code>map</code>建雙向的圖<br>
-對每一個點跑<code>dfs</code>，若一個點已經走過則忽略<br>
-從<code>main</code>呼叫<code>dfs</code>的次數為連通圖的數目 (若大於1則不是tree)<br>
-<code>dfs</code>裡，若有<code>cycle</code>，則不是<code>tree</code></p>
-<div>
-<p><code>node</code>的數量有可能為<code>0</code><br>
-<code>node</code>可能連接到自己</p>
-</div>
+<p>先看邊的方向。若 1 和 2 都指向 3，即使沒有環，3 也有兩個父節點，所以不是樹。這題把空圖視為樹，自環則一定不合法。</p>
+<p>對非空圖，C++ 和 Python 先確認只有一個入度為零的根，其餘節點的入度都是一。再從根沿有向邊做 DFS，用堆疊取代遞迴，確認每個節點都恰好走訪一次。</p>
+<p>C 和 Java 則用並查集。每讀一條邊，若子節點已有父節點，或兩端已在同一集合，這組資料就不合法。否則合併兩個集合。最後用「邊數加一等於節點數」確認非空森林只剩一棵樹。</p>
 <h2> 參考程式碼</h2>
 <div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
 #include &lt;map&gt;
+#include &lt;set&gt;
 #include &lt;vector&gt;
 
 using namespace std;
 
-map&lt;int, vector&lt;int&gt;&gt; G;
-map&lt;int, int&gt; vis;
-int root;
-
-void dfs(int p, int u)
+bool isTree(const map&lt;int, vector&lt;int&gt;&gt;&amp; edges, const map&lt;int, int&gt;&amp; indegree)
 {
-	++vis[u];
+    if (indegree.empty()) return true;
 
-	for (auto&amp; v : G[u]) if (v != p)
-	{
-		if (!vis[v]) dfs(u, v);
-		else ++root;
+    int root = 0;
+    for (auto [node, degree] : indegree) {
+        if (degree &gt; 1) return false;
+        if (degree == 0) {
+            if (root != 0) return false;
+            root = node;
+        }
+    }
+    if (root == 0) return false;
 
-		if (root &gt; 1) return;
-	}
+    set&lt;int&gt; seen;
+    vector&lt;int&gt; pending{root};
+    while (!pending.empty()) {
+        int u = pending.back();
+        pending.pop_back();
+        if (!seen.insert(u).second) return false;
+
+        auto it = edges.find(u);
+        if (it != edges.end()) {
+            for (int v : it-&gt;second) pending.push_back(v);
+        }
+    }
+    return seen.size() == indegree.size();
 }
 
 int main()
 {
-	// fast io
-	ios::sync_with_stdio(false);
-	cin.tie(nullptr);
-	cout.tie(nullptr);
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
 
-	int u, v, cases = 0;	
-
-	while (cin &gt;&gt; u &gt;&gt; v, u &gt;= 0)
-	{
-		// init
-		G.clear();
-		vis.clear();
-		root = 0;
-		map&lt;int, int&gt; indegree;
-
-		while (u)
-		{
-			if (++indegree[v] &gt; 1) root = 2;
-			G[u].emplace_back(v);
-			G[v].emplace_back(u);
-			cin &gt;&gt; u &gt;&gt; v;
-		}
-
-		for (auto&amp; [u, v] : G) if (!vis[u])
-		{
-			++root;
-			dfs(-1, u);
-		}
-
-		cout &lt;&lt; "Case " &lt;&lt; ++cases &lt;&lt; " is" &lt;&lt; (root &lt; 2 ? "" : " not") &lt;&lt; " a tree.\n";
-	}
-
-	return 0;
+    int u, v, cases = 0;
+    map&lt;int, vector&lt;int&gt;&gt; edges;
+    map&lt;int, int&gt; indegree;
+    while (cin &gt;&gt; u &gt;&gt; v &amp;&amp; u &gt;= 0) {
+        if (u == 0 &amp;&amp; v == 0) {
+            cout &lt;&lt; "Case " &lt;&lt; ++cases &lt;&lt; " is"
+                 &lt;&lt; (isTree(edges, indegree) ? "" : " not") &lt;&lt; " a tree.\n";
+            edges.clear();
+            indegree.clear();
+            continue;
+        }
+        indegree.try_emplace(u, 0);
+        ++indegree[v];
+        edges[u].push_back(v);
+    }
 }</code></pre></div><div><strong>C</strong><pre><code>#include &lt;stdio.h&gt;
 #include &lt;stdlib.h&gt;
 #include &lt;string.h&gt;

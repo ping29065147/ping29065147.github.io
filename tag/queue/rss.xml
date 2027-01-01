@@ -5,7 +5,7 @@
     <link>https://www.pinghenotes.com</link>
     <description>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</description>
     <language>zh-TW</language>
-    <lastBuildDate>Fri, 01 Jan 2027 04:22:02 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 15:49:54 GMT</lastBuildDate>
     <atom:link href="https://www.pinghenotes.com/tag/queue/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>UVa 10672 - Marbles on a tree</title>
@@ -1162,14 +1162,8 @@ for n in map(int, sys.stdin.read().split()):
 <p><strong>OUTPUT:</strong><br>
 輸出哪一個<code>重點車站</code>到其他所有<code>重點車站</code>的距離最短</p>
 <h2> 解題方法</h2>
-<div>
-<p>此題為<code>dijkstra</code>演算法的應用</p>
-</div>
-<p>先建表，由於車站到車站是雙向的，屬於無向圖，所以需要建雙邊<br>
-使用<code>cross</code>紀錄車站是否為<code>重點車站</code><br>
-對每個<code>重點車站</code>跑<code>dijkstra</code>演算法，找尋此<code>重點車站</code>到其他每個<code>重點車站</code>的距離<br>
-因為所有車站到車站的距離都視為相同，所以不需要紀錄<code>weight</code>，<code>dijkstra</code>使用普通的<code>queue</code>即可，不需要使用<code>priority queue</code><br>
-最後再比對哪個<code>重點車站</code>到其他所有<code>重點車站</code>的距離最短</p>
+<p>把每條路線上相鄰的車站雙向連起來，出現在多條路線上的車站就是重點車站。從每個重點車站各跑一次 BFS，把它到其他重點車站的距離加總。選總和最小的車站，平手時選編號較小的。</p>
+<p>C++ 函式雖然取名為 <code>dijkstra</code>，實際用的是先進先出的佇列。相鄰車站的距離都是一，所以 BFS 逐層走訪就能求出最短距離。若各段距離不同且非負，則可以改用 Dijkstra 搭配最小優先佇列。</p>
 <h2> 參考程式碼</h2>
 <div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
 #include &lt;vector&gt;
@@ -1489,72 +1483,91 @@ for _ in range(next(data)):
 <p><strong>OUTPUT:</strong><br>
 先輸出 <code>k critical links</code>，其中 k 為橋的數量。接著每行以 <code>u - v</code> 列出一條橋，編號較小的端點在前。先按 u、再按 v 由小到大排序。即使橋的數量為零，每組輸出後也要空一行。</p>
 <h2> 解題方法</h2>
-<p>先建圖<br>
-之後跑<code>dfs</code>，由於此圖不一定連通，所以最多跑<code>N</code>次<br>
-之後跑<code>dfs</code>，紀錄每個點的<code>dfn值</code>及<code>low值</code><br>
-如果下一點的<code>low值</code>大於此點的<code>dfn值</code>，則這兩個點間存在一條<code>bridge</code></p>
+<p>從每個尚未走訪的頂點啟動 DFS，這樣就能涵蓋所有連通分量。堆疊中每一層都記住目前的頂點、父節點和下一個要檢查的鄰點，走完子樹後就能接著往下掃。</p>
+<p>初次走訪時，把 <code>dfn[u]</code> 和 <code>low[u]</code> 都設為發現時間。只略過通往父節點的那一條樹邊。若另有一條邊連到已走訪的頂點，就用對方的發現時間嘗試降低 <code>low[u]</code>。</p>
+<p>等頂點 u 的鄰點全都處理完，再把 <code>low[u]</code> 回傳給父節點 p，取兩者的較小值更新 <code>low[p]</code>。若 <code>low[u] &gt; dfn[p]</code>，這棵子樹就沒有別的路能回到 p 或其祖先，因此這條父子邊是橋。最後用優先佇列依端點編號由小到大輸出。</p>
 <h2> 參考程式碼</h2>
-<pre><code>#include &lt;iostream&gt;
-#include &lt;vector&gt;
+<pre><code>#include &lt;algorithm&gt;
+#include &lt;functional&gt;
+#include &lt;iostream&gt;
 #include &lt;queue&gt;
-#define p pair&lt;int, int&gt;
+#include &lt;utility&gt;
+#include &lt;vector&gt;
 
 using namespace std;
 
-vector&lt; vector&lt;int&gt; &gt; graph;
-vector&lt;int&gt; dfn, low;
-priority_queue&lt;p, vector&lt;p&gt;, greater&lt;p&gt;&gt; result;
-int dep;
+using Edge = pair&lt;int, int&gt;;
 
-void dfs(int cur, int par)
-{
-	dfn[cur] = low[cur] = ++dep;
-
-	for (auto&amp; i : graph[cur]) {
-
-		if (!dfn[i]) {
-			dfs(i, cur);
-			low[cur] = min(low[cur], low[i]);
-		}
-		else if (i != par) low[cur] = min(low[cur], dfn[i]);
-
-		p tmp = { min(i, cur), max(i, cur) };
-		if (low[i] &gt; dfn[cur]) result.emplace(tmp);
-	}
-}
+struct Frame {
+    int u, parent;
+    size_t next = 0;
+    bool skippedParent = false;
+};
 
 int main()
 {
-	int N;
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
 
-	while (cin &gt;&gt; N) {
+    int n;
+    while (cin &gt;&gt; n) {
+        vector&lt;vector&lt;int&gt;&gt; graph(n);
+        for (int i = 0; i &lt; n; ++i) {
+            int u, count;
+            char open, close;
+            cin &gt;&gt; u &gt;&gt; open &gt;&gt; count &gt;&gt; close;
+            graph[u].resize(count);
+            for (int&amp; v : graph[u]) cin &gt;&gt; v;
+        }
 
-		graph.assign(N, vector&lt;int&gt;());
-		dfn.assign(N, 0);
-		low.assign(N, 0);
-		dep = 0;
+        vector&lt;int&gt; dfn(n), low(n);
+        vector&lt;Frame&gt; stack;
+        priority_queue&lt;Edge, vector&lt;Edge&gt;, greater&lt;Edge&gt;&gt; bridges;
+        int time = 0;
 
-		for (int i = 0, a, b, n; i &lt; N; ++i) {
+        for (int start = 0; start &lt; n; ++start) {
+            if (dfn[start]) continue;
+            dfn[start] = low[start] = ++time;
+            stack.push_back({start, -1});
 
-			char tmp;
-			cin &gt;&gt; a &gt;&gt; tmp &gt;&gt; n &gt;&gt; tmp;
-			while (n--) cin &gt;&gt; b, graph[a].emplace_back(b);
-		}
+            while (!stack.empty()) {
+                Frame&amp; frame = stack.back();
+                int u = frame.u, p = frame.parent;
+                if (frame.next == graph[u].size()) {
+                    // Every child has returned. Only now is low[u] final.
+                    stack.pop_back();
+                    if (p != -1) {
+                        low[p] = min(low[p], low[u]);
+                        if (low[u] &gt; dfn[p])
+                            bridges.emplace(min(p, u), max(p, u));
+                    }
+                    continue;
+                }
 
-		for (int i = 0; i &lt; N; ++i) if (!dfn[i]) dfs(i, -1);
+                int v = graph[u][frame.next++];
+                if (v == p &amp;&amp; !frame.skippedParent) {
+                    // A parallel edge to p is a back edge.
+                    frame.skippedParent = true;
+                } else if (!dfn[v]) {
+                    dfn[v] = low[v] = ++time;
+                    stack.push_back({v, u});
+                } else {
+                    low[u] = min(low[u], dfn[v]);
+                }
+            }
+        }
 
-		cout &lt;&lt; result.size() &lt;&lt; " critical links\n";
-		while (!result.empty()) {
-			cout &lt;&lt; result.top().first &lt;&lt; " - " &lt;&lt; result.top().second &lt;&lt; "\n";
-			result.pop();
-		}
-		cout &lt;&lt; "\n";
-	}
-
-	return 0;
+        cout &lt;&lt; bridges.size() &lt;&lt; " critical links\n";
+        while (!bridges.empty()) {
+            auto [u, v] = bridges.top();
+            bridges.pop();
+            cout &lt;&lt; u &lt;&lt; " - " &lt;&lt; v &lt;&lt; "\n";
+        }
+        cout &lt;&lt; '\n';
+    }
 }</code></pre>
 <h2> 參考資料</h2>
-<p><a href="https://larrylai.dev/UVa-796/">https://www.larrysprognotes.com/UVa%20-%20796/</a></p>]]>
+<p><a href="https://larrylai.dev/UVa-796/">https://larrylai.dev/UVa-796/</a></p>]]>
       </content:encoded>
     </item>
     <item>
@@ -1631,7 +1644,7 @@ int main()
 	return 0;
 }</code></pre>
 <h2> 參考資料</h2>
-<p><a href="https://larrylai.dev/UVa-11034/">https://www.larrysprognotes.com/UVa%20-%2011034/</a></p>]]>
+<p><a href="https://larrylai.dev/UVa-11034/">https://larrylai.dev/UVa-11034/</a></p>]]>
       </content:encoded>
     </item>
     <item>
@@ -1805,7 +1818,7 @@ int main()
 	}
 }</code></pre>
 <h2> 參考資料</h2>
-<p><a href="https://larrylai.dev/UVa-10901/">https://www.larrysprognotes.com/UVa%20-%2010901/</a></p>]]>
+<p><a href="https://larrylai.dev/UVa-10901/">https://larrylai.dev/UVa-10901/</a></p>]]>
       </content:encoded>
     </item>
     <item>
@@ -1815,8 +1828,8 @@ int main()
       <category>C++</category>
       <category>UVa</category>
       <category>vector</category>
-      <category>stack</category>
       <category>queue</category>
+      <category>stack</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10172-The-Lonesome-Cargo-Distributor/</guid>
       <pubDate>Wed, 09 Dec 2020 14:04:50 GMT</pubDate>
       <content:encoded>
@@ -1912,7 +1925,7 @@ int main()
 	return 0;
 }</code></pre>
 <h2> 參考資料</h2>
-<p><a href="https://larrylai.dev/UVa-10172/">https://www.larrysprognotes.com/UVa%20-%2010172/</a></p>]]>
+<p><a href="https://larrylai.dev/UVa-10172/">https://larrylai.dev/UVa-10172/</a></p>]]>
       </content:encoded>
     </item>
   </channel>

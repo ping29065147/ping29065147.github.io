@@ -464,8 +464,8 @@ for line in sys.stdin:
     <category term="UVa"/>
     <category term="math"/>
     <category term="CPE"/>
-    <category term="gcd"/>
     <category term="recursion"/>
+    <category term="gcd"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/100/10090.pdf">UVa 10090 - Marbles</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/10090.pdf">CPE 2013/05/28 第七題</a></p>
@@ -675,8 +675,8 @@ for n in data:
     <category term="CPE"/>
     <category term="DFS"/>
     <category term="array"/>
-    <category term="recursion"/>
     <category term="enumeration"/>
+    <category term="recursion"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/7/798.pdf">UVa 798 - Tile Puzzle</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/798.pdf">CPE 2014/12/23 第六題</a></p>
@@ -972,8 +972,8 @@ for W in data:
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="sort"/>
     <category term="DFS"/>
+    <category term="sort"/>
     <category term="bitwise"/>
     <category term="recursion"/>
     <content type="html">
@@ -1201,8 +1201,8 @@ for _ in range(next(data)):
     <category term="CPE"/>
     <category term="DFS"/>
     <category term="array"/>
-    <category term="recursion"/>
     <category term="enumeration"/>
+    <category term="recursion"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/110/11085.pdf">UVa 11085 - Back to the 8-Queens</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/11085.pdf">CPE 2018/03/27 第七題</a></p>

@@ -1681,8 +1681,8 @@ for line in sys.stdin:
     <category term="UVa"/>
     <category term="math"/>
     <category term="CPE"/>
-    <category term="array"/>
     <category term="prime"/>
+    <category term="array"/>
     <category term="binary search"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/108/10856.pdf">UVa 10856 - Recover Factorial</a></h2>
@@ -3082,8 +3082,8 @@ public class Main
     <category term="UVa"/>
     <category term="math"/>
     <category term="CPE"/>
-    <category term="gcd"/>
     <category term="recursion"/>
+    <category term="gcd"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/100/10090.pdf">UVa 10090 - Marbles</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/10090.pdf">CPE 2013/05/28 第七題</a></p>
@@ -3555,8 +3555,8 @@ if graph:
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="DP"/>
     <category term="graph"/>
+    <category term="DP"/>
     <category term="bitwise"/>
     <category term="Floyd-Warshall"/>
     <content type="html">
@@ -3816,8 +3816,8 @@ for n in data:
     <category term="UVa"/>
     <category term="CPE"/>
     <category term="string"/>
-    <category term="sort"/>
     <category term="greedy"/>
+    <category term="sort"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/109/10905.pdf">UVa 10905 - Children's Game</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/10905.pdf">CPE 2012/12/18 第六題</a></p>

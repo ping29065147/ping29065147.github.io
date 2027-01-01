@@ -485,11 +485,12 @@
               return window.PH_I18N.original(fragment.url)==='/game/LARP/'?
                 {...fragment,excerpt:larpIntro[lang],sub_results:[]}:fragment
             }}
-          }else if(panel&&facets[i]){
+          }else if(facets[i]&&(panel||i<exact.length||facets[i].any===titles)){
             hit={...result,data:async()=>{
               const fragment=await result.data()
-              const anchor=fragment.anchors.find(a=>a.id==='solution-'+panel)
-              if(!anchor&&panel!=='cpp'&&!fragment.anchors.some(a=>a.id.startsWith('solution-'))){
+              const anchor=panel&&fragment.anchors.find(a=>a.id==='solution-'+panel)
+              // The archive's single-language solutions have code but no panel anchors.
+              if(!anchor&&!fragment.anchors.some(a=>a.id.startsWith('solution-'))){
                 return {...fragment,meta:{...fragment.meta,title:fragment.meta.title+' · '+cppOnly[lang]},sub_results:[]}
               }
               return anchored(fragment,anchor)

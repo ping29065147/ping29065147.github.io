@@ -1492,7 +1492,7 @@ int main()
 	return 0;
 }</code></pre>
 <h2> 參考資料</h2>
-<p><a href="https://larrylai.dev/UVa-200/">https://www.larrysprognotes.com/UVa%20-%20200/</a></p>]]>
+<p><a href="https://larrylai.dev/UVa-200/">https://larrylai.dev/UVa-200/</a></p>]]>
       </content:encoded>
     </item>
     <item>
@@ -1502,8 +1502,8 @@ int main()
       <category>C++</category>
       <category>UVa</category>
       <category>vector</category>
-      <category>stack</category>
       <category>queue</category>
+      <category>stack</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10172-The-Lonesome-Cargo-Distributor/</guid>
       <pubDate>Wed, 09 Dec 2020 14:04:50 GMT</pubDate>
       <content:encoded>
@@ -1599,7 +1599,7 @@ int main()
 	return 0;
 }</code></pre>
 <h2> 參考資料</h2>
-<p><a href="https://larrylai.dev/UVa-10172/">https://www.larrysprognotes.com/UVa%20-%2010172/</a></p>]]>
+<p><a href="https://larrylai.dev/UVa-10172/">https://larrylai.dev/UVa-10172/</a></p>]]>
       </content:encoded>
     </item>
     <item>
@@ -1721,7 +1721,7 @@ int main()
 	}
 }</code></pre>
 <h2> 參考資料</h2>
-<p><a href="https://larrylai.dev/UVa-732/">https://www.larrysprognotes.com/UVa%20-%20732/</a></p>]]>
+<p><a href="https://larrylai.dev/UVa-732/">https://larrylai.dev/UVa-732/</a></p>]]>
       </content:encoded>
     </item>
     <item>
@@ -1879,7 +1879,7 @@ for n in data:
             print('Yes')
     print()</code></pre></div></div><p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/">回到 CPE 歷屆考題資料庫</a></p>
 <h2> 參考資料</h2>
-<p><a href="https://larrylai.dev/UVa-514/">https://www.larrysprognotes.com/UVa%20-%20514/</a></p>]]>
+<p><a href="https://larrylai.dev/UVa-514/">https://larrylai.dev/UVa-514/</a></p>]]>
       </content:encoded>
     </item>
   </channel>

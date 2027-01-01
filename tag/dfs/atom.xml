@@ -8,7 +8,7 @@
   <link href="https://www.pinghenotes.com/tag/dfs/atom.xml" rel="self" type="application/atom+xml"/>
   <subtitle>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</subtitle>
   <title>Ping's notes • All posts by &quot;dfs&quot; tag</title>
-  <updated>2027-01-01T11:53:58.000Z</updated>
+  <updated>2027-01-01T15:49:54.000Z</updated>
   <entry>
     <category term="C++"/>
     <category term="C"/>
@@ -18,8 +18,8 @@
     <category term="CPE"/>
     <category term="DFS"/>
     <category term="array"/>
-    <category term="recursion"/>
     <category term="enumeration"/>
+    <category term="recursion"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/7/798.pdf">UVa 798 - Tile Puzzle</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/798.pdf">CPE 2014/12/23 第六題</a></p>
@@ -676,8 +676,8 @@ for case in range(int(next(data))):
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="sort"/>
     <category term="DFS"/>
+    <category term="sort"/>
     <category term="bitwise"/>
     <category term="recursion"/>
     <content type="html">
@@ -905,8 +905,8 @@ for _ in range(next(data)):
     <category term="CPE"/>
     <category term="DFS"/>
     <category term="array"/>
-    <category term="recursion"/>
     <category term="enumeration"/>
+    <category term="recursion"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/110/11085.pdf">UVa 11085 - Back to the 8-Queens</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/11085.pdf">CPE 2018/03/27 第七題</a></p>
@@ -1685,8 +1685,8 @@ for rows in data:
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="sort"/>
     <category term="DFS"/>
+    <category term="sort"/>
     <category term="array"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/6/657.pdf">UVa 657 - The Die is Cast</a></h2>
@@ -3258,75 +3258,66 @@ for digits in cases:
 <p><strong>OUTPUT:</strong><br>
 輸出<code>Case x is a tree.</code>或<code>Case x is not a tree.</code></p>
 <h2> 解題方法</h2>
-<p>這邊要注意邊是有方向的，假設 1 跟 2 都連到 3，雖然沒有環，3 卻有兩個父節點，所以不是樹<br>
-先記錄每個點的入度，如果有一個點的入度大於 1 就不符合條件<br>
-接著用<code>map</code>建雙向的圖<br>
-對每一個點跑<code>dfs</code>，若一個點已經走過則忽略<br>
-從<code>main</code>呼叫<code>dfs</code>的次數為連通圖的數目 (若大於1則不是tree)<br>
-<code>dfs</code>裡，若有<code>cycle</code>，則不是<code>tree</code></p>
-<div>
-<p><code>node</code>的數量有可能為<code>0</code><br>
-<code>node</code>可能連接到自己</p>
-</div>
+<p>先看邊的方向。若 1 和 2 都指向 3，即使沒有環，3 也有兩個父節點，所以不是樹。這題把空圖視為樹，自環則一定不合法。</p>
+<p>對非空圖，C++ 和 Python 先確認只有一個入度為零的根，其餘節點的入度都是一。再從根沿有向邊做 DFS，用堆疊取代遞迴，確認每個節點都恰好走訪一次。</p>
+<p>C 和 Java 則用並查集。每讀一條邊，若子節點已有父節點，或兩端已在同一集合，這組資料就不合法。否則合併兩個集合。最後用「邊數加一等於節點數」確認非空森林只剩一棵樹。</p>
 <h2> 參考程式碼</h2>
 <div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
 #include &lt;map&gt;
+#include &lt;set&gt;
 #include &lt;vector&gt;
 
 using namespace std;
 
-map&lt;int, vector&lt;int&gt;&gt; G;
-map&lt;int, int&gt; vis;
-int root;
-
-void dfs(int p, int u)
+bool isTree(const map&lt;int, vector&lt;int&gt;&gt;&amp; edges, const map&lt;int, int&gt;&amp; indegree)
 {
-	++vis[u];
+    if (indegree.empty()) return true;
 
-	for (auto&amp; v : G[u]) if (v != p)
-	{
-		if (!vis[v]) dfs(u, v);
-		else ++root;
+    int root = 0;
+    for (auto [node, degree] : indegree) {
+        if (degree &gt; 1) return false;
+        if (degree == 0) {
+            if (root != 0) return false;
+            root = node;
+        }
+    }
+    if (root == 0) return false;
 
-		if (root &gt; 1) return;
-	}
+    set&lt;int&gt; seen;
+    vector&lt;int&gt; pending{root};
+    while (!pending.empty()) {
+        int u = pending.back();
+        pending.pop_back();
+        if (!seen.insert(u).second) return false;
+
+        auto it = edges.find(u);
+        if (it != edges.end()) {
+            for (int v : it-&gt;second) pending.push_back(v);
+        }
+    }
+    return seen.size() == indegree.size();
 }
 
 int main()
 {
-	// fast io
-	ios::sync_with_stdio(false);
-	cin.tie(nullptr);
-	cout.tie(nullptr);
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
 
-	int u, v, cases = 0;	
-
-	while (cin &gt;&gt; u &gt;&gt; v, u &gt;= 0)
-	{
-		// init
-		G.clear();
-		vis.clear();
-		root = 0;
-		map&lt;int, int&gt; indegree;
-
-		while (u)
-		{
-			if (++indegree[v] &gt; 1) root = 2;
-			G[u].emplace_back(v);
-			G[v].emplace_back(u);
-			cin &gt;&gt; u &gt;&gt; v;
-		}
-
-		for (auto&amp; [u, v] : G) if (!vis[u])
-		{
-			++root;
-			dfs(-1, u);
-		}
-
-		cout &lt;&lt; "Case " &lt;&lt; ++cases &lt;&lt; " is" &lt;&lt; (root &lt; 2 ? "" : " not") &lt;&lt; " a tree.\n";
-	}
-
-	return 0;
+    int u, v, cases = 0;
+    map&lt;int, vector&lt;int&gt;&gt; edges;
+    map&lt;int, int&gt; indegree;
+    while (cin &gt;&gt; u &gt;&gt; v &amp;&amp; u &gt;= 0) {
+        if (u == 0 &amp;&amp; v == 0) {
+            cout &lt;&lt; "Case " &lt;&lt; ++cases &lt;&lt; " is"
+                 &lt;&lt; (isTree(edges, indegree) ? "" : " not") &lt;&lt; " a tree.\n";
+            edges.clear();
+            indegree.clear();
+            continue;
+        }
+        indegree.try_emplace(u, 0);
+        ++indegree[v];
+        edges[u].push_back(v);
+    }
 }</code></pre></div><div><strong>C</strong><pre><code>#include &lt;stdio.h&gt;
 #include &lt;stdlib.h&gt;
 #include &lt;string.h&gt;
@@ -3469,7 +3460,7 @@ while True:
     <published>2021-01-31T10:33:52.000Z</published>
     <summary>UVa 615 Is It A Tree｜給你一串node的連結關係，求是否為一個tree。提供 C++、C、Java、Python 3 參考程式碼。</summary>
     <title>UVa 615 - Is It A Tree</title>
-    <updated>2026-12-23T14:38:49.000Z</updated>
+    <updated>2027-01-01T15:49:54.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>
@@ -3972,7 +3963,7 @@ int main()
     }
 }</code></pre>
 <h2> 參考資料</h2>
-<p><a href="https://larrylai.dev/UVa-10765/">https://www.larrysprognotes.com/UVa%20-%2010765/</a></p>]]>
+<p><a href="https://larrylai.dev/UVa-10765/">https://larrylai.dev/UVa-10765/</a></p>]]>
     </content>
     <id>https://www.pinghenotes.com/UVa-10765-Doves-and-Bombs/</id>
     <link href="https://www.pinghenotes.com/UVa-10765-Doves-and-Bombs/" rel="alternate"/>
@@ -4008,79 +3999,98 @@ int main()
 <p><strong>OUTPUT:</strong><br>
 先輸出 <code>k critical links</code>，其中 k 為橋的數量。接著每行以 <code>u - v</code> 列出一條橋，編號較小的端點在前。先按 u、再按 v 由小到大排序。即使橋的數量為零，每組輸出後也要空一行。</p>
 <h2> 解題方法</h2>
-<p>先建圖<br>
-之後跑<code>dfs</code>，由於此圖不一定連通，所以最多跑<code>N</code>次<br>
-之後跑<code>dfs</code>，紀錄每個點的<code>dfn值</code>及<code>low值</code><br>
-如果下一點的<code>low值</code>大於此點的<code>dfn值</code>，則這兩個點間存在一條<code>bridge</code></p>
+<p>從每個尚未走訪的頂點啟動 DFS，這樣就能涵蓋所有連通分量。堆疊中每一層都記住目前的頂點、父節點和下一個要檢查的鄰點，走完子樹後就能接著往下掃。</p>
+<p>初次走訪時，把 <code>dfn[u]</code> 和 <code>low[u]</code> 都設為發現時間。只略過通往父節點的那一條樹邊。若另有一條邊連到已走訪的頂點，就用對方的發現時間嘗試降低 <code>low[u]</code>。</p>
+<p>等頂點 u 的鄰點全都處理完，再把 <code>low[u]</code> 回傳給父節點 p，取兩者的較小值更新 <code>low[p]</code>。若 <code>low[u] &gt; dfn[p]</code>，這棵子樹就沒有別的路能回到 p 或其祖先，因此這條父子邊是橋。最後用優先佇列依端點編號由小到大輸出。</p>
 <h2> 參考程式碼</h2>
-<pre><code>#include &lt;iostream&gt;
-#include &lt;vector&gt;
+<pre><code>#include &lt;algorithm&gt;
+#include &lt;functional&gt;
+#include &lt;iostream&gt;
 #include &lt;queue&gt;
-#define p pair&lt;int, int&gt;
+#include &lt;utility&gt;
+#include &lt;vector&gt;
 
 using namespace std;
 
-vector&lt; vector&lt;int&gt; &gt; graph;
-vector&lt;int&gt; dfn, low;
-priority_queue&lt;p, vector&lt;p&gt;, greater&lt;p&gt;&gt; result;
-int dep;
+using Edge = pair&lt;int, int&gt;;
 
-void dfs(int cur, int par)
-{
-	dfn[cur] = low[cur] = ++dep;
-
-	for (auto&amp; i : graph[cur]) {
-
-		if (!dfn[i]) {
-			dfs(i, cur);
-			low[cur] = min(low[cur], low[i]);
-		}
-		else if (i != par) low[cur] = min(low[cur], dfn[i]);
-
-		p tmp = { min(i, cur), max(i, cur) };
-		if (low[i] &gt; dfn[cur]) result.emplace(tmp);
-	}
-}
+struct Frame {
+    int u, parent;
+    size_t next = 0;
+    bool skippedParent = false;
+};
 
 int main()
 {
-	int N;
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
 
-	while (cin &gt;&gt; N) {
+    int n;
+    while (cin &gt;&gt; n) {
+        vector&lt;vector&lt;int&gt;&gt; graph(n);
+        for (int i = 0; i &lt; n; ++i) {
+            int u, count;
+            char open, close;
+            cin &gt;&gt; u &gt;&gt; open &gt;&gt; count &gt;&gt; close;
+            graph[u].resize(count);
+            for (int&amp; v : graph[u]) cin &gt;&gt; v;
+        }
 
-		graph.assign(N, vector&lt;int&gt;());
-		dfn.assign(N, 0);
-		low.assign(N, 0);
-		dep = 0;
+        vector&lt;int&gt; dfn(n), low(n);
+        vector&lt;Frame&gt; stack;
+        priority_queue&lt;Edge, vector&lt;Edge&gt;, greater&lt;Edge&gt;&gt; bridges;
+        int time = 0;
 
-		for (int i = 0, a, b, n; i &lt; N; ++i) {
+        for (int start = 0; start &lt; n; ++start) {
+            if (dfn[start]) continue;
+            dfn[start] = low[start] = ++time;
+            stack.push_back({start, -1});
 
-			char tmp;
-			cin &gt;&gt; a &gt;&gt; tmp &gt;&gt; n &gt;&gt; tmp;
-			while (n--) cin &gt;&gt; b, graph[a].emplace_back(b);
-		}
+            while (!stack.empty()) {
+                Frame&amp; frame = stack.back();
+                int u = frame.u, p = frame.parent;
+                if (frame.next == graph[u].size()) {
+                    // Every child has returned. Only now is low[u] final.
+                    stack.pop_back();
+                    if (p != -1) {
+                        low[p] = min(low[p], low[u]);
+                        if (low[u] &gt; dfn[p])
+                            bridges.emplace(min(p, u), max(p, u));
+                    }
+                    continue;
+                }
 
-		for (int i = 0; i &lt; N; ++i) if (!dfn[i]) dfs(i, -1);
+                int v = graph[u][frame.next++];
+                if (v == p &amp;&amp; !frame.skippedParent) {
+                    // A parallel edge to p is a back edge.
+                    frame.skippedParent = true;
+                } else if (!dfn[v]) {
+                    dfn[v] = low[v] = ++time;
+                    stack.push_back({v, u});
+                } else {
+                    low[u] = min(low[u], dfn[v]);
+                }
+            }
+        }
 
-		cout &lt;&lt; result.size() &lt;&lt; " critical links\n";
-		while (!result.empty()) {
-			cout &lt;&lt; result.top().first &lt;&lt; " - " &lt;&lt; result.top().second &lt;&lt; "\n";
-			result.pop();
-		}
-		cout &lt;&lt; "\n";
-	}
-
-	return 0;
+        cout &lt;&lt; bridges.size() &lt;&lt; " critical links\n";
+        while (!bridges.empty()) {
+            auto [u, v] = bridges.top();
+            bridges.pop();
+            cout &lt;&lt; u &lt;&lt; " - " &lt;&lt; v &lt;&lt; "\n";
+        }
+        cout &lt;&lt; '\n';
+    }
 }</code></pre>
 <h2> 參考資料</h2>
-<p><a href="https://larrylai.dev/UVa-796/">https://www.larrysprognotes.com/UVa%20-%20796/</a></p>]]>
+<p><a href="https://larrylai.dev/UVa-796/">https://larrylai.dev/UVa-796/</a></p>]]>
     </content>
     <id>https://www.pinghenotes.com/UVa-796-Critical-Links/</id>
     <link href="https://www.pinghenotes.com/UVa-796-Critical-Links/" rel="alternate"/>
     <published>2020-12-18T14:41:15.000Z</published>
     <summary>UVa 796 Critical Links｜給一個無向圖，求bridge的數量及bridge為哪兩個點連接。提供 C++ 參考程式碼。</summary>
     <title>UVa 796 - Critical Links</title>
-    <updated>2026-12-31T17:54:10.000Z</updated>
+    <updated>2027-01-01T15:49:54.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>
@@ -4358,7 +4368,7 @@ while True:
             dfs(u, 0)
     print(len(cuts))</code></pre></div></div><p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/">回到 CPE 歷屆考題資料庫</a></p>
 <h2> 參考資料</h2>
-<p><a href="https://larrylai.dev/UVa-315/">https://www.larrysprognotes.com/UVa%20-%20315/</a></p>]]>
+<p><a href="https://larrylai.dev/UVa-315/">https://larrylai.dev/UVa-315/</a></p>]]>
     </content>
     <id>https://www.pinghenotes.com/UVa-315-Network/</id>
     <link href="https://www.pinghenotes.com/UVa-315-Network/" rel="alternate"/>

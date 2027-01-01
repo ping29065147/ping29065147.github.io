@@ -996,8 +996,8 @@ for n in data:
       <category>Python 3</category>
       <category>UVa</category>
       <category>CPE</category>
-      <category>DP</category>
       <category>graph</category>
+      <category>DP</category>
       <category>bitwise</category>
       <category>Floyd-Warshall</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10296-Jogging-Trails/</guid>
@@ -2750,8 +2750,8 @@ for m in data:
       <category>Python 3</category>
       <category>UVa</category>
       <category>CPE</category>
-      <category>DP</category>
       <category>graph</category>
+      <category>DP</category>
       <category>array</category>
       <category>tree</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-12223-Moving-to-Nuremberg/</guid>
@@ -3102,8 +3102,8 @@ for _ in range(next(data)):
       <category>Python 3</category>
       <category>UVa</category>
       <category>CPE</category>
-      <category>DP</category>
       <category>graph</category>
+      <category>DP</category>
       <category>bitwise</category>
       <category>Floyd-Warshall</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11284-Shopping-Trip/</guid>
@@ -3538,8 +3538,8 @@ for _ in range(next(data)):
       <category>Python 3</category>
       <category>UVa</category>
       <category>CPE</category>
-      <category>DP</category>
       <category>string</category>
+      <category>DP</category>
       <category>array</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11584-Partitioning-by-Palindromes/</guid>
       <pubDate>Wed, 23 Dec 2026 15:46:09 GMT</pubDate>

@@ -250,102 +250,7 @@ int main()
 	return 0;
 }</code></pre>
 <h2> 參考資料</h2>
-<p><a href="https://larrylai.dev/UVa-10755/">https://www.larrysprognotes.com/UVa-10755/</a></p>]]>
-      </content:encoded>
-    </item>
-    <item>
-      <title>UVa 11951 - Area</title>
-      <link>https://www.pinghenotes.com/UVa-11951-Area/</link>
-      <description>UVa 11951 Area｜在地價矩陣中，求總價不超過預算 K 的最大矩形面積，以及達到這個面積所需的最低總價。提供 C++ 參考程式碼。</description>
-      <category>C++</category>
-      <category>UVa</category>
-      <category>DP</category>
-      <category>Kadane's Algorithm</category>
-      <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11951-Area/</guid>
-      <pubDate>Mon, 29 Mar 2021 14:49:33 GMT</pubDate>
-      <content:encoded>
-        <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/119/11951.pdf">UVa 11951 - Area</a></h2>
-<h2> 題目說明</h2>
-<p>給一個 <code>N * M</code> 的地價矩陣，求總價不超過 <code>K</code> 的最大矩形面積。面積相同時，選總價最低的那塊。</p>
-<hr>
-<p><strong>INPUT:</strong><br>
-第一行輸入一個整數<code>T</code>，代表測資數<br>
-每筆測資第一行有三個整數<code>N</code>、<code>M</code>、<code>K</code><br>
-接下來有<code>N * M</code>個整數，代表矩陣的值</p>
-<hr>
-<p><strong>OUTPUT:</strong><br>
-依 <code>Case #x: S P</code> 的格式輸出，編號從 1 開始。S 為最大面積，P 為該面積下的最低總價。</p>
-<h2> 解題方法</h2>
-<p>先建表儲存矩陣的值</p>
-<p>用兩層迴圈固定左右邊界，把每一列在這段範圍內的價格加總，接著找出預算內最長的一段連續列。</p>
-<p>用 <code>top</code> 記錄起始列。只要 <code>localsum &gt; K</code>，就扣掉最上面那一列的費用，再把起始列下移一格。<br>
-若面積比 <code>maxS</code> 大，就更新最大面積和總價。面積相同時，只有總價更低才需要更新 <code>maxP</code>。</p>
-<h2> 參考程式</h2>
-<pre><code>#include &lt;iostream&gt;
-#include &lt;climits&gt;
-#include &lt;memory.h&gt;
-
-using namespace std;
-
-int T, N, M, K;
-int l, r, maxS, maxP;
-int G[101][101];
-int sum[101];
-
-// Kadane's Algorithm
-void max1d()
-{
-	int top = 0, localsum = 0;
-
-	for (int i = 0; i &lt; N; ++i)
-	{
-		localsum += sum[i];
-		while (localsum &gt; K) localsum -= sum[top++];
-
-		int localS = (r - l + 1) * (i - top + 1);
-		if (localS &gt; maxS) maxS = localS, maxP = localsum;
-		else if (localS == maxS) maxP = min(maxP, localsum);
-	}
-}
-
-int main()
-{
-	// fast io
-	ios::sync_with_stdio(false);
-	cout.tie(nullptr);
-	cin.tie(nullptr);
-
-	cin &gt;&gt; T;
-
-	for (int cases = 1; cases &lt;= T; ++cases)
-	{
-		cin &gt;&gt; N &gt;&gt; M &gt;&gt; K;
-		// init
-		memset(G, 0, sizeof(G));
-		maxS = 0;
-		maxP = INT_MAX;
-
-		// store data in graph
-		for (int i = 0; i &lt; N; ++i) for (int j = 0; j &lt; M; ++j) cin &gt;&gt; G[i][j];
-
-		for (l = 0; l &lt; M; ++l)
-		{
-			memset(sum, 0, sizeof(sum));
-
-			for (r = l; r &lt; M; ++r)
-			{
-				for (int i = 0; i &lt; N; ++i) sum[i] += G[i][r];
-				max1d();
-			}
-		}
-
-		cout &lt;&lt; "Case #" &lt;&lt; cases &lt;&lt; ": " &lt;&lt; maxS &lt;&lt; " " &lt;&lt; maxP &lt;&lt; "\n";
-	}
-
-	return 0;
-}</code></pre>
-<h2> 參考資料</h2>
-<p><a href="https://larrylai.dev/UVa-11951/">https://www.larrysprognotes.com/UVa-11951/</a></p>]]>
+<p><a href="https://larrylai.dev/UVa-10755/">https://larrylai.dev/UVa-10755/</a></p>]]>
       </content:encoded>
     </item>
     <item>
@@ -446,7 +351,7 @@ int main()
 	return 0;
 }</code></pre>
 <h2> 參考資料</h2>
-<p><a href="https://larrylai.dev/UVa-10827/">https://www.larrysprognotes.com/UVa-10827/</a></p>]]>
+<p><a href="https://larrylai.dev/UVa-10827/">https://larrylai.dev/UVa-10827/</a></p>]]>
       </content:encoded>
     </item>
   </channel>

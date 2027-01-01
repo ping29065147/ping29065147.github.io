@@ -245,8 +245,8 @@ for tc in range(1, next(data) + 1):
       <category>Python 3</category>
       <category>UVa</category>
       <category>CPE</category>
-      <category>sort</category>
       <category>geometry</category>
+      <category>sort</category>
       <category>union find</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-12882-City-Park/</guid>
       <pubDate>Wed, 23 Dec 2026 15:18:02 GMT</pubDate>
@@ -907,9 +907,9 @@ while (n := next(data)):
       <category>Python 3</category>
       <category>UVa</category>
       <category>CPE</category>
-      <category>sort</category>
       <category>geometry</category>
       <category>greedy</category>
+      <category>sort</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10382-Watering-Grass/</guid>
       <pubDate>Wed, 23 Dec 2026 14:08:01 GMT</pubDate>
       <content:encoded>
@@ -1295,9 +1295,9 @@ for n in data:
       <category>Python 3</category>
       <category>UVa</category>
       <category>CPE</category>
-      <category>sort</category>
       <category>geometry</category>
       <category>greedy</category>
+      <category>sort</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-1193-Radar-Installation/</guid>
       <pubDate>Wed, 23 Dec 2026 13:06:06 GMT</pubDate>
       <content:encoded>
@@ -2399,8 +2399,8 @@ public class Main
       <category>Python 3</category>
       <category>UVa</category>
       <category>CPE</category>
-      <category>sort</category>
       <category>geometry</category>
+      <category>sort</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-1587-Box/</guid>
       <pubDate>Wed, 23 Dec 2026 10:21:00 GMT</pubDate>
       <content:encoded>

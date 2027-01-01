@@ -103,7 +103,7 @@ int main()
     }
 }</code></pre>
 <h2> 參考資料</h2>
-<p><a href="https://larrylai.dev/UVa-10765/">https://www.larrysprognotes.com/UVa%20-%2010765/</a></p>]]>
+<p><a href="https://larrylai.dev/UVa-10765/">https://larrylai.dev/UVa-10765/</a></p>]]>
     </content>
     <id>https://www.pinghenotes.com/UVa-10765-Doves-and-Bombs/</id>
     <link href="https://www.pinghenotes.com/UVa-10765-Doves-and-Bombs/" rel="alternate"/>
@@ -388,7 +388,7 @@ while True:
             dfs(u, 0)
     print(len(cuts))</code></pre></div></div><p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/">回到 CPE 歷屆考題資料庫</a></p>
 <h2> 參考資料</h2>
-<p><a href="https://larrylai.dev/UVa-315/">https://www.larrysprognotes.com/UVa%20-%20315/</a></p>]]>
+<p><a href="https://larrylai.dev/UVa-315/">https://larrylai.dev/UVa-315/</a></p>]]>
     </content>
     <id>https://www.pinghenotes.com/UVa-315-Network/</id>
     <link href="https://www.pinghenotes.com/UVa-315-Network/" rel="alternate"/>

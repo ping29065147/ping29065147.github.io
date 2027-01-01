@@ -646,8 +646,8 @@ if graph:
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="DP"/>
     <category term="graph"/>
+    <category term="DP"/>
     <category term="bitwise"/>
     <category term="Floyd-Warshall"/>
     <content type="html">
@@ -2372,8 +2372,8 @@ for token in data:
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="DP"/>
     <category term="graph"/>
+    <category term="DP"/>
     <category term="array"/>
     <category term="tree"/>
     <content type="html">
@@ -2951,8 +2951,8 @@ for tc in range(1, next(data) + 1):
     <category term="CPE"/>
     <category term="graph"/>
     <category term="BFS"/>
-    <category term="array"/>
     <category term="prime"/>
+    <category term="array"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/117/11730.pdf">UVa 11730 - Number Transformation</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/11730.pdf">CPE 2020/05/26 第六題</a></p>
@@ -3145,8 +3145,8 @@ while True:
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="DP"/>
     <category term="graph"/>
+    <category term="DP"/>
     <category term="bitwise"/>
     <category term="Floyd-Warshall"/>
     <content type="html">
@@ -4668,8 +4668,8 @@ for n in data:
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="DP"/>
     <category term="graph"/>
+    <category term="DP"/>
     <category term="tree"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/12/1292.pdf">UVa 1292 - Strategic game</a></h2>

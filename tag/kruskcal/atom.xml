@@ -265,7 +265,7 @@ for n in data:
             parent[a] = b
     print(' '.join(map(str, heavy)) or 'forest')</code></pre></div></div><p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/">回到 CPE 歷屆考題資料庫</a></p>
 <h2> 參考資料</h2>
-<p><a href="https://larrylai.dev/UVa-11747/">https://www.larrysprognotes.com/UVa%20-%2011747/</a></p>]]>
+<p><a href="https://larrylai.dev/UVa-11747/">https://larrylai.dev/UVa-11747/</a></p>]]>
     </content>
     <id>https://www.pinghenotes.com/UVa-11747-Heavy-Cycle-Edges/</id>
     <link href="https://www.pinghenotes.com/UVa-11747-Heavy-Cycle-Edges/" rel="alternate"/>
@@ -389,7 +389,7 @@ int main()
 	return 0;
 }</code></pre>
 <h2> 參考資料</h2>
-<p><a href="https://larrylai.dev/UVa-11631/">https://www.larrysprognotes.com/UVa%20-%2011631/</a></p>]]>
+<p><a href="https://larrylai.dev/UVa-11631/">https://larrylai.dev/UVa-11631/</a></p>]]>
     </content>
     <id>https://www.pinghenotes.com/UVa-11631-Dark-Roads/</id>
     <link href="https://www.pinghenotes.com/UVa-11631-Dark-Roads/" rel="alternate"/>
@@ -537,7 +537,7 @@ int main()
 	return 0;
 }</code></pre>
 <h2> 參考資料</h2>
-<p><a href="https://larrylai.dev/UVa-11228/">https://www.larrysprognotes.com/UVa%20-%2011228/</a></p>]]>
+<p><a href="https://larrylai.dev/UVa-11228/">https://larrylai.dev/UVa-11228/</a></p>]]>
     </content>
     <id>https://www.pinghenotes.com/UVa-11228-Transportation-System/</id>
     <link href="https://www.pinghenotes.com/UVa-11228-Transportation-System/" rel="alternate"/>

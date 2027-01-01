@@ -77,7 +77,7 @@ int main()
 	return 0;
 }</code></pre>
 <h2> 參考資料</h2>
-<p><a href="https://larrylai.dev/UVa-11517/">https://www.larrysprognotes.com/UVa-11517/</a></p>]]>
+<p><a href="https://larrylai.dev/UVa-11517/">https://larrylai.dev/UVa-11517/</a></p>]]>
       </content:encoded>
     </item>
     <item>
@@ -159,7 +159,7 @@ int main()
 }</code></pre>
 <h2> 參考資料</h2>
 <p><a href="https://unfortunatedog.blogspot.com/2013/01/10306-e-coins.html">https://unfortunatedog.blogspot.com/2013/01/10306-e-coins.html</a><br>
-<a href="https://larrylai.dev/UVa-10306/">https://www.larrysprognotes.com/UVa-10306/</a></p>]]>
+<a href="https://larrylai.dev/UVa-10306/">https://larrylai.dev/UVa-10306/</a></p>]]>
       </content:encoded>
     </item>
     <item>
@@ -277,7 +277,7 @@ for line in sys.stdin.read().split():
     else:
         print(f'There are {dp[n]} ways to produce {n} cents change.')</code></pre></div></div><p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/">回到 CPE 歷屆考題資料庫</a></p>
 <h2> 參考資料</h2>
-<p><a href="https://larrylai.dev/UVa-357/">https://www.larrysprognotes.com/UVa-357/</a></p>]]>
+<p><a href="https://larrylai.dev/UVa-357/">https://larrylai.dev/UVa-357/</a></p>]]>
       </content:encoded>
     </item>
   </channel>

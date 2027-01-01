@@ -985,8 +985,8 @@ for _ in range(next(data)):
       <category>Python 3</category>
       <category>UVa</category>
       <category>CPE</category>
-      <category>sort</category>
       <category>geometry</category>
+      <category>sort</category>
       <category>union find</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-12882-City-Park/</guid>
       <pubDate>Wed, 23 Dec 2026 15:18:02 GMT</pubDate>
@@ -1568,7 +1568,7 @@ for n in data:
             parent[a] = b
     print(' '.join(map(str, heavy)) or 'forest')</code></pre></div></div><p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/">回到 CPE 歷屆考題資料庫</a></p>
 <h2> 參考資料</h2>
-<p><a href="https://larrylai.dev/UVa-11747/">https://www.larrysprognotes.com/UVa%20-%2011747/</a></p>]]>
+<p><a href="https://larrylai.dev/UVa-11747/">https://larrylai.dev/UVa-11747/</a></p>]]>
       </content:encoded>
     </item>
     <item>
@@ -1691,7 +1691,7 @@ int main()
 	return 0;
 }</code></pre>
 <h2> 參考資料</h2>
-<p><a href="https://larrylai.dev/UVa-11631/">https://www.larrysprognotes.com/UVa%20-%2011631/</a></p>]]>
+<p><a href="https://larrylai.dev/UVa-11631/">https://larrylai.dev/UVa-11631/</a></p>]]>
       </content:encoded>
     </item>
     <item>
@@ -1838,7 +1838,7 @@ int main()
 	return 0;
 }</code></pre>
 <h2> 參考資料</h2>
-<p><a href="https://larrylai.dev/UVa-11228/">https://www.larrysprognotes.com/UVa%20-%2011228/</a></p>]]>
+<p><a href="https://larrylai.dev/UVa-11228/">https://larrylai.dev/UVa-11228/</a></p>]]>
       </content:encoded>
     </item>
   </channel>

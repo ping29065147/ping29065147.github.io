@@ -1187,8 +1187,8 @@ for a in data:
     <category term="UVa"/>
     <category term="CPE"/>
     <category term="string"/>
-    <category term="sort"/>
     <category term="greedy"/>
+    <category term="sort"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/109/10905.pdf">UVa 10905 - Children's Game</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/10905.pdf">CPE 2012/12/18 第六題</a></p>
@@ -2934,8 +2934,8 @@ for _ in range(int(input())):
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="DP"/>
     <category term="string"/>
+    <category term="DP"/>
     <category term="array"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/115/11584.pdf">UVa 11584 - Partitioning by Palindromes</a></h2>
@@ -3093,8 +3093,8 @@ public class Main
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="DP"/>
     <category term="string"/>
+    <category term="DP"/>
     <category term="array"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/112/11258.pdf">UVa 11258 - String Partition</a></h2>
@@ -3245,8 +3245,8 @@ public class Main
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="DP"/>
     <category term="string"/>
+    <category term="DP"/>
     <category term="array"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/7/709.pdf">UVa 709 - Formatting Text</a></h2>
@@ -4171,8 +4171,8 @@ for line in sys.stdin:
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="DP"/>
     <category term="string"/>
+    <category term="DP"/>
     <category term="binary search"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/13/1371.pdf">UVa 1371 - Period</a></h2>
@@ -4594,8 +4594,8 @@ for _ in range(int(input())):
     <category term="UVa"/>
     <category term="math"/>
     <category term="CPE"/>
-    <category term="DP"/>
     <category term="string"/>
+    <category term="DP"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/107/10712.pdf">UVa 10712 - Count the Numbers</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problems/CPE261208/CPE261208-P7.uva10712.pdf">CPE 2026/12/08 第七題</a></p>

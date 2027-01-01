@@ -301,8 +301,8 @@ for line in sys.stdin:
     <category term="UVa"/>
     <category term="math"/>
     <category term="CPE"/>
-    <category term="array"/>
     <category term="prime"/>
+    <category term="array"/>
     <category term="prefix sum"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/105/10533.pdf">UVa 10533 - Digit Primes</a></h2>
