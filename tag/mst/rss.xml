@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Ping's notes • All posts by &quot;mst&quot; tag</title>
-    <link>https://www.pinghenotes.com</link>
+    <link>https://www.pinghenotes.com/tags/MST/</link>
     <description>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</description>
     <language>zh-TW</language>
     <lastBuildDate>Thu, 24 Dec 2026 07:54:55 GMT</lastBuildDate>
@@ -16,9 +16,9 @@
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
+      <category>graph</category>
       <category>CPE</category>
       <category>sort</category>
-      <category>graph</category>
       <category>MST</category>
       <category>Prim</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10369-Arctic-Network/</guid>
@@ -202,9 +202,9 @@ for _ in range(next(data)):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
+      <category>graph</category>
       <category>CPE</category>
       <category>sort</category>
-      <category>graph</category>
       <category>MST</category>
       <category>union find</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-1208-Oreon/</guid>
@@ -425,9 +425,9 @@ for tc in range(1, next(data) + 1):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>math</category>
-      <category>CPE</category>
       <category>graph</category>
+      <category>CPE</category>
+      <category>math</category>
       <category>MST</category>
       <category>Prim</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10397-Connect-the-Campus/</guid>

@@ -4,7 +4,7 @@
     <name>PingHe</name>
   </author>
   <id>https://www.pinghenotes.com/tag/geometry/atom.xml</id>
-  <link href="https://www.pinghenotes.com" rel="alternate"/>
+  <link href="https://www.pinghenotes.com/tags/geometry/" rel="alternate"/>
   <link href="https://www.pinghenotes.com/tag/geometry/atom.xml" rel="self" type="application/atom+xml"/>
   <subtitle>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</subtitle>
   <title>Ping's notes • All posts by &quot;geometry&quot; tag</title>
@@ -15,8 +15,8 @@
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="geometry"/>
     <category term="array"/>
     <content type="html">
@@ -577,8 +577,8 @@ for n in data:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="geometry"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/3/378.pdf">UVa 378 - Intersecting Lines</a></h2>
@@ -724,8 +724,8 @@ print("END OF OUTPUT")</code></pre></div></div>
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="graph"/>
+    <category term="CPE"/>
     <category term="geometry"/>
     <category term="dijkstra"/>
     <content type="html">
@@ -1639,8 +1639,8 @@ for k, n in enumerate(data, 1):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="geometry"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/103/10355.pdf">UVa 10355 - Superman</a></h2>
@@ -1828,8 +1828,8 @@ for city in data:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="geometry"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/4/476.pdf">UVa 476 - Points in Figures: Rectangles</a></h2>
@@ -2257,8 +2257,8 @@ for _ in range(int(input())):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="geometry"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/7/737.pdf">UVa 737 - Gleaming the Cubes</a></h2>
@@ -2565,8 +2565,8 @@ for w in data:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="geometry"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/102/10221.pdf">UVa 10221 - Satellites</a></h2>

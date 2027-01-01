@@ -4,7 +4,7 @@
     <name>PingHe</name>
   </author>
   <id>https://www.pinghenotes.com/tag/dijkstra/atom.xml</id>
-  <link href="https://www.pinghenotes.com" rel="alternate"/>
+  <link href="https://www.pinghenotes.com/tags/dijkstra/" rel="alternate"/>
   <link href="https://www.pinghenotes.com/tag/dijkstra/atom.xml" rel="self" type="application/atom+xml"/>
   <subtitle>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</subtitle>
   <title>Ping's notes • All posts by &quot;dijkstra&quot; tag</title>
@@ -15,9 +15,9 @@
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
+    <category term="graph"/>
     <category term="CPE"/>
     <category term="string"/>
-    <category term="graph"/>
     <category term="array"/>
     <category term="dijkstra"/>
     <content type="html">
@@ -240,8 +240,8 @@ while True:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="graph"/>
+    <category term="CPE"/>
     <category term="array"/>
     <category term="dijkstra"/>
     <category term="priority queue"/>
@@ -541,8 +541,8 @@ for _ in range(int(input())):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="graph"/>
+    <category term="CPE"/>
     <category term="dijkstra"/>
     <category term="priority queue"/>
     <content type="html">
@@ -806,8 +806,8 @@ for n in data:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="graph"/>
+    <category term="CPE"/>
     <category term="geometry"/>
     <category term="dijkstra"/>
     <content type="html">

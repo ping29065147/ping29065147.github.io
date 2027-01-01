@@ -4,7 +4,7 @@
     <name>PingHe</name>
   </author>
   <id>https://www.pinghenotes.com/tag/simulation/atom.xml</id>
-  <link href="https://www.pinghenotes.com" rel="alternate"/>
+  <link href="https://www.pinghenotes.com/tags/simulation/" rel="alternate"/>
   <link href="https://www.pinghenotes.com/tag/simulation/atom.xml" rel="self" type="application/atom+xml"/>
   <subtitle>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</subtitle>
   <title>Ping's notes • All posts by &quot;simulation&quot; tag</title>
@@ -15,9 +15,9 @@
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
     <category term="string"/>
+    <category term="math"/>
     <category term="simulation"/>
     <category term="recursion"/>
     <content type="html">
@@ -4337,8 +4337,8 @@ for _ in range(n):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="simulation"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/102/10273.pdf">UVa 10273 - Eat or Not to Eat?</a></h2>

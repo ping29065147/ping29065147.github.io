@@ -4,7 +4,7 @@
     <name>PingHe</name>
   </author>
   <id>https://www.pinghenotes.com/tag/enumeration/atom.xml</id>
-  <link href="https://www.pinghenotes.com" rel="alternate"/>
+  <link href="https://www.pinghenotes.com/tags/enumeration/" rel="alternate"/>
   <link href="https://www.pinghenotes.com/tag/enumeration/atom.xml" rel="self" type="application/atom+xml"/>
   <subtitle>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</subtitle>
   <title>Ping's notes • All posts by &quot;enumeration&quot; tag</title>
@@ -15,8 +15,8 @@
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="prime"/>
     <category term="enumeration"/>
     <content type="html">
@@ -915,8 +915,8 @@ for tc, line in enumerate(sys.stdin, 1):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="greedy"/>
     <category term="array"/>
     <category term="enumeration"/>
@@ -1783,8 +1783,8 @@ for line in sys.stdin:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="prime"/>
     <category term="enumeration"/>
     <content type="html">
@@ -2116,8 +2116,8 @@ public class Main
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="enumeration"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/132/13242.pdf">UVa 13242 - Pool Filling</a></h2>
@@ -2568,8 +2568,8 @@ for case in range(int(next(data))):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="enumeration"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/103/10365.pdf">UVa 10365 - Blocks</a></h2>
@@ -2715,8 +2715,8 @@ for _ in range(int(input())):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="enumeration"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/110/11001.pdf">UVa 11001 - Necklace</a></h2>
@@ -2855,8 +2855,8 @@ for line in sys.stdin:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="enumeration"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/2/256.pdf">UVa 256 - Quirksome Squares</a></h2>

@@ -4,7 +4,7 @@
     <name>PingHe</name>
   </author>
   <id>https://www.pinghenotes.com/tag/combination/atom.xml</id>
-  <link href="https://www.pinghenotes.com" rel="alternate"/>
+  <link href="https://www.pinghenotes.com/tags/combination/" rel="alternate"/>
   <link href="https://www.pinghenotes.com/tag/combination/atom.xml" rel="self" type="application/atom+xml"/>
   <subtitle>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</subtitle>
   <title>Ping's notes • All posts by &quot;combination&quot; tag</title>
@@ -15,8 +15,8 @@
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="combination"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/132/13204.pdf">UVa 13204 - Count these Permutations</a></h2>
@@ -136,9 +136,9 @@ for word in sys.stdin.read().split():
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
     <category term="DP"/>
+    <category term="math"/>
     <category term="combination"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/114/11481.pdf">UVa 11481 - Arrange the Numbers</a></h2>
@@ -309,8 +309,8 @@ for tc in range(1, int(input()) + 1):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="bitwise"/>
     <category term="combination"/>
     <content type="html">
@@ -474,8 +474,8 @@ for tc in range(1, int(input()) + 1):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="combination"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/115/11538.pdf">UVa 11538 - Chess Queen</a></h2>
@@ -591,8 +591,8 @@ for line in sys.stdin:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="bitwise"/>
     <category term="combination"/>
     <content type="html">
@@ -733,9 +733,9 @@ for i in range(next(data)):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
     <category term="string"/>
+    <category term="math"/>
     <category term="combination"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/4/417.pdf">UVa 417 - Word Index</a></h2>

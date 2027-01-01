@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Ping's notes • All posts by &quot;dfs&quot; tag</title>
-    <link>https://www.pinghenotes.com</link>
+    <link>https://www.pinghenotes.com/tags/dfs/</link>
     <description>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</description>
     <language>zh-TW</language>
     <lastBuildDate>Fri, 01 Jan 2027 15:49:54 GMT</lastBuildDate>
@@ -314,10 +314,10 @@ for W in data:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
-      <category>string</category>
       <category>graph</category>
       <category>BFS</category>
+      <category>CPE</category>
+      <category>string</category>
       <category>DFS</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-753-A-Plug-for-UNIX/</guid>
       <pubDate>Wed, 23 Dec 2026 16:27:01 GMT</pubDate>
@@ -2086,8 +2086,8 @@ for line in sys.stdin:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>DFS</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10858-Unique-Factorization/</guid>
       <pubDate>Wed, 23 Dec 2026 12:54:03 GMT</pubDate>

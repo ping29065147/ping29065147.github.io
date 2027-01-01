@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Ping's notes • All posts by &quot;tree&quot; tag</title>
-    <link>https://www.pinghenotes.com</link>
+    <link>https://www.pinghenotes.com/tags/tree/</link>
     <description>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</description>
     <language>zh-TW</language>
     <lastBuildDate>Thu, 24 Dec 2026 07:54:55 GMT</lastBuildDate>
@@ -16,9 +16,9 @@
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>graph</category>
       <category>BFS</category>
+      <category>CPE</category>
       <category>tree</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10308-Roads-in-the-North/</guid>
       <pubDate>Thu, 24 Dec 2026 01:38:04 GMT</pubDate>
@@ -555,9 +555,9 @@ for r in data:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
+      <category>BFS</category>
       <category>CPE</category>
       <category>string</category>
-      <category>BFS</category>
       <category>array</category>
       <category>tree</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-122-Trees-on-the-level/</guid>
@@ -824,9 +824,9 @@ for line in sys.stdin:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
+      <category>graph</category>
       <category>CPE</category>
       <category>DP</category>
-      <category>graph</category>
       <category>array</category>
       <category>tree</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-12223-Moving-to-Nuremberg/</guid>
@@ -1176,9 +1176,9 @@ for _ in range(next(data)):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
+      <category>graph</category>
       <category>CPE</category>
       <category>DP</category>
-      <category>graph</category>
       <category>tree</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-1292-Strategic-game/</guid>
       <pubDate>Wed, 23 Dec 2026 15:33:09 GMT</pubDate>
@@ -1408,8 +1408,8 @@ for line in sys.stdin:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>graph</category>
+      <category>CPE</category>
       <category>greedy</category>
       <category>queue</category>
       <category>tree</category>

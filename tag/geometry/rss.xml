@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Ping's notes • All posts by &quot;geometry&quot; tag</title>
-    <link>https://www.pinghenotes.com</link>
+    <link>https://www.pinghenotes.com/tags/geometry/</link>
     <description>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</description>
     <language>zh-TW</language>
     <lastBuildDate>Fri, 01 Jan 2027 11:53:58 GMT</lastBuildDate>
@@ -16,8 +16,8 @@
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>geometry</category>
       <category>array</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11030-Predator-II/</guid>
@@ -576,8 +576,8 @@ for n in data:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>geometry</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-378-Intersecting-Lines/</guid>
       <pubDate>Wed, 23 Dec 2026 14:35:08 GMT</pubDate>
@@ -722,8 +722,8 @@ print("END OF OUTPUT")</code></pre></div></div>
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>graph</category>
+      <category>CPE</category>
       <category>geometry</category>
       <category>dijkstra</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-534-Frogger/</guid>
@@ -1634,8 +1634,8 @@ for k, n in enumerate(data, 1):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>geometry</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10355-Superman/</guid>
       <pubDate>Wed, 23 Dec 2026 12:54:04 GMT</pubDate>
@@ -1822,8 +1822,8 @@ for city in data:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>geometry</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-476-Points-in-Figures-Rectangles/</guid>
       <pubDate>Wed, 23 Dec 2026 12:30:05 GMT</pubDate>
@@ -2249,8 +2249,8 @@ for _ in range(int(input())):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>geometry</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-737-Gleaming-the-Cubes/</guid>
       <pubDate>Wed, 23 Dec 2026 12:21:08 GMT</pubDate>
@@ -2555,8 +2555,8 @@ for w in data:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>geometry</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10221-Satellites/</guid>
       <pubDate>Wed, 23 Dec 2026 08:33:07 GMT</pubDate>

@@ -4,7 +4,7 @@
     <name>PingHe</name>
   </author>
   <id>https://www.pinghenotes.com/tag/array/atom.xml</id>
-  <link href="https://www.pinghenotes.com" rel="alternate"/>
+  <link href="https://www.pinghenotes.com/tags/array/" rel="alternate"/>
   <link href="https://www.pinghenotes.com/tag/array/atom.xml" rel="self" type="application/atom+xml"/>
   <subtitle>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</subtitle>
   <title>Ping's notes • All posts by &quot;array&quot; tag</title>
@@ -15,9 +15,9 @@
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
     <category term="DP"/>
+    <category term="math"/>
     <category term="array"/>
     <category term="big number"/>
     <content type="html">
@@ -496,8 +496,8 @@ for line in sys.stdin:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="geometry"/>
     <category term="array"/>
     <content type="html">
@@ -841,8 +841,8 @@ for line in sys.stdin:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="prime"/>
     <category term="array"/>
     <category term="binary search"/>
@@ -1429,9 +1429,9 @@ public class Main
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
     <category term="string"/>
+    <category term="math"/>
     <category term="array"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/101/10162.pdf">UVa 10162 - Last Digit</a></h2>
@@ -1557,9 +1557,9 @@ for line in sys.stdin:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
     <category term="string"/>
+    <category term="math"/>
     <category term="array"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/123/12335.pdf">UVa 12335 - Lexicographic Order</a></h2>
@@ -2399,8 +2399,8 @@ for s in data:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="graph"/>
+    <category term="CPE"/>
     <category term="array"/>
     <category term="stack"/>
     <content type="html">
@@ -3289,8 +3289,8 @@ for case in range(next(data)):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="graph"/>
+    <category term="CPE"/>
     <category term="array"/>
     <category term="Floyd-Warshall"/>
     <content type="html">
@@ -3462,9 +3462,9 @@ for n in data:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
+    <category term="BFS"/>
     <category term="CPE"/>
     <category term="string"/>
-    <category term="BFS"/>
     <category term="array"/>
     <category term="tree"/>
     <content type="html">
@@ -3732,9 +3732,9 @@ for line in sys.stdin:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
     <category term="DP"/>
+    <category term="math"/>
     <category term="array"/>
     <category term="prefix sum"/>
     <content type="html">
@@ -3904,8 +3904,8 @@ for line in sys.stdin:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="array"/>
     <category term="prefix sum"/>
     <content type="html">

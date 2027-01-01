@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Ping's notes • All posts by &quot;sort&quot; tag</title>
-    <link>https://www.pinghenotes.com</link>
+    <link>https://www.pinghenotes.com/tags/sort/</link>
     <description>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</description>
     <language>zh-TW</language>
     <lastBuildDate>Fri, 01 Jan 2027 11:53:58 GMT</lastBuildDate>
@@ -167,9 +167,9 @@ for token in data:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
+      <category>graph</category>
       <category>CPE</category>
       <category>sort</category>
-      <category>graph</category>
       <category>MST</category>
       <category>Prim</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10369-Arctic-Network/</guid>
@@ -629,9 +629,9 @@ for case in range(next(data)):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
       <category>sort</category>
+      <category>math</category>
       <category>greedy</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10026-Shoemakers-Problem/</guid>
       <pubDate>Wed, 23 Dec 2026 16:15:03 GMT</pubDate>
@@ -1044,9 +1044,9 @@ for _ in range(next(data)):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
+      <category>graph</category>
       <category>CPE</category>
       <category>sort</category>
-      <category>graph</category>
       <category>MST</category>
       <category>union find</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-1208-Oreon/</guid>
@@ -1728,9 +1728,9 @@ for n in data:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
+      <category>graph</category>
       <category>CPE</category>
       <category>sort</category>
-      <category>graph</category>
       <category>union find</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-1234-RACING/</guid>
       <pubDate>Wed, 23 Dec 2026 15:18:07 GMT</pubDate>
@@ -2312,10 +2312,10 @@ for n in data:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
       <category>string</category>
       <category>sort</category>
+      <category>math</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-941-Permutations/</guid>
       <pubDate>Wed, 23 Dec 2026 15:18:00 GMT</pubDate>
       <content:encoded>
@@ -2925,9 +2925,9 @@ for case in range(next(data)):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
       <category>sort</category>
+      <category>math</category>
       <category>greedy</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10137-The-Trip/</guid>
       <pubDate>Wed, 23 Dec 2026 14:50:02 GMT</pubDate>
@@ -4062,9 +4062,9 @@ for n in data:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
+      <category>graph</category>
       <category>CPE</category>
       <category>sort</category>
-      <category>graph</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-12382-Grid-of-Lamps/</guid>
       <pubDate>Wed, 23 Dec 2026 13:58:04 GMT</pubDate>
       <content:encoded>

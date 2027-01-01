@@ -2,13 +2,13 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Ping's notes • All posts by &quot;steam&quot; tag</title>
-    <link>https://www.pinghenotes.com</link>
+    <link>https://www.pinghenotes.com/tags/steam/</link>
     <description>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</description>
     <language>zh-TW</language>
     <lastBuildDate>Fri, 01 Jan 2027 11:53:58 GMT</lastBuildDate>
     <atom:link href="https://www.pinghenotes.com/tag/steam/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>A=B on Steam | A Walkthrough for All 47 Levels</title>
+      <title>[EN] A=B on Steam | A Walkthrough for All 47 Levels</title>
       <link>https://www.pinghenotes.com/game/a-equals-b-en/</link>
       <description>Find A=B puzzle solutions by chapter and level name. See how one rewrite rule works in Keyword, Start and End, Once Upon a Time, Math and Aftermath.</description>
       <category>A=B</category>
@@ -600,7 +600,7 @@ cccccccc = </code></pre>
       </content:encoded>
     </item>
     <item>
-      <title>A=B Steam 指令編寫遊戲 攻略</title>
+      <title>[繁中] A=B Steam 指令編寫遊戲 攻略</title>
       <link>https://www.pinghenotes.com/game/a-equals-b/</link>
       <description>A=B 只有一條指令，要怎麼解出每一關？按章節和關卡名稱查找解法，從第一章 A=B、Keyword、Start and End，一路看到 Math 和 Aftermath。</description>
       <category>A=B</category>

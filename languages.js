@@ -40,15 +40,17 @@
       if(bounds.bottom>top && bounds.top<=middle)return
     }
 
-    let section
+    let section,sectionTop
     for(const heading of body.querySelectorAll(selector)){
       if(heading.closest('details,[hidden],[data-nosnippet],.solution-switch'))continue
       const bounds=heading.getBoundingClientRect()
       if(!bounds.height)continue
       if(bounds.top>middle)break
+      // Keep a fully visible chapter introduction ahead of its first subsection.
+      // Peers always advance at the midpoint, even as a title aligns with the header.
+      if(section && sectionTop>=top && section.tagName<heading.tagName)break
       section=heading
-      // An aligned title takes precedence over a short subsection below it.
-      if(bounds.top>=top && Math.abs(bounds.top-parseFloat(getComputedStyle(heading).scrollMarginTop))<=2)break
+      sectionTop=bounds.top
     }
     if(section && section!==previous){
       link.hash=mappedHeading(section.id,link.dataset.locale,'#'+encodeURIComponent(section.id))

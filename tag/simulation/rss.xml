@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Ping's notes • All posts by &quot;simulation&quot; tag</title>
-    <link>https://www.pinghenotes.com</link>
+    <link>https://www.pinghenotes.com/tags/simulation/</link>
     <description>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</description>
     <language>zh-TW</language>
     <lastBuildDate>Thu, 24 Dec 2026 07:54:55 GMT</lastBuildDate>
@@ -16,9 +16,9 @@
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
       <category>string</category>
+      <category>math</category>
       <category>simulation</category>
       <category>recursion</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-288-Arithmetic-Operations-With-Large-Integers/</guid>
@@ -4320,8 +4320,8 @@ for _ in range(n):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>simulation</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10273-Eat-or-Not-to-Eat/</guid>
       <pubDate>Wed, 23 Dec 2026 12:54:07 GMT</pubDate>

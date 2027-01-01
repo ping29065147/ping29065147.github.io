@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Ping's notes • All posts by &quot;string&quot; tag</title>
-    <link>https://www.pinghenotes.com</link>
+    <link>https://www.pinghenotes.com/tags/string/</link>
     <description>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</description>
     <language>zh-TW</language>
     <lastBuildDate>Thu, 24 Dec 2026 07:54:55 GMT</lastBuildDate>
@@ -16,9 +16,9 @@
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
       <category>string</category>
+      <category>math</category>
       <category>greedy</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10700-Camel-trading/</guid>
       <pubDate>Thu, 24 Dec 2026 02:21:08 GMT</pubDate>
@@ -371,9 +371,9 @@ public class Main
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
       <category>string</category>
+      <category>math</category>
       <category>simulation</category>
       <category>recursion</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-288-Arithmetic-Operations-With-Large-Integers/</guid>
@@ -817,10 +817,10 @@ for line in sys.stdin:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
-      <category>string</category>
       <category>graph</category>
       <category>BFS</category>
+      <category>CPE</category>
+      <category>string</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11336-DRM/</guid>
       <pubDate>Thu, 24 Dec 2026 01:38:07 GMT</pubDate>
       <content:encoded>
@@ -1333,9 +1333,9 @@ for token in data:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
       <category>string</category>
+      <category>math</category>
       <category>array</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10162-Last-Digit/</guid>
       <pubDate>Thu, 24 Dec 2026 01:38:01 GMT</pubDate>
@@ -1460,9 +1460,9 @@ for line in sys.stdin:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
       <category>string</category>
+      <category>math</category>
       <category>array</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-12335-Lexicographic-Order/</guid>
       <pubDate>Thu, 24 Dec 2026 01:38:00 GMT</pubDate>
@@ -1893,10 +1893,10 @@ for r in data:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
-      <category>string</category>
       <category>graph</category>
       <category>BFS</category>
+      <category>CPE</category>
+      <category>string</category>
       <category>DFS</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-753-A-Plug-for-UNIX/</guid>
       <pubDate>Wed, 23 Dec 2026 16:27:01 GMT</pubDate>
@@ -2253,9 +2253,9 @@ for case in range(int(next(data))):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
+      <category>BFS</category>
       <category>CPE</category>
       <category>string</category>
-      <category>BFS</category>
       <category>array</category>
       <category>tree</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-122-Trees-on-the-level/</guid>
@@ -2522,9 +2522,9 @@ for line in sys.stdin:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
+      <category>graph</category>
       <category>CPE</category>
       <category>string</category>
-      <category>graph</category>
       <category>array</category>
       <category>dijkstra</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-544-Heavy-Cargo/</guid>
@@ -2746,9 +2746,9 @@ while True:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
       <category>string</category>
+      <category>math</category>
       <category>recursion</category>
       <category>Fibonacci</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-12041-BFS-Binary-Fibonacci-String/</guid>
@@ -3829,10 +3829,10 @@ for case in range(int(input())):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
-      <category>string</category>
       <category>graph</category>
       <category>BFS</category>
+      <category>CPE</category>
+      <category>string</category>
       <category>greedy</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-1714-Keyboarding/</guid>
       <pubDate>Wed, 23 Dec 2026 15:33:02 GMT</pubDate>
@@ -4399,10 +4399,10 @@ for _ in range(int(input())):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
       <category>string</category>
       <category>sort</category>
+      <category>math</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-941-Permutations/</guid>
       <pubDate>Wed, 23 Dec 2026 15:18:00 GMT</pubDate>
       <content:encoded>
@@ -4574,10 +4574,10 @@ for _ in range(int(input())):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
       <category>DP</category>
       <category>string</category>
+      <category>math</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10712-Count-the-Numbers/</guid>
       <pubDate>Wed, 23 Dec 2026 15:08:09 GMT</pubDate>
       <content:encoded>

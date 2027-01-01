@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Ping's notes • All posts by &quot;c&quot; tag</title>
-    <link>https://www.pinghenotes.com</link>
+    <link>https://www.pinghenotes.com/tags/C-language/</link>
     <description>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</description>
     <language>zh-TW</language>
     <lastBuildDate>Thu, 24 Dec 2026 07:54:55 GMT</lastBuildDate>
@@ -16,9 +16,9 @@
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
       <category>DP</category>
+      <category>math</category>
       <category>array</category>
       <category>big number</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10579-Fibonacci-Numbers/</guid>
@@ -363,9 +363,9 @@ for line in sys.stdin:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
       <category>string</category>
+      <category>math</category>
       <category>greedy</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10700-Camel-trading/</guid>
       <pubDate>Thu, 24 Dec 2026 02:21:08 GMT</pubDate>
@@ -666,8 +666,8 @@ for line in sys.stdin:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>prime</category>
       <category>enumeration</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10042-Smith-Numbers/</guid>
@@ -1040,8 +1040,8 @@ public class Main
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>geometry</category>
       <category>array</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11030-Predator-II/</guid>
@@ -1268,9 +1268,9 @@ for tc in range(1, next(data) + 1):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
       <category>DP</category>
+      <category>math</category>
       <category>big number</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10254-The-Priest-Mathematician/</guid>
       <pubDate>Thu, 24 Dec 2026 02:21:03 GMT</pubDate>
@@ -1442,8 +1442,8 @@ for line in sys.stdin:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>combinatorics</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10177-2-3-4-D-Sqr-Rects-Cubes-Boxes/</guid>
       <pubDate>Thu, 24 Dec 2026 02:21:02 GMT</pubDate>
@@ -1670,8 +1670,8 @@ for line in sys.stdin:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>prime</category>
       <category>array</category>
       <category>binary search</category>
@@ -2060,9 +2060,9 @@ for n in data:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
       <category>string</category>
+      <category>math</category>
       <category>simulation</category>
       <category>recursion</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-288-Arithmetic-Operations-With-Large-Integers/</guid>
@@ -2506,10 +2506,10 @@ for line in sys.stdin:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
-      <category>string</category>
       <category>graph</category>
       <category>BFS</category>
+      <category>CPE</category>
+      <category>string</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11336-DRM/</guid>
       <pubDate>Thu, 24 Dec 2026 01:38:07 GMT</pubDate>
       <content:encoded>
@@ -3066,10 +3066,10 @@ public class Main
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
-      <category>recursion</category>
+      <category>math</category>
       <category>gcd</category>
+      <category>recursion</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10090-Marbles/</guid>
       <pubDate>Thu, 24 Dec 2026 01:38:05 GMT</pubDate>
       <content:encoded>
@@ -3275,9 +3275,9 @@ for n in data:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>graph</category>
       <category>BFS</category>
+      <category>CPE</category>
       <category>tree</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10308-Roads-in-the-North/</guid>
       <pubDate>Thu, 24 Dec 2026 01:38:04 GMT</pubDate>
@@ -3538,9 +3538,9 @@ if graph:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
+      <category>graph</category>
       <category>CPE</category>
       <category>DP</category>
-      <category>graph</category>
       <category>bitwise</category>
       <category>Floyd-Warshall</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10296-Jogging-Trails/</guid>
@@ -3948,9 +3948,9 @@ for token in data:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
       <category>string</category>
+      <category>math</category>
       <category>array</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10162-Last-Digit/</guid>
       <pubDate>Thu, 24 Dec 2026 01:38:01 GMT</pubDate>

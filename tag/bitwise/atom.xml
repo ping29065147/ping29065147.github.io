@@ -4,7 +4,7 @@
     <name>PingHe</name>
   </author>
   <id>https://www.pinghenotes.com/tag/bitwise/atom.xml</id>
-  <link href="https://www.pinghenotes.com" rel="alternate"/>
+  <link href="https://www.pinghenotes.com/tags/bitwise/" rel="alternate"/>
   <link href="https://www.pinghenotes.com/tag/bitwise/atom.xml" rel="self" type="application/atom+xml"/>
   <subtitle>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</subtitle>
   <title>Ping's notes • All posts by &quot;bitwise&quot; tag</title>
@@ -211,9 +211,9 @@ public class Main
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
+    <category term="graph"/>
     <category term="CPE"/>
     <category term="DP"/>
-    <category term="graph"/>
     <category term="bitwise"/>
     <category term="Floyd-Warshall"/>
     <content type="html">
@@ -836,8 +836,8 @@ for case in range(next(data)):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="bitwise"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/122/12208.pdf">UVa 12208 - How Many Ones Needed?</a></h2>
@@ -1202,9 +1202,9 @@ for _ in range(next(data)):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
+    <category term="graph"/>
     <category term="CPE"/>
     <category term="DP"/>
-    <category term="graph"/>
     <category term="bitwise"/>
     <category term="Floyd-Warshall"/>
     <content type="html">
@@ -1478,8 +1478,8 @@ for _ in range(int(next(data))):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="bitwise"/>
     <category term="Fibonacci"/>
     <content type="html">
@@ -1815,9 +1815,9 @@ for n in data:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
     <category term="DP"/>
+    <category term="math"/>
     <category term="bitwise"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/120/12063.pdf">UVa 12063 - Zeros and Ones</a></h2>
@@ -2004,8 +2004,8 @@ for tc in range(1, int(input()) + 1):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="bitwise"/>
     <category term="combination"/>
     <content type="html">
@@ -2302,8 +2302,8 @@ for line in sys.stdin:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="bitwise"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/3/374.pdf">UVa 374 - Big Mod</a></h2>
@@ -2421,8 +2421,8 @@ for b in data:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="bitwise"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/106/10666.pdf">UVa 10666 - The Eurocup is Here!</a></h2>
@@ -2533,8 +2533,8 @@ public class Main
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="bitwise"/>
     <category term="combination"/>
     <content type="html">
@@ -2675,8 +2675,8 @@ for i in range(next(data)):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="bitwise"/>
     <category term="vector"/>
+    <category term="bitwise"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/116/11659.pdf">UVa 11659 - Informants</a></h2>
 <h2> 題目說明</h2>

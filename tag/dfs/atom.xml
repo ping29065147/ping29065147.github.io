@@ -4,7 +4,7 @@
     <name>PingHe</name>
   </author>
   <id>https://www.pinghenotes.com/tag/dfs/atom.xml</id>
-  <link href="https://www.pinghenotes.com" rel="alternate"/>
+  <link href="https://www.pinghenotes.com/tags/dfs/" rel="alternate"/>
   <link href="https://www.pinghenotes.com/tag/dfs/atom.xml" rel="self" type="application/atom+xml"/>
   <subtitle>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</subtitle>
   <title>Ping's notes • All posts by &quot;dfs&quot; tag</title>
@@ -314,10 +314,10 @@ for W in data:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
-    <category term="string"/>
     <category term="graph"/>
     <category term="BFS"/>
+    <category term="CPE"/>
+    <category term="string"/>
     <category term="DFS"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/7/753.pdf">UVa 753 - A Plug for UNIX</a></h2>
@@ -2094,8 +2094,8 @@ for line in sys.stdin:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="DFS"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/108/10858.pdf">UVa 10858 - Unique Factorization</a></h2>

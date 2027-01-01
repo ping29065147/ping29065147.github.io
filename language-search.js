@@ -496,7 +496,7 @@
               return anchored(fragment,anchor)
             }}
           }
-          bucket.push({id,lang,result:hit})
+          bucket.push({id,lang,result:hit,exact:i<exact.length})
         }
         // Preserve Pagefind's relevance ranking inside each group.
         for(const row of preferred.concat(other))if(!rows.has(row.id))rows.set(row.id,row)
@@ -539,15 +539,36 @@
     })
     return paragraph
   }
-  function render({lang,fragment}){
+  const matchText={
+    zh:['題號完全符合','相關文章','顯示相關文章'],
+    'zh-cn':['题号完全匹配','相关文章','显示相关文章'],
+    en:['Exact problem match','Related articles','Show related articles'],
+    ja:['問題番号が一致','関連記事','関連記事を表示'],
+    ko:['문제 번호 일치','관련 글','관련 글 보기'],
+    es:['Número de problema exacto','Artículos relacionados','Ver artículos relacionados']
+  }[current.key]
+  function problemSummary(fragment){
+    const [title,section]=fragment.anchors||[]
+    const text=fragment.excerpt
+    if(!title?.text||!text.startsWith(title.text)||!/(?:uva|leetcode)\s*\d+/i.test(title.text))return text
+    let body=text.slice(title.text.length).replace(/^[.\s]+/,'')
+    if(section?.text?.startsWith('# '))body=body.replace(section.text+'. ','').trim()
+    return body.replace(/^#\s+/,'')||text
+  }
+  function render({lang,fragment,exact,group}){
     const card=make('li')
     const locale=byKey.get(lang)
     card.lang=locale.lang
+    if(group){
+      const label=make('strong',group,'ps-match')
+      label.lang=current.lang
+      card.append(label)
+    }
     const title=make('a',fragment.meta.title,'ps-title')
     if(fragment.playId)title.dataset.play=fragment.playId
     title.href=resultPath(fragment.url)
     const badge=make('span',locale.label,'ps-language')
-    card.append(badge,title,excerpt(fragment.excerpt))
+    card.append(badge,title,excerpt(exact?problemSummary(fragment):fragment.excerpt))
     const sections=fragment.sub_results.filter(part=>part.url.includes('#')).slice(0,3)
     for(const part of sections){
       const heading=make('a',part.title.replace(/^#\s*/,''),'ps-heading')
@@ -633,16 +654,22 @@
           results=rows
           shown=0
         }
-        const batch=await Promise.all(results.slice(shown,shown+5).map(async ({lang,result})=>
-          ({lang,fragment:await result.data()})))
+        // Fetch snippets for exact numbers first. Related articles retain
+        // their original order, but load only when the reader asks for them.
+        const matches=!shown&&results[0]?.exact?results.filter(row=>row.exact).length:0
+        const batch=await Promise.all(results.slice(shown,shown+(matches||5)).map(async ({lang,result,exact},i)=>{
+          const group=results[0]?.exact&&i===0&&(matches||results[shown-1]?.exact)?matchText[matches?0:1]:''
+          return {lang,exact,group,fragment:await result.data()}
+        }))
         if(id!==version)return
         const term=searchTerm(input.value.trim())
-        status.textContent=results.length?text.count(results.length):
+        status.textContent=results.length?text.count(matches||results.length):
           (!problemQuery(term)?.title&&(embeddedProblem(term)||/^#\d+$/.test(term))?missing[current.key]:text.none)
         const cards=batch.map(render)
         list.append(...cards)
         shown+=cards.length
         more.hidden=shown>=results.length
+        more.textContent=matches&&!more.hidden?matchText[2]+' ('+(results.length-shown)+')':text.more
         if(append)cards[0]?.querySelector('a')?.focus()
         else if(dialog.open)window.PH_SEARCH_METRICS?.results(resultType,results.length,Date.now()-started)
       }catch(error){
@@ -670,7 +697,17 @@
       if(!input.value.trim())return
       status.textContent=text.loading
       started=Date.now()
-      timer=setTimeout(()=>load(id),180)
+      // A filter-only preload, after a problem number is entered, overlaps
+      // the debounce interval. Pagefind needs no term or article chunks here.
+      const term=searchTerm(input.value.trim())
+      const code=codeQuery(term),problem=code||problemQuery(term)
+      if(problem){
+        const key=(problem.platform||'UVa').toLowerCase()+'-'+problem.id
+        prepareIndex().then(index=>{
+          if(id===version)return index.preload(null,{filters:{Problem:key}})
+        }).catch(()=>{})
+      }
+      timer=setTimeout(()=>load(id),code?70:180)
     }
     input.addEventListener('input',e=>{if(!e.isComposing)refresh()})
     input.addEventListener('compositionend',refresh)

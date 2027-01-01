@@ -4,7 +4,7 @@
     <name>PingHe</name>
   </author>
   <id>https://www.pinghenotes.com/tag/prim/atom.xml</id>
-  <link href="https://www.pinghenotes.com" rel="alternate"/>
+  <link href="https://www.pinghenotes.com/tags/Prim/" rel="alternate"/>
   <link href="https://www.pinghenotes.com/tag/prim/atom.xml" rel="self" type="application/atom+xml"/>
   <subtitle>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</subtitle>
   <title>Ping's notes • All posts by &quot;prim&quot; tag</title>
@@ -15,9 +15,9 @@
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
+    <category term="graph"/>
     <category term="CPE"/>
     <category term="sort"/>
-    <category term="graph"/>
     <category term="MST"/>
     <category term="Prim"/>
     <content type="html">
@@ -202,9 +202,9 @@ for _ in range(next(data)):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="math"/>
-    <category term="CPE"/>
     <category term="graph"/>
+    <category term="CPE"/>
+    <category term="math"/>
     <category term="MST"/>
     <category term="Prim"/>
     <content type="html">
