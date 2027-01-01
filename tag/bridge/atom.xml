@@ -100,7 +100,7 @@
         <content type="html">&lt;h2 id=&#34;題目-uva-10765-doves-and-bombs&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目-uva-10765-doves-and-bombs&#34;&gt;#&lt;/a&gt; 題目: &lt;a href=&#34;https://onlinejudge.org/external/107/10765.pdf&#34;&gt;UVa 10765 - Doves and Bombs&lt;/a&gt;&lt;/h2&gt;
 &lt;h1 id=&#34;題目說明&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#題目說明&#34;&gt;#&lt;/a&gt; 題目說明&lt;/h1&gt;
 &lt;p&gt;給一個無向圖，當拿掉一個割點時，此圖會分成數個連通圖&lt;br /&gt;
-求前&lt;code&gt;m&lt;/code&gt;個可以分為最多連通圖的點及連通圖的數量&lt;/p&gt;
+所有頂點都要參與排名。依序考慮單獨刪除每個頂點後剩下的連通分量數，求排名前&lt;code&gt;m&lt;/code&gt;的頂點和各自的分量數。&lt;/p&gt;
 &lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;INPUT:&lt;/strong&gt;&lt;br /&gt;
 每筆測資第一行有兩個整數&lt;code&gt;n&lt;/code&gt;、&lt;code&gt;m&lt;/code&gt;，當&lt;code&gt;n&lt;/code&gt;、&lt;code&gt;m&lt;/code&gt;為&lt;code&gt;0&lt;/code&gt;時結束&lt;/p&gt;
@@ -112,11 +112,11 @@
 &lt;/ol&gt;
 &lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;OUTPUT:&lt;/strong&gt;&lt;br /&gt;
-輸出前&lt;code&gt;m&lt;/code&gt;筆結果(降冪排序)&lt;/p&gt;
+依刪除後的連通分量數由大到小排序，分量數相同時依頂點編號由小到大排序。輸出前&lt;code&gt;m&lt;/code&gt;名，每行先印頂點編號，空一格再印分量數。每組輸出後空一行。&lt;/p&gt;
 &lt;h1 id=&#34;解題方法&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#解題方法&#34;&gt;#&lt;/a&gt; 解題方法&lt;/h1&gt;
 &lt;p&gt;先建圖，建雙向邊&lt;br /&gt;
 之後跑&lt;code&gt;dfs&lt;/code&gt;，紀錄每個點的&lt;code&gt;dfn值&lt;/code&gt;及&lt;code&gt;low值&lt;/code&gt;&lt;br /&gt;
-以割點的定義紀錄每個點被多少個點視為割點&lt;br /&gt;
+每個 DFS 子樹若無法繞過父節點連到更上層，刪掉父節點後就會獨立成一個分量。根節點沒有上層，要另外處理。&lt;br /&gt;
 最後排序後輸出&lt;/p&gt;
 &lt;h1 id=&#34;參考程式碼&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#參考程式碼&#34;&gt;#&lt;/a&gt; 參考程式碼&lt;/h1&gt;
 &lt;pre class=&#34;shiki shiki-themes vitesse-light vitesse-dark&#34; style=&#34;background-color:#ffffff;--shiki-dark-bg:#121212;color:#393a34;--shiki-dark:#dbd7caee&#34; tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-cpp&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span style=&#34;color:#999999;--shiki-dark:#666666&#34;&gt;#&lt;/span&gt;&lt;span style=&#34;color:#1E754F;--shiki-dark:#4D9375&#34;&gt;include&lt;/span&gt;&lt;span style=&#34;color:#B5695977;--shiki-dark:#C98A7D77&#34;&gt; &amp;#x3C;&lt;/span&gt;&lt;span style=&#34;color:#B56959;--shiki-dark:#C98A7D&#34;&gt;iostream&lt;/span&gt;&lt;span style=&#34;color:#B5695977;--shiki-dark:#C98A7D77&#34;&gt;&gt;&lt;/span&gt;&lt;/span&gt;

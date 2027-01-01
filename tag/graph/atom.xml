@@ -2037,7 +2037,7 @@
 可以先從&lt;code&gt;e2&lt;/code&gt;跳到&lt;code&gt;g3&lt;/code&gt;，再從&lt;code&gt;g3&lt;/code&gt;跳回&lt;code&gt;e4&lt;/code&gt;，這樣剛好兩步&lt;/p&gt;
 &lt;p&gt;那&lt;code&gt;a1&lt;/code&gt;到&lt;code&gt;b2&lt;/code&gt;看起來更近怎麼要四步呢&lt;br /&gt;
 從&lt;code&gt;a1&lt;/code&gt;第一步只能走到&lt;code&gt;b3&lt;/code&gt;或&lt;code&gt;c2&lt;/code&gt;，這兩格都不能直接走到&lt;code&gt;b2&lt;/code&gt;&lt;br /&gt;
-而且騎士每跳一次都會換顏色，&lt;code&gt;a1&lt;/code&gt;跟&lt;code&gt;b2&lt;/code&gt;同色，所以三步也不行，走&lt;code&gt;a1、b3、d4、c2、b2&lt;/code&gt;就可以了&lt;/p&gt;
+而且騎士每跳一次都會換顏色，&lt;code&gt;a1&lt;/code&gt;跟&lt;code&gt;b2&lt;/code&gt;同色，所以三步也不行，走&lt;code&gt;a1 → b3 → d2 → c4 → b2&lt;/code&gt;就可以了&lt;/p&gt;
 &lt;p&gt;這題直接用&lt;code&gt;BFS&lt;/code&gt;，把走法分成橫的走一格直的走兩格，跟橫的走兩格直的走一格&lt;br /&gt;
 每個方向又可以加或減，總共八種，先用&lt;code&gt;dx、dy&lt;/code&gt;存起來就不用寫八個&lt;code&gt;if&lt;/code&gt;了&lt;/p&gt;
 &lt;p&gt;把字母減掉&lt;code&gt;a&lt;/code&gt;，數字減掉&lt;code&gt;1&lt;/code&gt;，兩個座標就都從&lt;code&gt;0&lt;/code&gt;開始了，這邊用&lt;code&gt;x × 8 + y&lt;/code&gt;把它們換成一個編號&lt;br /&gt;

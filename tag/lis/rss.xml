@@ -829,10 +829,10 @@
 (若有多組元素的長度一樣，以最後出現的為準)&lt;/p&gt;
 &lt;h1 id=&#34;解題方法&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#解題方法&#34;&gt;#&lt;/a&gt; 解題方法&lt;/h1&gt;
 &lt;p&gt;將資料存取後，利用貪婪演算法找出嚴格遞增子序列的長度&lt;br /&gt;
-紀錄每次選取的位置&lt;br /&gt;
+還原答案時從後往前找，先選出能結尾的最後一個元素，再依序找長度少一的元素，最後反過來輸出。&lt;br /&gt;
 &lt;code&gt;vector V&lt;/code&gt;儲存輸入的整數&lt;br /&gt;
-&lt;code&gt;vector S&lt;/code&gt;儲存現在的嚴格遞增子序列&lt;br /&gt;
-&lt;code&gt;vector dp&lt;/code&gt;儲存元素的位置&lt;/p&gt;
+陣列&lt;code&gt;vector S&lt;/code&gt;存的是各種長度的嚴格遞增子序列所能達到的最小尾值。例如依序讀入 2、3、1 後，S 是 1、3，實際的最長子序列卻是 2、3。&lt;br /&gt;
+陣列&lt;code&gt;vector dp&lt;/code&gt;的第 i 項記錄以第 i 個元素結尾的最長嚴格遞增子序列長度。&lt;/p&gt;
 &lt;div class=&#34;note info&#34;&gt;
 &lt;p&gt;若使用動態規劃，時間複雜度會為&lt;code&gt;O(N^2)&lt;/code&gt;，會超時&lt;br /&gt;
 所以改用貪婪演算法，將時間複雜度降至&lt;code&gt;N * log(N)&lt;/code&gt;&lt;/p&gt;
