@@ -80,7 +80,7 @@
     return bare&&{id:bare[1]||/^0\d{4}$/.test(bare[2])?String(Number(bare[2])):bare[2]}
   }
   const {name:archiveName,datePattern,monthPattern,position:examPosition,
-    languagePart,intent,parse:archiveQuery,format}=window.PH_ARCHIVE_QUERY
+    languagePart,intent,parse:archiveQuery,terms:archiveTerms,format}=window.PH_ARCHIVE_QUERY
   function codeQuery(term){
     const lang=languagePart(term)
     if(!lang)return null
@@ -105,21 +105,24 @@
     if(!/a\s*=\s*b/i.test(term))return null
     const choice=guideLanguages.find(([,pattern])=>pattern.test(term))
     if(choice)term=term.replace(choice[1],' ').trim()
-      .replace(/^(?:攻略|guide|walkthrough|gu[ií]a de)\s*/i,'').trim()
+    term=term.replace(/^(?:攻略法?|공략|guide|walkthrough|gu[ií]a(?: de)?)\s*/i,'').trim()
     const name=term.match(/^(?:steam\s+)?a\s*=\s*b(.*)$/i)
     if(!name)return null
-    const rest=name[1].trim().replace(/^(?:攻略法?|解答|解法|題解|题解|解説|線上攻略|线上攻略|공략|풀이|gu[ií]a|soluci[oó]n|guide|walkthrough|solutions?|game|steam)\s*/i,'')
+    const rest=name[1].trim().replace(/^:\s*/,'')
+      .replace(/^(?:攻略法?|解答|解法|題解|题解|解説|線上攻略|线上攻略|공략|풀이|gu[ií]a|soluci[oó]n|guide|walkthrough|solutions?|game|steam)\s*:?\s*/i,'')
+      .replace(/^\((.+)\)$/,'$1').trim()
       .replace(/十[一二三四五六七八九]?|[一二三四五六七八九]/g,n=>{
         const units=n.replace('十','')
         return (n.startsWith('十')?10:0)+(units?'〇一二三四五六七八九'.indexOf(units):0)
       })
     if(!rest)return {level:null,language:choice?.[0]}
     const level=rest.match(/^(?:(?:level|stage|chapter|nivel|puzzle|關卡|关卡|第|ステージ|レベル|레벨|스테이지)\s*)?#?(\d{1,2})\s*(?:[-–—−./_]|[章關关]\s*第?|level)\s*(\d{1,2})(?!\d|[.\/-]\d)/i)
-    return level&&{level:Number(level[1])+'-'+Number(level[2]),language:choice?.[0]}
+    if(level)return {level:Number(level[1])+'-'+Number(level[2]),language:choice?.[0]}
+    return {heading:rest,language:choice?.[0]}
   }
   const cppIntro=/^(?:c\+\+\s*(?:教學|教学|入門|入门|輸入與?輸出|输入与?输出|(?:の)?入出力|入門編|입출력|입문|tutorials?|for beginners|input and output|cin cout)|(?:tutorial de|introducción a|entrada y salida en)\s+c\+\+)$/i
   const twoSum=/^(?:(?:lc|leetcode|力扣)\s*)?[兩两][數数]之和$/i
-  const {gameQuery,spoilerFree,gameCategory}=window.PH_I18N
+  const {gameQuery,spoilerFree,gameCategory,gameIntent}=window.PH_I18N
   const resultLabels={
     zh:['遊玩紀錄','遊玩心得','分類'],'zh-cn':['游玩记录','游玩心得','分类'],
     en:['Play log','Review','Category'],ja:['プレイ記録','感想','カテゴリー'],
@@ -152,7 +155,7 @@
     if(/^guía de a=b$/i.test(normalized))return 'A = B Steam'
     // Bare A=B otherwise matches hundreds of unrelated code snippets.
     const guide=guideQuery(normalized)
-    if(guide?.language)return normalized
+    if(guide?.language||guide?.heading)return normalized
     if(guide)return guide.level?'A=B '+guide.level:'A = B Steam'
     const request=normalized.replace(intent,'').trimEnd()
       .replace(/^第\s*(\d{3,5})\s*[題题問]/,'#$1 ')
@@ -166,9 +169,8 @@
     // Pagefind would otherwise insert spaces into Chinese and Japanese text.
     if(archiveRequest(normalized))return normalized
     if(codeQuery(request))return request
-    if(gameCategory.test(normalized))return normalized
+    if(gameIntent(normalized))return normalized
     if(/(?:情感|推理|恐怖|機制|机制)本排名/i.test(normalized))return 'LARP'
-    if(spoilerFree.test(normalized))return normalized
     // Trailing intent words can otherwise restrict an exact title to a
     // translation containing that word (e.g. 解法 in Japanese headings).
     const problem=problemQuery(request)||problemQuery(normalized)
@@ -207,9 +209,10 @@
     if(!dict)methods=null
     return dict||{}
   }
+  const methodKey=word=>word==='BIT'?'fenwick':word.toLowerCase().replace(/[\s_./–—’'-]+/g,'')
   async function lookup(term){
     const word=term.trim().normalize('NFKC')
-    const key=word==='BIT'?'fenwick':word.toLowerCase().replace(/[\s_./–—’'-]+/g,'')
+    const key=methodKey(word)
     if(!key||key.length>200)return {}
     const dict=await dictionary()
     const title=word.toLowerCase().replace(/\s+/g,' ')
@@ -296,6 +299,15 @@
     if(other.test(input)&&/^#?\d{3,5}$/.test(method))return input
     const known=await lookup(method)
     if(known.methods?.length||known.titles?.length||/\b\d{3,5}\b/.test(input))return input
+    // A copied label starts with a translated category, sometimes several
+    // words long. A combination of techniques need not be a dictionary key.
+    // Send the entire filter through so the widget can intersect all terms.
+    const parts=archiveTerms(method)
+    if(parts.length>1){
+      const keys=await dictionary()
+      const knownMethod=word=>Array.isArray(keys[methodKey(word)])
+      if(parts.some(knownMethod)||knownMethod(method.split('·')[0].trim()))return input
+    }
     // A partial title must occur in a CPE problem. The existing method lists
     // contain the archive IDs, while $titles also includes non-CPE articles.
     const words=text.toLowerCase().split(/\s+/).filter(Boolean)
@@ -344,7 +356,15 @@
     const topic=topicFor(term)
     if(!topic){
       const guide=guideQuery(term)
-      if(guide?.language){
+      if(guide?.heading){
+        // A third numeric component cannot name a level. A full-text fallback
+        // would match arbitrary numbers in unrelated programming articles.
+        if(/^#?\d+\s*[-–—−./_]\s*\d+\s*[-–—−./_]\s*\d/.test(guide.heading))return []
+        const chosen=language||guide.language
+        const hit=await findLevel(index,null,chosen,guide.heading)
+        if(hit.length)return hit
+        if(guide.language)return []
+      }else if(guide?.language){
         const chosen=language||guide.language
         if(guide.level)return findLevel(index,guide.level,chosen)
         return await shortcut(index,chosen,'A = B Steam',window.PH_I18N.zhGuide)||[]
@@ -372,14 +392,6 @@
   async function articleResults(index,term,language){
     const level=guideQuery(term)?.level
     if(level)return findLevel(index,level,language)
-    const namedLevel=term.match(/^a\s*=\s*b\s+(.+)$/i)
-    if(namedLevel&&term!=='A = B Steam'){
-      // A third numeric component cannot name a level. A full-text fallback
-      // would match arbitrary numbers in unrelated programming articles.
-      if(/^#?\d+\s*[-–—−./_]\s*\d+\s*[-–—−./_]\s*\d/.test(namedLevel[1]))return []
-      const hit=await findLevel(index,null,language,namedLevel[1])
-      if(hit.length)return hit
-    }
     // A heading copied without the game name must match the entire title.
     const chapter=term.match(/^(\d{1,2}-\d{1,2})\s+\S/)
     if(chapter){

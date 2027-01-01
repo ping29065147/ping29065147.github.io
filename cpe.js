@@ -1702,7 +1702,7 @@
     // Compact title matching would find DSU inside "Odd Sum" and LIS in
     // "List". Match algorithm abbreviations as words. Lowercase "bit" still
     // searches for bit operations, while uppercase BIT names a Fenwick tree.
-    const terms=text.split(/\s+/).map(word=>({
+    const terms=window.PH_ARCHIVE_QUERY.terms(text).map(word=>({
       value:word==='BIT'?'fenwick':norm(word),
       abbreviation:word==='BIT'||/^(DP|BFS|DFS|LIS|LCS|MST|DSU|PQ|APSP|MITM|GCD|LCM|EGCD|KMP|RLE)$/i.test(word)
     }))
@@ -1738,7 +1738,7 @@
       matches=matches.filter(r=>!seen.has(r.id)&&seen.add(r.id))
     }
     const count=Math.ceil(matches.length/limit)
-    const parsed=[date,number&&position(number),exact&&'UVa '+exact,qualifier,
+    const parsed=[date,number&&position(number),exact&&'UVa '+exact,exact?qualifier:(date||number)&&text,
       window.PH_ARCHIVE_QUERY.format[panel]].filter(Boolean).join(' · ')
     $('#cp-search-help').textContent=parsed?ui('已選 ')+parsed:
       ui('輸入 #100 可只看 UVa 100。')+' '+ui('搜尋範例')+' '+dates[0]+' Q1 Python'
@@ -1760,18 +1760,20 @@
         const remove=make('button',ui('移除題號'),'cp-site-search')
         remove.type='button'
         remove.onclick=()=>{
-          query.value=[date,'Q'+number,window.PH_ARCHIVE_QUERY.format[panel]].filter(Boolean).join(' ')
+          query.value=[date,'Q'+number,qualifier,window.PH_ARCHIVE_QUERY.format[panel]].filter(Boolean).join(' ')
           refresh()
           query.focus()
         }
         empty.append(remove)
-      }else if(qualifier&&!unsupported&&records.some(r=>r.id===exact)){
-        empty.textContent='UVa '+exact+' — '+ui('此題未符合其餘搜尋條件。')
+      }else if(!unsupported&&(qualifier&&records.some(r=>r.id===exact)||
+          !exact&&text&&number&&records.some(r=>r.date===date&&r.number===number))){
+        const target=exact?'UVa '+exact:date+' · '+position(number)
+        empty.textContent=target+' — '+ui('此題未符合其餘搜尋條件。')
         const only=make('button',ui('只看這一題'),'cp-site-search')
         only.type='button'
         only.onclick=()=>{
           clear()
-          query.value=['UVa '+exact,window.PH_ARCHIVE_QUERY.format[panel]].filter(Boolean).join(' ')
+          query.value=[exact?'UVa '+exact:date+' Q'+number,window.PH_ARCHIVE_QUERY.format[panel]].filter(Boolean).join(' ')
           refresh()
           query.focus()
         }

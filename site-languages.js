@@ -18,15 +18,24 @@
   const spoilerFree=new RegExp('^'+spoilerWords.source+'|'+spoilerWords.source+'$','i')
   const categoryWords=/(?:劇本殺|剧本杀|谋杀之谜|謀殺之謎|\blarp\b|murder mystery games?|マーダーミステリー|머더\s*미스터리|(?:juegos de )?rol en vivo)/i
   const gameCategory=new RegExp('^'+categoryWords.source+'|'+categoryWords.source+'$','i')
+  const reviewWords=/(?:遊玩心得|游玩心得|心得|評價|评价|評分|评分|推薦|推荐|\b(?:reviews?|ratings?|recommendations?)\b|感想|評価|レビュー|おすすめ|후기|평가|추천|reseñas?|valoraci[oó]n(?:es)?|recomendaci[oó]n(?:es)?)/
+  const qualifier='(?:'+[categoryWords,spoilerWords,reviewWords].map(r=>r.source).join('|')+')'
+  const front=new RegExp('^'+qualifier,'i'),back=new RegExp(qualifier+'$','i')
+  const gameIntent=term=>front.test(term)||back.test(term)
   function gameQuery(raw,titles){
     const clean=s=>s.normalize('NFKC').toLowerCase().replace(/[《》\s:·・]/g,'')
     const term=raw.normalize('NFKC').trim().replace(/\s+/g,' ')
     if(!term)return null
-    // Try the literal public title first, then peel either or both qualifiers
-    // from the edges. Never treat a character name or review as a title.
+    // Prefer literal public titles, then drop up to three edge qualifiers in
+    // either order. Never treat a character name or review text as a title.
     const variants=new Set([term])
-    for(const label of [gameCategory,spoilerFree,gameCategory]){
-      for(const value of [...variants])variants.add(value.replace(label,'').trim())
+    for(let i=0;i<3;i++){
+      const size=variants.size
+      for(const value of [...variants]){
+        variants.add(value.replace(front,'').trim())
+        variants.add(value.replace(back,'').trim())
+      }
+      if(variants.size===size)break
     }
     for(const value of variants){
       const word=clean(value)
@@ -41,7 +50,7 @@
     }
     return null
   }
-  return {locales,original,localize,zhGuide,enGuide,spoilerFree,gameCategory,gameQuery}
+  return {locales,original,localize,zhGuide,enGuide,spoilerFree,gameCategory,gameIntent,gameQuery}
 })([{"key":"zh","lang":"zh-TW","href":"zh-Hant","prefix":"","label":"繁體中文","short":"繁中","og":"zh_TW"},{"key":"zh-cn","lang":"zh-CN","href":"zh-Hans","prefix":"/zh-cn","label":"简体中文","short":"简中","og":"zh_CN"},{"key":"en","lang":"en","href":"en","prefix":"/en","label":"English","short":"EN","og":"en_US","target":"英语"},{"key":"ja","lang":"ja","href":"ja","prefix":"/ja","label":"日本語","short":"日本語","og":"ja_JP","target":"日语"},{"key":"ko","lang":"ko","href":"ko","prefix":"/ko","label":"한국어","short":"한국어","og":"ko_KR","target":"韩语"},{"key":"es","lang":"es","href":"es","prefix":"/es","label":"Español","short":"ES","og":"es_ES","target":"西班牙语"}],{"赤紅之瞳":"赤红之瞳","女廁":"女厕","來解決一切的名偵探也死了":"来解决一切的名侦探也死了","繡花鞋":"绣花鞋","告別詩":"告别诗","我的朋友是一具會說話的屍體":"我的朋友是一具会说话的尸体","關於Y的奇蹟":"关于Y的奇迹","殯儀館":"殡仪馆","迪賽普":"迪赛普","鈴蘭女校2:富江花子":"铃兰女校2:富江花子","來電":"来电","不靠譜魔法指南":"不靠谱魔法指南","賣快樂的人":"卖快乐的人","還願":"还愿","因火成煙":"因火成烟","流氓敘事":"流氓叙事","病嬌男孩的精分日記":"病娇男孩的精分日记","病嬌男孩的戀愛日記":"病娇男孩的恋爱日记","推理作家的謀殺藝術":"推理作家的谋杀艺术","無盡夏的謊言":"无尽夏的谎言","廢墟中的偵探少女":"废墟中的侦探少女","沉默少女的溫柔暴動":"沉默少女的温柔暴动","沒頭腦東西不傷心":"没头脑东西不伤心","千佛夢":"千佛梦","顛倒生死的推理論戰":"颠倒生死的推理论战","布杜拉島":"布杜拉岛","花與挽歌":"花与挽歌","鐘鳴島的幽靈":"钟鸣岛的幽灵","時間演奏者的終章":"时间演奏者的终章","檔案。玻璃屋":"档案。玻璃屋","鈴蘭女校":"铃兰女校","貓島謀殺循環":"猫岛谋杀循环","羅拉西里的巫女":"罗拉西里的巫女","犬山謀殺循環":"犬山谋杀循环","馬丁內斯死在驚奇館":"马丁内斯死在惊奇馆","兇手是瑪莉":"凶手是玛莉","丁達爾克的神奇夜":"丁达尔克的神奇夜","月光酒館":"月光酒馆","不良少女與獨眼Kitty貓":"不良少女与独眼Kitty猫","天黑之後吃掉人魚":"天黑之后吃掉人鱼","詭計暫無":"诡计暂无","季風吹過橘色的海":"季风吹过橘色的海","安美納斯DE死亡推想o":"安美纳斯DE死亡推想o","戲鬼":"戏鬼","燈影裡的烏有鄉":"灯影里的乌有乡","病嬌3:近乎正常的我們":"病娇3:近乎正常的我们","傘靈:深夜酒館":"伞灵:深夜酒馆","深山中的悲鳴夜":"深山中的悲鸣夜","客西馬尼園的禱告":"客西马尼园的祷告","醫學院詭談2":"医学院诡谈2","北緯52度":"北纬52度","櫻，再會霜汐子":"樱，再会霜汐子","九州四海入鏡來":"九州四海入镜来","立方館":"立方馆","萬仞青山聽水寒":"万仞青山听水寒","風林火山":"风林火山","幻方館":"幻方馆","崇山樂園1":"崇山乐园1","逃出迷霧鎮":"逃出迷雾镇","蒼岐":"苍岐","同歸於盡":"同归于尽","戀路十六夜":"恋路十六夜","雀色蟬時雨":"雀色蝉时雨","崇山樂園2:小丑回魂":"崇山乐园2:小丑回魂","詭計甜美的死去":"诡计甜美的死去","大話西遊之一生所愛":"大话西游之一生所爱","幽靈小船":"幽灵小船","作者不詳":"作者不详","調音師:深淵下的泛音":"调音师:深渊下的泛音","白衣傾城":"白衣倾城","直刺天空的長矛":"直刺天空的长矛","山崗上的長風":"山岗上的长风","密室情侶生存指南":"密室情侣生存指南","河西家萬里":"河西家万里","請將我深埋":"请将我深埋","終焉之時的崩壞與獻祭":"终焉之时的崩坏与献祭","紅豆":"红豆","極夜":"极夜","1/2世界推理法則":"1/2世界推理法则","洗劫倫敦所有的玫瑰":"洗劫伦敦所有的玫瑰","散場2:遺憾也值得":"散场2:遗憾也值得","幾千春":"几千春","青山雲海":"青山云海","臣心好亂":"臣心好乱","星光電台":"星光电台","黑貓3:他從東方來":"黑猫3:他从东方来","二流貨色":"二流货色","廣島之戀":"广岛之恋","蒼岐2:青川":"苍岐2:青川","獨家古惑仔":"独家古惑仔","南牆":"南墙","迷失東京":"迷失东京","途經北海道":"途经北海道","粉燈":"粉灯","有花無實":"有花无实","當殺意漸起之時":"当杀意渐起之时","觀山海:雙生":"观山海:双生","山楂林終:紅梅花下":"山楂林终:红梅花下","溫床":"温床","偉大的一生":"伟大的一生","二十四橋明月夜":"二十四桥明月夜","閻羅夫人":"阎罗夫人","極晝之下":"极昼之下","豐饒合唱團":"丰饶合唱团","洗劫羅馬所有的情書":"洗劫罗马所有的情书","童話":"童话","雨疏風驟 海棠依舊":"雨疏风骤 海棠依旧","滄溟吟":"沧溟吟","孫策":"孙策","舊賦":"旧赋","惡之華":"恶之华","雨霖鈴":"雨霖铃","再見黎明":"再见黎明","兵臨城下(邪惡蛋版)":"兵临城下(邪恶蛋版)","此時彼刻之人":"此时彼刻之人","獵人筆記:雪夜":"猎人笔记:雪夜","女優浮世簿":"女优浮世簿","我夢見你也夢見我":"我梦见你也梦见我","九不思議街2雪境迷航":"九不思议街2雪境迷航","殺死巫師":"杀死巫师","那被遺忘的名字":"那被遗忘的名字","鹿川島的黑髮少女":"鹿川岛的黑发少女","梧桐:相見歡":"梧桐:相见欢","歸桑梓":"归桑梓","金針銀線":"金针银线","一夫一妻環島異聞":"一夫一妻环岛异闻","風煙倦":"风烟倦","竊雲台":"窃云台","諜影:南京風沙":"谍影:南京风沙","聊齋異世錄":"聊斋异世录","未有來時":"未有来时","諜影:重慶迷霧":"谍影:重庆迷雾","誠如惡魔低語":"诚如恶魔低语","罪示錄.夙":"罪示录.夙","風禾盡起":"风禾尽起","秦風頌":"秦风颂","元氣少女從天而降":"元气少女从天而降","罪示錄.妄":"罪示录.妄","魔王城詭計法則":"魔王城诡计法则","初戀の未解決事件":"初恋の未解决事件","六角館の謀殺鑒賞":"六角馆の谋杀鉴赏","梁間小話":"梁间小话","那時的我們":"那时的我们","諜影:申城風暴":"谍影:申城风暴","旋轉謀殺樂園":"旋转谋杀乐园","斑馬還沒睡":"斑马还没睡","女俠請留步":"女侠请留步","燃燒":"燃烧","朝露辭":"朝露辞","滄溟吟2:混沌":"沧溟吟2:混沌","請君入甕":"请君入瓮","東君書院":"东君书院","紅顏易老":"红颜易老","未逢春時":"未逢春时","二流貨色II:青花":"二流货色II:青花","鈴蘭女校3夏日再現":"铃兰女校3夏日再现","盛大登場":"盛大登场","她未能歌頌的明日":"她未能歌颂的明日","流氓敘事(二刷版)":"流氓叙事(二刷版)","諾登斯讚歌":"诺登斯赞歌","終極本源":"终极本源","碌碌無為的我與等候千年的神":"碌碌无为的我与等候千年的神","無圖區":"无图区","未有來時III:殺意循環":"未有来时III:杀意循环","無相人考古奇案":"无相人考古奇案","天驕":"天骄","玉藻前終焉之時":"玉藻前终焉之时"});api.current=api.locales.find(l=>l.lang===document.documentElement.lang)||api.locales[0];window.PH_ARCHIVE_QUERY=(function archiveQueries(){
   const name=/(?:^|\s)cpe(?![a-z])/i
   const datePattern=/\b(\d{4})(?:\s*[年./–—-]\s*|\s+)(\d{1,2})(?:\s*[月./–—-]\s*|\s+)(\d{1,2})(?!\d)(?:\s*日)?/
@@ -50,6 +59,9 @@
   const intent=/(?:題解|题解|解題|解题|解答|解法|解説|풀이|\bsolutions?|\bsoluci[oó]n|\bsoluciones)$/i
   const intro=/^(?:歷屆試題|歷屆考題|历届试题|历届考题|历年试题|考古題|考古题|題庫|题库|archive|past papers|past exams|過去問|기출문제|exámenes anteriores)(?=\s|$)/i
   const format={python:'Python',cpp:'C++',java:'Java',c:'C'}
+  // The localized badges separate techniques with a middle dot. Some English
+  // labels use commas. Keep +, / and version numbers in the individual tokens.
+  const terms=text=>text.split(/[\s·・,、]+/).filter(Boolean)
   function languagePart(term,expectPosition=false){
     const lang=term.match(/(?:^|[\s./:–—-]|\(\s*)(c\+\+(?:11|14|17|20|23)?|cpp|c(?:語言|语言|言語)?|java|python(?:\s*3)?|py3?|파이썬)(?=$|[\s)]|[解題题程范範풀이版の])/i)
     if(!lang)return null
@@ -67,6 +79,7 @@
   function parse(value,repeatLabels=[]){
     const raw=value.normalize('NFKC').trim()
     const input=raw.replace(name,' ').trim().replace(intro,'').trim().replace(intent,'').trimEnd()
+      .replace(/(^|\s)((?:uva\s*)?#?\d{3,6})(?=(?:c\+\+(?:11|14|17|20|23)?|cpp|c|java|python3?|py3?|파이썬)(?:\s|$))/i,'$1$2 ')
     let text=input,date='',number=0,panel=''
     const when=text.match(datePattern)||text.match(monthPattern)
     if(when){
@@ -96,11 +109,14 @@
       panel=code.panel
       text=code.text
     }
-    // Leave a leading digit in titles such as "2 the 9s". A bare
-    // position is unambiguous only in a specific exam.
-    if(date.length===10&&!number&&/^#?[1-7]$/.test(text)){
-      number=Number(text.at(-1))
-      text=''
+    // A full exam date makes a leading single digit a position even with
+    // more filters. Do not consume a numeric title or part of a fraction.
+    if(date.length===10&&!number&&!/^2\s+the\s+9s\b/i.test(text)){
+      const slot=text.match(/^#?([1-7])(?:\s+|$)/)
+      if(slot){
+        number=Number(slot[1])
+        text=text.slice(slot[0].length)
+      }
     }
     const id=text.match(/^(?:uva(?:\s*[-–—])?(?:\s*#)?|#)\s*(\d+)$/i)?.[1]
     const numeric=/^\d{3,5}$/.test(text)&&!/^20\d\d$/.test(text)
@@ -116,5 +132,5 @@
     const exact=id?id.replace(/^0+(?=\d)/,''):numeric&&(date||number||name.test(raw))?String(Number(text)):''
     return {input,date,number,panel,text,exact}
   }
-  return {name,datePattern,monthPattern,position,intent,format,languagePart,parse}
+  return {name,datePattern,monthPattern,position,intent,format,languagePart,terms,parse}
 })();window.PH_I18N=api})();

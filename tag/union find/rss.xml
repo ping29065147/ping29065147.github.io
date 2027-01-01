@@ -5,7 +5,7 @@
     <link>https://www.pinghenotes.com</link>
     <description>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</description>
     <language>zh-TW</language>
-    <lastBuildDate>Fri, 01 Jan 2027 04:22:02 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 11:36:25 GMT</lastBuildDate>
     <atom:link href="https://www.pinghenotes.com/tag/union%20find/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>UVa 1208 - Oreon</title>
@@ -985,8 +985,8 @@ for _ in range(next(data)):
       <category>Python 3</category>
       <category>UVa</category>
       <category>CPE</category>
-      <category>sort</category>
       <category>geometry</category>
+      <category>sort</category>
       <category>union find</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-12882-City-Park/</guid>
       <pubDate>Wed, 23 Dec 2026 15:18:02 GMT</pubDate>
@@ -1590,7 +1590,7 @@ for n in data:
 (整條路每一公尺有一個路燈)</p>
 <hr>
 <p><strong>INPUT:</strong><br>
-每筆測資第一行有兩個整數<code>m</code>和<code>n</code></p>
+每筆測資的第一行有兩個整數 <code>m</code> 和 <code>n</code>。只有兩者皆為零時才結束輸入。若只有一個路口且沒有道路，仍須輸出 0 並繼續讀取下一筆。</p>
 <ol>
 <li><code>m</code>代表路口的數量</li>
 <li><code>n</code>代表道路的數量</li>
@@ -1599,11 +1599,11 @@ for n in data:
 代表<code>x</code>與<code>y</code>路口間有一條長<code>z</code>的路</p>
 <hr>
 <p><strong>OUTPUT:</strong><br>
-輸出最多能減少多少cost的路燈</p>
+每筆測資輸出一行，表示最多能省下多少照明費用。</p>
 <h2> 解題方法</h2>
-<p>先將所有路口的編號及cost存入<code>edge</code><br>
-接著以<code>kruskcal</code>演算法，先對距離進行<code>sort</code>，再用<code>union_find</code>演算法判斷是否可連通<br>
-以總cost，每次減掉最短路徑的cost，即為答案</p>
+<p>把每條道路的兩個端點和長度存入 <code>edge</code>，並加總所有道路的長度。<br>
+用 Kruskal 演算法找最小生成樹。按道路長度由小到大排序，用並查集判斷兩端是否已連通。只有兩端屬於不同連通分量時，才選這條道路並合併兩個分量。<br>
+每公尺的照明費用是 1，因此最多能省下的費用等於所有道路的總長度減去最小生成樹的總長度。</p>
 <h2> 參考程式碼</h2>
 <pre><code>#include &lt;iostream&gt;
 #include &lt;vector&gt;
@@ -1638,7 +1638,7 @@ bool union_find(int r1, int r2)
 	return true;
 }
 
-int kruskcal(int m)
+int kruskal(int m)
 {
 	sort(edge.begin(), edge.end(), cmp);
 
@@ -1666,7 +1666,7 @@ int main()
 	cout.tie(nullptr);
 
 	int m, n;
-	while (cin &gt;&gt; m &gt;&gt; n, m &amp;&amp; n)
+	while ((cin &gt;&gt; m &gt;&gt; n) &amp;&amp; (m || n))
 	{
 		// init
 		edge.clear();
@@ -1684,8 +1684,8 @@ int main()
 			edge.push_back({ x, y, z });
 		}
 
-		// kruskcal algorithm
-		cout &lt;&lt; kruskcal(m) &lt;&lt; "\n";
+		// Kruskal's algorithm
+		cout &lt;&lt; kruskal(m) &lt;&lt; "\n";
 	}
 
 	return 0;

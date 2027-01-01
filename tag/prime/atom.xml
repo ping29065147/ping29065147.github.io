@@ -930,8 +930,8 @@ for line in sys.stdin:
     <category term="UVa"/>
     <category term="math"/>
     <category term="CPE"/>
-    <category term="prime"/>
     <category term="string"/>
+    <category term="prime"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/5/516.pdf">UVa 516 - Prime Land</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/516.pdf">CPE 2014/05/27 第四題</a></p>

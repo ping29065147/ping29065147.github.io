@@ -43,11 +43,42 @@ html:not([lang="zh-TW"]) .ph-jump a{overflow-wrap:anywhere}
   .ph-language summary span:first-of-type{display:none}
   .ph-language .ph-short{display:inline}
   #nav .menu .item.title{font-size:.95rem;padding-inline:.1rem;white-space:nowrap}
-  #nav .right .item{padding-inline:.45rem}
+  #nav .right .ph-search-item{padding:0}
   html:not([lang="zh-TW"]) .ph-topics a{font-size:.82rem;gap:.38rem}
   html:not([lang="zh-TW"]) .ph-heading h2.divider{font-size:1.12rem}
 }
+/* Keep all five actions accessible when the reader increases the default font.
+   Reserve the controls' tap areas before measuring the space for the brand. */
+#nav .inner{max-width:100%}
+@media(max-width:991px){
+  #nav .inner{width:calc(100% - 10px)}
+  #nav .toggle .lines{box-sizing:border-box;width:48px;height:48px;padding:0 12px;line-height:0}
+  #nav .theme button.ic,#nav .right button.search{
+    display:flex;align-items:center;justify-content:center;box-sizing:border-box;
+    width:clamp(44px,2.6rem,48px);height:clamp(44px,2.75rem,52px);padding:0;
+  }
+  #nav .menu{container-type:inline-size;align-self:center;padding:0}
+  #nav .menu .item.title{padding:0;white-space:nowrap}
+  #nav .menu .title a{display:block;line-height:44px;overflow:hidden;text-overflow:ellipsis}
+  #nav .menu .title a:focus-visible{outline:2px solid currentColor;outline-offset:-2px}
+  @container (max-width:6.5em){
+    #nav .menu .title a{position:relative;text-indent:110%;text-overflow:clip}
+    #nav .menu .title a::before{
+      content:"";position:absolute;inset:0;margin:auto;width:1em;height:1em;min-width:20px;min-height:20px;
+      background:currentColor;clip-path:polygon(0 45%,50% 3%,100% 45%,88% 45%,88% 95%,61% 95%,61% 61%,39% 61%,39% 95%,12% 95%,12% 45%);
+    }
+  }
+  #nav .ph-choices{box-sizing:border-box;max-width:calc(100vw - 125px);padding:5px}
+  #nav .ph-language a{white-space:normal;overflow-wrap:anywhere;padding:.35rem 8px}
+}
 @media(max-width:370px){
-  #nav .toggle .lines{padding-inline:.88rem}
   .ph-language svg{width:16px}
+  .ph-language summary{gap:4px;padding-inline:4px}
+}
+@media(max-width:15em){
+  .ph-language summary svg{display:none}
+}
+@media(max-width:18em){
+  .ph-topics{grid-template-columns:minmax(0,1fr)}
+  .ph-topics a{overflow-wrap:anywhere}
 }

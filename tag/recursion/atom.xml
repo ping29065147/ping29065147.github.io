@@ -972,8 +972,8 @@ for W in data:
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="sort"/>
     <category term="DFS"/>
+    <category term="sort"/>
     <category term="bitwise"/>
     <category term="recursion"/>
     <content type="html">

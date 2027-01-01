@@ -16,9 +16,9 @@
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
+    <category term="string"/>
     <category term="graph"/>
     <category term="BFS"/>
-    <category term="string"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/113/11336.pdf">UVa 11336 - DRM</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/11336.pdf">CPE 2013/10/01 第六題</a></p>
@@ -646,10 +646,10 @@ if graph:
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="graph"/>
-    <category term="BFS"/>
     <category term="string"/>
     <category term="DFS"/>
+    <category term="graph"/>
+    <category term="BFS"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/7/753.pdf">UVa 753 - A Plug for UNIX</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/753.pdf">CPE 2014/09/23 第七題</a></p>
@@ -1007,8 +1007,8 @@ for case in range(int(next(data))):
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="BFS"/>
     <category term="string"/>
+    <category term="BFS"/>
     <category term="array"/>
     <category term="tree"/>
     <content type="html">
@@ -1904,9 +1904,9 @@ while True:
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
+    <category term="string"/>
     <category term="graph"/>
     <category term="BFS"/>
-    <category term="string"/>
     <category term="greedy"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/17/1714.pdf">UVa 1714 - Keyboarding</a></h2>
@@ -3897,8 +3897,8 @@ for tc in range(1, int(input()) + 1):
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="BFS"/>
     <category term="string"/>
+    <category term="BFS"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/101/10150.pdf">UVa 10150 - Doublets</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/10150.pdf">CPE 2024/12/10 第五題</a></p>
