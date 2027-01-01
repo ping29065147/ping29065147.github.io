@@ -15,8 +15,8 @@
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="prime"/>
     <category term="array"/>
     <category term="binary search"/>
@@ -1162,8 +1162,8 @@ for _ in range(int(input())):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="prime"/>
     <category term="binary search"/>
     <content type="html">
@@ -1811,8 +1811,8 @@ for n in data:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="binary search"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/101/10170.pdf">UVa 10170 - The Hotel with Infinite Rooms</a></h2>

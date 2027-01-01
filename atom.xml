@@ -21,9 +21,9 @@
     <category term="Java" scheme="https://www.pinghenotes.com/tags/Java/"/>
     <category term="Python 3" scheme="https://www.pinghenotes.com/tags/Python-3/"/>
     <category term="UVa" scheme="https://www.pinghenotes.com/tags/UVa/"/>
+    <category term="math" scheme="https://www.pinghenotes.com/tags/math/"/>
     <category term="CPE" scheme="https://www.pinghenotes.com/tags/CPE/"/>
     <category term="DP" scheme="https://www.pinghenotes.com/tags/DP/"/>
-    <category term="math" scheme="https://www.pinghenotes.com/tags/math/"/>
     <category term="array" scheme="https://www.pinghenotes.com/tags/array/"/>
     <category term="big number" scheme="https://www.pinghenotes.com/tags/big-number/"/>
     <content type="html"><![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/105/10579.pdf">UVa 10579 - Fibonacci Numbers</a></h2>
@@ -172,8 +172,8 @@ for line in sys.stdin:
     <category term="UVa" scheme="https://www.pinghenotes.com/tags/UVa/"/>
     <category term="CPE" scheme="https://www.pinghenotes.com/tags/CPE/"/>
     <category term="DP" scheme="https://www.pinghenotes.com/tags/DP/"/>
-    <category term="knapsack" scheme="https://www.pinghenotes.com/tags/knapsack/"/>
     <category term="array" scheme="https://www.pinghenotes.com/tags/array/"/>
+    <category term="knapsack" scheme="https://www.pinghenotes.com/tags/knapsack/"/>
     <content type="html"><![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/1/166.pdf">UVa 166 - Making Change</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/166.pdf">CPE 2012/09/25 第七題</a></p>
 <h2> 題目說明</h2>
@@ -374,9 +374,9 @@ for line in sys.stdin:
     <category term="Java" scheme="https://www.pinghenotes.com/tags/Java/"/>
     <category term="Python 3" scheme="https://www.pinghenotes.com/tags/Python-3/"/>
     <category term="UVa" scheme="https://www.pinghenotes.com/tags/UVa/"/>
+    <category term="math" scheme="https://www.pinghenotes.com/tags/math/"/>
     <category term="CPE" scheme="https://www.pinghenotes.com/tags/CPE/"/>
     <category term="string" scheme="https://www.pinghenotes.com/tags/string/"/>
-    <category term="math" scheme="https://www.pinghenotes.com/tags/math/"/>
     <category term="greedy" scheme="https://www.pinghenotes.com/tags/greedy/"/>
     <content type="html"><![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/107/10700.pdf">UVa 10700 - Camel trading</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/10700.pdf">CPE 2012/05/29 第六題</a></p>
@@ -683,8 +683,8 @@ for line in sys.stdin:
     <category term="Java" scheme="https://www.pinghenotes.com/tags/Java/"/>
     <category term="Python 3" scheme="https://www.pinghenotes.com/tags/Python-3/"/>
     <category term="UVa" scheme="https://www.pinghenotes.com/tags/UVa/"/>
-    <category term="CPE" scheme="https://www.pinghenotes.com/tags/CPE/"/>
     <category term="math" scheme="https://www.pinghenotes.com/tags/math/"/>
+    <category term="CPE" scheme="https://www.pinghenotes.com/tags/CPE/"/>
     <category term="prime" scheme="https://www.pinghenotes.com/tags/prime/"/>
     <category term="enumeration" scheme="https://www.pinghenotes.com/tags/enumeration/"/>
     <content type="html"><![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/100/10042.pdf">UVa 10042 - Smith Numbers</a></h2>
@@ -1063,8 +1063,8 @@ public class Main
     <category term="Java" scheme="https://www.pinghenotes.com/tags/Java/"/>
     <category term="Python 3" scheme="https://www.pinghenotes.com/tags/Python-3/"/>
     <category term="UVa" scheme="https://www.pinghenotes.com/tags/UVa/"/>
-    <category term="CPE" scheme="https://www.pinghenotes.com/tags/CPE/"/>
     <category term="math" scheme="https://www.pinghenotes.com/tags/math/"/>
+    <category term="CPE" scheme="https://www.pinghenotes.com/tags/CPE/"/>
     <category term="geometry" scheme="https://www.pinghenotes.com/tags/geometry/"/>
     <category term="array" scheme="https://www.pinghenotes.com/tags/array/"/>
     <content type="html"><![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/110/11030.pdf">UVa 11030 - Predator II</a></h2>
@@ -1294,9 +1294,9 @@ for tc in range(1, next(data) + 1):
     <category term="Java" scheme="https://www.pinghenotes.com/tags/Java/"/>
     <category term="Python 3" scheme="https://www.pinghenotes.com/tags/Python-3/"/>
     <category term="UVa" scheme="https://www.pinghenotes.com/tags/UVa/"/>
+    <category term="math" scheme="https://www.pinghenotes.com/tags/math/"/>
     <category term="CPE" scheme="https://www.pinghenotes.com/tags/CPE/"/>
     <category term="DP" scheme="https://www.pinghenotes.com/tags/DP/"/>
-    <category term="math" scheme="https://www.pinghenotes.com/tags/math/"/>
     <category term="big number" scheme="https://www.pinghenotes.com/tags/big-number/"/>
     <content type="html"><![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/102/10254.pdf">UVa 10254 - The Priest Mathematician</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/10254.pdf">CPE 2011/12/20 第七題</a></p>
@@ -1471,8 +1471,8 @@ for line in sys.stdin:
     <category term="Java" scheme="https://www.pinghenotes.com/tags/Java/"/>
     <category term="Python 3" scheme="https://www.pinghenotes.com/tags/Python-3/"/>
     <category term="UVa" scheme="https://www.pinghenotes.com/tags/UVa/"/>
-    <category term="CPE" scheme="https://www.pinghenotes.com/tags/CPE/"/>
     <category term="math" scheme="https://www.pinghenotes.com/tags/math/"/>
+    <category term="CPE" scheme="https://www.pinghenotes.com/tags/CPE/"/>
     <category term="combinatorics" scheme="https://www.pinghenotes.com/tags/combinatorics/"/>
     <content type="html"><![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/101/10177.pdf">UVa 10177 - (2/3/4)-D Sqr/Rects/Cubes/Boxes?</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/10177.pdf">CPE 2011/09/27 第六題</a></p>
@@ -1589,8 +1589,8 @@ for line in sys.stdin:
     <category term="UVa" scheme="https://www.pinghenotes.com/tags/UVa/"/>
     <category term="CPE" scheme="https://www.pinghenotes.com/tags/CPE/"/>
     <category term="DP" scheme="https://www.pinghenotes.com/tags/DP/"/>
-    <category term="knapsack" scheme="https://www.pinghenotes.com/tags/knapsack/"/>
     <category term="array" scheme="https://www.pinghenotes.com/tags/array/"/>
+    <category term="knapsack" scheme="https://www.pinghenotes.com/tags/knapsack/"/>
     <content type="html"><![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/1/147.pdf">UVa 147 - Dollars</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/147.pdf">CPE 2011/05/25 第七題</a></p>
 <h2> 題目說明</h2>
@@ -1705,8 +1705,8 @@ for line in sys.stdin:
     <category term="Java" scheme="https://www.pinghenotes.com/tags/Java/"/>
     <category term="Python 3" scheme="https://www.pinghenotes.com/tags/Python-3/"/>
     <category term="UVa" scheme="https://www.pinghenotes.com/tags/UVa/"/>
-    <category term="CPE" scheme="https://www.pinghenotes.com/tags/CPE/"/>
     <category term="math" scheme="https://www.pinghenotes.com/tags/math/"/>
+    <category term="CPE" scheme="https://www.pinghenotes.com/tags/CPE/"/>
     <category term="prime" scheme="https://www.pinghenotes.com/tags/prime/"/>
     <category term="array" scheme="https://www.pinghenotes.com/tags/array/"/>
     <category term="binary search" scheme="https://www.pinghenotes.com/tags/binary-search/"/>
@@ -2101,9 +2101,9 @@ for n in data:
     <category term="Java" scheme="https://www.pinghenotes.com/tags/Java/"/>
     <category term="Python 3" scheme="https://www.pinghenotes.com/tags/Python-3/"/>
     <category term="UVa" scheme="https://www.pinghenotes.com/tags/UVa/"/>
+    <category term="math" scheme="https://www.pinghenotes.com/tags/math/"/>
     <category term="CPE" scheme="https://www.pinghenotes.com/tags/CPE/"/>
     <category term="string" scheme="https://www.pinghenotes.com/tags/string/"/>
-    <category term="math" scheme="https://www.pinghenotes.com/tags/math/"/>
     <category term="simulation" scheme="https://www.pinghenotes.com/tags/simulation/"/>
     <category term="recursion" scheme="https://www.pinghenotes.com/tags/recursion/"/>
     <content type="html"><![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/2/288.pdf">UVa 288 - Arithmetic Operations With Large Integers</a></h2>
@@ -2550,10 +2550,10 @@ for line in sys.stdin:
     <category term="Java" scheme="https://www.pinghenotes.com/tags/Java/"/>
     <category term="Python 3" scheme="https://www.pinghenotes.com/tags/Python-3/"/>
     <category term="UVa" scheme="https://www.pinghenotes.com/tags/UVa/"/>
-    <category term="graph" scheme="https://www.pinghenotes.com/tags/graph/"/>
-    <category term="BFS" scheme="https://www.pinghenotes.com/tags/BFS/"/>
     <category term="CPE" scheme="https://www.pinghenotes.com/tags/CPE/"/>
     <category term="string" scheme="https://www.pinghenotes.com/tags/string/"/>
+    <category term="graph" scheme="https://www.pinghenotes.com/tags/graph/"/>
+    <category term="BFS" scheme="https://www.pinghenotes.com/tags/BFS/"/>
     <content type="html"><![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/113/11336.pdf">UVa 11336 - DRM</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/11336.pdf">CPE 2013/10/01 第六題</a></p>
 <h2> 題目說明</h2>
@@ -2919,8 +2919,8 @@ for a in data:
     <category term="Python 3" scheme="https://www.pinghenotes.com/tags/Python-3/"/>
     <category term="UVa" scheme="https://www.pinghenotes.com/tags/UVa/"/>
     <category term="CPE" scheme="https://www.pinghenotes.com/tags/CPE/"/>
-    <category term="bitwise" scheme="https://www.pinghenotes.com/tags/bitwise/"/>
     <category term="array" scheme="https://www.pinghenotes.com/tags/array/"/>
+    <category term="bitwise" scheme="https://www.pinghenotes.com/tags/bitwise/"/>
     <category term="enumeration" scheme="https://www.pinghenotes.com/tags/enumeration/"/>
     <content type="html"><![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/103/10309.pdf">UVa 10309 - Turn the Lights Off</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/10309.pdf">CPE 2013/10/01 第七題</a></p>
@@ -3116,8 +3116,8 @@ public class Main
     <category term="Java" scheme="https://www.pinghenotes.com/tags/Java/"/>
     <category term="Python 3" scheme="https://www.pinghenotes.com/tags/Python-3/"/>
     <category term="UVa" scheme="https://www.pinghenotes.com/tags/UVa/"/>
-    <category term="CPE" scheme="https://www.pinghenotes.com/tags/CPE/"/>
     <category term="math" scheme="https://www.pinghenotes.com/tags/math/"/>
+    <category term="CPE" scheme="https://www.pinghenotes.com/tags/CPE/"/>
     <category term="gcd" scheme="https://www.pinghenotes.com/tags/gcd/"/>
     <category term="recursion" scheme="https://www.pinghenotes.com/tags/recursion/"/>
     <content type="html"><![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/100/10090.pdf">UVa 10090 - Marbles</a></h2>
@@ -3328,9 +3328,9 @@ for n in data:
     <category term="Java" scheme="https://www.pinghenotes.com/tags/Java/"/>
     <category term="Python 3" scheme="https://www.pinghenotes.com/tags/Python-3/"/>
     <category term="UVa" scheme="https://www.pinghenotes.com/tags/UVa/"/>
+    <category term="CPE" scheme="https://www.pinghenotes.com/tags/CPE/"/>
     <category term="graph" scheme="https://www.pinghenotes.com/tags/graph/"/>
     <category term="BFS" scheme="https://www.pinghenotes.com/tags/BFS/"/>
-    <category term="CPE" scheme="https://www.pinghenotes.com/tags/CPE/"/>
     <category term="tree" scheme="https://www.pinghenotes.com/tags/tree/"/>
     <content type="html"><![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/103/10308.pdf">UVa 10308 - Roads in the North</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/10308.pdf">CPE 2013/03/26 第六題</a></p>
@@ -3594,9 +3594,9 @@ if graph:
     <category term="Java" scheme="https://www.pinghenotes.com/tags/Java/"/>
     <category term="Python 3" scheme="https://www.pinghenotes.com/tags/Python-3/"/>
     <category term="UVa" scheme="https://www.pinghenotes.com/tags/UVa/"/>
-    <category term="graph" scheme="https://www.pinghenotes.com/tags/graph/"/>
     <category term="CPE" scheme="https://www.pinghenotes.com/tags/CPE/"/>
     <category term="DP" scheme="https://www.pinghenotes.com/tags/DP/"/>
+    <category term="graph" scheme="https://www.pinghenotes.com/tags/graph/"/>
     <category term="bitwise" scheme="https://www.pinghenotes.com/tags/bitwise/"/>
     <category term="Floyd-Warshall" scheme="https://www.pinghenotes.com/tags/Floyd-Warshall/"/>
     <content type="html"><![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/102/10296.pdf">UVa 10296 - Jogging Trails</a></h2>
@@ -4010,9 +4010,9 @@ for token in data:
     <category term="Java" scheme="https://www.pinghenotes.com/tags/Java/"/>
     <category term="Python 3" scheme="https://www.pinghenotes.com/tags/Python-3/"/>
     <category term="UVa" scheme="https://www.pinghenotes.com/tags/UVa/"/>
+    <category term="math" scheme="https://www.pinghenotes.com/tags/math/"/>
     <category term="CPE" scheme="https://www.pinghenotes.com/tags/CPE/"/>
     <category term="string" scheme="https://www.pinghenotes.com/tags/string/"/>
-    <category term="math" scheme="https://www.pinghenotes.com/tags/math/"/>
     <category term="array" scheme="https://www.pinghenotes.com/tags/array/"/>
     <content type="html"><![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/101/10162.pdf">UVa 10162 - Last Digit</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/10162.pdf">CPE 2012/12/18 第七題</a></p>

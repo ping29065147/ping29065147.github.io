@@ -16,9 +16,9 @@
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
+      <category>math</category>
       <category>CPE</category>
       <category>string</category>
-      <category>math</category>
       <category>greedy</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10700-Camel-trading/</guid>
       <pubDate>Thu, 24 Dec 2026 02:21:08 GMT</pubDate>
@@ -1053,8 +1053,8 @@ for _ in range(next(data)):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>greedy</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10025-The-1-2-n-k-problem/</guid>
       <pubDate>Wed, 23 Dec 2026 16:15:05 GMT</pubDate>
@@ -1185,9 +1185,9 @@ for case in range(next(data)):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
+      <category>math</category>
       <category>CPE</category>
       <category>sort</category>
-      <category>math</category>
       <category>greedy</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10026-Shoemakers-Problem/</guid>
       <pubDate>Wed, 23 Dec 2026 16:15:03 GMT</pubDate>
@@ -1520,8 +1520,8 @@ for _ in range(next(data)):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>greedy</category>
       <category>array</category>
       <category>enumeration</category>
@@ -1904,9 +1904,9 @@ while True:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>graph</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
+      <category>graph</category>
       <category>greedy</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-12428-Enemy-At-The-Gates/</guid>
       <pubDate>Wed, 23 Dec 2026 15:33:06 GMT</pubDate>
@@ -2046,8 +2046,8 @@ public class Main
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>graph</category>
       <category>CPE</category>
+      <category>graph</category>
       <category>greedy</category>
       <category>queue</category>
       <category>tree</category>
@@ -2247,10 +2247,10 @@ while True:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>graph</category>
-      <category>BFS</category>
       <category>CPE</category>
       <category>string</category>
+      <category>graph</category>
+      <category>BFS</category>
       <category>greedy</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-1714-Keyboarding/</guid>
       <pubDate>Wed, 23 Dec 2026 15:33:02 GMT</pubDate>
@@ -3142,9 +3142,9 @@ for case in range(next(data)):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
+      <category>math</category>
       <category>CPE</category>
       <category>sort</category>
-      <category>math</category>
       <category>greedy</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10137-The-Trip/</guid>
       <pubDate>Wed, 23 Dec 2026 14:50:02 GMT</pubDate>
@@ -3302,8 +3302,8 @@ for word in data:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>greedy</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-993-Product-of-Digits/</guid>
       <pubDate>Wed, 23 Dec 2026 14:08:09 GMT</pubDate>

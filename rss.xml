@@ -20,9 +20,9 @@
       <category domain="https://www.pinghenotes.com/tags/Java/">Java</category>
       <category domain="https://www.pinghenotes.com/tags/Python-3/">Python 3</category>
       <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
+      <category domain="https://www.pinghenotes.com/tags/math/">math</category>
       <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
       <category domain="https://www.pinghenotes.com/tags/DP/">DP</category>
-      <category domain="https://www.pinghenotes.com/tags/math/">math</category>
       <category domain="https://www.pinghenotes.com/tags/array/">array</category>
       <category domain="https://www.pinghenotes.com/tags/big-number/">big number</category>
       <pubDate>Thu, 24 Dec 2026 03:30:00 GMT</pubDate>
@@ -167,8 +167,8 @@ for line in sys.stdin:
       <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
       <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
       <category domain="https://www.pinghenotes.com/tags/DP/">DP</category>
-      <category domain="https://www.pinghenotes.com/tags/knapsack/">knapsack</category>
       <category domain="https://www.pinghenotes.com/tags/array/">array</category>
+      <category domain="https://www.pinghenotes.com/tags/knapsack/">knapsack</category>
       <pubDate>Thu, 24 Dec 2026 02:21:09 GMT</pubDate>
       <content:encoded><![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/1/166.pdf">UVa 166 - Making Change</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/166.pdf">CPE 2012/09/25 第七題</a></p>
@@ -365,9 +365,9 @@ for line in sys.stdin:
       <category domain="https://www.pinghenotes.com/tags/Java/">Java</category>
       <category domain="https://www.pinghenotes.com/tags/Python-3/">Python 3</category>
       <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
+      <category domain="https://www.pinghenotes.com/tags/math/">math</category>
       <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
       <category domain="https://www.pinghenotes.com/tags/string/">string</category>
-      <category domain="https://www.pinghenotes.com/tags/math/">math</category>
       <category domain="https://www.pinghenotes.com/tags/greedy/">greedy</category>
       <pubDate>Thu, 24 Dec 2026 02:21:08 GMT</pubDate>
       <content:encoded><![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/107/10700.pdf">UVa 10700 - Camel trading</a></h2>
@@ -666,8 +666,8 @@ for line in sys.stdin:
       <category domain="https://www.pinghenotes.com/tags/Java/">Java</category>
       <category domain="https://www.pinghenotes.com/tags/Python-3/">Python 3</category>
       <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
-      <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
       <category domain="https://www.pinghenotes.com/tags/math/">math</category>
+      <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
       <category domain="https://www.pinghenotes.com/tags/prime/">prime</category>
       <category domain="https://www.pinghenotes.com/tags/enumeration/">enumeration</category>
       <pubDate>Thu, 24 Dec 2026 02:21:06 GMT</pubDate>
@@ -1038,8 +1038,8 @@ public class Main
       <category domain="https://www.pinghenotes.com/tags/Java/">Java</category>
       <category domain="https://www.pinghenotes.com/tags/Python-3/">Python 3</category>
       <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
-      <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
       <category domain="https://www.pinghenotes.com/tags/math/">math</category>
+      <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
       <category domain="https://www.pinghenotes.com/tags/geometry/">geometry</category>
       <category domain="https://www.pinghenotes.com/tags/array/">array</category>
       <pubDate>Thu, 24 Dec 2026 02:21:04 GMT</pubDate>
@@ -1265,9 +1265,9 @@ for tc in range(1, next(data) + 1):
       <category domain="https://www.pinghenotes.com/tags/Java/">Java</category>
       <category domain="https://www.pinghenotes.com/tags/Python-3/">Python 3</category>
       <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
+      <category domain="https://www.pinghenotes.com/tags/math/">math</category>
       <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
       <category domain="https://www.pinghenotes.com/tags/DP/">DP</category>
-      <category domain="https://www.pinghenotes.com/tags/math/">math</category>
       <category domain="https://www.pinghenotes.com/tags/big-number/">big number</category>
       <pubDate>Thu, 24 Dec 2026 02:21:03 GMT</pubDate>
       <content:encoded><![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/102/10254.pdf">UVa 10254 - The Priest Mathematician</a></h2>
@@ -1438,8 +1438,8 @@ for line in sys.stdin:
       <category domain="https://www.pinghenotes.com/tags/Java/">Java</category>
       <category domain="https://www.pinghenotes.com/tags/Python-3/">Python 3</category>
       <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
-      <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
       <category domain="https://www.pinghenotes.com/tags/math/">math</category>
+      <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
       <category domain="https://www.pinghenotes.com/tags/combinatorics/">combinatorics</category>
       <pubDate>Thu, 24 Dec 2026 02:21:02 GMT</pubDate>
       <content:encoded><![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/101/10177.pdf">UVa 10177 - (2/3/4)-D Sqr/Rects/Cubes/Boxes?</a></h2>
@@ -1552,8 +1552,8 @@ for line in sys.stdin:
       <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
       <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
       <category domain="https://www.pinghenotes.com/tags/DP/">DP</category>
-      <category domain="https://www.pinghenotes.com/tags/knapsack/">knapsack</category>
       <category domain="https://www.pinghenotes.com/tags/array/">array</category>
+      <category domain="https://www.pinghenotes.com/tags/knapsack/">knapsack</category>
       <pubDate>Thu, 24 Dec 2026 02:21:01 GMT</pubDate>
       <content:encoded><![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/1/147.pdf">UVa 147 - Dollars</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/147.pdf">CPE 2011/05/25 第七題</a></p>
@@ -1664,8 +1664,8 @@ for line in sys.stdin:
       <category domain="https://www.pinghenotes.com/tags/Java/">Java</category>
       <category domain="https://www.pinghenotes.com/tags/Python-3/">Python 3</category>
       <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
-      <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
       <category domain="https://www.pinghenotes.com/tags/math/">math</category>
+      <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
       <category domain="https://www.pinghenotes.com/tags/prime/">prime</category>
       <category domain="https://www.pinghenotes.com/tags/array/">array</category>
       <category domain="https://www.pinghenotes.com/tags/binary-search/">binary search</category>
@@ -2052,9 +2052,9 @@ for n in data:
       <category domain="https://www.pinghenotes.com/tags/Java/">Java</category>
       <category domain="https://www.pinghenotes.com/tags/Python-3/">Python 3</category>
       <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
+      <category domain="https://www.pinghenotes.com/tags/math/">math</category>
       <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
       <category domain="https://www.pinghenotes.com/tags/string/">string</category>
-      <category domain="https://www.pinghenotes.com/tags/math/">math</category>
       <category domain="https://www.pinghenotes.com/tags/simulation/">simulation</category>
       <category domain="https://www.pinghenotes.com/tags/recursion/">recursion</category>
       <pubDate>Thu, 24 Dec 2026 01:38:08 GMT</pubDate>
@@ -2497,10 +2497,10 @@ for line in sys.stdin:
       <category domain="https://www.pinghenotes.com/tags/Java/">Java</category>
       <category domain="https://www.pinghenotes.com/tags/Python-3/">Python 3</category>
       <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
-      <category domain="https://www.pinghenotes.com/tags/graph/">graph</category>
-      <category domain="https://www.pinghenotes.com/tags/BFS/">BFS</category>
       <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
       <category domain="https://www.pinghenotes.com/tags/string/">string</category>
+      <category domain="https://www.pinghenotes.com/tags/graph/">graph</category>
+      <category domain="https://www.pinghenotes.com/tags/BFS/">BFS</category>
       <pubDate>Thu, 24 Dec 2026 01:38:07 GMT</pubDate>
       <content:encoded><![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/113/11336.pdf">UVa 11336 - DRM</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/11336.pdf">CPE 2013/10/01 第六題</a></p>
@@ -2862,8 +2862,8 @@ for a in data:
       <category domain="https://www.pinghenotes.com/tags/Python-3/">Python 3</category>
       <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
       <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
-      <category domain="https://www.pinghenotes.com/tags/bitwise/">bitwise</category>
       <category domain="https://www.pinghenotes.com/tags/array/">array</category>
+      <category domain="https://www.pinghenotes.com/tags/bitwise/">bitwise</category>
       <category domain="https://www.pinghenotes.com/tags/enumeration/">enumeration</category>
       <pubDate>Thu, 24 Dec 2026 01:38:06 GMT</pubDate>
       <content:encoded><![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/103/10309.pdf">UVa 10309 - Turn the Lights Off</a></h2>
@@ -3055,8 +3055,8 @@ public class Main
       <category domain="https://www.pinghenotes.com/tags/Java/">Java</category>
       <category domain="https://www.pinghenotes.com/tags/Python-3/">Python 3</category>
       <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
-      <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
       <category domain="https://www.pinghenotes.com/tags/math/">math</category>
+      <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
       <category domain="https://www.pinghenotes.com/tags/gcd/">gcd</category>
       <category domain="https://www.pinghenotes.com/tags/recursion/">recursion</category>
       <pubDate>Thu, 24 Dec 2026 01:38:05 GMT</pubDate>
@@ -3263,9 +3263,9 @@ for n in data:
       <category domain="https://www.pinghenotes.com/tags/Java/">Java</category>
       <category domain="https://www.pinghenotes.com/tags/Python-3/">Python 3</category>
       <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
+      <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
       <category domain="https://www.pinghenotes.com/tags/graph/">graph</category>
       <category domain="https://www.pinghenotes.com/tags/BFS/">BFS</category>
-      <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
       <category domain="https://www.pinghenotes.com/tags/tree/">tree</category>
       <pubDate>Thu, 24 Dec 2026 01:38:04 GMT</pubDate>
       <content:encoded><![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/103/10308.pdf">UVa 10308 - Roads in the North</a></h2>
@@ -3525,9 +3525,9 @@ if graph:
       <category domain="https://www.pinghenotes.com/tags/Java/">Java</category>
       <category domain="https://www.pinghenotes.com/tags/Python-3/">Python 3</category>
       <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
-      <category domain="https://www.pinghenotes.com/tags/graph/">graph</category>
       <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
       <category domain="https://www.pinghenotes.com/tags/DP/">DP</category>
+      <category domain="https://www.pinghenotes.com/tags/graph/">graph</category>
       <category domain="https://www.pinghenotes.com/tags/bitwise/">bitwise</category>
       <category domain="https://www.pinghenotes.com/tags/Floyd-Warshall/">Floyd-Warshall</category>
       <pubDate>Thu, 24 Dec 2026 01:38:03 GMT</pubDate>
@@ -3933,9 +3933,9 @@ for token in data:
       <category domain="https://www.pinghenotes.com/tags/Java/">Java</category>
       <category domain="https://www.pinghenotes.com/tags/Python-3/">Python 3</category>
       <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
+      <category domain="https://www.pinghenotes.com/tags/math/">math</category>
       <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
       <category domain="https://www.pinghenotes.com/tags/string/">string</category>
-      <category domain="https://www.pinghenotes.com/tags/math/">math</category>
       <category domain="https://www.pinghenotes.com/tags/array/">array</category>
       <pubDate>Thu, 24 Dec 2026 01:38:01 GMT</pubDate>
       <content:encoded><![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/101/10162.pdf">UVa 10162 - Last Digit</a></h2>

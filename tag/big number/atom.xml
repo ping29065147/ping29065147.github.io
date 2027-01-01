@@ -15,9 +15,9 @@
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
+    <category term="math"/>
     <category term="CPE"/>
     <category term="DP"/>
-    <category term="math"/>
     <category term="array"/>
     <category term="big number"/>
     <content type="html">
@@ -162,9 +162,9 @@ for line in sys.stdin:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
+    <category term="math"/>
     <category term="CPE"/>
     <category term="DP"/>
-    <category term="math"/>
     <category term="big number"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/102/10254.pdf">UVa 10254 - The Priest Mathematician</a></h2>

@@ -15,9 +15,9 @@
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="graph"/>
     <category term="CPE"/>
     <category term="sort"/>
+    <category term="graph"/>
     <category term="MST"/>
     <category term="Prim"/>
     <content type="html">
@@ -202,9 +202,9 @@ for _ in range(next(data)):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="graph"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
+    <category term="graph"/>
     <category term="MST"/>
     <category term="Prim"/>
     <content type="html">

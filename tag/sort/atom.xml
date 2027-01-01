@@ -167,9 +167,9 @@ for token in data:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="graph"/>
     <category term="CPE"/>
     <category term="sort"/>
+    <category term="graph"/>
     <category term="MST"/>
     <category term="Prim"/>
     <content type="html">
@@ -631,9 +631,9 @@ for case in range(next(data)):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
+    <category term="math"/>
     <category term="CPE"/>
     <category term="sort"/>
-    <category term="math"/>
     <category term="greedy"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/100/10026.pdf">UVa 10026 - Shoemaker's Problem</a></h2>
@@ -1048,9 +1048,9 @@ for _ in range(next(data)):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="graph"/>
     <category term="CPE"/>
     <category term="sort"/>
+    <category term="graph"/>
     <category term="MST"/>
     <category term="union find"/>
     <content type="html">
@@ -1735,9 +1735,9 @@ for n in data:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="graph"/>
     <category term="CPE"/>
     <category term="sort"/>
+    <category term="graph"/>
     <category term="union find"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/12/1234.pdf">UVa 1234 - RACING</a></h2>
@@ -2321,10 +2321,10 @@ for n in data:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
+    <category term="math"/>
     <category term="CPE"/>
     <category term="string"/>
     <category term="sort"/>
-    <category term="math"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/9/941.pdf">UVa 941 - Permutations</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/test_data/2024-05-21">CPE 2024/05/21 第六題</a></p>
@@ -2937,9 +2937,9 @@ for case in range(next(data)):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
+    <category term="math"/>
     <category term="CPE"/>
     <category term="sort"/>
-    <category term="math"/>
     <category term="greedy"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/101/10137.pdf">UVa 10137 - The Trip</a></h2>
@@ -4079,9 +4079,9 @@ for n in data:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="graph"/>
     <category term="CPE"/>
     <category term="sort"/>
+    <category term="graph"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/123/12382.pdf">UVa 12382 - Grid of Lamps</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/12382.pdf">CPE 2017/12/19 第五題</a></p>

@@ -8,7 +8,7 @@
   <link href="https://www.pinghenotes.com/tag/ford%20fulkerson/atom.xml" rel="self" type="application/atom+xml"/>
   <subtitle>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</subtitle>
   <title>Ping's notes • All posts by &quot;ford fulkerson&quot; tag</title>
-  <updated>2027-01-01T15:49:54.000Z</updated>
+  <updated>2027-01-01T16:12:35.000Z</updated>
   <entry>
     <category term="C++"/>
     <category term="UVa"/>
@@ -1410,8 +1410,8 @@ int main()
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/114/11418.pdf">UVa 11418 - Clever Naming Patterns</a></h2>
 <h2> 題目說明</h2>
-<p>有<code>N</code>組字詞，裡面分別有<code>N(K)</code>個字<br>
-你需要從每組字詞中取出一個字，必須按照字母排序</p>
+<p>有 <code>N</code> 組候選名字，每組各選一個，讓英文字母表的前 <code>N</code> 個字母恰好各當一次首字母。<br>
+例如有兩組候選名字，第一組是 <code>Zoe</code> 和 <code>Amy</code>，第二組只有 <code>Bob</code>。這時只能用 A 和 B 開頭的名字，所以要選 <code>Amy</code> 和 <code>Bob</code>。</p>
 <div>
 <p>例如題目中的:<br>
 3<br>
@@ -1436,13 +1436,12 @@ int main()
 <div>
 <p>此題的解題概念為<code>Maximum flow</code>、<code>Ford Fulkerson</code></p>
 </div>
-<p>此題可視為一個<code>S -&gt; teams -&gt; words -&gt; alphabet -&gt; T</code>的聯通圖<br>
-(起點連到字詞組、字詞組連到字、字連到字母、字母連到終點)<br>
-找出此圖的<code>maxflow</code>即為答案</p>
-<p>先建表，建立上述所有的邊<br>
-建立一個<code>vector&lt;string&gt; node</code>，儲存編號對應的字串<br>
-之後跑<code>Maximum flow</code>的演算法，(此題利用Edmonds-Karp)<br>
-最後再按照字詞組與字的連接狀況找出答案</p>
+<p>把問題建成五層的流量網路，依序是起點、組別、候選名字、首字母和終點。<br>
+從起點連到每一組，再從各組連到組內的候選名字。名字只能連到自己的首字母，而且這個字母必須在字母表的前 <code>N</code> 個之內。最後把這些字母連到終點。<br>
+每條邊的容量都是 1。當最大流等於 <code>N</code> 時，每組恰好選中一個名字，每個指定的首字母也恰好用了一次。</p>
+<p>第一版用 DFS 找增廣路。建圖時，首字母不符合條件的名字不會連到字母節點。<br>
+第二版用 BFS 找增廣路，也就是 Edmonds–Karp 演算法。讀入名字時就略過首字母不符合條件的候選項，只為前 <code>N</code> 個字母建立節點並連到終點。<br>
+最後，檢查從組別連到名字的邊。流量為 1 的邊所指向的名字就是答案，將這些名字按字母順序輸出。</p>
 <h2> 參考程式碼 (dfs)</h2>
 <pre><code>#include &lt;iostream&gt;
 #include &lt;memory.h&gt;
@@ -1573,6 +1572,8 @@ int main()
 }</code></pre>
 <h2> 參考程式碼 (bfs)</h2>
 <pre><code>#include &lt;iostream&gt;
+#include &lt;string&gt;
+#include &lt;cctype&gt;
 #include &lt;vector&gt;
 #include &lt;queue&gt;
 #include &lt;memory.h&gt;
@@ -1592,9 +1593,11 @@ static auto fast_io = []
 int T, N, K;
 string str;
 int _s = 0, _t;
-int G[710][710];
-int P[710];
-bool vis[710];
+constexpr int MAX_N = 26;
+constexpr int MAX_VERTICES = 2 + MAX_N + MAX_N * MAX_N + MAX_N;
+int G[MAX_VERTICES][MAX_VERTICES];
+int P[MAX_VERTICES];
+bool vis[MAX_VERTICES];
 vector&lt;string&gt; ans;
 vector&lt;string&gt; words;
 
@@ -1619,15 +1622,21 @@ void read()
 			cin &gt;&gt; str;
 			for (auto&amp; c : str) c = tolower(c);
 			str[0] = toupper(str[0]);
-			
+			if (str[0] - 'A' &gt;= N) continue;
+
 			words.emplace_back(str);
 			G[i][words.size() + N] = 1;
 		}
 	}
 
-	_t = words.size() + N + 27;
-	for (int i = 1; i &lt;= words.size(); ++i) G[N + i][words.size() + N + (words[i - 1][0] - 'A') + 1] = 1;
-	for (int i = 1; i &lt;= 26; ++i) G[words.size() + N + i][_t] = 1;
+	const int firstLetter = N + 1 + static_cast&lt;int&gt;(words.size());
+	_t = firstLetter + N;
+	for (int i = 0; i &lt; static_cast&lt;int&gt;(words.size()); ++i)
+	{
+		int initial = words[i][0] - 'A';
+		G[N + 1 + i][firstLetter + initial] = 1;
+	}
+	for (int i = 0; i &lt; N; ++i) G[firstLetter + i][_t] = 1;
 }
 
 int updateflow(int u, int v, int c)
@@ -1701,9 +1710,9 @@ int main()
     <id>https://www.pinghenotes.com/UVa-11418-Clever-Naming-Patterns/</id>
     <link href="https://www.pinghenotes.com/UVa-11418-Clever-Naming-Patterns/" rel="alternate"/>
     <published>2021-04-29T15:53:31.000Z</published>
-    <summary>UVa 11418 Clever Naming Patterns｜有N組字詞，裡面分別有N(K)個字，你需要從每組字詞中取出一個字，必須按照字母排序。提供 C++ 參考程式碼。</summary>
+    <summary>UVa 11418 Clever Naming Patterns｜有 N 組候選名字，每組各選一個，讓英文字母表的前 N 個字母恰好各當一次首字母。提供 C++ 參考程式碼。</summary>
     <title>UVa 11418 - Clever Naming Patterns</title>
-    <updated>2026-12-31T14:41:21.000Z</updated>
+    <updated>2027-01-01T16:12:35.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>

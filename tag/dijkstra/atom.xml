@@ -15,9 +15,9 @@
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="graph"/>
     <category term="CPE"/>
     <category term="string"/>
+    <category term="graph"/>
     <category term="array"/>
     <category term="dijkstra"/>
     <content type="html">
@@ -240,8 +240,8 @@ while True:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="graph"/>
     <category term="CPE"/>
+    <category term="graph"/>
     <category term="array"/>
     <category term="dijkstra"/>
     <category term="priority queue"/>
@@ -541,8 +541,8 @@ for _ in range(int(input())):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="graph"/>
     <category term="CPE"/>
+    <category term="graph"/>
     <category term="dijkstra"/>
     <category term="priority queue"/>
     <content type="html">
@@ -806,9 +806,9 @@ for n in data:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="graph"/>
     <category term="CPE"/>
     <category term="geometry"/>
+    <category term="graph"/>
     <category term="dijkstra"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/5/534.pdf">UVa 534 - Frogger</a></h2>

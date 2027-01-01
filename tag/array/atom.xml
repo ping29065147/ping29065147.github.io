@@ -15,9 +15,9 @@
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
+    <category term="math"/>
     <category term="CPE"/>
     <category term="DP"/>
-    <category term="math"/>
     <category term="array"/>
     <category term="big number"/>
     <content type="html">
@@ -164,8 +164,8 @@ for line in sys.stdin:
     <category term="UVa"/>
     <category term="CPE"/>
     <category term="DP"/>
-    <category term="knapsack"/>
     <category term="array"/>
+    <category term="knapsack"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/1/166.pdf">UVa 166 - Making Change</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/166.pdf">CPE 2012/09/25 第七題</a></p>
@@ -496,8 +496,8 @@ for line in sys.stdin:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="geometry"/>
     <category term="array"/>
     <content type="html">
@@ -727,8 +727,8 @@ for tc in range(1, next(data) + 1):
     <category term="UVa"/>
     <category term="CPE"/>
     <category term="DP"/>
-    <category term="knapsack"/>
     <category term="array"/>
+    <category term="knapsack"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/1/147.pdf">UVa 147 - Dollars</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/147.pdf">CPE 2011/05/25 第七題</a></p>
@@ -841,8 +841,8 @@ for line in sys.stdin:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="prime"/>
     <category term="array"/>
     <category term="binary search"/>
@@ -1234,8 +1234,8 @@ for n in data:
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="bitwise"/>
     <category term="array"/>
+    <category term="bitwise"/>
     <category term="enumeration"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/103/10309.pdf">UVa 10309 - Turn the Lights Off</a></h2>
@@ -1429,9 +1429,9 @@ public class Main
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
+    <category term="math"/>
     <category term="CPE"/>
     <category term="string"/>
-    <category term="math"/>
     <category term="array"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/101/10162.pdf">UVa 10162 - Last Digit</a></h2>
@@ -1557,9 +1557,9 @@ for line in sys.stdin:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
+    <category term="math"/>
     <category term="CPE"/>
     <category term="string"/>
-    <category term="math"/>
     <category term="array"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/123/12335.pdf">UVa 12335 - Lexicographic Order</a></h2>
@@ -2147,8 +2147,8 @@ for _ in range(next(data)):
     <category term="UVa"/>
     <category term="CPE"/>
     <category term="DP"/>
-    <category term="knapsack"/>
     <category term="array"/>
+    <category term="knapsack"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/2/242.pdf">UVa 242 - Stamps and Envelope Size</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/242.pdf">CPE 2015/03/24 第六題</a></p>
@@ -2399,8 +2399,8 @@ for s in data:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="graph"/>
     <category term="CPE"/>
+    <category term="graph"/>
     <category term="array"/>
     <category term="stack"/>
     <content type="html">
@@ -3289,8 +3289,8 @@ for case in range(next(data)):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="graph"/>
     <category term="CPE"/>
+    <category term="graph"/>
     <category term="array"/>
     <category term="Floyd-Warshall"/>
     <content type="html">
@@ -3462,9 +3462,9 @@ for n in data:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="BFS"/>
     <category term="CPE"/>
     <category term="string"/>
+    <category term="BFS"/>
     <category term="array"/>
     <category term="tree"/>
     <content type="html">
@@ -3732,9 +3732,9 @@ for line in sys.stdin:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
+    <category term="math"/>
     <category term="CPE"/>
     <category term="DP"/>
-    <category term="math"/>
     <category term="array"/>
     <category term="prefix sum"/>
     <content type="html">
@@ -3904,8 +3904,8 @@ for line in sys.stdin:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="array"/>
     <category term="prefix sum"/>
     <content type="html">
