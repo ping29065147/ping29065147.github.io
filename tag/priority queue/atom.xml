@@ -11,10 +11,10 @@
   <updated>2027-01-01T15:49:54.000Z</updated>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="graph"/>
     <category term="array"/>
@@ -312,10 +312,10 @@ for _ in range(int(input())):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="graph"/>
     <category term="dijkstra"/>
@@ -577,10 +577,10 @@ for n in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="greedy"/>
     <category term="priority queue"/>
@@ -787,10 +787,10 @@ for n in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="simulation"/>
     <category term="priority queue"/>
@@ -973,11 +973,11 @@ for _ in range(int(next(data))):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
+    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="DP"/>
     <category term="priority queue"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/7/725.pdf">UVa 725 - Division</a></h2>
@@ -1387,10 +1387,10 @@ int main()
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="BFS"/>
     <category term="dijkstra"/>
     <category term="priority queue"/>
@@ -1659,10 +1659,10 @@ for _ in range(next(data)):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="priority queue"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/119/11995.pdf">UVa 11995 - I Can Guess the Data Structure!</a></h2>
@@ -1889,10 +1889,10 @@ for n in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="priority queue"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/109/10954.pdf">UVa 10954 - Add All</a></h2>
@@ -2049,10 +2049,10 @@ for n in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="priority queue"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/12/1203.pdf">UVa 1203 - Argus</a></h2>

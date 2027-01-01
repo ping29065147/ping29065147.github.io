@@ -12,10 +12,10 @@
       <link>https://www.pinghenotes.com/UVa-10308-Roads-in-the-North/</link>
       <description>UVa 10308 Roads in the North｜北方有很多村莊，任兩個村莊之間都只有一條不會重複經過村莊的路，問距離最遠的兩個村莊相隔幾公里。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>graph</category>
       <category>BFS</category>
@@ -275,12 +275,12 @@ if graph:
       <link>https://www.pinghenotes.com/UVa-240-Variable-Radix-Huffman-Encoding/</link>
       <description>UVa 240 Variable Radix Huffman Encoding｜根據字母出現頻率建立 r 元霍夫曼編碼，求每個字母的編碼與平均編碼長度。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>CPE</category>
       <category>string</category>
+      <category>CPE</category>
       <category>greedy</category>
       <category>tree</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-240-Variable-Radix-Huffman-Encoding/</guid>
@@ -551,12 +551,12 @@ for r in data:
       <link>https://www.pinghenotes.com/UVa-122-Trees-on-the-level/</link>
       <description>UVa 122 Trees on the level｜給你一棵二元樹上各個節點的位置跟數字，請由上往下，同一層由左往右印出來。如果有節點漏填或同一個位置填了兩次就不能印。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>CPE</category>
       <category>string</category>
+      <category>CPE</category>
       <category>BFS</category>
       <category>array</category>
       <category>tree</category>
@@ -820,12 +820,12 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-12223-Moving-to-Nuremberg/</link>
       <description>UVa 12223 Moving to Nuremberg｜地鐵路線剛好是一棵樹，現在知道你一年要去哪幾站跟各去幾次，每次都從家裡出發，到目的地以後再回家，問住在哪一站可以讓一整年搭車的時間最短。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
+      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
-      <category>DP</category>
       <category>graph</category>
       <category>array</category>
       <category>tree</category>
@@ -1172,12 +1172,12 @@ for _ in range(next(data)):
       <link>https://www.pinghenotes.com/UVa-1292-Strategic-game/</link>
       <description>UVa 1292 Strategic game｜城裡的路剛好形成一棵樹，士兵站在一個點就可以看守所有跟這個點相連的路，問最少要派幾個士兵才可以看住全部的路。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
+      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
-      <category>DP</category>
       <category>graph</category>
       <category>tree</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-1292-Strategic-game/</guid>
@@ -1404,10 +1404,10 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-10672-Marbles-on-a-tree/</link>
       <description>UVa 10672 Marbles on a tree｜一棵樹上有n個盒子，總共有n顆彈珠，每次可以把一顆彈珠搬到相鄰的盒子，問最少搬幾次可以讓每個盒子剛好都有一顆。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>graph</category>
       <category>greedy</category>
@@ -1605,10 +1605,10 @@ while True:
       <link>https://www.pinghenotes.com/UVa-679-Dropping-Balls/</link>
       <description>UVa 679 Dropping Balls｜有一棵深度為D的完全二元樹，從最上面的1開始由上往下、由左到右編號。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>simulation</category>
       <category>tree</category>

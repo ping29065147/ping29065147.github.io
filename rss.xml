@@ -16,13 +16,13 @@
       <author>PingHe</author>
       <category domain="https://www.pinghenotes.com/categories/Uva-Problems/">Uva Problems</category>
       <category domain="https://www.pinghenotes.com/tags/C/">C++</category>
+      <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
+      <category domain="https://www.pinghenotes.com/tags/DP/">DP</category>
       <category domain="https://www.pinghenotes.com/tags/C-language/">C</category>
       <category domain="https://www.pinghenotes.com/tags/Java/">Java</category>
       <category domain="https://www.pinghenotes.com/tags/Python-3/">Python 3</category>
-      <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
-      <category domain="https://www.pinghenotes.com/tags/math/">math</category>
       <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
-      <category domain="https://www.pinghenotes.com/tags/DP/">DP</category>
+      <category domain="https://www.pinghenotes.com/tags/math/">math</category>
       <category domain="https://www.pinghenotes.com/tags/array/">array</category>
       <category domain="https://www.pinghenotes.com/tags/big-number/">big number</category>
       <pubDate>Thu, 24 Dec 2026 03:30:00 GMT</pubDate>
@@ -161,12 +161,12 @@ for line in sys.stdin:
       <author>PingHe</author>
       <category domain="https://www.pinghenotes.com/categories/Uva-Problems/">Uva Problems</category>
       <category domain="https://www.pinghenotes.com/tags/C/">C++</category>
+      <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
+      <category domain="https://www.pinghenotes.com/tags/DP/">DP</category>
       <category domain="https://www.pinghenotes.com/tags/C-language/">C</category>
       <category domain="https://www.pinghenotes.com/tags/Java/">Java</category>
       <category domain="https://www.pinghenotes.com/tags/Python-3/">Python 3</category>
-      <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
       <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
-      <category domain="https://www.pinghenotes.com/tags/DP/">DP</category>
       <category domain="https://www.pinghenotes.com/tags/knapsack/">knapsack</category>
       <category domain="https://www.pinghenotes.com/tags/array/">array</category>
       <pubDate>Thu, 24 Dec 2026 02:21:09 GMT</pubDate>
@@ -361,13 +361,13 @@ for line in sys.stdin:
       <author>PingHe</author>
       <category domain="https://www.pinghenotes.com/categories/Uva-Problems/">Uva Problems</category>
       <category domain="https://www.pinghenotes.com/tags/C/">C++</category>
+      <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
       <category domain="https://www.pinghenotes.com/tags/C-language/">C</category>
       <category domain="https://www.pinghenotes.com/tags/Java/">Java</category>
       <category domain="https://www.pinghenotes.com/tags/Python-3/">Python 3</category>
-      <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
-      <category domain="https://www.pinghenotes.com/tags/math/">math</category>
-      <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
       <category domain="https://www.pinghenotes.com/tags/string/">string</category>
+      <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
+      <category domain="https://www.pinghenotes.com/tags/math/">math</category>
       <category domain="https://www.pinghenotes.com/tags/greedy/">greedy</category>
       <pubDate>Thu, 24 Dec 2026 02:21:08 GMT</pubDate>
       <content:encoded><![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/107/10700.pdf">UVa 10700 - Camel trading</a></h2>
@@ -532,12 +532,12 @@ for _ in range(t):
       <author>PingHe</author>
       <category domain="https://www.pinghenotes.com/categories/Uva-Problems/">Uva Problems</category>
       <category domain="https://www.pinghenotes.com/tags/C/">C++</category>
+      <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
+      <category domain="https://www.pinghenotes.com/tags/DP/">DP</category>
       <category domain="https://www.pinghenotes.com/tags/C-language/">C</category>
       <category domain="https://www.pinghenotes.com/tags/Java/">Java</category>
       <category domain="https://www.pinghenotes.com/tags/Python-3/">Python 3</category>
-      <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
       <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
-      <category domain="https://www.pinghenotes.com/tags/DP/">DP</category>
       <category domain="https://www.pinghenotes.com/tags/array/">array</category>
       <category domain="https://www.pinghenotes.com/tags/game-theory/">game theory</category>
       <pubDate>Thu, 24 Dec 2026 02:21:07 GMT</pubDate>
@@ -662,12 +662,12 @@ for line in sys.stdin:
       <author>PingHe</author>
       <category domain="https://www.pinghenotes.com/categories/Uva-Problems/">Uva Problems</category>
       <category domain="https://www.pinghenotes.com/tags/C/">C++</category>
+      <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
       <category domain="https://www.pinghenotes.com/tags/C-language/">C</category>
       <category domain="https://www.pinghenotes.com/tags/Java/">Java</category>
       <category domain="https://www.pinghenotes.com/tags/Python-3/">Python 3</category>
-      <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
-      <category domain="https://www.pinghenotes.com/tags/math/">math</category>
       <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
+      <category domain="https://www.pinghenotes.com/tags/math/">math</category>
       <category domain="https://www.pinghenotes.com/tags/prime/">prime</category>
       <category domain="https://www.pinghenotes.com/tags/enumeration/">enumeration</category>
       <pubDate>Thu, 24 Dec 2026 02:21:06 GMT</pubDate>
@@ -852,12 +852,12 @@ for _ in range(int(input())):
       <author>PingHe</author>
       <category domain="https://www.pinghenotes.com/categories/Uva-Problems/">Uva Problems</category>
       <category domain="https://www.pinghenotes.com/tags/C/">C++</category>
+      <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
       <category domain="https://www.pinghenotes.com/tags/C-language/">C</category>
       <category domain="https://www.pinghenotes.com/tags/Java/">Java</category>
       <category domain="https://www.pinghenotes.com/tags/Python-3/">Python 3</category>
-      <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
-      <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
       <category domain="https://www.pinghenotes.com/tags/string/">string</category>
+      <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
       <category domain="https://www.pinghenotes.com/tags/greedy/">greedy</category>
       <category domain="https://www.pinghenotes.com/tags/two-pointers/">two pointers</category>
       <pubDate>Thu, 24 Dec 2026 02:21:05 GMT</pubDate>
@@ -1034,12 +1034,12 @@ public class Main
       <author>PingHe</author>
       <category domain="https://www.pinghenotes.com/categories/Uva-Problems/">Uva Problems</category>
       <category domain="https://www.pinghenotes.com/tags/C/">C++</category>
+      <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
       <category domain="https://www.pinghenotes.com/tags/C-language/">C</category>
       <category domain="https://www.pinghenotes.com/tags/Java/">Java</category>
       <category domain="https://www.pinghenotes.com/tags/Python-3/">Python 3</category>
-      <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
-      <category domain="https://www.pinghenotes.com/tags/math/">math</category>
       <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
+      <category domain="https://www.pinghenotes.com/tags/math/">math</category>
       <category domain="https://www.pinghenotes.com/tags/geometry/">geometry</category>
       <category domain="https://www.pinghenotes.com/tags/array/">array</category>
       <pubDate>Thu, 24 Dec 2026 02:21:04 GMT</pubDate>
@@ -1261,13 +1261,13 @@ for tc in range(1, next(data) + 1):
       <author>PingHe</author>
       <category domain="https://www.pinghenotes.com/categories/Uva-Problems/">Uva Problems</category>
       <category domain="https://www.pinghenotes.com/tags/C/">C++</category>
+      <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
+      <category domain="https://www.pinghenotes.com/tags/DP/">DP</category>
       <category domain="https://www.pinghenotes.com/tags/C-language/">C</category>
       <category domain="https://www.pinghenotes.com/tags/Java/">Java</category>
       <category domain="https://www.pinghenotes.com/tags/Python-3/">Python 3</category>
-      <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
-      <category domain="https://www.pinghenotes.com/tags/math/">math</category>
       <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
-      <category domain="https://www.pinghenotes.com/tags/DP/">DP</category>
+      <category domain="https://www.pinghenotes.com/tags/math/">math</category>
       <category domain="https://www.pinghenotes.com/tags/big-number/">big number</category>
       <pubDate>Thu, 24 Dec 2026 02:21:03 GMT</pubDate>
       <content:encoded><![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/102/10254.pdf">UVa 10254 - The Priest Mathematician</a></h2>
@@ -1434,12 +1434,12 @@ for line in sys.stdin:
       <author>PingHe</author>
       <category domain="https://www.pinghenotes.com/categories/Uva-Problems/">Uva Problems</category>
       <category domain="https://www.pinghenotes.com/tags/C/">C++</category>
+      <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
       <category domain="https://www.pinghenotes.com/tags/C-language/">C</category>
       <category domain="https://www.pinghenotes.com/tags/Java/">Java</category>
       <category domain="https://www.pinghenotes.com/tags/Python-3/">Python 3</category>
-      <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
-      <category domain="https://www.pinghenotes.com/tags/math/">math</category>
       <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
+      <category domain="https://www.pinghenotes.com/tags/math/">math</category>
       <category domain="https://www.pinghenotes.com/tags/combinatorics/">combinatorics</category>
       <pubDate>Thu, 24 Dec 2026 02:21:02 GMT</pubDate>
       <content:encoded><![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/101/10177.pdf">UVa 10177 - (2/3/4)-D Sqr/Rects/Cubes/Boxes?</a></h2>
@@ -1546,12 +1546,12 @@ for line in sys.stdin:
       <author>PingHe</author>
       <category domain="https://www.pinghenotes.com/categories/Uva-Problems/">Uva Problems</category>
       <category domain="https://www.pinghenotes.com/tags/C/">C++</category>
+      <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
+      <category domain="https://www.pinghenotes.com/tags/DP/">DP</category>
       <category domain="https://www.pinghenotes.com/tags/C-language/">C</category>
       <category domain="https://www.pinghenotes.com/tags/Java/">Java</category>
       <category domain="https://www.pinghenotes.com/tags/Python-3/">Python 3</category>
-      <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
       <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
-      <category domain="https://www.pinghenotes.com/tags/DP/">DP</category>
       <category domain="https://www.pinghenotes.com/tags/knapsack/">knapsack</category>
       <category domain="https://www.pinghenotes.com/tags/array/">array</category>
       <pubDate>Thu, 24 Dec 2026 02:21:01 GMT</pubDate>
@@ -1660,12 +1660,12 @@ for line in sys.stdin:
       <author>PingHe</author>
       <category domain="https://www.pinghenotes.com/categories/Uva-Problems/">Uva Problems</category>
       <category domain="https://www.pinghenotes.com/tags/C/">C++</category>
+      <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
       <category domain="https://www.pinghenotes.com/tags/C-language/">C</category>
       <category domain="https://www.pinghenotes.com/tags/Java/">Java</category>
       <category domain="https://www.pinghenotes.com/tags/Python-3/">Python 3</category>
-      <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
-      <category domain="https://www.pinghenotes.com/tags/math/">math</category>
       <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
+      <category domain="https://www.pinghenotes.com/tags/math/">math</category>
       <category domain="https://www.pinghenotes.com/tags/prime/">prime</category>
       <category domain="https://www.pinghenotes.com/tags/array/">array</category>
       <category domain="https://www.pinghenotes.com/tags/binary-search/">binary search</category>
@@ -1837,12 +1837,12 @@ for tc, n in enumerate(map(int, sys.stdin.read().split()), 1):
       <author>PingHe</author>
       <category domain="https://www.pinghenotes.com/categories/Uva-Problems/">Uva Problems</category>
       <category domain="https://www.pinghenotes.com/tags/C/">C++</category>
+      <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
+      <category domain="https://www.pinghenotes.com/tags/DP/">DP</category>
       <category domain="https://www.pinghenotes.com/tags/C-language/">C</category>
       <category domain="https://www.pinghenotes.com/tags/Java/">Java</category>
       <category domain="https://www.pinghenotes.com/tags/Python-3/">Python 3</category>
-      <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
       <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
-      <category domain="https://www.pinghenotes.com/tags/DP/">DP</category>
       <category domain="https://www.pinghenotes.com/tags/array/">array</category>
       <category domain="https://www.pinghenotes.com/tags/two-pointers/">two pointers</category>
       <pubDate>Thu, 24 Dec 2026 01:38:09 GMT</pubDate>
@@ -2048,13 +2048,13 @@ for n in data:
       <author>PingHe</author>
       <category domain="https://www.pinghenotes.com/categories/Uva-Problems/">Uva Problems</category>
       <category domain="https://www.pinghenotes.com/tags/C/">C++</category>
+      <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
       <category domain="https://www.pinghenotes.com/tags/C-language/">C</category>
       <category domain="https://www.pinghenotes.com/tags/Java/">Java</category>
       <category domain="https://www.pinghenotes.com/tags/Python-3/">Python 3</category>
-      <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
-      <category domain="https://www.pinghenotes.com/tags/math/">math</category>
-      <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
       <category domain="https://www.pinghenotes.com/tags/string/">string</category>
+      <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
+      <category domain="https://www.pinghenotes.com/tags/math/">math</category>
       <category domain="https://www.pinghenotes.com/tags/simulation/">simulation</category>
       <category domain="https://www.pinghenotes.com/tags/recursion/">recursion</category>
       <pubDate>Thu, 24 Dec 2026 01:38:08 GMT</pubDate>
@@ -2493,12 +2493,12 @@ for line in sys.stdin:
       <author>PingHe</author>
       <category domain="https://www.pinghenotes.com/categories/Uva-Problems/">Uva Problems</category>
       <category domain="https://www.pinghenotes.com/tags/C/">C++</category>
+      <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
       <category domain="https://www.pinghenotes.com/tags/C-language/">C</category>
       <category domain="https://www.pinghenotes.com/tags/Java/">Java</category>
       <category domain="https://www.pinghenotes.com/tags/Python-3/">Python 3</category>
-      <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
-      <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
       <category domain="https://www.pinghenotes.com/tags/string/">string</category>
+      <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
       <category domain="https://www.pinghenotes.com/tags/graph/">graph</category>
       <category domain="https://www.pinghenotes.com/tags/BFS/">BFS</category>
       <pubDate>Thu, 24 Dec 2026 01:38:07 GMT</pubDate>
@@ -2857,10 +2857,10 @@ for a in data:
       <author>PingHe</author>
       <category domain="https://www.pinghenotes.com/categories/Uva-Problems/">Uva Problems</category>
       <category domain="https://www.pinghenotes.com/tags/C/">C++</category>
+      <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
       <category domain="https://www.pinghenotes.com/tags/C-language/">C</category>
       <category domain="https://www.pinghenotes.com/tags/Java/">Java</category>
       <category domain="https://www.pinghenotes.com/tags/Python-3/">Python 3</category>
-      <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
       <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
       <category domain="https://www.pinghenotes.com/tags/bitwise/">bitwise</category>
       <category domain="https://www.pinghenotes.com/tags/array/">array</category>
@@ -3051,14 +3051,14 @@ public class Main
       <author>PingHe</author>
       <category domain="https://www.pinghenotes.com/categories/Uva-Problems/">Uva Problems</category>
       <category domain="https://www.pinghenotes.com/tags/C/">C++</category>
+      <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
       <category domain="https://www.pinghenotes.com/tags/C-language/">C</category>
       <category domain="https://www.pinghenotes.com/tags/Java/">Java</category>
       <category domain="https://www.pinghenotes.com/tags/Python-3/">Python 3</category>
-      <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
-      <category domain="https://www.pinghenotes.com/tags/math/">math</category>
       <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
-      <category domain="https://www.pinghenotes.com/tags/recursion/">recursion</category>
+      <category domain="https://www.pinghenotes.com/tags/math/">math</category>
       <category domain="https://www.pinghenotes.com/tags/gcd/">gcd</category>
+      <category domain="https://www.pinghenotes.com/tags/recursion/">recursion</category>
       <pubDate>Thu, 24 Dec 2026 01:38:05 GMT</pubDate>
       <content:encoded><![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/100/10090.pdf">UVa 10090 - Marbles</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/10090.pdf">CPE 2013/05/28 第七題</a></p>
@@ -3259,10 +3259,10 @@ for n in data:
       <author>PingHe</author>
       <category domain="https://www.pinghenotes.com/categories/Uva-Problems/">Uva Problems</category>
       <category domain="https://www.pinghenotes.com/tags/C/">C++</category>
+      <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
       <category domain="https://www.pinghenotes.com/tags/C-language/">C</category>
       <category domain="https://www.pinghenotes.com/tags/Java/">Java</category>
       <category domain="https://www.pinghenotes.com/tags/Python-3/">Python 3</category>
-      <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
       <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
       <category domain="https://www.pinghenotes.com/tags/graph/">graph</category>
       <category domain="https://www.pinghenotes.com/tags/BFS/">BFS</category>
@@ -3521,12 +3521,12 @@ if graph:
       <author>PingHe</author>
       <category domain="https://www.pinghenotes.com/categories/Uva-Problems/">Uva Problems</category>
       <category domain="https://www.pinghenotes.com/tags/C/">C++</category>
+      <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
+      <category domain="https://www.pinghenotes.com/tags/DP/">DP</category>
       <category domain="https://www.pinghenotes.com/tags/C-language/">C</category>
       <category domain="https://www.pinghenotes.com/tags/Java/">Java</category>
       <category domain="https://www.pinghenotes.com/tags/Python-3/">Python 3</category>
-      <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
       <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
-      <category domain="https://www.pinghenotes.com/tags/DP/">DP</category>
       <category domain="https://www.pinghenotes.com/tags/graph/">graph</category>
       <category domain="https://www.pinghenotes.com/tags/bitwise/">bitwise</category>
       <category domain="https://www.pinghenotes.com/tags/Floyd-Warshall/">Floyd-Warshall</category>
@@ -3779,13 +3779,13 @@ for n in data:
       <author>PingHe</author>
       <category domain="https://www.pinghenotes.com/categories/Uva-Problems/">Uva Problems</category>
       <category domain="https://www.pinghenotes.com/tags/C/">C++</category>
+      <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
       <category domain="https://www.pinghenotes.com/tags/C-language/">C</category>
       <category domain="https://www.pinghenotes.com/tags/Java/">Java</category>
       <category domain="https://www.pinghenotes.com/tags/Python-3/">Python 3</category>
-      <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
-      <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
       <category domain="https://www.pinghenotes.com/tags/string/">string</category>
       <category domain="https://www.pinghenotes.com/tags/sort/">sort</category>
+      <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
       <category domain="https://www.pinghenotes.com/tags/greedy/">greedy</category>
       <pubDate>Thu, 24 Dec 2026 01:38:02 GMT</pubDate>
       <content:encoded><![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/109/10905.pdf">UVa 10905 - Children's Game</a></h2>
@@ -3929,13 +3929,13 @@ for token in data:
       <author>PingHe</author>
       <category domain="https://www.pinghenotes.com/categories/Uva-Problems/">Uva Problems</category>
       <category domain="https://www.pinghenotes.com/tags/C/">C++</category>
+      <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
       <category domain="https://www.pinghenotes.com/tags/C-language/">C</category>
       <category domain="https://www.pinghenotes.com/tags/Java/">Java</category>
       <category domain="https://www.pinghenotes.com/tags/Python-3/">Python 3</category>
-      <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
-      <category domain="https://www.pinghenotes.com/tags/math/">math</category>
-      <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
       <category domain="https://www.pinghenotes.com/tags/string/">string</category>
+      <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
+      <category domain="https://www.pinghenotes.com/tags/math/">math</category>
       <category domain="https://www.pinghenotes.com/tags/array/">array</category>
       <pubDate>Thu, 24 Dec 2026 01:38:01 GMT</pubDate>
       <content:encoded><![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/101/10162.pdf">UVa 10162 - Last Digit</a></h2>

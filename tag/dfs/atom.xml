@@ -11,10 +11,10 @@
   <updated>2027-01-01T15:49:54.000Z</updated>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="DFS"/>
     <category term="array"/>
@@ -310,12 +310,12 @@ for W in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="CPE"/>
     <category term="string"/>
+    <category term="CPE"/>
     <category term="graph"/>
     <category term="BFS"/>
     <category term="DFS"/>
@@ -671,12 +671,12 @@ for case in range(int(next(data))):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="CPE"/>
     <category term="sort"/>
+    <category term="CPE"/>
     <category term="DFS"/>
     <category term="bitwise"/>
     <category term="recursion"/>
@@ -898,10 +898,10 @@ for _ in range(next(data)):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="DFS"/>
     <category term="array"/>
@@ -1111,12 +1111,12 @@ for tc, line in enumerate(sys.stdin, 1):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
+    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
-    <category term="DP"/>
     <category term="DFS"/>
     <category term="array"/>
     <category term="recursion"/>
@@ -1328,10 +1328,10 @@ while True:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="DFS"/>
     <category term="array"/>
@@ -1512,10 +1512,10 @@ for rows in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="DFS"/>
     <category term="array"/>
@@ -1680,12 +1680,12 @@ for rows in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="CPE"/>
     <category term="sort"/>
+    <category term="CPE"/>
     <category term="DFS"/>
     <category term="array"/>
     <content type="html">
@@ -1956,12 +1956,12 @@ while True:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="CPE"/>
     <category term="string"/>
+    <category term="CPE"/>
     <category term="DFS"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/5/536.pdf">UVa 536 - Tree Recovery</a></h2>
@@ -2090,12 +2090,12 @@ for line in sys.stdin:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="DFS"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/108/10858.pdf">UVa 10858 - Unique Factorization</a></h2>
@@ -2273,10 +2273,10 @@ for n in map(int, sys.stdin):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="DFS"/>
     <category term="permutation"/>
@@ -2430,10 +2430,10 @@ for line in sys.stdin:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="DFS"/>
     <category term="geometry"/>
@@ -2682,10 +2682,10 @@ for _ in range(int(input())):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="DFS"/>
     <content type="html">
@@ -2856,10 +2856,10 @@ for line in sys.stdin:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="DFS"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/126/12627.pdf">UVa 12627 - Erratic Expansion</a></h2>
@@ -3031,10 +3031,10 @@ for case in range(1, next(data)+1):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="DFS"/>
     <category term="vector"/>
     <category term="unordered set"/>
@@ -3238,10 +3238,10 @@ for digits in cases:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="DFS"/>
     <category term="vector"/>
     <category term="map"/>
@@ -3464,10 +3464,10 @@ while True:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="string"/>
     <category term="DFS"/>
     <content type="html">
@@ -4094,10 +4094,10 @@ int main()
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="string"/>
     <category term="DFS"/>
     <category term="vector"/>

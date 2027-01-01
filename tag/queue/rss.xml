@@ -12,10 +12,10 @@
       <link>https://www.pinghenotes.com/UVa-10672-Marbles-on-a-tree/</link>
       <description>UVa 10672 Marbles on a tree｜一棵樹上有n個盒子，總共有n顆彈珠，每次可以把一顆彈珠搬到相鄰的盒子，問最少搬幾次可以讓每個盒子剛好都有一顆。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>graph</category>
       <category>greedy</category>
@@ -213,10 +213,10 @@ while True:
       <link>https://www.pinghenotes.com/UVa-10085-The-Most-Distant-State/</link>
       <description>UVa 10085 The Most Distant State｜給你一個3 × 3的數字拼圖，0代表空格，每次可以把空格跟上下左右其中一格交換。從目前的盤面出發，先算出到每個盤面最少要走幾步，再找出其中一個距離最遠的盤面，印出盤面跟走法。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>BFS</category>
       <category>array</category>
@@ -557,10 +557,10 @@ for case in range(1, next(data) + 1):
       <link>https://www.pinghenotes.com/UVa-722-Lakes/</link>
       <description>UVa 722 Lakes｜地圖上0代表水，1代表陸地，給你湖裡面其中一格的位置，問這個湖有多大，只有上下左右相鄰才算連在一起。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>BFS</category>
       <category>array</category>
@@ -786,10 +786,10 @@ for case in range(int(input())):
       <link>https://www.pinghenotes.com/UVa-540-Team-Queue/</link>
       <description>UVa 540 Team Queue｜排隊的時候如果有認識的人已經在排了，就可以排在最後一個認識的人後面，否則就乖乖排到最後面 XD，這邊同一隊的人都互相認識。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>simulation</category>
       <category>queue</category>
@@ -1002,10 +1002,10 @@ while (t := int(next(tokens))):
       <link>https://www.pinghenotes.com/UVa-10935-Throwing-cards-away-I/</link>
       <description>UVa 10935 Throwing cards away I｜有n張牌，由上到下分別為1到n，先丟掉最上面那張牌，再把現在最上面那張移到最下面，重複這個動作直到剩下一張牌，問你丟牌的順序以及最後剩下哪一張牌？提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>queue</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10935-Throwing-cards-away-I/</guid>
@@ -1139,10 +1139,10 @@ for n in map(int, sys.stdin.read().split()):
       <link>https://www.pinghenotes.com/UVa-11792-Krochanska-is-Here/</link>
       <description>UVa 11792 Krochanska is Here｜給m條路線，其中有重複的車站稱為重點車站，求哪一個重點車站到其他所有重點車站的距離最短。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>vector</category>
       <category>queue</category>
       <category>dijkstra</category>

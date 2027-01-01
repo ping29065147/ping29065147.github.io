@@ -82,3 +82,30 @@ html:not([lang="zh-TW"]) .ph-jump a{overflow-wrap:anywhere}
   .ph-topics{grid-template-columns:minmax(0,1fr)}
   .ph-topics a{overflow-wrap:anywhere}
 }
+/* Topic feeds sit below the listing, separately from site subscriptions. */
+#main .ph-topic-feeds{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.25rem 1.5rem;margin:1.25rem 0;padding:.75rem 1rem;background:var(--grey-2);color:var(--grey-8);line-height:1.6;border-radius:.45rem;text-align:start;overflow-wrap:anywhere}
+#main .ph-topic-feeds span{display:block;font-size:.9rem}
+#main .ph-topic-feeds div:last-child{display:flex;flex-wrap:wrap;align-items:center;gap:0 1rem}
+#main .ph-topic-feeds a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;color:inherit;font-weight:600;text-decoration:underline;text-underline-offset:.2em}
+#main .ph-topic-feeds a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+
+/* Until the search dialog is ready the header leads to the archive. */
+#nav .right .ph-search-item [hidden]{display:none!important}
+#nav .right .ph-archive{display:flex;align-items:center;justify-content:center;width:clamp(44px,2.6rem,48px);height:clamp(44px,2.75rem,52px);color:inherit}
+#nav .right .ph-archive:focus-visible{outline:2px solid currentColor;outline-offset:-3px}
+.ph-search a.ps-archive:not([hidden]){display:flex;align-items:center;min-height:44px;margin:.25rem 1.25rem 1rem;text-decoration:underline;color:var(--ps-link)}
+/* The theme normally enables scrolling and reveals cards from JS. */
+@media (scripting:none){
+  body{overflow:auto}
+  #loading{display:none!important}
+  .cards .item,.segments>.item{opacity:1}
+}
+/* The theme starts all six images transparent. Show only the first
+   when motion is reduced, even when the preference changes mid-cycle. */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  #imgs .item{display:none;transform:none!important}
+  #imgs .item:first-child{display:block;opacity:1}
+  #neko{display:none!important}
+  .segments>.item:hover .cover img{transform:none!important}
+}

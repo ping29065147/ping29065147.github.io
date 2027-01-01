@@ -12,13 +12,13 @@
       <link>https://www.pinghenotes.com/UVa-288-Arithmetic-Operations-With-Large-Integers/</link>
       <description>UVa 288 Arithmetic Operations With Large Integers｜給你一串算式，裡面有加、減、乘跟次方，沒有括號，請你算出正確的答案。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
-      <category>CPE</category>
       <category>string</category>
+      <category>CPE</category>
+      <category>math</category>
       <category>simulation</category>
       <category>recursion</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-288-Arithmetic-Operations-With-Large-Integers/</guid>
@@ -458,14 +458,14 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-10090-Marbles/</link>
       <description>UVa 10090 Marbles｜有n顆彈珠跟兩種盒子，每種盒子都有自己的價錢跟容量，買來的每一個盒子都要剛好裝滿，問兩種盒子各買幾個最便宜。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
-      <category>recursion</category>
+      <category>math</category>
       <category>gcd</category>
+      <category>recursion</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10090-Marbles/</guid>
       <pubDate>Thu, 24 Dec 2026 01:38:05 GMT</pubDate>
       <content:encoded>
@@ -667,10 +667,10 @@ for n in data:
       <link>https://www.pinghenotes.com/UVa-798-Tile-Puzzle/</link>
       <description>UVa 798 Tile Puzzle｜有一個長方形的板子跟好幾組長方形的磚塊，每組裡面的磚塊都一樣大，可以旋轉，問把磚塊全部用完剛好拼滿板子有幾種方法。同一組的磚塊互換位置算同一種。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>DFS</category>
       <category>array</category>
@@ -965,12 +965,12 @@ for W in data:
       <link>https://www.pinghenotes.com/UVa-10364-Square/</link>
       <description>UVa 10364 Square｜給你幾根木棒，每根都要用到而且不能折斷，可以把好幾根接成一條邊，問能不能排成一個正方形。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>CPE</category>
       <category>sort</category>
+      <category>CPE</category>
       <category>DFS</category>
       <category>bitwise</category>
       <category>recursion</category>
@@ -1191,10 +1191,10 @@ for _ in range(next(data)):
       <link>https://www.pinghenotes.com/UVa-11085-Back-to-the-8-Queens/</link>
       <description>UVa 11085 Back to the 8-Queens｜在8 × 8的棋盤上每一直行都放了一個皇后，一次可以把一個皇后在原本那一直行裡面往上或往下移任意格，問最少移動幾次可以讓八個皇后都不會互相攻擊。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>DFS</category>
       <category>array</category>
@@ -1403,12 +1403,12 @@ for tc, line in enumerate(sys.stdin, 1):
       <link>https://www.pinghenotes.com/UVa-10810-Ultra-QuickSort/</link>
       <description>UVa 10810 Ultra-QuickSort｜給你一串互不相同的整數，每次只能交換相鄰的兩個數字，問最少交換幾次可以把它從小排到大。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>CPE</category>
       <category>sort</category>
+      <category>CPE</category>
       <category>array</category>
       <category>recursion</category>
       <category>merge sort</category>
@@ -1610,13 +1610,13 @@ for n in data:
       <link>https://www.pinghenotes.com/UVa-12041-BFS-Binary-Fibonacci-String/</link>
       <description>UVa 12041 BFS (Binary Fibonacci String)｜不必建立完整字串，如何取出第 n 個二進位費氏字串中第 i 到第 j 個位置的內容？位置從 0 開始計算。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
-      <category>CPE</category>
       <category>string</category>
+      <category>CPE</category>
+      <category>math</category>
       <category>recursion</category>
       <category>Fibonacci</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-12041-BFS-Binary-Fibonacci-String/</guid>
@@ -1786,12 +1786,12 @@ for _ in range(int(input())):
       <link>https://www.pinghenotes.com/UVa-437-The-Tower-of-Babylon/</link>
       <description>UVa 437 The Tower of Babylon｜有n種長方體積木，每種都有無限多個，可以任意旋轉。上面那塊積木底面的兩條邊都要比下面對應的邊短，問最高可以疊多高。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
+      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
-      <category>DP</category>
       <category>DFS</category>
       <category>array</category>
       <category>recursion</category>
@@ -2002,12 +2002,12 @@ while True:
       <link>https://www.pinghenotes.com/UVa-10626-Buying-Coke/</link>
       <description>UVa 10626 Buying Coke｜一罐可樂賣8元，身上只有1、5、10元三種硬幣，每次買一罐，販賣機會用最少的硬幣找錢，找回來的錢可以繼續用，問買完指定的罐數最少要投幾個硬幣。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
+      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
-      <category>DP</category>
       <category>recursion</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10626-Buying-Coke/</guid>
       <pubDate>Wed, 23 Dec 2026 15:18:04 GMT</pubDate>
@@ -2237,12 +2237,12 @@ for _ in range(int(input())):
       <link>https://www.pinghenotes.com/UVa-297-Quadtrees/</link>
       <description>UVa 297 Quadtrees｜給你兩張32 × 32的黑白圖片，把它們疊在一起，只要其中一張是黑的那一格就會是黑的，問最後有幾格是黑的。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>CPE</category>
       <category>string</category>
+      <category>CPE</category>
       <category>array</category>
       <category>recursion</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-297-Quadtrees/</guid>
@@ -2425,12 +2425,12 @@ for _ in range(int(input())):
       <link>https://www.pinghenotes.com/UVa-10104-Euclid-Problem/</link>
       <description>UVa 10104 Euclid Problem｜給你兩個正整數A、B，假設它們的最大公因數是D，找出兩個整數X、Y，讓A * X + B * Y = D。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>recursion</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10104-Euclid-Problem/</guid>
       <pubDate>Wed, 23 Dec 2026 14:50:00 GMT</pubDate>
@@ -2575,12 +2575,12 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-10101-Bangla-Numbers/</link>
       <description>UVa 10101 Bangla Numbers｜給你一個非負整數，請你依照題目的單位將數字印出來。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>recursion</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10101-Bangla-Numbers/</guid>
       <pubDate>Wed, 23 Dec 2026 08:33:01 GMT</pubDate>

@@ -401,10 +401,10 @@ class Solution {
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="string"/>
     <category term="vector"/>
     <category term="unordered_map"/>
@@ -606,10 +606,10 @@ for start in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="unordered_map"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/117/11728.pdf">UVa 11728 - Alternate Task</a></h2>

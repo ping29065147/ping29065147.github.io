@@ -653,6 +653,10 @@
   }
   function install(){
     const dialog=make('dialog',null,'ph-search')
+    if(typeof dialog.showModal!=='function')return
+    const browse=document.querySelector('#rightNav .ph-archive')
+    const recovery=browse&&make('a',browse.title,'ps-archive')
+    if(recovery)recovery.hidden=true
     dialog.id='pagefind'
     dialog.setAttribute('aria-labelledby','ps-label')
     const header=make('div',null,'ps-header')
@@ -685,6 +689,7 @@
     more.type='button'
     more.hidden=true
     pane.append(list,more)
+    if(recovery)pane.append(recovery)
     dialog.append(header,status,pane)
     document.body.append(dialog)
     let timer,version=0,results=[],shown=0
@@ -738,6 +743,7 @@
         const term=searchTerm(input.value.trim())
         status.textContent=results.archiveMiss?archiveMessages[results.archiveMiss]:results.length?text.count(matches||results.length):
           (!problemQuery(term)?.title&&(embeddedProblem(term)||/^#\d+$/.test(term))?missing[current.key]:text.none)
+        if(recovery)recovery.hidden=true
         const cards=batch.map(render)
         list.append(...cards)
         shown+=cards.length
@@ -755,6 +761,10 @@
           more.hidden=true
         }
         status.textContent=text.failed
+        if(recovery){
+          recovery.href=window.PH_I18N.localize('/archives/',filter.value||current.key)
+          recovery.hidden=false
+        }
         if(!append&&dialog.open)window.PH_SEARCH_METRICS?.results(resultType,null)
       }finally{
         if(id===version)more.disabled=false
@@ -763,6 +773,7 @@
     function refresh(){
       clearTimeout(timer)
       const id=++version
+      if(recovery)recovery.hidden=true
       list.replaceChildren()
       pane.scrollTop=0
       more.hidden=true
@@ -843,6 +854,11 @@
       open()
       refresh()
     })
+    // Leave the archive usable until the dialog and handlers are ready.
+    const focused=browse&&document.activeElement===browse
+    trigger.hidden=false
+    if(browse)browse.hidden=true
+    if(focused)trigger.focus({preventScroll:true})
   }
   install()
 })()

@@ -12,12 +12,12 @@
       <link>https://www.pinghenotes.com/UVa-10042-Smith-Numbers/</link>
       <description>UVa 10042 Smith Numbers｜一個合數的各位數字和如果剛好等於它所有質因數的各位數字和，就叫做Smith Number，給你一個正整數，找出比它大的第一個Smith Number。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>prime</category>
       <category>enumeration</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10042-Smith-Numbers/</guid>
@@ -203,12 +203,12 @@ for _ in range(int(input())):
       <link>https://www.pinghenotes.com/UVa-10856-Recover-Factorial/</link>
       <description>UVa 10856 Recover Factorial｜把x!做質因數分解，重複出現的也要算，現在告訴你總共有n個質因數，問最小的x是多少。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>prime</category>
       <category>array</category>
       <category>binary search</category>
@@ -381,12 +381,12 @@ for tc, n in enumerate(map(int, sys.stdin.read().split()), 1):
       <link>https://www.pinghenotes.com/UVa-10533-Digit-Primes/</link>
       <description>UVa 10533 Digit Primes｜如果一個數字本身是質數，而且把它每一位加起來也還是質數，就叫做Digit Prime，給你一個範圍，問裡面有幾個這樣的數字。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>prime</category>
       <category>array</category>
       <category>prefix sum</category>
@@ -560,10 +560,10 @@ for _ in range(next(data)):
       <link>https://www.pinghenotes.com/UVa-11730-Number-Transformation/</link>
       <description>UVa 11730 Number Transformation｜給你兩個整數s跟t，每次可以把目前的數字加上它的一個質因數，不能加1跟自己，問最少要加幾次可以從s變成t。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>graph</category>
       <category>BFS</category>
@@ -755,12 +755,12 @@ while True:
       <link>https://www.pinghenotes.com/UVa-1210-Sum-of-Consecutive-Prime-Numbers/</link>
       <description>UVa 1210 Sum of Consecutive Prime Numbers｜給你一個整數n，問有幾種方法可以把n寫成一個或多個連續質數的和。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>prime</category>
       <category>enumeration</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-1210-Sum-of-Consecutive-Prime-Numbers/</guid>
@@ -920,13 +920,13 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-516-Prime-Land/</link>
       <description>UVa 516 Prime Land｜在 Prime Land 裡面，數字都是用質因數分解的方式來表示，現在給你一個數字x，要把x - 1也用一樣的方式印出來。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
-      <category>CPE</category>
       <category>string</category>
+      <category>CPE</category>
+      <category>math</category>
       <category>prime</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-516-Prime-Land/</guid>
       <pubDate>Wed, 23 Dec 2026 14:41:09 GMT</pubDate>
@@ -1138,12 +1138,12 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-967-Circular/</link>
       <description>UVa 967 Circular｜把一個質數最前面的數字搬到最後面，重複做這件事，如果每次得到的數字都是質數，就叫做 Circular Prime，給你一個範圍，問裡面有幾個這樣的數字。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>prime</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-967-Circular/</guid>
       <pubDate>Wed, 23 Dec 2026 14:35:09 GMT</pubDate>
@@ -1337,12 +1337,12 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-1644-Prime-Gap/</link>
       <description>UVa 1644 Prime Gap｜給你一個整數n，如果它是合數，找出左右兩邊離它最近的質數，問這兩個質數差多少。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>prime</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-1644-Prime-Gap/</guid>
       <pubDate>Wed, 23 Dec 2026 14:08:07 GMT</pubDate>
@@ -1478,12 +1478,12 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-10200-Prime-Time/</link>
       <description>UVa 10200 Prime Time｜把a到b之間的每個整數n代入n * n + n + 41，問算出來的結果有百分之多少是質數。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>prime</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10200-Prime-Time/</guid>
       <pubDate>Wed, 23 Dec 2026 14:08:03 GMT</pubDate>
@@ -1624,12 +1624,12 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-686-Goldbach-s-Conjecture-II/</link>
       <description>UVa 686 Goldbach's Conjecture (II)｜給你一個偶數n，問有幾種方法可以把它寫成兩個質數相加，兩個質數交換位置只算一次。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>prime</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-686-Goldbach-s-Conjecture-II/</guid>
       <pubDate>Wed, 23 Dec 2026 13:58:08 GMT</pubDate>
@@ -1756,12 +1756,12 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-294-Divisors/</link>
       <description>UVa 294 Divisors｜給你一個範圍L到U，找出裡面正因數最多的數字，如果有好幾個一樣多就輸出最小的那一個。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>prime</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-294-Divisors/</guid>
       <pubDate>Wed, 23 Dec 2026 13:46:02 GMT</pubDate>
@@ -1967,12 +1967,12 @@ for _ in range(int(input())):
       <link>https://www.pinghenotes.com/UVa-160-Factors-and-Factorials/</link>
       <description>UVa 160 Factors and Factorials｜給你一個整數n，將n!做質因數分解，依照質數由小到大的順序輸出每個質數出現幾次。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>prime</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-160-Factors-and-Factorials/</guid>
       <pubDate>Wed, 23 Dec 2026 13:06:02 GMT</pubDate>
@@ -2126,12 +2126,12 @@ for n in map(int, sys.stdin):
       <link>https://www.pinghenotes.com/UVa-543-Goldbachs-Conjecture/</link>
       <description>UVa 543 Goldbach's Conjecture｜給你一個大於4的偶數n，找出兩個奇質數a跟b，使得a + b = n，如果有好幾組就找b - a最大的一組。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>prime</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-543-Goldbachs-Conjecture/</guid>
       <pubDate>Wed, 23 Dec 2026 12:54:09 GMT</pubDate>
@@ -2258,12 +2258,12 @@ for n in map(int, sys.stdin):
       <link>https://www.pinghenotes.com/UVa-10539-Almost-Prime-Numbers/</link>
       <description>UVa 10539 Almost Prime Numbers｜一個數字本身不是質數，而且只有一種質因數，就稱為Almost Prime，給你一個範圍，問裡面總共有幾個這樣的數字。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>prime</category>
       <category>binary search</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10539-Almost-Prime-Numbers/</guid>
@@ -2459,12 +2459,12 @@ for _ in range(int(input())):
       <link>https://www.pinghenotes.com/UVa-10015-Joseph-s-Cousin/</link>
       <description>UVa 10015 Joseph's Cousin｜有n個人圍成一圈，從第一個人開始數，第一次數到2的人出局，接下來從出局的下一個人重新從1開始數，第二次數到3，第三次數到5，依照質數的順序一直數下去，問最後剩下的人原本是幾號。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>prime</category>
       <category>Josephus</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10015-Joseph-s-Cousin/</guid>
@@ -2610,12 +2610,12 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-406-Prime-Cuts/</link>
       <description>UVa 406 Prime Cuts｜將1到N之間符合題目規定的數字由小到大排好，請你將正中間的幾個數字印出來，如果總共有偶數個就印中間的2 * C個，奇數個就印中間的2 * C - 1個。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>prime</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-406-Prime-Cuts/</guid>
       <pubDate>Wed, 23 Dec 2026 12:11:07 GMT</pubDate>
@@ -2757,12 +2757,12 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-10235-Simply-Emirp/</link>
       <description>UVa 10235 Simply Emirp｜如果一個數字是質數，將它的數字反過來後變成另一個不同的質數，就稱為Emirp，請你判斷輸入的數字屬於哪一種。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>prime</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10235-Simply-Emirp/</guid>
       <pubDate>Wed, 23 Dec 2026 12:11:04 GMT</pubDate>

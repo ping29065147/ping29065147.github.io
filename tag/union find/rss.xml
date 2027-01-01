@@ -12,12 +12,12 @@
       <link>https://www.pinghenotes.com/UVa-1208-Oreon/</link>
       <description>UVa 1208 Oreon｜城市之間有一些隧道，每條隧道都需要派人保護，希望所有城市都可以直接或間接到達彼此，問要保護哪些隧道才可以讓總人數最少。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>CPE</category>
       <category>sort</category>
+      <category>CPE</category>
       <category>graph</category>
       <category>MST</category>
       <category>union find</category>
@@ -235,10 +235,10 @@ for tc in range(1, next(data) + 1):
       <link>https://www.pinghenotes.com/UVa-11987-Almost-Union-Find/</link>
       <description>UVa 11987 Almost Union-Find｜一開始有n個集合，每個集合裡面只有自己的編號。現在除了可以合併兩個集合，還可以把其中一個數字搬到別的集合，或是詢問集合裡面有幾個數字跟它們的總和。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>graph</category>
       <category>array</category>
@@ -512,10 +512,10 @@ for n in data:
       <link>https://www.pinghenotes.com/UVa-10583-Ubiquitous-Religions/</link>
       <description>UVa 10583 Ubiquitous Religions｜學校裡有n個學生，每個人只信一種宗教，現在知道某些學生跟某些學生信的是同一種，問學校裡最多可以有幾種不同的宗教。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>graph</category>
       <category>array</category>
@@ -728,12 +728,12 @@ for n in data:
       <link>https://www.pinghenotes.com/UVa-1234-RACING/</link>
       <description>UVa 1234 RACING｜有一些雙向道路，每條路裝攝影機的價錢都不一樣。要讓每一條可以繞一圈回來的賽道都至少經過一台攝影機，問最少要花多少錢。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>CPE</category>
       <category>sort</category>
+      <category>CPE</category>
       <category>graph</category>
       <category>union find</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-1234-RACING/</guid>
@@ -980,12 +980,12 @@ for _ in range(next(data)):
       <link>https://www.pinghenotes.com/UVa-12882-City-Park/</link>
       <description>UVa 12882 City Park｜公園裡面鋪了很多塊長方形的石板，石板不會重疊，碰在一起就算同一塊區域，問最大的區域面積是多少。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>CPE</category>
       <category>sort</category>
+      <category>CPE</category>
       <category>geometry</category>
       <category>union find</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-12882-City-Park/</guid>
@@ -1312,10 +1312,10 @@ for n in data:
       <link>https://www.pinghenotes.com/UVa-11747-Heavy-Cycle-Edges/</link>
       <description>UVa 11747 Heavy Cycle Edges｜給一張無向加權圖，整張圖不一定連通。在每個連通分量中選取一些邊，讓該分量的頂點仍然互通，且選取的邊權總和最小。求建立最小生成森林時，為了避免形成環而捨棄的邊權。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>vector</category>
       <category>union find</category>
       <category>Kruskal</category>

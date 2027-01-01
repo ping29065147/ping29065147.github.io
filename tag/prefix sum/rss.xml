@@ -12,13 +12,13 @@
       <link>https://www.pinghenotes.com/UVa-1650-Number-String/</link>
       <description>UVa 1650 Number String｜把1到n + 1排成一列，後一個數字比前一個大就寫I，比較小就寫D。現在給你長度為n的字串，裡面的?可以是I也可以是D，問有幾種排列符合。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
+      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
-      <category>DP</category>
+      <category>math</category>
       <category>array</category>
       <category>prefix sum</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-1650-Number-String/</guid>
@@ -183,12 +183,12 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-11401-Triangle-Counting/</link>
       <description>UVa 11401 Triangle Counting｜有n根長度分別是1、2、3一直到n的棒子，從裡面挑三根來排三角形，問可以排出幾種不同的三角形。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>array</category>
       <category>prefix sum</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11401-Triangle-Counting/</guid>
@@ -294,12 +294,12 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-10533-Digit-Primes/</link>
       <description>UVa 10533 Digit Primes｜如果一個數字本身是質數，而且把它每一位加起來也還是質數，就叫做Digit Prime，給你一個範圍，問裡面有幾個這樣的數字。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>prime</category>
       <category>array</category>
       <category>prefix sum</category>
@@ -473,12 +473,12 @@ for _ in range(next(data)):
       <link>https://www.pinghenotes.com/UVa-1366-Martian-Mining/</link>
       <description>UVa 1366 Martian Mining｜火星上有兩種礦，第一種要往左送，第二種要往上送。每格只能放一種輸送帶，礦物從自己那格開始運送，中途不能轉彎也不能中斷，問最多可以送多少礦到工廠。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
+      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
-      <category>DP</category>
       <category>array</category>
       <category>prefix sum</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-1366-Martian-Mining/</guid>
@@ -636,12 +636,12 @@ while True:
       <link>https://www.pinghenotes.com/UVa-10994-Simple-Addition/</link>
       <description>UVa 10994 Simple Addition｜定義F(n)為n從右邊數過來第一個不為0的數字，另外F(0) = 0，給你p跟q，求出F(p) + F(p + 1) + ... + F(q)。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>prefix sum</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10994-Simple-Addition/</guid>
       <pubDate>Wed, 23 Dec 2026 12:21:02 GMT</pubDate>

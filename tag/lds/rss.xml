@@ -12,11 +12,11 @@
       <link>https://www.pinghenotes.com/UVa-10534-Wavio-Sequence/</link>
       <description>UVa 10534 Wavio Sequence｜從整數序列中選出最長的 Wavio 子序列。兩段分別嚴格遞增、嚴格遞減，長度相等且共用同一個峰值。求這個子序列的長度。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
+      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>DP</category>
       <category>greedy</category>
       <category>LIS</category>
       <category>LDS</category>

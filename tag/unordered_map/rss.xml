@@ -399,10 +399,10 @@ class Solution {
       <link>https://www.pinghenotes.com/UVa-118-Mutant-Flatworld-Explorers/</link>
       <description>UVa 118 Mutant Flatworld Explorers｜座標從 (0, 0) 到 (x, y)，包含邊界。模擬機器人移動，記下最後的位置、朝向與掉出棋盤前留下的記號。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>string</category>
       <category>vector</category>
       <category>unordered_map</category>
@@ -603,10 +603,10 @@ for start in data:
       <link>https://www.pinghenotes.com/UVa-11728-Alternate-Task/</link>
       <description>UVa 11728 Alternate Task｜給定正整數 N，求所有正因數的和等於 N 的最大正整數。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>unordered_map</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11728-Alternate-Task/</guid>
       <pubDate>Sat, 02 Apr 2022 07:05:18 GMT</pubDate>

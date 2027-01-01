@@ -12,12 +12,12 @@
       <link>https://www.pinghenotes.com/UVa-10177-2-3-4-D-Sqr-Rects-Cubes-Boxes/</link>
       <description>UVa 10177 (2/3/4)-D Sqr/Rects/Cubes/Boxes?｜給你一個每邊有n格的方格，問二維有幾個正方形跟長方形，三維有幾個正方體跟長方體，四維也一樣，各邊一樣長的要另外算，不能重複算進去。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>combinatorics</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10177-2-3-4-D-Sqr-Rects-Cubes-Boxes/</guid>
       <pubDate>Thu, 24 Dec 2026 02:21:02 GMT</pubDate>

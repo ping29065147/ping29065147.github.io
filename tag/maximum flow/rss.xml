@@ -12,10 +12,10 @@
       <link>https://www.pinghenotes.com/UVa-1660-Cable-TV-Network/</link>
       <description>UVa 1660 Cable TV Network｜有n個中繼站跟m條雙向的線路，問最少要移掉幾個站才會讓整個網路不連通。如果怎麼移都還是連通的就印n，只剩一個站或是整個移光也算連通。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>graph</category>
       <category>Maximum flow</category>
@@ -2099,10 +2099,10 @@ int main()
       <link>https://www.pinghenotes.com/Uva-820-Internet-Bandwidth/</link>
       <description>UVa 820 Internet Bandwidth｜給你一個雙向的網路，求從S到T的最大流量，同一對點之間可能有好幾條線，例如1到2有一條頻寬為10的線，2到1又有一條頻寬為4的線，這兩條加起來就能傳14。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>Maximum flow</category>
       <category>Ford Fulkerson</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/Uva-820-Internet-Bandwidth/</guid>

@@ -12,10 +12,10 @@
       <link>https://www.pinghenotes.com/UVa-302-Johns-trip/</link>
       <description>UVa 302 John's trip｜每條街道都有一個編號，John 想從家裡出發，每條街道都剛好走一次再回家，街道都是雙向的，如果有好幾種走法就選街道編號序列字典順序最小的。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>graph</category>
       <category>array</category>
@@ -325,12 +325,12 @@ for x in data:
       <link>https://www.pinghenotes.com/UVa-10074-Take-the-Land/</link>
       <description>UVa 10074 Take the Land｜給你一塊長方形的土地，1代表有樹，0代表空地，想在裡面找一塊完全沒有樹的長方形，問最大面積是多少。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
+      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
-      <category>DP</category>
       <category>array</category>
       <category>stack</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10074-Take-the-Land/</guid>
@@ -504,10 +504,10 @@ for m in data:
       <link>https://www.pinghenotes.com/UVa-12096-The-SetStack-Computer/</link>
       <description>UVa 12096 The SetStack Computer｜有一個一開始是空的堆疊，裡面放的東西都是集合，集合裡面的元素也都是集合。給你一串指令，每做完一個指令就要回答最上面的集合裡面有幾個元素。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>simulation</category>
       <category>stack</category>
@@ -744,12 +744,12 @@ public class Main
       <link>https://www.pinghenotes.com/UVa-442-Matrix-Chain-Multiplication/</link>
       <description>UVa 442 Matrix Chain Multiplication｜給你每個矩陣的大小跟已經加好括號的算式，問照著這個順序計算，總共需要做幾次純量乘法，如果矩陣的大小不符合就不用計算了。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>stack</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-442-Matrix-Chain-Multiplication/</guid>
       <pubDate>Wed, 23 Dec 2026 13:06:07 GMT</pubDate>
@@ -984,10 +984,10 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-13055-Inception/</link>
       <description>UVa 13055 Inception｜給你一連串的指令，請你幫忙記錄目前在哪一個人的夢裡。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>stack</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-13055-Inception/</guid>
@@ -1263,10 +1263,10 @@ class Solution {
       <link>https://www.pinghenotes.com/UVa-673-Parentheses-Balance/</link>
       <description>UVa 673 Parentheses Balance｜判斷字串中的圓括號和方括號是否成對、巢狀順序是否正確。空字串也算合法。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>stack</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-673-Parentheses-Balance/</guid>
       <pubDate>Mon, 21 Dec 2020 16:57:47 GMT</pubDate>
@@ -1729,10 +1729,10 @@ int main()
       <link>https://www.pinghenotes.com/UVa-514-Rails/</link>
       <description>UVa 514 Rails｜有一個火車站，出去及進來都只有一條路，有一對列按照編號順序排列的火車，它們是否能按照特定順序出車站？提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>stack</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-514-Rails/</guid>
       <pubDate>Mon, 07 Dec 2020 16:30:48 GMT</pubDate>
