@@ -16,8 +16,8 @@
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>prime</category>
       <category>enumeration</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10042-Smith-Numbers/</guid>
@@ -208,8 +208,8 @@ for _ in range(int(input())):
       <category>Python 3</category>
       <category>UVa</category>
       <category>CPE</category>
-      <category>array</category>
       <category>bitwise</category>
+      <category>array</category>
       <category>enumeration</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10309-Turn-the-Lights-Off/</guid>
       <pubDate>Thu, 24 Dec 2026 01:38:06 GMT</pubDate>
@@ -912,8 +912,8 @@ for tc, line in enumerate(sys.stdin, 1):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>greedy</category>
       <category>array</category>
       <category>enumeration</category>
@@ -1777,8 +1777,8 @@ for line in sys.stdin:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>prime</category>
       <category>enumeration</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-1210-Sum-of-Consecutive-Prime-Numbers/</guid>
@@ -2108,8 +2108,8 @@ public class Main
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>enumeration</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-13242-Pool-Filling/</guid>
       <pubDate>Wed, 23 Dec 2026 12:54:08 GMT</pubDate>
@@ -2558,8 +2558,8 @@ for case in range(int(next(data))):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>enumeration</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10365-Blocks/</guid>
       <pubDate>Wed, 23 Dec 2026 12:41:04 GMT</pubDate>
@@ -2704,8 +2704,8 @@ for _ in range(int(input())):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>enumeration</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11001-Necklace/</guid>
       <pubDate>Wed, 23 Dec 2026 12:21:03 GMT</pubDate>
@@ -2843,8 +2843,8 @@ for line in sys.stdin:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>enumeration</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-256-Quirksome-Squares/</guid>
       <pubDate>Wed, 23 Dec 2026 12:21:00 GMT</pubDate>

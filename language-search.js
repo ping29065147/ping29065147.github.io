@@ -52,6 +52,13 @@
     ko:'장르와 평점으로 작품을 찾아보세요. 후기는 원할 때 펼쳐 볼 수 있습니다.',
     es:'Busca partidas por género y puntuación. Abre las reseñas cuando quieras leerlas.'
   }
+  const cppOnly={
+    zh:'本題目前只有 C++', 'zh-cn':'本题目前只有 C++',
+    en:'Only C++ is available for this problem',
+    ja:'この問題の解答コードは現在 C++ のみです',
+    ko:'현재 이 문제의 코드는 C++만 제공됩니다',
+    es:'Por ahora, este problema solo tiene solución en C++'
+  }
   const missing={
     zh:'本站尚未收錄這個題號，請確認平台與題號。', 'zh-cn':'本站尚未收录该题号，请确认平台和题号。',
     en:'This problem is not in the archive. Check the platform and number.',
@@ -112,7 +119,7 @@
   }
   const cppIntro=/^(?:c\+\+\s*(?:教學|教学|入門|入门|輸入與?輸出|输入与?输出|(?:の)?入出力|入門編|입출력|입문|tutorials?|for beginners|input and output|cin cout)|(?:tutorial de|introducción a|entrada y salida en)\s+c\+\+)$/i
   const twoSum=/^(?:(?:lc|leetcode|力扣)\s*)?[兩两][數数]之和$/i
-  const {gameQuery,spoilerFree}=window.PH_I18N
+  const {gameQuery,spoilerFree,gameCategory}=window.PH_I18N
   const resultLabels={
     zh:['遊玩紀錄','遊玩心得','分類'],'zh-cn':['游玩记录','游玩心得','分类'],
     en:['Play log','Review','Category'],ja:['プレイ記録','感想','カテゴリー'],
@@ -159,7 +166,8 @@
     // Pagefind would otherwise insert spaces into Chinese and Japanese text.
     if(archiveRequest(normalized))return normalized
     if(codeQuery(request))return request
-    if(/劇本殺|剧本杀|(?:情感|推理|恐怖|機制|机制)本排名|谋杀之谜|謀殺之謎|\blarp\b|murder mystery games?|マーダーミステリー|머더\s*미스터리|juegos de rol en vivo/i.test(normalized))return 'LARP'
+    if(gameCategory.test(normalized))return normalized
+    if(/(?:情感|推理|恐怖|機制|机制)本排名/i.test(normalized))return 'LARP'
     if(spoilerFree.test(normalized))return normalized
     // Trailing intent words can otherwise restrict an exact title to a
     // translation containing that word (e.g. 解法 in Japanese headings).
@@ -182,7 +190,7 @@
   // Only pass a category to analytics. Keep the query inside the search UI.
   function searchType(term){
     if(guideQuery(term)||term==='A = B Steam')return 'guide'
-    if(term==='LARP')return 'larp'
+    if(term==='LARP'||gameCategory.test(term))return 'larp'
     if(cppIntro.test(term)||topicFor(term)==='cpp')return 'cpp'
     if(archiveRequest(term))return 'archive'
     if(codeQuery(term))return 'code'
@@ -287,7 +295,17 @@
     const method=text.replace(other,' ').trim()
     if(other.test(input)&&/^#?\d{3,5}$/.test(method))return input
     const known=await lookup(method)
-    return known.methods?.length||known.titles?.length||/\b\d{3,5}\b/.test(input)?input:null
+    if(known.methods?.length||known.titles?.length||/\b\d{3,5}\b/.test(input))return input
+    // A partial title must occur in a CPE problem. The existing method lists
+    // contain the archive IDs, while $titles also includes non-CPE articles.
+    const words=text.toLowerCase().split(/\s+/).filter(Boolean)
+    if(!words.length||!words.some(word=>word.length>=3))return null
+    const dict=await dictionary()
+    const archived=new Set(Object.values(dict).filter(Array.isArray).flat())
+    for(const [name,ids] of Object.entries(dict.$titles||{})){
+      if(words.every(word=>name.includes(word))&&ids.some(id=>id.startsWith('uva-')&&archived.has(Number(id.slice(4)))))return input
+    }
+    return null
   }
   async function publicResult(index,term,language){
     const lang=language||current.key
@@ -308,6 +326,7 @@
     }
     if(!$games)return null
     const title=gameQuery(term,Object.keys($games))
+    if(!title&&gameCategory.test(term))return shortcut(index,lang,'LARP','/game/LARP/')
     if(!title)return spoilerFree.test(term)&&term.replace(spoilerFree,'').trim()?[]:null
     const [playId,review]=$games[title]
     // A homonym may rank a programming article above the journal.
@@ -454,7 +473,11 @@
           }else if(panel&&facets[i]){
             hit={...result,data:async()=>{
               const fragment=await result.data()
-              return anchored(fragment,fragment.anchors.find(a=>a.id==='solution-'+panel))
+              const anchor=fragment.anchors.find(a=>a.id==='solution-'+panel)
+              if(!anchor&&panel!=='cpp'&&!fragment.anchors.some(a=>a.id.startsWith('solution-'))){
+                return {...fragment,meta:{...fragment.meta,title:fragment.meta.title+' · '+cppOnly[lang]},sub_results:[]}
+              }
+              return anchored(fragment,anchor)
             }}
           }
           bucket.push({id,lang,result:hit})

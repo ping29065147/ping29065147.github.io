@@ -8,7 +8,7 @@
   <link href="https://www.pinghenotes.com/tag/dfs/atom.xml" rel="self" type="application/atom+xml"/>
   <subtitle>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</subtitle>
   <title>Ping's notes • All posts by &quot;dfs&quot; tag</title>
-  <updated>2027-01-01T06:16:44.000Z</updated>
+  <updated>2027-01-01T06:33:07.000Z</updated>
   <entry>
     <category term="C++"/>
     <category term="C"/>
@@ -314,9 +314,9 @@ for W in data:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
+    <category term="CPE"/>
     <category term="graph"/>
     <category term="BFS"/>
-    <category term="CPE"/>
     <category term="string"/>
     <category term="DFS"/>
     <content type="html">
@@ -676,8 +676,8 @@ for case in range(int(next(data))):
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="sort"/>
     <category term="DFS"/>
+    <category term="sort"/>
     <category term="bitwise"/>
     <category term="recursion"/>
     <content type="html">
@@ -1685,8 +1685,8 @@ for rows in data:
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="sort"/>
     <category term="DFS"/>
+    <category term="sort"/>
     <category term="array"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/6/657.pdf">UVa 657 - The Die is Cast</a></h2>
@@ -2094,8 +2094,8 @@ for line in sys.stdin:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="DFS"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/108/10858.pdf">UVa 10858 - Unique Factorization</a></h2>
@@ -3045,7 +3045,7 @@ for case in range(1, next(data)+1):
 <div>
 <p>例如: <code>17</code><br>
 可以排成: <code>1、7、17、71</code><br>
-共有<code>7、17、71</code>3個質數</p>
+其中有 3 個質數，分別是 <code>7</code>、<code>17</code> 和 <code>71</code>。</p>
 </div>
 <hr>
 <p><strong>INPUT:</strong><br>
@@ -3234,7 +3234,7 @@ for digits in cases:
     <published>2021-03-26T12:19:53.000Z</published>
     <summary>UVa 12218 An Industrial Spy｜給一個至多7位的數，求每個數字排列後，為質數的數量。提供 C++、C、Java、Python 3 參考程式碼。</summary>
     <title>UVa 12218 - An Industrial Spy</title>
-    <updated>2026-12-23T14:38:49.000Z</updated>
+    <updated>2027-01-01T06:33:07.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>

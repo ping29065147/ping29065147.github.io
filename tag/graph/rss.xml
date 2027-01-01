@@ -16,9 +16,9 @@
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
+      <category>CPE</category>
       <category>graph</category>
       <category>BFS</category>
-      <category>CPE</category>
       <category>string</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11336-DRM/</guid>
       <pubDate>Thu, 24 Dec 2026 01:38:07 GMT</pubDate>
@@ -381,9 +381,9 @@ for a in data:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
+      <category>CPE</category>
       <category>graph</category>
       <category>BFS</category>
-      <category>CPE</category>
       <category>tree</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10308-Roads-in-the-North/</guid>
       <pubDate>Thu, 24 Dec 2026 01:38:04 GMT</pubDate>
@@ -644,9 +644,9 @@ if graph:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>graph</category>
       <category>CPE</category>
       <category>DP</category>
+      <category>graph</category>
       <category>bitwise</category>
       <category>Floyd-Warshall</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10296-Jogging-Trails/</guid>
@@ -903,8 +903,8 @@ for n in data:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>graph</category>
       <category>CPE</category>
+      <category>graph</category>
       <category>sort</category>
       <category>MST</category>
       <category>Prim</category>
@@ -1089,8 +1089,8 @@ for _ in range(next(data)):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>graph</category>
       <category>CPE</category>
+      <category>graph</category>
       <category>array</category>
       <category>stack</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-302-Johns-trip/</guid>
@@ -1402,9 +1402,9 @@ for x in data:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
+      <category>CPE</category>
       <category>graph</category>
       <category>BFS</category>
-      <category>CPE</category>
       <category>string</category>
       <category>DFS</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-753-A-Plug-for-UNIX/</guid>
@@ -1762,8 +1762,8 @@ for case in range(int(next(data))):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>graph</category>
       <category>CPE</category>
+      <category>graph</category>
       <category>array</category>
       <category>Floyd-Warshall</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10099-The-Tourist-Guide/</guid>
@@ -1934,9 +1934,9 @@ for n in data:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
+      <category>CPE</category>
       <category>graph</category>
       <category>BFS</category>
-      <category>CPE</category>
       <category>array</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-439-Knight-Moves/</guid>
       <pubDate>Wed, 23 Dec 2026 16:15:06 GMT</pubDate>
@@ -2121,9 +2121,9 @@ for line in sys.stdin:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
+      <category>CPE</category>
       <category>graph</category>
       <category>BFS</category>
-      <category>CPE</category>
       <category>array</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-532-Dungeon-Master/</guid>
       <pubDate>Wed, 23 Dec 2026 16:07:03 GMT</pubDate>
@@ -2363,9 +2363,9 @@ for token in data:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>graph</category>
       <category>CPE</category>
       <category>DP</category>
+      <category>graph</category>
       <category>array</category>
       <category>tree</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-12223-Moving-to-Nuremberg/</guid>
@@ -2715,8 +2715,8 @@ for _ in range(next(data)):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>graph</category>
       <category>CPE</category>
+      <category>graph</category>
       <category>sort</category>
       <category>MST</category>
       <category>union find</category>
@@ -2938,9 +2938,9 @@ for tc in range(1, next(data) + 1):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
+      <category>CPE</category>
       <category>graph</category>
       <category>BFS</category>
-      <category>CPE</category>
       <category>prime</category>
       <category>array</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11730-Number-Transformation/</guid>
@@ -3133,9 +3133,9 @@ while True:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>graph</category>
       <category>CPE</category>
       <category>DP</category>
+      <category>graph</category>
       <category>bitwise</category>
       <category>Floyd-Warshall</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11284-Shopping-Trip/</guid>
@@ -3408,8 +3408,8 @@ for _ in range(int(next(data))):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>graph</category>
       <category>CPE</category>
+      <category>graph</category>
       <category>string</category>
       <category>array</category>
       <category>dijkstra</category>
@@ -3632,8 +3632,8 @@ while True:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>graph</category>
       <category>CPE</category>
+      <category>graph</category>
       <category>array</category>
       <category>union find</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11987-Almost-Union-Find/</guid>
@@ -3909,8 +3909,8 @@ for n in data:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>graph</category>
       <category>CPE</category>
+      <category>graph</category>
       <category>array</category>
       <category>dijkstra</category>
       <category>priority queue</category>
@@ -4209,9 +4209,9 @@ for _ in range(int(input())):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>graph</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
+      <category>graph</category>
       <category>MST</category>
       <category>Prim</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10397-Connect-the-Campus/</guid>
@@ -4434,8 +4434,8 @@ for n in data:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>graph</category>
       <category>CPE</category>
+      <category>graph</category>
       <category>array</category>
       <category>union find</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10583-Ubiquitous-Religions/</guid>
@@ -4650,9 +4650,9 @@ for n in data:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>graph</category>
       <category>CPE</category>
       <category>DP</category>
+      <category>graph</category>
       <category>tree</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-1292-Strategic-game/</guid>
       <pubDate>Wed, 23 Dec 2026 15:33:09 GMT</pubDate>
@@ -4882,9 +4882,9 @@ for line in sys.stdin:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>graph</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
+      <category>graph</category>
       <category>greedy</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-12428-Enemy-At-The-Gates/</guid>
       <pubDate>Wed, 23 Dec 2026 15:33:06 GMT</pubDate>

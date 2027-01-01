@@ -63,35 +63,42 @@
   const toggle=document.querySelector('#nav button.lines')
   const sidebar=document.getElementById('sidebar')
   const theme=document.querySelector('#rightNav .theme button')
-  // ShokaX clones the sidebar links into the desktop bar after startup.
-  // Enhance only the cloned disclosure, leaving the mobile drawer alone.
-  const navMenu=document.querySelector('#nav .menu')
-  if(navMenu){
+  // The header clones the sidebar menu. Clones keep attributes, not listeners.
+  // Wire each actual trigger once and give each copy a distinct controls ID.
+  const wired=new WeakSet()
+  function setupMenu(menu,drawer){
+    if(!menu)return
     let serial=0
-    function prepareDropdowns(){
-      for(const item of navMenu.querySelectorAll(':scope > .dropdown')){
+    function prepare(){
+      for(const item of menu.querySelectorAll(':scope > .dropdown')){
         const trigger=item.querySelector(':scope > a')
         const list=item.querySelector(':scope > .submenu')
-        if(!trigger||!list||trigger.hasAttribute('aria-controls'))continue
-        list.id||='ph-nav-submenu-'+(++serial)
+        if(!trigger||!list||wired.has(trigger))continue
+        wired.add(trigger)
+        list.id='ph-'+(drawer?'drawer':'nav')+'-submenu-'+(++serial)
         trigger.setAttribute('role','button')
         trigger.setAttribute('aria-controls',list.id)
         const expanded=()=>trigger.getAttribute('aria-expanded')==='true'
         const show=value=>trigger.setAttribute('aria-expanded',String(value))
-        show(false)
+        const activeSection=()=>drawer&&item.classList.contains('expand')
+        show(activeSection())
+        if(drawer){
+          // The theme marks the current section after startup and on navigation.
+          new MutationObserver(()=>show(activeSection())).observe(item,{attributeFilter:['class']})
+        }
         let hover=false
         item.addEventListener('pointerenter',event=>{
-          if(event.pointerType!=='mouse')return
+          if(drawer||event.pointerType!=='mouse')return
           hover=true
           show(true)
         })
         item.addEventListener('pointerleave',()=>{
+          if(drawer)return
           hover=false
           if(!list.contains(document.activeElement))show(false)
         })
         trigger.addEventListener('click',event=>{
           event.preventDefault()
-          // A mouse entering the title has already opened the list.
           show((hover&&event.detail>0)||!expanded())
         })
         item.addEventListener('keydown',event=>{
@@ -100,7 +107,7 @@
             event.preventDefault()
             show(false)
             trigger.focus()
-          }else if(event.key===' '&&event.target===trigger){
+          }else if((event.key===' '||event.key==='Enter')&&event.target===trigger){
             event.preventDefault()
             if(!event.repeat)show(!expanded())
           }else if(event.key==='ArrowDown'||event.key==='ArrowUp'){
@@ -116,14 +123,22 @@
         const dismiss=event=>{
           if(expanded()&&!item.contains(event.target))show(false)
         }
-        document.addEventListener('focusin',dismiss)
-        document.addEventListener('pointerdown',dismiss)
-        matchMedia('(max-width:820px)').addEventListener('change',()=>show(false))
+        if(!drawer){
+          document.addEventListener('focusin',dismiss)
+          document.addEventListener('pointerdown',dismiss)
+        }else{
+          new MutationObserver(()=>{
+            if(!sidebar.classList.contains('on'))show(activeSection())
+          }).observe(sidebar,{attributeFilter:['class']})
+        }
+        matchMedia('(max-width:820px)').addEventListener('change',()=>show(activeSection()))
       }
     }
-    new MutationObserver(prepareDropdowns).observe(navMenu,{childList:true})
-    prepareDropdowns()
+    new MutationObserver(prepare).observe(menu,{childList:true})
+    prepare()
   }
+  setupMenu(document.querySelector('#nav .menu'),false)
+  setupMenu(sidebar?.querySelector('.overview .menu'),true)
   // ShokaX also changes these states after transitions, on resize and when
   // the OS changes its colour scheme. Mirror the real state, not the click.
   if(theme){
@@ -169,7 +184,7 @@
     new MutationObserver(syncDrawer).observe(sidebar,{attributeFilter:['class']})
     syncDrawer()
     document.addEventListener('keydown',event=>{
-      if(!sidebar.classList.contains('on')||document.querySelector('dialog[open],.ph-language details[open]'))return
+      if(event.defaultPrevented||!sidebar.classList.contains('on')||document.querySelector('dialog[open],.ph-language details[open]'))return
       if(event.key==='Escape'){
         event.preventDefault()
         toggle.click()

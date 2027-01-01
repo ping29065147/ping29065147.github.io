@@ -15,9 +15,9 @@
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="graph"/>
     <category term="CPE"/>
     <category term="DP"/>
+    <category term="graph"/>
     <category term="bitwise"/>
     <category term="Floyd-Warshall"/>
     <content type="html">
@@ -275,8 +275,8 @@ for n in data:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="graph"/>
     <category term="CPE"/>
+    <category term="graph"/>
     <category term="array"/>
     <category term="Floyd-Warshall"/>
     <content type="html">
@@ -448,9 +448,9 @@ for n in data:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="graph"/>
     <category term="CPE"/>
     <category term="DP"/>
+    <category term="graph"/>
     <category term="bitwise"/>
     <category term="Floyd-Warshall"/>
     <content type="html">
@@ -724,8 +724,8 @@ for _ in range(int(next(data))):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="graph"/>
     <category term="CPE"/>
+    <category term="graph"/>
     <category term="array"/>
     <category term="Floyd-Warshall"/>
     <content type="html">
@@ -905,8 +905,8 @@ for _ in range(next(data)):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="graph"/>
     <category term="CPE"/>
+    <category term="graph"/>
     <category term="string"/>
     <category term="Floyd-Warshall"/>
     <content type="html">
@@ -1205,8 +1205,8 @@ for tc in range(1, int(next(data)) + 1):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="graph"/>
     <category term="CPE"/>
+    <category term="graph"/>
     <category term="Floyd-Warshall"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/10/1056.pdf">UVa 1056 - Degrees of Separation</a></h2>

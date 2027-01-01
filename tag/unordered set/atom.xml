@@ -8,7 +8,7 @@
   <link href="https://www.pinghenotes.com/tag/unordered%20set/atom.xml" rel="self" type="application/atom+xml"/>
   <subtitle>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</subtitle>
   <title>Ping's notes • All posts by &quot;unordered set&quot; tag</title>
-  <updated>2026-12-31T14:41:21.000Z</updated>
+  <updated>2027-01-01T06:33:07.000Z</updated>
   <entry>
     <category term="C++"/>
     <category term="C"/>
@@ -237,7 +237,7 @@ while True:
 <div>
 <p>例如: <code>17</code><br>
 可以排成: <code>1、7、17、71</code><br>
-共有<code>7、17、71</code>3個質數</p>
+其中有 3 個質數，分別是 <code>7</code>、<code>17</code> 和 <code>71</code>。</p>
 </div>
 <hr>
 <p><strong>INPUT:</strong><br>
@@ -426,7 +426,7 @@ for digits in cases:
     <published>2021-03-26T12:19:53.000Z</published>
     <summary>UVa 12218 An Industrial Spy｜給一個至多7位的數，求每個數字排列後，為質數的數量。提供 C++、C、Java、Python 3 參考程式碼。</summary>
     <title>UVa 12218 - An Industrial Spy</title>
-    <updated>2026-12-23T14:38:49.000Z</updated>
+    <updated>2027-01-01T06:33:07.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>

@@ -15,8 +15,8 @@
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="string"/>
     <category term="greedy"/>
     <content type="html">
@@ -372,8 +372,8 @@ public class Main
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="string"/>
     <category term="simulation"/>
     <category term="recursion"/>
@@ -819,9 +819,9 @@ for line in sys.stdin:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
+    <category term="CPE"/>
     <category term="graph"/>
     <category term="BFS"/>
-    <category term="CPE"/>
     <category term="string"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/113/11336.pdf">UVa 11336 - DRM</a></h2>
@@ -1337,8 +1337,8 @@ for token in data:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="string"/>
     <category term="array"/>
     <content type="html">
@@ -1465,8 +1465,8 @@ for line in sys.stdin:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="string"/>
     <category term="array"/>
     <content type="html">
@@ -1900,9 +1900,9 @@ for r in data:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
+    <category term="CPE"/>
     <category term="graph"/>
     <category term="BFS"/>
-    <category term="CPE"/>
     <category term="string"/>
     <category term="DFS"/>
     <content type="html">
@@ -2261,8 +2261,8 @@ for case in range(int(next(data))):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="BFS"/>
     <category term="CPE"/>
+    <category term="BFS"/>
     <category term="string"/>
     <category term="array"/>
     <category term="tree"/>
@@ -2531,8 +2531,8 @@ for line in sys.stdin:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="graph"/>
     <category term="CPE"/>
+    <category term="graph"/>
     <category term="string"/>
     <category term="array"/>
     <category term="dijkstra"/>
@@ -2756,8 +2756,8 @@ while True:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="string"/>
     <category term="recursion"/>
     <category term="Fibonacci"/>
@@ -3844,9 +3844,9 @@ for case in range(int(input())):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
+    <category term="CPE"/>
     <category term="graph"/>
     <category term="BFS"/>
-    <category term="CPE"/>
     <category term="string"/>
     <category term="greedy"/>
     <content type="html">
@@ -4416,8 +4416,8 @@ for _ in range(int(input())):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="string"/>
     <category term="sort"/>
     <content type="html">
@@ -4592,8 +4592,8 @@ for _ in range(int(input())):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="DP"/>
     <category term="string"/>
     <content type="html">

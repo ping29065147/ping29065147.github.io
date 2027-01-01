@@ -5,7 +5,7 @@
     <link>https://www.pinghenotes.com</link>
     <description>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</description>
     <language>zh-TW</language>
-    <lastBuildDate>Thu, 31 Dec 2026 14:41:21 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 06:33:07 GMT</lastBuildDate>
     <atom:link href="https://www.pinghenotes.com/tag/unordered%20set/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>UVa 821 - Page Hopping</title>
@@ -239,7 +239,7 @@ while True:
 <div>
 <p>例如: <code>17</code><br>
 可以排成: <code>1、7、17、71</code><br>
-共有<code>7、17、71</code>3個質數</p>
+其中有 3 個質數，分別是 <code>7</code>、<code>17</code> 和 <code>71</code>。</p>
 </div>
 <hr>
 <p><strong>INPUT:</strong><br>

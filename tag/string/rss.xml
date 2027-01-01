@@ -16,8 +16,8 @@
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>string</category>
       <category>greedy</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10700-Camel-trading/</guid>
@@ -371,8 +371,8 @@ public class Main
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>string</category>
       <category>simulation</category>
       <category>recursion</category>
@@ -817,9 +817,9 @@ for line in sys.stdin:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
+      <category>CPE</category>
       <category>graph</category>
       <category>BFS</category>
-      <category>CPE</category>
       <category>string</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11336-DRM/</guid>
       <pubDate>Thu, 24 Dec 2026 01:38:07 GMT</pubDate>
@@ -1333,8 +1333,8 @@ for token in data:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>string</category>
       <category>array</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10162-Last-Digit/</guid>
@@ -1460,8 +1460,8 @@ for line in sys.stdin:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>string</category>
       <category>array</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-12335-Lexicographic-Order/</guid>
@@ -1893,9 +1893,9 @@ for r in data:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
+      <category>CPE</category>
       <category>graph</category>
       <category>BFS</category>
-      <category>CPE</category>
       <category>string</category>
       <category>DFS</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-753-A-Plug-for-UNIX/</guid>
@@ -2253,8 +2253,8 @@ for case in range(int(next(data))):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>BFS</category>
       <category>CPE</category>
+      <category>BFS</category>
       <category>string</category>
       <category>array</category>
       <category>tree</category>
@@ -2522,8 +2522,8 @@ for line in sys.stdin:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>graph</category>
       <category>CPE</category>
+      <category>graph</category>
       <category>string</category>
       <category>array</category>
       <category>dijkstra</category>
@@ -2746,8 +2746,8 @@ while True:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>string</category>
       <category>recursion</category>
       <category>Fibonacci</category>
@@ -3829,9 +3829,9 @@ for case in range(int(input())):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
+      <category>CPE</category>
       <category>graph</category>
       <category>BFS</category>
-      <category>CPE</category>
       <category>string</category>
       <category>greedy</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-1714-Keyboarding/</guid>
@@ -4399,8 +4399,8 @@ for _ in range(int(input())):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>string</category>
       <category>sort</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-941-Permutations/</guid>
@@ -4574,8 +4574,8 @@ for _ in range(int(input())):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>DP</category>
       <category>string</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10712-Count-the-Numbers/</guid>

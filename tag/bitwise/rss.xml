@@ -17,8 +17,8 @@
       <category>Python 3</category>
       <category>UVa</category>
       <category>CPE</category>
-      <category>array</category>
       <category>bitwise</category>
+      <category>array</category>
       <category>enumeration</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10309-Turn-the-Lights-Off/</guid>
       <pubDate>Thu, 24 Dec 2026 01:38:06 GMT</pubDate>
@@ -211,9 +211,9 @@ public class Main
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>graph</category>
       <category>CPE</category>
       <category>DP</category>
+      <category>graph</category>
       <category>bitwise</category>
       <category>Floyd-Warshall</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10296-Jogging-Trails/</guid>
@@ -472,8 +472,8 @@ for n in data:
       <category>UVa</category>
       <category>CPE</category>
       <category>DP</category>
-      <category>array</category>
       <category>bitwise</category>
+      <category>array</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11472-Beautiful-Numbers/</guid>
       <pubDate>Wed, 23 Dec 2026 16:15:04 GMT</pubDate>
       <content:encoded>
@@ -677,9 +677,9 @@ for _ in range(int(input())):
       <category>UVa</category>
       <category>CPE</category>
       <category>DP</category>
-      <category>array</category>
       <category>knapsack</category>
       <category>bitwise</category>
+      <category>array</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10032-Tug-of-War/</guid>
       <pubDate>Wed, 23 Dec 2026 16:15:02 GMT</pubDate>
       <content:encoded>
@@ -833,8 +833,8 @@ for case in range(next(data)):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>bitwise</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-12208-How-Many-Ones-Needed/</guid>
       <pubDate>Wed, 23 Dec 2026 16:07:09 GMT</pubDate>
@@ -972,8 +972,8 @@ while True:
       <category>Python 3</category>
       <category>UVa</category>
       <category>CPE</category>
-      <category>sort</category>
       <category>DFS</category>
+      <category>sort</category>
       <category>bitwise</category>
       <category>recursion</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10364-Square/</guid>
@@ -1197,9 +1197,9 @@ for _ in range(next(data)):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>graph</category>
       <category>CPE</category>
       <category>DP</category>
+      <category>graph</category>
       <category>bitwise</category>
       <category>Floyd-Warshall</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11284-Shopping-Trip/</guid>
@@ -1472,8 +1472,8 @@ for _ in range(int(next(data))):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>bitwise</category>
       <category>Fibonacci</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10229-Modular-Fibonacci/</guid>
@@ -1807,8 +1807,8 @@ for n in data:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>DP</category>
       <category>bitwise</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-12063-Zeros-and-Ones/</guid>
@@ -1995,8 +1995,8 @@ for tc in range(1, int(input()) + 1):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>bitwise</category>
       <category>combination</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11806-Cheerleaders/</guid>
@@ -2291,8 +2291,8 @@ for line in sys.stdin:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>bitwise</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-374-Big-Mod/</guid>
       <pubDate>Wed, 23 Dec 2026 14:50:01 GMT</pubDate>
@@ -2409,8 +2409,8 @@ for b in data:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>bitwise</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10666-The-Eurocup-is-Here/</guid>
       <pubDate>Wed, 23 Dec 2026 14:41:06 GMT</pubDate>
@@ -2520,8 +2520,8 @@ public class Main
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>bitwise</category>
       <category>combination</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-1118-Binary-Stirling-Numbers/</guid>

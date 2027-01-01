@@ -167,8 +167,8 @@ for token in data:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>graph</category>
       <category>CPE</category>
+      <category>graph</category>
       <category>sort</category>
       <category>MST</category>
       <category>Prim</category>
@@ -629,8 +629,8 @@ for case in range(next(data)):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>sort</category>
       <category>greedy</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10026-Shoemakers-Problem/</guid>
@@ -819,8 +819,8 @@ for case in range(next(data)):
       <category>Python 3</category>
       <category>UVa</category>
       <category>CPE</category>
-      <category>sort</category>
       <category>DFS</category>
+      <category>sort</category>
       <category>bitwise</category>
       <category>recursion</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10364-Square/</guid>
@@ -1044,8 +1044,8 @@ for _ in range(next(data)):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>graph</category>
       <category>CPE</category>
+      <category>graph</category>
       <category>sort</category>
       <category>MST</category>
       <category>union find</category>
@@ -1728,8 +1728,8 @@ for n in data:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>graph</category>
       <category>CPE</category>
+      <category>graph</category>
       <category>sort</category>
       <category>union find</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-1234-RACING/</guid>
@@ -1981,8 +1981,8 @@ for _ in range(next(data)):
       <category>Python 3</category>
       <category>UVa</category>
       <category>CPE</category>
-      <category>sort</category>
       <category>geometry</category>
+      <category>sort</category>
       <category>union find</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-12882-City-Park/</guid>
       <pubDate>Wed, 23 Dec 2026 15:18:02 GMT</pubDate>
@@ -2312,8 +2312,8 @@ for n in data:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>string</category>
       <category>sort</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-941-Permutations/</guid>
@@ -2925,8 +2925,8 @@ for case in range(next(data)):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>sort</category>
       <category>greedy</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10137-The-Trip/</guid>
@@ -3086,8 +3086,8 @@ for word in data:
       <category>Python 3</category>
       <category>UVa</category>
       <category>CPE</category>
-      <category>sort</category>
       <category>DFS</category>
+      <category>sort</category>
       <category>array</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-657-The-Die-is-Cast/</guid>
       <pubDate>Wed, 23 Dec 2026 14:41:05 GMT</pubDate>
@@ -3675,8 +3675,8 @@ while (n := int(read())):
       <category>Python 3</category>
       <category>UVa</category>
       <category>CPE</category>
-      <category>sort</category>
       <category>geometry</category>
+      <category>sort</category>
       <category>greedy</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10382-Watering-Grass/</guid>
       <pubDate>Wed, 23 Dec 2026 14:08:01 GMT</pubDate>
@@ -3911,8 +3911,8 @@ for n in data:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>graph</category>
       <category>CPE</category>
+      <category>graph</category>
       <category>sort</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-12382-Grid-of-Lamps/</guid>
       <pubDate>Wed, 23 Dec 2026 13:58:04 GMT</pubDate>

@@ -16,9 +16,9 @@
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
+      <category>CPE</category>
       <category>graph</category>
       <category>BFS</category>
-      <category>CPE</category>
       <category>string</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11336-DRM/</guid>
       <pubDate>Thu, 24 Dec 2026 01:38:07 GMT</pubDate>
@@ -381,9 +381,9 @@ for a in data:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
+      <category>CPE</category>
       <category>graph</category>
       <category>BFS</category>
-      <category>CPE</category>
       <category>tree</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10308-Roads-in-the-North/</guid>
       <pubDate>Thu, 24 Dec 2026 01:38:04 GMT</pubDate>
@@ -644,9 +644,9 @@ if graph:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
+      <category>CPE</category>
       <category>graph</category>
       <category>BFS</category>
-      <category>CPE</category>
       <category>string</category>
       <category>DFS</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-753-A-Plug-for-UNIX/</guid>
@@ -1004,8 +1004,8 @@ for case in range(int(next(data))):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>BFS</category>
       <category>CPE</category>
+      <category>BFS</category>
       <category>string</category>
       <category>array</category>
       <category>tree</category>
@@ -1273,9 +1273,9 @@ for line in sys.stdin:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
+      <category>CPE</category>
       <category>graph</category>
       <category>BFS</category>
-      <category>CPE</category>
       <category>array</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-439-Knight-Moves/</guid>
       <pubDate>Wed, 23 Dec 2026 16:15:06 GMT</pubDate>
@@ -1460,9 +1460,9 @@ for line in sys.stdin:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
+      <category>CPE</category>
       <category>graph</category>
       <category>BFS</category>
-      <category>CPE</category>
       <category>array</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-532-Dungeon-Master/</guid>
       <pubDate>Wed, 23 Dec 2026 16:07:03 GMT</pubDate>
@@ -1702,9 +1702,9 @@ for token in data:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
+      <category>CPE</category>
       <category>graph</category>
       <category>BFS</category>
-      <category>CPE</category>
       <category>prime</category>
       <category>array</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11730-Number-Transformation/</guid>
@@ -1897,9 +1897,9 @@ while True:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
+      <category>CPE</category>
       <category>graph</category>
       <category>BFS</category>
-      <category>CPE</category>
       <category>string</category>
       <category>greedy</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-1714-Keyboarding/</guid>
@@ -2222,9 +2222,9 @@ for line in sys.stdin:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
+      <category>CPE</category>
       <category>graph</category>
       <category>BFS</category>
-      <category>CPE</category>
       <category>array</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11624-Fire/</guid>
       <pubDate>Wed, 23 Dec 2026 15:33:00 GMT</pubDate>
@@ -2540,8 +2540,8 @@ for _ in range(int(input())):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>BFS</category>
       <category>CPE</category>
+      <category>BFS</category>
       <category>array</category>
       <category>queue</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10085-The-Most-Distant-State/</guid>
@@ -2884,8 +2884,8 @@ for case in range(1, next(data) + 1):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>BFS</category>
       <category>CPE</category>
+      <category>BFS</category>
       <category>array</category>
       <category>queue</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-722-Lakes/</guid>
@@ -3113,9 +3113,9 @@ for case in range(int(input())):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
+      <category>CPE</category>
       <category>graph</category>
       <category>BFS</category>
-      <category>CPE</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10004-Bicoloring/</guid>
       <pubDate>Wed, 23 Dec 2026 13:58:06 GMT</pubDate>
       <content:encoded>
@@ -3332,9 +3332,9 @@ for n in data:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
+      <category>CPE</category>
       <category>graph</category>
       <category>BFS</category>
-      <category>CPE</category>
       <category>bitmask</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-12797-Letters/</guid>
       <pubDate>Wed, 23 Dec 2026 13:58:00 GMT</pubDate>
@@ -3637,9 +3637,9 @@ for size in data:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
+      <category>CPE</category>
       <category>graph</category>
       <category>BFS</category>
-      <category>CPE</category>
       <category>sort</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10336-Rank-the-Languages/</guid>
       <pubDate>Wed, 23 Dec 2026 13:06:01 GMT</pubDate>
@@ -3883,8 +3883,8 @@ for tc in range(1, int(input()) + 1):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>BFS</category>
       <category>CPE</category>
+      <category>BFS</category>
       <category>string</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10150-Doublets/</guid>
       <pubDate>Wed, 23 Dec 2026 12:54:06 GMT</pubDate>
@@ -4200,9 +4200,9 @@ for line in sys.stdin:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
+      <category>CPE</category>
       <category>graph</category>
       <category>BFS</category>
-      <category>CPE</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11518-Dominos-2/</guid>
       <pubDate>Wed, 23 Dec 2026 12:54:02 GMT</pubDate>
       <content:encoded>

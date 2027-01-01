@@ -8,7 +8,7 @@
   <link href="https://www.pinghenotes.com/tag/ford%20fulkerson/atom.xml" rel="self" type="application/atom+xml"/>
   <subtitle>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</subtitle>
   <title>Ping's notes • All posts by &quot;ford fulkerson&quot; tag</title>
-  <updated>2026-12-31T14:41:21.000Z</updated>
+  <updated>2027-01-01T06:33:07.000Z</updated>
   <entry>
     <category term="C++"/>
     <category term="UVa"/>
@@ -1059,7 +1059,7 @@ int main()
 <hr>
 <p><strong>INPUT:</strong><br>
 第一行輸入一個整數<code>N</code>，接著輸入<code>N</code>個整數，代表點<code>1 ~ N</code>的<code>capacity</code><br>
-輸入一個整數<code>M</code>，接著有<code>M</code>行，每行輸入<code>U</code>、<code>V</code>、<code>C</code>三個整數，代表點<code>U</code>與點<code>V</code>連線，<code>capacity</code>為<code>C</code><br>
+接著讀入邊數 <code>M</code>。接下來每行的 <code>U V C</code> 代表一條從 <code>U</code> 指向 <code>V</code>、容量為 <code>C</code> 的邊。<br>
 輸入兩個整數<code>B</code>、<code>D</code></p>
 <ol>
 <li>輸入<code>B</code>個整數，代表<code>B</code>與起點相連</li>
@@ -1072,19 +1072,21 @@ int main()
 <div>
 <p>此題的解題概念為<code>Maximum flow</code>、<code>Ford Fulkerson</code></p>
 </div>
-<p>點上的<code>capacity</code>可視為兩個相連的點，連線的<code>capacity</code>為點上的<code>capacity</code><br>
-接著跑<code>Ford Fulkerson</code>演算法，得出<code>maximum flow</code></p>
+<p>把每個點拆成入口和出口，中間接一條由入口指向出口的邊，容量就是原本的點容量。所有入邊接到入口，出邊從出口出發。同向的平行邊可將容量相加。<br>
+再用 Edmonds–Karp 演算法以 BFS 尋找增廣路徑。就算單條邊的容量都放得進 32 位元整數，總流量仍可能超出範圍。這裡假設容量總和與最大流量都在 64 位元有號整數範圍內，因此用 <code>long long</code> 儲存容量、殘餘容量、增廣量和總流量。</p>
 <h2> 參考程式碼</h2>
 <pre><code>#include &lt;iostream&gt;
 #include &lt;memory.h&gt;
 #include &lt;climits&gt;
+#include &lt;algorithm&gt;
 #include &lt;queue&gt;
 
 using namespace std;
 
-int N, M, U, V, C, B, D;
+int N, M, U, V, B, D;
+long long C;
 int _s = 0, _t;
-int G[250][250];
+long long G[250][250];
 int P[250];
 bool vis[250];
 
@@ -1109,14 +1111,18 @@ void read_build()
 	for (int i = 1;i &lt;= N; ++i) cin &gt;&gt; G[i][i + N];
 
 	cin &gt;&gt; M;
-	while (M--) cin &gt;&gt; U &gt;&gt; V &gt;&gt; C, G[U + N][V] = C;
+	while (M--)
+	{
+		cin &gt;&gt; U &gt;&gt; V &gt;&gt; C;
+		if (U != V) G[U + N][V] += C;
+	}
 	
 	cin &gt;&gt; B &gt;&gt; D;
-	while (B--) cin &gt;&gt; a, G[_s][a] = INT_MAX;
-	while (D--) cin &gt;&gt; a, G[a + N][_t] = INT_MAX;
+	while (B--) cin &gt;&gt; a, G[_s][a] = LLONG_MAX;
+	while (D--) cin &gt;&gt; a, G[a + N][_t] = LLONG_MAX;
 }
 
-int findflow(int u, int v, int c)
+long long findflow(int u, int v, long long c)
 {
 	if (v == _s) return c;
 	c = findflow(P[u], u, min(G[u][v], c));
@@ -1125,9 +1131,9 @@ int findflow(int u, int v, int c)
 	return c;
 }
 
-int maxflow()
+long long maxflow()
 {
-	int ret = 0;
+	long long ret = 0;
 
 	while (1)
 	{
@@ -1151,7 +1157,7 @@ int maxflow()
 		}
 
 		if (!vis[_t]) break;
-		ret += findflow(P[_t], _t, INT_MAX);
+		ret += findflow(P[_t], _t, LLONG_MAX);
 	}
 
 	return ret;
@@ -1176,7 +1182,7 @@ int main()
     <published>2021-05-06T11:59:01.000Z</published>
     <summary>UVa 10330 Power Transmission｜給N個點，M條邊，每個點及邊上有capacity，求此圖的maximum flow。提供 C++ 參考程式碼。</summary>
     <title>UVa 10330 - Power Transmission</title>
-    <updated>2025-02-26T14:15:15.000Z</updated>
+    <updated>2027-01-01T06:33:07.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>

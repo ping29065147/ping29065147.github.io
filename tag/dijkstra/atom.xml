@@ -15,8 +15,8 @@
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="graph"/>
     <category term="CPE"/>
+    <category term="graph"/>
     <category term="string"/>
     <category term="array"/>
     <category term="dijkstra"/>
@@ -240,8 +240,8 @@ while True:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="graph"/>
     <category term="CPE"/>
+    <category term="graph"/>
     <category term="array"/>
     <category term="dijkstra"/>
     <category term="priority queue"/>
@@ -541,8 +541,8 @@ for _ in range(int(input())):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="graph"/>
     <category term="CPE"/>
+    <category term="graph"/>
     <category term="dijkstra"/>
     <category term="priority queue"/>
     <content type="html">
@@ -806,8 +806,8 @@ for n in data:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="graph"/>
     <category term="CPE"/>
+    <category term="graph"/>
     <category term="geometry"/>
     <category term="dijkstra"/>
     <content type="html">

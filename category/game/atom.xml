@@ -8,7 +8,7 @@
   <link href="https://www.pinghenotes.com/category/game/atom.xml" rel="self" type="application/atom+xml"/>
   <subtitle>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</subtitle>
   <title>Ping's notes • All posts by &quot;game&quot; category</title>
-  <updated>2026-12-30T05:07:36.000Z</updated>
+  <updated>2027-01-01T06:33:06.000Z</updated>
   <entry>
     <category term="LARP"/>
     <content type="html">
@@ -155,7 +155,7 @@ c = 0
 <div>
 <p><strong>How the solution works</strong></p>
 <p>The first three rules sort the string. Then <code>bc = -</code> pairs each <code>b</code> with a <code>c</code>, <code>b- = -b</code> moves the pair past any remaining <code>b</code>s, and <code>a- = </code> cancels one <code>a</code> against that pair. Together, these rules remove one of each letter at a time.</p>
-<p>For the counts to increase strictly, we need a <code>bc</code> pair left over after we run out of <code>a</code>s, and at least one extra <code>c</code> after we pair up all the <code>b</code>s. That’s exactly what <code>-c</code> tells us. In every other case, we return <code>false</code>.</p>
+<p>For the counts to increase strictly, we need a <code>bc</code> pair left over after we run out of <code>a</code>s, and at least one extra <code>c</code> after we pair up all the <code>b</code>s. That’s exactly what <code>-c</code> tells us. In every other case, we return <code>false</code>. For example, <code>abbbccccc</code> reduces to <code>--cc</code>, which contains <code>-c</code> in the middle.</p>
 </div>
 <pre><code>ca = ac
 ba = ab
@@ -197,8 +197,8 @@ bc = (return)a</code></pre>
 <h2> Chapter 3 Start and End</h2>
 <p><strong>How it works</strong></p>
 <ol>
-<li>On the left, <code>(start)</code> and <code>(end)</code> tell the game <strong>where to look</strong>. For instance, <code>(start)a = b</code> replaces an <code>a</code> only if it’s the first letter. <code>(end)a = b</code> checks the last letter instead. As before, the game goes back to the first rule after each replacement.</li>
-<li>On the right, they tell the game <strong>where to put the replacement</strong>. Both <code>a = (start)b</code> and <code>a = (end)b</code> remove the leftmost <code>a</code>. The first puts a <code>b</code> at the beginning of the string, and the second puts it at the end.</li>
+<li>On the left of the equals sign, <code>(start)</code> and <code>(end)</code> specify where the pattern must match. Start with <code>aca</code> each time and apply just one rule once. The rule <code>(start)a = b</code> changes the first letter, giving <code>bca</code>. The rule <code>(end)a = b</code> changes the last letter, giving <code>acb</code>.</li>
+<li>On the right, <code>(start)</code> and <code>(end)</code> specify where to put the replacement. Starting from <code>aca</code> again, both rules remove the leftmost <code>a</code>. The rule <code>a = (start)b</code> puts a b at the beginning, giving <code>bca</code>. The rule <code>a = (end)b</code> puts it at the end, giving <code>cab</code>. If you keep going, start checking from the first rule again after each replacement.</li>
 </ol>
 <h3> <strong>3-1 Remove</strong></h3>
 <p>Remove all leading and trailing <code>a</code>s.</p>
@@ -223,6 +223,7 @@ bc = (return)a</code></pre>
 <h3> <strong>3-4 Swap</strong></h3>
 <p>Swap the leading run of <code>a</code>s with the trailing run of <code>b</code>s.</p>
 <p>Example <code>aacb</code> → <code>bcaa</code></p>
+<p>These rules loop on a string made entirely of <code>a</code>s or entirely of <code>b</code>s. Try <code>bbb</code>. Moving the last <code>b</code> to the front gives you <code>bbb</code> again, so the same rule keeps firing.</p>
 <pre><code>(start)a = +
 +a = a+
 (end)b = (start)b
@@ -231,6 +232,7 @@ bc = (return)a</code></pre>
 <h3> <strong>3-5 Match</strong></h3>
 <p>Return <code>true</code> if the first and last letters match. Otherwise return <code>false</code>.</p>
 <p>Example <code>aba</code> → <code>true</code></p>
+<p>This solution needs at least two characters to compare the ends. A lone <code>a</code> turns into <code>+</code>, so it never matches <code>a+</code> and the rules return <code>false</code>.</p>
 <pre><code>a+ = (return)true
 b- = (return)true
 c. = (return)true
@@ -562,6 +564,7 @@ a = helloworld</code></pre>
 <h3> <strong>6-2 Palindrome 2</strong></h3>
 <p>The final string should be <code>true</code> if the input is a palindrome and <code>false</code> otherwise.</p>
 <p>Example <code>abcba</code> → <code>true</code></p>
+<p>A single letter is a palindrome, but this solution misses the case where the input is just <code>a</code>. No rule matches, so the program stops at <code>a</code> instead of producing <code>true</code>.</p>
 <div>
 <p>I used <a href="https://www.bilibili.com/video/BV1Y34y1d7dR/">this video walkthrough of all the A=B levels (in Chinese)</a> as a reference.</p>
 </div>
@@ -584,6 +587,7 @@ no = false</code></pre>
 <h3> <strong>6-3 To B or not to B 2</strong></h3>
 <p>If the input contains a <code>b</code>, replace every <code>a</code> with <code>b</code>. Otherwise replace every <code>a</code> with <code>c</code>.</p>
 <p>Example <code>aba</code> → <code>bbb</code></p>
+<p>This solution uses a run of eight <code>c</code>s as a temporary marker and deletes it at the end. If you try <code>aaaaaaaa</code>, the final rule also deletes the expected output, <code>cccccccc</code>, leaving an empty string.</p>
 <div>
 <p>I used <a href="https://www.bilibili.com/video/BV1Y34y1d7dR/">this video walkthrough of all the A=B levels (in Chinese)</a> as a reference.</p>
 </div>
@@ -603,7 +607,7 @@ cccccccc = </code></pre>
     <published>2022-04-05T10:05:03.000Z</published>
     <summary>Find A=B puzzle solutions by chapter and level name. See how one rewrite rule works in Keyword, Start and End, Once Upon a Time, Math and Aftermath.</summary>
     <title>A=B on Steam | A Walkthrough for All 47 Levels</title>
-    <updated>2026-12-30T05:07:36.000Z</updated>
+    <updated>2027-01-01T06:33:06.000Z</updated>
   </entry>
   <entry>
     <category term="A=B"/>
@@ -737,8 +741,7 @@ c = 0
 <div>
 <p><strong>解題思路</strong><br>
 前三行先排序<br>
-接著將<code>abc</code>為一組消去，直到無法消除為止<br>
-這時候應該要只剩下<code>b</code>與<code>c</code>，而<code>bc</code>又會轉成<code>-</code>，所以剩下<code>-c</code>就是<code>true</code>，其餘情況皆為<code>false</code></p>
+每對 <code>bc</code> 會變成一個 <code>-</code>，每個 <code>a</code> 又能抵消一個減號。只要還有減號，後面也有多出的 c，就會出現 <code>-c</code>，因此回傳 <code>true</code>。其餘情況回傳 <code>false</code>。例如 <code>abbbccccc</code> 最後剩下 <code>--cc</code>，中間就有 <code>-c</code>。</p>
 </div>
 <pre><code>ca = ac
 ba = ab
@@ -780,10 +783,9 @@ bc = (return)a</code></pre>
 <h2> 第三章 Start and End</h2>
 <p><strong>指令說明</strong></p>
 <ol>
-<li><code>(start)string1 = string2</code>、<code>(end)string1 = string2</code> 若<code>string1</code>在字串的開頭、結尾，把最左邊第一個符合的<code>string1</code>換成<code>string2</code>，換完再從第一行開始找，直到沒有指令可以執行為止。</li>
+<li>等號左邊的 <code>(start)</code> 和 <code>(end)</code> 限定比對位置。每次都從 <code>aca</code> 開始，只執行一步。用 <code>(start)a = b</code> 替換開頭會得到 <code>bca</code>，用 <code>(end)a = b</code> 替換結尾則得到 <code>acb</code>。</li>
+<li>等號右邊的 <code>(start)</code> 和 <code>(end)</code> 指定新字串要放在哪裡。同樣從 <code>aca</code> 開始，兩種寫法都先刪掉最左邊的 <code>a</code>。用 <code>a = (start)b</code> 把 b 放在開頭，得到 <code>bca</code>。用 <code>a = (end)b</code> 把 b 放在結尾，得到 <code>cab</code>。若繼續執行，每次替換後都要從第一行重新找規則。</li>
 </ol>
-<p>拿第一關來說，輸入<code>aca</code>，執行一次<code>a = b</code>會變成<code>bca</code>，再執行一次才是<code>bcb</code>。右邊留空的話，就是把找到的部分刪掉。<br>
-2. <code>string1 = (start)string2</code>、<code>string1 = (end)string2</code> 找到最左方的<code>string1</code>，將之刪除，並在字串的開頭、結尾加入<code>string2</code></p>
 <h3> <strong>3-1 Remove</strong></h3>
 <p>給一個包含<code>a</code>、<code>b</code>、<code>c</code>的字串，將所有在字串開頭與結尾的<code>a</code>刪除</p>
 <p>例如 <code>aabaca</code> → <code>bac</code></p>
@@ -807,6 +809,7 @@ bc = (return)a</code></pre>
 <h3> <strong>3-4 Swap</strong></h3>
 <p>給一個包含<code>a</code>、<code>b</code>、<code>c</code>的字串，將所有在開頭的<code>a</code>與所有在結尾的<code>b</code>交換</p>
 <p>例如 <code>aacb</code> → <code>bcaa</code></p>
+<p>這組規則遇到全是 <code>a</code> 或全是 <code>b</code> 的字串會一直循環。試著代入 <code>bbb</code>，把最後一個 <code>b</code> 移到開頭後仍是 <code>bbb</code>，所以下一輪又會套用同一條規則。</p>
 <pre><code>(start)a = +
 +a = a+
 (end)b = (start)b
@@ -815,6 +818,7 @@ bc = (return)a</code></pre>
 <h3> <strong>3-5 Match</strong></h3>
 <p>給一個包含<code>a</code>、<code>b</code>、<code>c</code>的字串，若字串開頭與結尾相同輸出<code>true</code>，否則輸出<code>false</code></p>
 <p>例如 <code>aba</code> → <code>true</code></p>
+<p>這個解法要有至少兩個字元才能比較首尾。若只輸入 <code>a</code>，它會變成 <code>+</code>，無法匹配 <code>a+</code>，最後回傳 <code>false</code>。</p>
 <pre><code>a+ = (return)true
 b- = (return)true
 c. = (return)true
@@ -1144,6 +1148,7 @@ a = helloworld</code></pre>
 <h3> <strong>6-2 Palindrome 2</strong></h3>
 <p>給一個包含<code>a</code>、<code>b</code>、<code>c</code>的字串，若字串是回文輸出<code>true</code>，否則輸出<code>false</code></p>
 <p>例如 <code>abcba</code> → <code>true</code></p>
+<p>單一字元也是回文，但這個解法漏掉了只輸入 <code>a</code> 的情況。沒有任何規則能匹配，結果會停在 <code>a</code>，不會得到 <code>true</code>。</p>
 <div>
 <p>參考 : <a href="https://www.bilibili.com/video/BV1Y34y1d7dR/">A=B 全關卡解析 - 攻略</a></p>
 </div>
@@ -1166,6 +1171,7 @@ no = false</code></pre>
 <h3> <strong>6-3 To B or not to B 2</strong></h3>
 <p>給一個包含<code>a</code>、<code>b</code>、<code>c</code>的字串，若<code>b</code>存在，將<code>a</code>替換成<code>b</code>，否則將<code>a</code>替換成<code>c</code></p>
 <p>例如 <code>aba</code> → <code>bbb</code></p>
+<p>這個解法把連續八個 <code>c</code> 當作暫時標記，最後會整組刪掉。用 <code>aaaaaaaa</code> 自己驗算時，原本預期的 <code>cccccccc</code> 也會被刪掉，結果成了空字串。</p>
 <div>
 <p>參考 : <a href="https://www.bilibili.com/video/BV1Y34y1d7dR/">A=B 全關卡解析 - 攻略</a></p>
 </div>
@@ -1185,6 +1191,6 @@ cccccccc = </code></pre>
     <published>2021-10-10T12:13:24.000Z</published>
     <summary>A=B 只有一條指令，要怎麼解出每一關？按章節和關卡名稱查找解法，從第一章 A=B、Keyword、Start and End，一路看到 Math 和 Aftermath。</summary>
     <title>A=B Steam 指令編寫遊戲 攻略</title>
-    <updated>2026-12-24T07:57:03.000Z</updated>
+    <updated>2027-01-01T06:33:06.000Z</updated>
   </entry>
 </feed>

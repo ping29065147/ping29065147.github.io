@@ -8,7 +8,7 @@
   <link href="https://www.pinghenotes.com/tag/bcc/atom.xml" rel="self" type="application/atom+xml"/>
   <subtitle>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</subtitle>
   <title>Ping's notes • All posts by &quot;bcc&quot; tag</title>
-  <updated>2026-12-31T14:41:21.000Z</updated>
+  <updated>2027-01-01T06:33:07.000Z</updated>
   <entry>
     <category term="C++"/>
     <category term="UVa"/>
@@ -149,7 +149,7 @@ int main()
 <p><strong>OUTPUT:</strong><br>
 每組輸出 <code>Case x: a b</code>，x 是測資編號，a 是最少的安全通道數，b 是達到此數量的放法總數。</p>
 <h2> 解題方法</h2>
-<p>先用 DFS 找出割點，並把礦坑拆成點雙連通分量。程式中的 <code>bcc</code> 存的是每個分量裡不重複的連接點。</p>
+<p>先用 DFS 找出割點，把礦坑拆成點雙連通分量。程式中的 <code>bcc</code> 記錄各分量裡不重複的連接點。若 50,000 條地道串成一條長鏈，遞迴可能耗盡呼叫堆疊。這裡用 <code>path</code> 記住每個點的父節點、下一條要看的邊和子節點數，回到父節點時再更新 <code>low</code>。</p>
 <div>
 <p>移除一個點和它相連的地道後，如果原本相通的礦坑被分成幾塊，這個點就是割點。相鄰的分量靠割點相連。</p>
 </div>
@@ -166,6 +166,7 @@ int main()
 <p>每個只有一個割點的分量各需要一個安全通道。各分量可以獨立選位置，所以把它們的 <code>k - 1</code> 相乘，就得到總方法數。</p>
 <h2> 參考程式碼</h2>
 <pre><code>#include &lt;iostream&gt;
+#include &lt;algorithm&gt;
 #include &lt;vector&gt;
 #include &lt;stack&gt;
 #include &lt;unordered_set&gt;
@@ -179,38 +180,56 @@ vector&lt;bool&gt; iscut;
 stack&lt; pair&lt;int, int&gt; &gt; S;
 int dep;
 
-void dfs(int u, int par)
+void dfs(int root)
 {
-    int child = 0;
-    dfn[u] = low[u] = ++dep;
-
-    for (auto&amp; v : G[u]) 
+    struct Frame
     {
-        if (!dfn[v]) 
+        int u, parent, next, children;
+    };
+    stack&lt;Frame&gt; path;
+    dfn[root] = low[root] = ++dep;
+    path.push({root, -1, 0, 0});
+
+    while (!path.empty())
+    {
+        auto&amp; f = path.top();
+        int u = f.u;
+        if (f.next &lt; (int)G[u].size())
         {
-            ++child;
-            S.push({ u, v });
-
-            dfs(v, u);
-            low[u] = min(low[u], low[v]);
-
-            if (low[v] &gt;= dfn[u]) 
+            int v = G[u][f.next++];
+            if (!dfn[v])
             {
-                iscut[u] = true;
-                unordered_set&lt;int&gt; US;
-                while(1)
-                {
-                    int cu = S.top().first, cv = S.top().second; S.pop();                 
-                    US.emplace(cu), US.emplace(cv);
-                    if (cu == u &amp;&amp; cv == v) break;
-                }
-                bcc.emplace_back(US);
-            }         
+                ++f.children;
+                S.push({u, v});
+                dfn[v] = low[v] = ++dep;
+                path.push({v, u, 0, 0});
+            }
+            else if (v != f.parent)
+                low[u] = min(low[u], dfn[v]);
+            continue;
         }
-        else if (dfn[v] &lt; dfn[u] &amp;&amp; v != par) low[u] = min(low[u], dfn[v]);
-    }
 
-    if (par == -1 &amp;&amp; child == 1) iscut[u] = false;
+        // All edges of u have been visited. Return to its parent.
+        int p = f.parent;
+        if (p == -1) iscut[u] = f.children &gt; 1;
+        path.pop();
+        if (p == -1) continue;
+
+        low[p] = min(low[p], low[u]);
+        if (low[u] &lt; dfn[p]) continue;
+        if (p != root) iscut[p] = true;
+
+        // Pop the tree edges belonging to this component.
+        bcc.emplace_back();
+        while (true)
+        {
+            auto [a, b] = S.top();
+            S.pop();
+            bcc.back().insert(a);
+            bcc.back().insert(b);
+            if (a == p &amp;&amp; b == u) break;
+        }
+    }
 }
 
 int main()
@@ -221,7 +240,7 @@ int main()
     cout.tie(nullptr);
     
     int N, cases = 0;
-    while (cin &gt;&gt; N, N) 
+    while (cin &gt;&gt; N &amp;&amp; N)
     {
         // init
         G.assign(N + 2, vector&lt;int&gt;()), bcc.clear();
@@ -238,11 +257,11 @@ int main()
         }
 
         // find bcc and bcc's element
-        dfs(1, -1);
+        dfs(1);
 
         // solve
         long long ans1 = 0, ans2 = 1;
-        if (bcc.size() == 1) ans1 = 2, ans2 = bcc[0].size() * (bcc[0].size() - 1) / 2;
+        if (bcc.size() == 1) ans1 = 2, ans2 = 1LL * bcc[0].size() * (bcc[0].size() - 1) / 2;
         else for (auto&amp; i : bcc)
         {
             int count = 0;
@@ -265,6 +284,6 @@ int main()
     <published>2020-11-29T09:30:39.000Z</published>
     <summary>UVa 1108 Mining Your Own Business｜礦坑裡任一個連接點坍塌後，其餘各點的礦工都要能逃到地面。最少要在幾個連接點設置安全通道？共有幾種放法？提供 C++ 參考程式碼。</summary>
     <title>UVa 1108 - Mining Your Own Business</title>
-    <updated>2026-12-31T14:41:21.000Z</updated>
+    <updated>2027-01-01T06:33:07.000Z</updated>
   </entry>
 </feed>

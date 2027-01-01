@@ -5,7 +5,7 @@
     <link>https://www.pinghenotes.com</link>
     <description>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</description>
     <language>zh-TW</language>
-    <lastBuildDate>Fri, 01 Jan 2027 06:16:44 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 06:33:07 GMT</lastBuildDate>
     <atom:link href="https://www.pinghenotes.com/tag/dfs/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>UVa 798 - Tile Puzzle</title>
@@ -314,9 +314,9 @@ for W in data:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
+      <category>CPE</category>
       <category>graph</category>
       <category>BFS</category>
-      <category>CPE</category>
       <category>string</category>
       <category>DFS</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-753-A-Plug-for-UNIX/</guid>
@@ -675,8 +675,8 @@ for case in range(int(next(data))):
       <category>Python 3</category>
       <category>UVa</category>
       <category>CPE</category>
-      <category>sort</category>
       <category>DFS</category>
+      <category>sort</category>
       <category>bitwise</category>
       <category>recursion</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10364-Square/</guid>
@@ -1679,8 +1679,8 @@ for rows in data:
       <category>Python 3</category>
       <category>UVa</category>
       <category>CPE</category>
-      <category>sort</category>
       <category>DFS</category>
+      <category>sort</category>
       <category>array</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-657-The-Die-is-Cast/</guid>
       <pubDate>Wed, 23 Dec 2026 14:41:05 GMT</pubDate>
@@ -2086,8 +2086,8 @@ for line in sys.stdin:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>DFS</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10858-Unique-Factorization/</guid>
       <pubDate>Wed, 23 Dec 2026 12:54:03 GMT</pubDate>
@@ -3034,7 +3034,7 @@ for case in range(1, next(data)+1):
 <div>
 <p>例如: <code>17</code><br>
 可以排成: <code>1、7、17、71</code><br>
-共有<code>7、17、71</code>3個質數</p>
+其中有 3 個質數，分別是 <code>7</code>、<code>17</code> 和 <code>71</code>。</p>
 </div>
 <hr>
 <p><strong>INPUT:</strong><br>
