@@ -104,14 +104,6 @@ function scheduleComments(){
   deep()
 }
 scheduleComments()
-const trigger=document.querySelector('#rightNav .search')
-if(trigger){
-  trigger.setAttribute('role','button')
-  trigger.setAttribute('aria-label',window.PH_UI?.t('搜尋文章') || (document.documentElement.lang==='en'?'Search articles':'搜尋文章'))
-  trigger.tabIndex=0
-  trigger.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();trigger.click()}})
-}
-
 // One delegated listener per interaction, across dynamically created CPE/LARP controls.
 ;(()=>{
   const production=location.origin==='https://www.pinghenotes.com' && window.__pingHeGA===true

@@ -18,7 +18,7 @@
 #cpe-db :is(button,select,input) {font:inherit;min-width:0;max-width:100%;padding:.45rem .6rem;border:1px solid var(--grey-4);background:var(--paper);color:var(--ink);border-radius:8px;cursor:pointer;line-height:1.45;margin:0;box-shadow:none}
 #cpe-db a {background:none;border:none;text-decoration:none;color:var(--rose);font-size:.84rem}
 #cpe-db a:hover {text-decoration:underline;text-underline-offset:3px}
-#cpe-db :is(button,select):hover:not(:disabled) {color:var(--rose);border-color:var(--rose)}
+#cpe-db :is(button,select):hover:not(:disabled,[aria-pressed=true]) {color:var(--rose);border-color:var(--rose)}
 #cpe-db :focus-visible {outline:2px solid var(--rose);outline-offset:2px}
 #cpe-db :is(.cp-head,.cp-title,.cp-pills,.cp-tools,.cp-tools label,.cp-pages,.cp-meta) {display:flex;align-items:center;flex-wrap:wrap;gap:.5rem}
 #cpe-db [hidden] {display:none}
@@ -38,7 +38,7 @@
 #cpe-db .cp-pills {margin:.95rem 0;gap:.42rem}
 #cpe-db .cp-pills button {border-radius:2rem;border-color:transparent;padding:.38rem .7rem;font-size:.83rem;background:var(--grey-2)}
 #cpe-db .cp-pills button[aria-pressed=true] {color:var(--paper);background:var(--rose)}
-#cpe-db small {font-size:.75rem;opacity:.85;margin-left:.35rem}
+#cpe-db small {font-size:.75rem;margin-left:.35rem}
 #cpe-db .cp-fields {display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
 #cpe-db label {display:grid;gap:.28rem;min-width:0;color:var(--soft);font-size:.8rem}
 #cpe-db select {font-size:.86rem;text-overflow:ellipsis;width:100%}
@@ -67,7 +67,7 @@
 #cpe-db button:disabled {opacity:.45;cursor:default}
 #cpe-db .cp-empty {text-align:center;color:var(--soft);padding:2.5rem 1rem}
 #cpe-db .cp-site-search:not([hidden]) {display:block;max-width:100%;min-height:44px;margin:.8rem auto 0;padding:.45rem .85rem;white-space:normal}
-.md details.cp-original summary {cursor:pointer;padding:.8rem;color:var(--primary-color);background:var(--grey-2);border-radius:8px}
+.md details.cp-original summary {cursor:pointer;padding:.8rem;color:var(--ph-text-accent);background:var(--grey-2);border-radius:8px}
 @container (max-width:600px) {
   #cpe-db .cp-head {padding-block:.65rem}
   #cpe-db .cp-head .cp-title {display:grid;grid-template-columns:auto 1fr;line-height:1.35}

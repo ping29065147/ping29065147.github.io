@@ -134,3 +134,23 @@ body:not(.loaded) :is(.cards .item,.segments>.item){opacity:1}
   #main .segments.sticky .cover{height:4.5rem}
   #main .segments.sticky .info h3{font-size:1rem}
 }
+
+/* Text accents on pale surfaces need more contrast than decorative fills. */
+:root{--ph-text-accent:#aa3454}
+[data-theme=dark]{--ph-text-accent:#ffa9bd}
+#footer,.overview .author .description,.post .meta{color:var(--grey-6)}
+#footer a:is(:hover,:focus-visible){color:var(--ph-text-accent)}
+.md .warning{--note-text:#806500;--note-hover:#755900}
+[data-theme=dark] .md .warning{--note-text:#e9bf3d;--note-hover:#f4d975}
+
+#nav .right .ph-search-item{padding:0}
+#nav .right button.search{display:flex;align-items:center;justify-content:center;width:2.5rem;height:2.75rem;min-height:44px;margin:0;padding:0;border:0;background:transparent;color:inherit;font:inherit;cursor:pointer;border-radius:.375rem}
+#nav .right button.search:focus-visible{outline:2px solid currentColor;outline-offset:-3px;box-shadow:inset 0 0 0 4px var(--grey-0)}
+.overview ul.menu{list-style:none}
+
+/* Transformed cards and inline gradients need explicit foreground colors. */
+#main .index.wrap .segments .info .meta{color:var(--grey-6)}
+#main .breadcrumb span.current a,#main .segments .meta a:is(:hover,:focus-visible){color:var(--ph-text-accent)}
+#main .breadcrumb span.current:hover{background:color-mix(in srgb,var(--ph-text-accent) 11%,var(--grey-0))}
+#main .index.wrap .segments .btn{--color-pink:#ae315c;--color-orange:#b4442c;color:#fff}
+[data-theme=dark] #main .index.wrap .segments .btn{--color-pink:#ff9cb7;--color-orange:#ffa389;color:#221820}
