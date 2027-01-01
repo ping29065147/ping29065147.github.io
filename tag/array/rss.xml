@@ -16,8 +16,8 @@
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>DP</category>
       <category>array</category>
       <category>big number</category>
@@ -494,8 +494,8 @@ for line in sys.stdin:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>geometry</category>
       <category>array</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11030-Predator-II/</guid>
@@ -837,8 +837,8 @@ for line in sys.stdin:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>prime</category>
       <category>array</category>
       <category>binary search</category>
@@ -1422,9 +1422,9 @@ public class Main
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>string</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
+      <category>string</category>
       <category>array</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10162-Last-Digit/</guid>
       <pubDate>Thu, 24 Dec 2026 01:38:01 GMT</pubDate>
@@ -1549,9 +1549,9 @@ for line in sys.stdin:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>string</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
+      <category>string</category>
       <category>array</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-12335-Lexicographic-Order/</guid>
       <pubDate>Thu, 24 Dec 2026 01:38:00 GMT</pubDate>
@@ -2998,8 +2998,8 @@ for W in data:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>sort</category>
       <category>CPE</category>
+      <category>sort</category>
       <category>array</category>
       <category>binary search</category>
       <category>BIT</category>
@@ -3446,8 +3446,8 @@ for n in data:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>string</category>
       <category>CPE</category>
+      <category>string</category>
       <category>BFS</category>
       <category>array</category>
       <category>tree</category>
@@ -3715,8 +3715,8 @@ for line in sys.stdin:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>DP</category>
       <category>array</category>
       <category>prefix sum</category>
@@ -3886,8 +3886,8 @@ for line in sys.stdin:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>array</category>
       <category>prefix sum</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11401-Triangle-Counting/</guid>

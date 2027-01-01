@@ -15,8 +15,8 @@
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="prime"/>
     <category term="enumeration"/>
     <content type="html">
@@ -915,8 +915,8 @@ for tc, line in enumerate(sys.stdin, 1):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="greedy"/>
     <category term="array"/>
     <category term="enumeration"/>
@@ -1300,8 +1300,8 @@ while True:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="sort"/>
     <category term="CPE"/>
+    <category term="sort"/>
     <category term="array"/>
     <category term="enumeration"/>
     <category term="two pointers"/>
@@ -1783,8 +1783,8 @@ for line in sys.stdin:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="prime"/>
     <category term="enumeration"/>
     <content type="html">
@@ -1949,8 +1949,8 @@ for line in sys.stdin:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="string"/>
     <category term="CPE"/>
+    <category term="string"/>
     <category term="enumeration"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/132/13257.pdf">UVa 13257 - License Plates</a></h2>
@@ -2116,8 +2116,8 @@ public class Main
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="enumeration"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/132/13242.pdf">UVa 13242 - Pool Filling</a></h2>
@@ -2568,8 +2568,8 @@ for case in range(int(next(data))):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="enumeration"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/103/10365.pdf">UVa 10365 - Blocks</a></h2>
@@ -2715,8 +2715,8 @@ for _ in range(int(input())):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="enumeration"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/110/11001.pdf">UVa 11001 - Necklace</a></h2>
@@ -2855,8 +2855,8 @@ for line in sys.stdin:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="enumeration"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/2/256.pdf">UVa 256 - Quirksome Squares</a></h2>

@@ -212,8 +212,8 @@ public class Main
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="graph"/>
     <category term="DP"/>
+    <category term="graph"/>
     <category term="bitwise"/>
     <category term="Floyd-Warshall"/>
     <content type="html">
@@ -836,8 +836,8 @@ for case in range(next(data)):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="bitwise"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/122/12208.pdf">UVa 12208 - How Many Ones Needed?</a></h2>
@@ -975,8 +975,8 @@ while True:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="sort"/>
     <category term="CPE"/>
+    <category term="sort"/>
     <category term="DFS"/>
     <category term="bitwise"/>
     <category term="recursion"/>
@@ -1203,8 +1203,8 @@ for _ in range(next(data)):
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="graph"/>
     <category term="DP"/>
+    <category term="graph"/>
     <category term="bitwise"/>
     <category term="Floyd-Warshall"/>
     <content type="html">
@@ -1478,8 +1478,8 @@ for _ in range(int(next(data))):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="bitwise"/>
     <category term="Fibonacci"/>
     <content type="html">
@@ -1815,8 +1815,8 @@ for n in data:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="DP"/>
     <category term="bitwise"/>
     <content type="html">
@@ -2004,8 +2004,8 @@ for tc in range(1, int(input()) + 1):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="bitwise"/>
     <category term="combination"/>
     <content type="html">
@@ -2302,8 +2302,8 @@ for line in sys.stdin:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="bitwise"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/3/374.pdf">UVa 374 - Big Mod</a></h2>
@@ -2421,8 +2421,8 @@ for b in data:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="bitwise"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/106/10666.pdf">UVa 10666 - The Eurocup is Here!</a></h2>
@@ -2533,8 +2533,8 @@ public class Main
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="bitwise"/>
     <category term="combination"/>
     <content type="html">

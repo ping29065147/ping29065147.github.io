@@ -15,8 +15,8 @@
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="DP"/>
     <category term="array"/>
     <category term="big number"/>
@@ -162,8 +162,8 @@ for line in sys.stdin:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="DP"/>
     <category term="big number"/>
     <content type="html">

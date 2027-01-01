@@ -16,9 +16,9 @@
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>string</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
+      <category>string</category>
       <category>simulation</category>
       <category>recursion</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-288-Arithmetic-Operations-With-Large-Integers/</guid>
@@ -952,8 +952,8 @@ public class Main
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>string</category>
       <category>CPE</category>
+      <category>string</category>
       <category>simulation</category>
       <category>array</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-828-Deciphering-Messages/</guid>
@@ -1452,8 +1452,8 @@ for line in sys.stdin:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>string</category>
       <category>CPE</category>
+      <category>string</category>
       <category>simulation</category>
       <category>list</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-245-Uncompress/</guid>
@@ -1892,8 +1892,8 @@ while (t := int(next(tokens))):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>string</category>
       <category>CPE</category>
+      <category>string</category>
       <category>simulation</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-337-Interpreting-Control-Sequences/</guid>
       <pubDate>Wed, 23 Dec 2026 14:35:03 GMT</pubDate>
@@ -2249,8 +2249,8 @@ while (n := int(input())):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>string</category>
       <category>CPE</category>
+      <category>string</category>
       <category>simulation</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-397-Equation-Elation/</guid>
       <pubDate>Wed, 23 Dec 2026 14:35:02 GMT</pubDate>
@@ -2512,8 +2512,8 @@ for k, line in enumerate(line for line in sys.stdin if line.strip()):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>string</category>
       <category>CPE</category>
+      <category>string</category>
       <category>simulation</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10142-Australian-Voting/</guid>
       <pubDate>Wed, 23 Dec 2026 13:58:05 GMT</pubDate>
@@ -3235,8 +3235,8 @@ while True:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>sort</category>
       <category>CPE</category>
+      <category>sort</category>
       <category>simulation</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-815-Flooded/</guid>
       <pubDate>Wed, 23 Dec 2026 13:17:08 GMT</pubDate>
@@ -4320,8 +4320,8 @@ for _ in range(n):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>simulation</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10273-Eat-or-Not-to-Eat/</guid>
       <pubDate>Wed, 23 Dec 2026 12:54:07 GMT</pubDate>

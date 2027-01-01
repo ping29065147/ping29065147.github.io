@@ -8,7 +8,7 @@
   <link href="https://www.pinghenotes.com/tag/lis/atom.xml" rel="self" type="application/atom+xml"/>
   <subtitle>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</subtitle>
   <title>Ping's notes • All posts by &quot;lis&quot; tag</title>
-  <updated>2027-01-01T04:22:02.000Z</updated>
+  <updated>2027-01-01T17:32:19.000Z</updated>
   <entry>
     <category term="C++"/>
     <category term="C"/>
@@ -425,31 +425,25 @@ for line in sys.stdin:
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/105/10534.pdf">UVa 10534 - Wavio Sequence</a></h2>
 <h2> 題目說明</h2>
-<p>給一個長度為<code>n</code>的整數序列，求此序列的<code>LIS</code>與<code>LDS</code>相連最長為多少</p>
-<div>
-<p><code>LIS</code>的結尾與<code>LDS</code>的開頭為同一個字<br>
-<code>LIS</code>的長度與<code>LDS</code>相同</p>
-</div>
+<p>從整數序列中選出最長的 Wavio 子序列。兩段分別嚴格遞增、嚴格遞減，長度相等且共用同一個峰值。求這個子序列的長度。</p>
 <hr>
 <p><strong>INPUT:</strong><br>
-每筆測資輸入一個整數<code>n</code>，代表序列長度<br>
-接下來輸入<code>n</code>個整數</p>
+每筆測資先給序列長度 <code>n</code>（<code>1 ≤ n ≤ 10000</code>），接著給 <code>n</code> 個整數。讀到檔案結尾為止。</p>
 <hr>
 <p><strong>OUTPUT:</strong><br>
-輸出相同長度且相連的最大<code>LIS</code>與<code>LDS</code>的合</p>
+每筆測資輸出一行，表示最長 Wavio 子序列的長度。共用的峰值只算一次。</p>
 <h2> 解題方法</h2>
-<p>若使用普通<code>DP</code>的方式找<code>LIS</code>與<code>LDS</code>會超時，所以使用<code>greedy algorithm</code>加速<br>
-分別找出<code>LIS</code>與<code>LDS</code>與每個元素的位置<br>
-( <code>LDS</code>的找法為反向做<code>LIS</code> )</p>
-<p>之後設一個<code>t</code>從<code>LIS</code>與<code>LDS</code>中比較小的開始尋找<br>
-若<code>LIS</code>與<code>LDS</code>中的元素位置<code>num1[i]</code>與<code>num2[i]</code>皆不小於<code>t</code>，則跳出</p>
-<p>輸出答案為<code>t * 2 - 1</code></p>
+<p>把每個位置 <code>i</code> 都當成峰值。用 <code>num1[i]</code> 記錄在這裡結束的最長嚴格遞增子序列長度，用 <code>num2[i]</code> 記錄從這裡開始的最長嚴格遞減子序列長度。兩個長度都包含峰值。</p>
+<p>由左往右求遞增子序列，再由右往左用相同的方法求遞減子序列。對每種長度只保留最小的結尾值。用 <code>lower_bound</code> 找出第一個大於或等於目前數字的結尾值並替換它，若找不到就把新數字加到末端。這樣重複的數字就不會延長子序列。</p>
+<p>兩段必須等長，所以較長的一段可以從遠離峰值的那端截短。掃過所有位置一次，取 <code>min(num1[i], num2[i])</code> 的最大值 <code>t</code>。扣掉重複算到的峰值後，答案是 <code>2 * t - 1</code>。</p>
+<p>例如在 <code>1 2 3 4 2 1</code> 中，以 4 為峰值時，左段長 4、右段長 3。去掉最左邊的 1，就得到長度為 5 的 <code>2 3 4 2 1</code>。整體時間複雜度為 <code>O(n log n)</code>，額外空間為 <code>O(n)</code>。</p>
 <div>
 <p>更詳細關於<code>LIS</code>與<code>LDS</code>每個元素的位置<br>
 可以參考<a href="https://www.pinghenotes.com/UVa-481-What-Goes-Up/">這篇</a></p>
 </div>
 <h2> 參考程式碼</h2>
-<div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
+<div><div><strong>C++</strong><pre><code>#include &lt;algorithm&gt;
+#include &lt;iostream&gt;
 #include &lt;vector&gt;
 
 using namespace std;
@@ -505,12 +499,10 @@ int main()
 			}
 		}
 
-		int t = min(cnt1, cnt2);
+		int t = 0;
+		for (int i = 0; i &lt; n; ++i)
+			t = max(t, min(num1[i], num2[i]));
 
-		for (; t &gt; 0; --t) for (int i = 0; i &lt; n; ++i)
-			if (num1[i] &gt;= t &amp;&amp; num2[i] &gt;= t) goto out;
-
-	out:
 		cout &lt;&lt; t * 2 - 1 &lt;&lt; "\n";
 	}
 }
@@ -639,9 +631,9 @@ for n in data:
     <id>https://www.pinghenotes.com/UVa-10534-Wavio-Sequence/</id>
     <link href="https://www.pinghenotes.com/UVa-10534-Wavio-Sequence/" rel="alternate"/>
     <published>2021-04-11T13:45:23.000Z</published>
-    <summary>UVa 10534 Wavio Sequence｜給一個長度為n的整數序列，求此序列的LIS與LDS相連最長為多少。提供 C++、C、Java、Python 3 參考程式碼。</summary>
+    <summary>UVa 10534 Wavio Sequence｜從整數序列中選出最長的 Wavio 子序列。兩段分別嚴格遞增、嚴格遞減，長度相等且共用同一個峰值。求這個子序列的長度。提供 C++、C、Java、Python 3 參考程式碼。</summary>
     <title>UVa 10534 - Wavio Sequence</title>
-    <updated>2026-12-22T16:40:15.000Z</updated>
+    <updated>2027-01-01T17:32:19.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>
@@ -751,7 +743,8 @@ int main()
 所以改用貪婪演算法，將時間複雜度降至<code>N * log(N)</code></p>
 </div>
 <h2> 參考程式碼</h2>
-<pre><code>#include &lt;iostream&gt;
+<pre><code>#include &lt;algorithm&gt;
+#include &lt;iostream&gt;
 #include &lt;vector&gt;
 
 using namespace std;
@@ -808,7 +801,7 @@ int main()
     <published>2021-03-08T15:42:59.000Z</published>
     <summary>UVa 481 What Goes Up｜給一串整數序列，找出最長的嚴格遞增子序列 (strictly increasing subsequence)。提供 C++ 參考程式碼。</summary>
     <title>UVa 481 - What Goes Up</title>
-    <updated>2027-01-01T04:22:02.000Z</updated>
+    <updated>2027-01-01T17:32:19.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>

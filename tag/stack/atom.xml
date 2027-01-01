@@ -750,8 +750,8 @@ public class Main
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="stack"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/4/442.pdf">UVa 442 - Matrix Chain Multiplication</a></h2>
@@ -1409,7 +1409,7 @@ public class Main
     <id>https://www.pinghenotes.com/UVa-673-Parentheses-Balance/</id>
     <link href="https://www.pinghenotes.com/UVa-673-Parentheses-Balance/" rel="alternate"/>
     <published>2020-12-21T16:57:47.000Z</published>
-    <summary>UVa 673 Parentheses Balance｜有一個包含[、]、(、)這四種符號的字串，你需要判斷此字串是否符合以下規則。提供 C++、C、Java、Python 3 參考程式碼。</summary>
+    <summary>UVa 673 Parentheses Balance｜判斷字串中的圓括號和方括號是否成對、巢狀順序是否正確。空字串也算合法。提供 C++、C、Java、Python 3 參考程式碼。</summary>
     <title>UVa 673 - Parentheses Balance</title>
     <updated>2026-12-22T16:40:15.000Z</updated>
   </entry>

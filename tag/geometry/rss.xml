@@ -16,8 +16,8 @@
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>geometry</category>
       <category>array</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11030-Predator-II/</guid>
@@ -244,8 +244,8 @@ for tc in range(1, next(data) + 1):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>sort</category>
       <category>CPE</category>
+      <category>sort</category>
       <category>geometry</category>
       <category>union find</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-12882-City-Park/</guid>
@@ -576,8 +576,8 @@ for n in data:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>geometry</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-378-Intersecting-Lines/</guid>
       <pubDate>Wed, 23 Dec 2026 14:35:08 GMT</pubDate>
@@ -906,8 +906,8 @@ while (n := next(data)):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>sort</category>
       <category>CPE</category>
+      <category>sort</category>
       <category>geometry</category>
       <category>greedy</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10382-Watering-Grass/</guid>
@@ -1294,8 +1294,8 @@ for n in data:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>sort</category>
       <category>CPE</category>
+      <category>sort</category>
       <category>geometry</category>
       <category>greedy</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-1193-Radar-Installation/</guid>
@@ -1634,8 +1634,8 @@ for k, n in enumerate(data, 1):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>geometry</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10355-Superman/</guid>
       <pubDate>Wed, 23 Dec 2026 12:54:04 GMT</pubDate>
@@ -1822,8 +1822,8 @@ for city in data:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>geometry</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-476-Points-in-Figures-Rectangles/</guid>
       <pubDate>Wed, 23 Dec 2026 12:30:05 GMT</pubDate>
@@ -2249,8 +2249,8 @@ for _ in range(int(input())):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>geometry</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-737-Gleaming-the-Cubes/</guid>
       <pubDate>Wed, 23 Dec 2026 12:21:08 GMT</pubDate>
@@ -2398,8 +2398,8 @@ public class Main
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>sort</category>
       <category>CPE</category>
+      <category>sort</category>
       <category>geometry</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-1587-Box/</guid>
       <pubDate>Wed, 23 Dec 2026 10:21:00 GMT</pubDate>
@@ -2555,8 +2555,8 @@ for w in data:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>geometry</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10221-Satellites/</guid>
       <pubDate>Wed, 23 Dec 2026 08:33:07 GMT</pubDate>

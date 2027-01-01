@@ -1111,8 +1111,8 @@ for n in data:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="string"/>
     <category term="CPE"/>
+    <category term="string"/>
     <category term="DP"/>
     <category term="knapsack"/>
     <content type="html">

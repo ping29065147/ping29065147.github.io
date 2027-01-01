@@ -15,8 +15,8 @@
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="DP"/>
     <category term="array"/>
     <category term="big number"/>
@@ -496,8 +496,8 @@ for line in sys.stdin:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="geometry"/>
     <category term="array"/>
     <content type="html">
@@ -841,8 +841,8 @@ for line in sys.stdin:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="prime"/>
     <category term="array"/>
     <category term="binary search"/>
@@ -1429,9 +1429,9 @@ public class Main
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="string"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
+    <category term="string"/>
     <category term="array"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/101/10162.pdf">UVa 10162 - Last Digit</a></h2>
@@ -1557,9 +1557,9 @@ for line in sys.stdin:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="string"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
+    <category term="string"/>
     <category term="array"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/123/12335.pdf">UVa 12335 - Lexicographic Order</a></h2>
@@ -3012,8 +3012,8 @@ for W in data:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="sort"/>
     <category term="CPE"/>
+    <category term="sort"/>
     <category term="array"/>
     <category term="binary search"/>
     <category term="BIT"/>
@@ -3462,8 +3462,8 @@ for n in data:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="string"/>
     <category term="CPE"/>
+    <category term="string"/>
     <category term="BFS"/>
     <category term="array"/>
     <category term="tree"/>
@@ -3732,8 +3732,8 @@ for line in sys.stdin:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="DP"/>
     <category term="array"/>
     <category term="prefix sum"/>
@@ -3904,8 +3904,8 @@ for line in sys.stdin:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="array"/>
     <category term="prefix sum"/>
     <content type="html">

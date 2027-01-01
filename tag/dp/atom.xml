@@ -15,8 +15,8 @@
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="DP"/>
     <category term="array"/>
     <category term="big number"/>
@@ -496,8 +496,8 @@ for line in sys.stdin:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="DP"/>
     <category term="big number"/>
     <content type="html">
@@ -1001,8 +1001,8 @@ for n in data:
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="graph"/>
     <category term="DP"/>
+    <category term="graph"/>
     <category term="bitwise"/>
     <category term="Floyd-Warshall"/>
     <content type="html">
@@ -1688,8 +1688,8 @@ for s in data:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="DP"/>
     <category term="array"/>
     <category term="prefix sum"/>
@@ -2764,8 +2764,8 @@ for m in data:
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="graph"/>
     <category term="DP"/>
+    <category term="graph"/>
     <category term="array"/>
     <category term="tree"/>
     <content type="html">
@@ -3117,8 +3117,8 @@ for _ in range(next(data)):
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="graph"/>
     <category term="DP"/>
+    <category term="graph"/>
     <category term="bitwise"/>
     <category term="Floyd-Warshall"/>
     <content type="html">
@@ -3392,8 +3392,8 @@ for _ in range(int(next(data))):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="DP"/>
     <category term="array"/>
     <content type="html">
@@ -3554,8 +3554,8 @@ for _ in range(next(data)):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="string"/>
     <category term="CPE"/>
+    <category term="string"/>
     <category term="DP"/>
     <category term="array"/>
     <content type="html">

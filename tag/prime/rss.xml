@@ -16,8 +16,8 @@
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>prime</category>
       <category>enumeration</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10042-Smith-Numbers/</guid>
@@ -207,8 +207,8 @@ for _ in range(int(input())):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>prime</category>
       <category>array</category>
       <category>binary search</category>
@@ -385,8 +385,8 @@ for tc, n in enumerate(map(int, sys.stdin.read().split()), 1):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>prime</category>
       <category>array</category>
       <category>prefix sum</category>
@@ -759,8 +759,8 @@ while True:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>prime</category>
       <category>enumeration</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-1210-Sum-of-Consecutive-Prime-Numbers/</guid>
@@ -924,9 +924,9 @@ for line in sys.stdin:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>string</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
+      <category>string</category>
       <category>prime</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-516-Prime-Land/</guid>
       <pubDate>Wed, 23 Dec 2026 14:41:09 GMT</pubDate>
@@ -1142,8 +1142,8 @@ for line in sys.stdin:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>prime</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-967-Circular/</guid>
       <pubDate>Wed, 23 Dec 2026 14:35:09 GMT</pubDate>
@@ -1341,8 +1341,8 @@ for line in sys.stdin:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>prime</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-1644-Prime-Gap/</guid>
       <pubDate>Wed, 23 Dec 2026 14:08:07 GMT</pubDate>
@@ -1482,8 +1482,8 @@ for line in sys.stdin:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>prime</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10200-Prime-Time/</guid>
       <pubDate>Wed, 23 Dec 2026 14:08:03 GMT</pubDate>
@@ -1628,8 +1628,8 @@ for line in sys.stdin:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>prime</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-686-Goldbach-s-Conjecture-II/</guid>
       <pubDate>Wed, 23 Dec 2026 13:58:08 GMT</pubDate>
@@ -1760,8 +1760,8 @@ for line in sys.stdin:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>prime</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-294-Divisors/</guid>
       <pubDate>Wed, 23 Dec 2026 13:46:02 GMT</pubDate>
@@ -1971,8 +1971,8 @@ for _ in range(int(input())):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>prime</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-160-Factors-and-Factorials/</guid>
       <pubDate>Wed, 23 Dec 2026 13:06:02 GMT</pubDate>
@@ -2130,8 +2130,8 @@ for n in map(int, sys.stdin):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>prime</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-543-Goldbachs-Conjecture/</guid>
       <pubDate>Wed, 23 Dec 2026 12:54:09 GMT</pubDate>
@@ -2262,8 +2262,8 @@ for n in map(int, sys.stdin):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>prime</category>
       <category>binary search</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10539-Almost-Prime-Numbers/</guid>
@@ -2463,8 +2463,8 @@ for _ in range(int(input())):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>prime</category>
       <category>Josephus</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10015-Joseph-s-Cousin/</guid>
@@ -2614,8 +2614,8 @@ for line in sys.stdin:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>prime</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-406-Prime-Cuts/</guid>
       <pubDate>Wed, 23 Dec 2026 12:11:07 GMT</pubDate>
@@ -2761,8 +2761,8 @@ for line in sys.stdin:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>prime</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10235-Simply-Emirp/</guid>
       <pubDate>Wed, 23 Dec 2026 12:11:04 GMT</pubDate>

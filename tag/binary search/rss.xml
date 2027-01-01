@@ -16,8 +16,8 @@
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>prime</category>
       <category>array</category>
       <category>binary search</category>
@@ -449,8 +449,8 @@ for _ in range(next(data)):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>sort</category>
       <category>CPE</category>
+      <category>sort</category>
       <category>array</category>
       <category>binary search</category>
       <category>BIT</category>
@@ -913,8 +913,8 @@ for tc in range(1, next(data) + 1):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>string</category>
       <category>CPE</category>
+      <category>string</category>
       <category>DP</category>
       <category>binary search</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-1371-Period/</guid>
@@ -1158,8 +1158,8 @@ for _ in range(int(input())):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>prime</category>
       <category>binary search</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10539-Almost-Prime-Numbers/</guid>
@@ -1359,8 +1359,8 @@ for _ in range(int(input())):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>sort</category>
       <category>CPE</category>
+      <category>sort</category>
       <category>binary search</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10125-Sumsets/</guid>
       <pubDate>Wed, 23 Dec 2026 12:41:06 GMT</pubDate>
@@ -1804,8 +1804,8 @@ for n in data:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>math</category>
+      <category>CPE</category>
       <category>binary search</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10170-The-Hotel-with-Infinite-Rooms/</guid>
       <pubDate>Wed, 23 Dec 2026 12:21:05 GMT</pubDate>
@@ -1931,8 +1931,8 @@ for line in sys.stdin:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>sort</category>
       <category>CPE</category>
+      <category>sort</category>
       <category>binary search</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10474-Where-is-the-Marble/</guid>
       <pubDate>Wed, 23 Dec 2026 12:00:08 GMT</pubDate>

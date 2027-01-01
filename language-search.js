@@ -427,6 +427,37 @@
     en:['Number only','Title only'],ja:['問題番号のみ一致','問題名のみ一致'],
     ko:['문제 번호만 일치','문제 제목만 일치'],es:['Solo coincide el número','Solo coincide el título']
   }
+  // Group only existing hits after Pagefind has ranked them and grouped
+  // translations. No extra snippets are fetched until a reader expands.
+  function numberedGroups(rows,metadata,uva,panel){
+    if(!rows[0]?.exact)return rows
+    const exact=[],lists=[],other=[]
+    for(const row of rows){
+      const entry=metadata?.[row.result.id]
+      const info=entry?.[1]===row.lang&&entry[2]
+      if(row.exact){
+        if(!panel&&info?.practice)row.practice=info.practice
+        exact.push(row)
+      }else if(uva&&info?.list?.includes(Number(uva))){
+        const hit=row.result
+        row.result={...hit,data:async()=>{
+          const fragment=await hit.data()
+          const target=new URL(fragment.url,location.origin)
+          if(window.PH_I18N.original(target.pathname)==='/cpp-tutorial/CPE-Collections/'){
+            target.searchParams.set('cp_q','UVa '+uva)
+            target.hash='cpe-db'
+          }
+          // Default snippets may highlight unrelated IDs with the same
+          // prefix. Use the verified problem instead of those snippets.
+          return {...fragment,url:resultPath(target),excerpt:'UVa '+uva,sub_results:[]}
+        }}
+        lists.push(row)
+      }else other.push(row)
+    }
+    if(lists.length)lists[0].matchLabel=matchText[2]
+    if(other.length)other[0].matchLabel=matchText[1]
+    return [...exact,...lists,...other]
+  }
   async function articleResults(index,term,language){
     const level=guideQuery(term)?.level
     if(level)return findLevel(index,level,language)
@@ -499,7 +530,7 @@
       if(key)filters.Problem=key
       return index.search(key&&!requireTitle?null:term,{filters})
     }))
-    function collect(groups,language,ids){
+    function collect(groups,language,ids,metadata=ids){
       const rows=new Map()
       // A different problem number is not a substitute for a missing one.
       if(problem?.platform&&!conflict&&!groups[0].results.length)return []
@@ -534,9 +565,13 @@
         // Preserve Pagefind's relevance ranking inside each group.
         for(const row of preferred.concat(other))if(!rows.has(row.id))rows.set(row.id,row)
       }
-      return [...rows.values()]
+      const uva=facets[0]==='uva-'+problem?.id&&groups[0].results.length?problem.id:null
+      return numberedGroups([...rows.values()],metadata,uva,panel)
     }
-    if(language)return collect(await query(language),language)
+    if(language){
+      const [groups,metadata]=await Promise.all([query(language),problem?editionMap():null])
+      return collect(groups,language,null,metadata)
+    }
     const pending=editionMap()
     const [groups,ids]=await Promise.all([query(),pending])
     if(ids&&groups.every(group=>group.results.every(hit=>byKey.has(ids[hit.id]?.[1])))){
@@ -573,12 +608,12 @@
     return paragraph
   }
   const matchText={
-    zh:['題號完全符合','相關文章','顯示相關文章'],
-    'zh-cn':['题号完全匹配','相关文章','显示相关文章'],
-    en:['Exact problem match','Related articles','Show related articles'],
-    ja:['問題番号が一致','関連記事','関連記事を表示'],
-    ko:['문제 번호 일치','관련 글','관련 글 보기'],
-    es:['Número de problema exacto','Artículos relacionados','Ver artículos relacionados']
+    zh:['題號完全符合','其他搜尋結果','收錄此題的題單','同類練習'],
+    'zh-cn':['题号完全匹配','其他搜索结果','收录此题的题单','同类练习'],
+    en:['Exact problem match','Other search results','Lists that include this problem','More practice'],
+    ja:['問題番号が一致','その他の検索結果','この問題を含む問題集','類題を練習'],
+    ko:['문제 번호 일치','기타 검색 결과','이 문제를 수록한 문제 목록','유형별 연습'],
+    es:['Número de problema exacto','Otros resultados de búsqueda','Listas que incluyen este problema','Más ejercicios']
   }[current.key]
   function problemSummary(fragment){
     const [title,section]=fragment.anchors||[]
@@ -588,7 +623,7 @@
     if(section?.text?.startsWith('# '))body=body.replace(section.text+'. ','').trim()
     return body.replace(/^#\s+/,'')||text
   }
-  function render({lang,fragment,exact,group}){
+  function render({lang,fragment,exact,group,practice}){
     const card=make('li')
     const locale=byKey.get(lang)
     card.lang=locale.lang
@@ -602,6 +637,12 @@
     title.href=resultPath(fragment.url)
     const badge=make('span',locale.label,'ps-language')
     card.append(badge,title,excerpt(exact?problemSummary(fragment):fragment.excerpt))
+    if(practice){
+      const link=make('a',matchText[3]+' · '+practice[1],'ps-heading ps-practice')
+      link.lang=current.lang
+      link.href=resultPath(practice[0])
+      card.append(link)
+    }
     const sections=fragment.sub_results.filter(part=>part.url.includes('#')).slice(0,3)
     for(const part of sections){
       const heading=make('a',part.title.replace(/^#\s*/,''),'ps-heading')
@@ -687,12 +728,11 @@
           results=rows
           shown=0
         }
-        // Fetch snippets for exact numbers first. Related articles retain
-        // their original order, but load only when the reader asks for them.
+        // Load additional snippets only on explicit expansion.
         const matches=!shown&&results[0]?.exact?results.filter(row=>row.exact).length:0
-        const batch=await Promise.all(results.slice(shown,shown+(matches||5)).map(async ({lang,result,exact,matchLabel},i)=>{
-          const group=matchLabel||(results[0]?.exact&&i===0&&(matches||results[shown-1]?.exact)?matchText[matches?0:1]:'')
-          return {lang,exact,group,fragment:await result.data()}
+        const batch=await Promise.all(results.slice(shown,shown+(matches||5)).map(async ({lang,result,exact,matchLabel,practice},i)=>{
+          const group=matchLabel||(matches&&i===0?matchText[0]:'')
+          return {lang,exact,group,practice:!results.archiveMiss&&practice,fragment:await result.data()}
         }))
         if(id!==version)return
         const term=searchTerm(input.value.trim())
@@ -702,7 +742,7 @@
         list.append(...cards)
         shown+=cards.length
         more.hidden=shown>=results.length
-        more.textContent=matches&&!more.hidden?matchText[2]+' ('+(results.length-shown)+')':text.more
+        more.textContent=matches&&!more.hidden?text.more+' ('+(results.length-shown)+')':text.more
         if(append)cards[0]?.querySelector('a')?.focus()
         else if(dialog.open)window.PH_SEARCH_METRICS?.results(resultType,results.length,Date.now()-started,matches,results.archiveMiss)
       }catch(error){

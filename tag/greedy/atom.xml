@@ -15,9 +15,9 @@
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="string"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
+    <category term="string"/>
     <category term="greedy"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/107/10700.pdf">UVa 10700 - Camel trading</a></h2>
@@ -188,8 +188,8 @@ for _ in range(t):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="string"/>
     <category term="CPE"/>
+    <category term="string"/>
     <category term="greedy"/>
     <category term="two pointers"/>
     <content type="html">
@@ -372,9 +372,9 @@ public class Main
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
+    <category term="CPE"/>
     <category term="string"/>
     <category term="sort"/>
-    <category term="CPE"/>
     <category term="greedy"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/109/10905.pdf">UVa 10905 - Children's Game</a></h2>
@@ -524,8 +524,8 @@ for token in data:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="string"/>
     <category term="CPE"/>
+    <category term="string"/>
     <category term="greedy"/>
     <category term="tree"/>
     <content type="html">
@@ -1057,8 +1057,8 @@ for _ in range(next(data)):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="greedy"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/100/10025.pdf">UVa 10025 - The ? 1 ? 2 ? ... ? n = k problem</a></h2>
@@ -1190,9 +1190,9 @@ for case in range(next(data)):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="sort"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
+    <category term="sort"/>
     <category term="greedy"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/100/10026.pdf">UVa 10026 - Shoemaker's Problem</a></h2>
@@ -1527,8 +1527,8 @@ for _ in range(next(data)):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="greedy"/>
     <category term="array"/>
     <category term="enumeration"/>
@@ -1912,9 +1912,9 @@ while True:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
+    <category term="math"/>
     <category term="CPE"/>
     <category term="graph"/>
-    <category term="math"/>
     <category term="greedy"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/124/12428.pdf">UVa 12428 - Enemy At The Gates</a></h2>
@@ -2257,8 +2257,8 @@ while True:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="string"/>
     <category term="CPE"/>
+    <category term="string"/>
     <category term="graph"/>
     <category term="BFS"/>
     <category term="greedy"/>
@@ -2583,8 +2583,8 @@ for line in sys.stdin:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="sort"/>
     <category term="CPE"/>
+    <category term="sort"/>
     <category term="DP"/>
     <category term="greedy"/>
     <content type="html">
@@ -2891,8 +2891,8 @@ for line in sys.stdin:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="sort"/>
     <category term="CPE"/>
+    <category term="sort"/>
     <category term="greedy"/>
     <category term="vector"/>
     <content type="html">
@@ -3156,9 +3156,9 @@ for case in range(next(data)):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="sort"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
+    <category term="sort"/>
     <category term="greedy"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/101/10137.pdf">UVa 10137 - The Trip</a></h2>
@@ -3317,8 +3317,8 @@ for word in data:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="greedy"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/9/993.pdf">UVa 993 - Product of Digits</a></h2>
@@ -3627,8 +3627,8 @@ for _ in range(next(data)):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="sort"/>
     <category term="CPE"/>
+    <category term="sort"/>
     <category term="geometry"/>
     <category term="greedy"/>
     <content type="html">

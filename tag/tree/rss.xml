@@ -279,8 +279,8 @@ if graph:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>string</category>
       <category>CPE</category>
+      <category>string</category>
       <category>greedy</category>
       <category>tree</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-240-Variable-Radix-Huffman-Encoding/</guid>
@@ -555,8 +555,8 @@ for r in data:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>string</category>
       <category>CPE</category>
+      <category>string</category>
       <category>BFS</category>
       <category>array</category>
       <category>tree</category>
@@ -825,8 +825,8 @@ for line in sys.stdin:
       <category>Python 3</category>
       <category>UVa</category>
       <category>CPE</category>
-      <category>graph</category>
       <category>DP</category>
+      <category>graph</category>
       <category>array</category>
       <category>tree</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-12223-Moving-to-Nuremberg/</guid>
@@ -1177,8 +1177,8 @@ for _ in range(next(data)):
       <category>Python 3</category>
       <category>UVa</category>
       <category>CPE</category>
-      <category>graph</category>
       <category>DP</category>
+      <category>graph</category>
       <category>tree</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-1292-Strategic-game/</guid>
       <pubDate>Wed, 23 Dec 2026 15:33:09 GMT</pubDate>

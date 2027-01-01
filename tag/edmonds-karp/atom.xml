@@ -8,7 +8,7 @@
   <link href="https://www.pinghenotes.com/tag/edmonds-karp/atom.xml" rel="self" type="application/atom+xml"/>
   <subtitle>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</subtitle>
   <title>Ping's notes • All posts by &quot;edmonds-karp&quot; tag</title>
-  <updated>2027-01-01T16:12:35.000Z</updated>
+  <updated>2027-01-01T17:32:19.000Z</updated>
   <entry>
     <category term="C++"/>
     <category term="C"/>
@@ -1148,10 +1148,12 @@ int main()
 </div>
 <p>最小割可以轉換成最大流<br>
 把每個中間頂點拆成入口與出口，兩者之間的邊容量設為移除該點的費用。原本的雙向邊則以移除該邊的費用作為容量。<br>
+題目保證每對機器之間最多只有一條線，因此建圖時可以直接把兩個方向的容量設為 <code>C</code>。若要套用到允許平行邊的題目，則要分別累加各方向的容量。<br>
 建完圖後跑<code>Edmonds-Karp</code>演算法即可</p>
 <h2> 參考程式碼</h2>
-<pre><code>#include &lt;iostream&gt;
-#include &lt;memory.h&gt;
+<pre><code>#include &lt;algorithm&gt;
+#include &lt;iostream&gt;
+#include &lt;cstring&gt;
 #include &lt;climits&gt;
 #include &lt;queue&gt;
 
@@ -1246,7 +1248,7 @@ int main()
 {
 	fast_io();
 
-	while (cin &gt;&gt; M &gt;&gt; W, !(!M &amp;&amp; !W))
+	while (cin &gt;&gt; M &gt;&gt; W &amp;&amp; (M || W))
 	{
 		init();
 		read_build();
@@ -1261,7 +1263,7 @@ int main()
     <published>2021-05-10T09:48:19.000Z</published>
     <summary>UVa 11506 Angry Programmer｜移除無向邊或中間頂點，讓頂點 1 與 M 不再連通，最少要花多少費用？提供 C++ 參考程式碼。</summary>
     <title>UVa 11506 - Angry Programmer</title>
-    <updated>2026-12-30T10:08:48.000Z</updated>
+    <updated>2027-01-01T17:32:19.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>

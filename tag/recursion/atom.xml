@@ -15,9 +15,9 @@
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="string"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
+    <category term="string"/>
     <category term="simulation"/>
     <category term="recursion"/>
     <content type="html">
@@ -462,10 +462,10 @@ for line in sys.stdin:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="math"/>
-    <category term="gcd"/>
+    <category term="CPE"/>
     <category term="recursion"/>
+    <category term="gcd"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/100/10090.pdf">UVa 10090 - Marbles</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/10090.pdf">CPE 2013/05/28 第七題</a></p>
@@ -971,8 +971,8 @@ for W in data:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="sort"/>
     <category term="CPE"/>
+    <category term="sort"/>
     <category term="DFS"/>
     <category term="bitwise"/>
     <category term="recursion"/>
@@ -1411,8 +1411,8 @@ for tc, line in enumerate(sys.stdin, 1):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="sort"/>
     <category term="CPE"/>
+    <category term="sort"/>
     <category term="array"/>
     <category term="recursion"/>
     <category term="merge sort"/>
@@ -1619,9 +1619,9 @@ for n in data:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="string"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
+    <category term="string"/>
     <category term="recursion"/>
     <category term="Fibonacci"/>
     <content type="html">
@@ -1797,8 +1797,8 @@ for _ in range(int(input())):
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="DFS"/>
     <category term="DP"/>
+    <category term="DFS"/>
     <category term="array"/>
     <category term="recursion"/>
     <content type="html">
@@ -2249,8 +2249,8 @@ for _ in range(int(input())):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="string"/>
     <category term="CPE"/>
+    <category term="string"/>
     <category term="array"/>
     <category term="recursion"/>
     <content type="html">
@@ -2438,8 +2438,8 @@ for _ in range(int(input())):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="recursion"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/101/10104.pdf">UVa 10104 - Euclid Problem</a></h2>
@@ -2589,8 +2589,8 @@ for line in sys.stdin:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="recursion"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/101/10101.pdf">UVa 10101 - Bangla Numbers</a></h2>
