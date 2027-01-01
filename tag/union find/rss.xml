@@ -5,7 +5,7 @@
     <link>https://www.pinghenotes.com</link>
     <description>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</description>
     <language>zh-TW</language>
-    <lastBuildDate>Fri, 01 Jan 2027 11:36:25 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 11:53:58 GMT</lastBuildDate>
     <atom:link href="https://www.pinghenotes.com/tag/union%20find/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>UVa 1208 - Oreon</title>
@@ -985,8 +985,8 @@ for _ in range(next(data)):
       <category>Python 3</category>
       <category>UVa</category>
       <category>CPE</category>
-      <category>geometry</category>
       <category>sort</category>
+      <category>geometry</category>
       <category>union find</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-12882-City-Park/</guid>
       <pubDate>Wed, 23 Dec 2026 15:18:02 GMT</pubDate>
@@ -1318,7 +1318,7 @@ for n in data:
       <category>UVa</category>
       <category>vector</category>
       <category>union find</category>
-      <category>kruskcal</category>
+      <category>Kruskal</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11747-Heavy-Cycle-Edges/</guid>
       <pubDate>Sun, 13 Dec 2020 15:13:24 GMT</pubDate>
       <content:encoded>
@@ -1342,7 +1342,7 @@ for n in data:
 如果沒有則輸出<code>forest</code></p>
 <h2> 解題方法</h2>
 <p>先將所有點的編號及weight存入<code>edge</code><br>
-用 Kruskal 演算法（程式中的<code>kruskcal</code>）建立最小生成森林。先用<code>sort</code>將邊依權重由小到大排序，再用<code>union_find</code>判斷兩端點是否已經連通。<br>
+用 Kruskal 演算法（程式中的<code>kruskal</code>）建立最小生成森林。先用<code>sort</code>將邊依權重由小到大排序，再用<code>union_find</code>判斷兩端點是否已經連通。<br>
 兩端點已連通時，加入這條邊就會形成環，所以捨棄這條邊並輸出它的權重。否則就合併兩個集合。</p>
 <h2> 參考程式碼</h2>
 <div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
@@ -1377,7 +1377,7 @@ bool union_find(int u, int v)
     return true;
 }
 
-void kruskcal()
+void kruskal()
 {
     sort(edge.begin(), edge.end(), cmp);
 
@@ -1418,8 +1418,8 @@ int main()
             edge.push_back({ u, v, w });
         }
         
-        // kruskcal algorithm
-        kruskcal();
+        // Kruskal's algorithm
+        kruskal();
     }
 
     return 0;
@@ -1579,7 +1579,7 @@ for n in data:
       <category>UVa</category>
       <category>vector</category>
       <category>union find</category>
-      <category>kruskcal</category>
+      <category>Kruskal</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11631-Dark-Roads/</guid>
       <pubDate>Sun, 13 Dec 2020 09:30:04 GMT</pubDate>
       <content:encoded>
@@ -1702,7 +1702,7 @@ int main()
       <category>UVa</category>
       <category>vector</category>
       <category>union find</category>
-      <category>kruskcal</category>
+      <category>Kruskal</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11228-Transportation-System/</guid>
       <pubDate>Sun, 13 Dec 2020 07:49:17 GMT</pubDate>
       <content:encoded>
@@ -1768,7 +1768,7 @@ bool union_find(int c1, int c2)
 	return true;
 }
 
-void kruskcal(int r, int n)
+void kruskal(int r, int n)
 {
 	// sort: distance small to big
 	sort(edge.begin(), edge.end(), cmp);
@@ -1831,8 +1831,8 @@ int main()
 			}
 		}
 
-		// kruskcal algorithm
-		kruskcal(r, n);
+		// Kruskal's algorithm
+		kruskal(r, n);
 	}
 
 	return 0;

@@ -1666,8 +1666,8 @@ for line in sys.stdin:
       <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
-      <category>recursion</category>
       <category>gcd</category>
+      <category>recursion</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10090-Marbles/</guid>
       <pubDate>Thu, 24 Dec 2026 01:38:05 GMT</pubDate>
       <content:encoded>
@@ -2573,8 +2573,8 @@ for case in range(next(data)):
       <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
-      <category>greedy</category>
       <category>sort</category>
+      <category>greedy</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10026-Shoemakers-Problem/</guid>
       <pubDate>Wed, 23 Dec 2026 16:15:03 GMT</pubDate>
       <content:encoded>

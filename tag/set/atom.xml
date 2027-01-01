@@ -8,7 +8,7 @@
   <link href="https://www.pinghenotes.com/tag/set/atom.xml" rel="self" type="application/atom+xml"/>
   <subtitle>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</subtitle>
   <title>Ping's notes • All posts by &quot;set&quot; tag</title>
-  <updated>2026-12-31T17:54:10.000Z</updated>
+  <updated>2027-01-01T11:53:58.000Z</updated>
   <entry>
     <category term="C++"/>
     <category term="C"/>
@@ -1416,7 +1416,7 @@ for word in sorted(words):
 <p>Emily有一個很酷的想法:包裝雪花並販售<br>
 她設計了一個自動包裝雪花的機器<br>
 但是，她想讓每一個雪花包裝都不同<br>
-寫一個程式找出最大雪花包裝的大小</p>
+開始裝袋後就不能跳過中間的雪花。最多能連續裝進幾片編號互不相同的雪花呢？</p>
 <hr>
 <p><strong>INPUT:</strong><br>
 第一行為一個整數<code>n</code>，代表有<code>n</code>筆資料<br>
@@ -1427,45 +1427,43 @@ for word in sorted(words):
 每筆資料輸出最多能裝幾片雪花</p>
 <h2> 解題方法</h2>
 <p>求一個陣列中最長的不重複子陣列<br>
-如果遇到重複的雪花，則記錄長度並刪除最前項</p>
+遇到重複編號時，從視窗左端一直移除，直到舊的那一片也被移走。例如讀到 <code>1, 2, 3, 2</code> 的最後一片時，要先移除 1，再移除舊的 2。用雙端佇列從前端移除，就不用搬動其他元素。每片雪花最多進出各一次，搭配雜湊集合，平均時間複雜度為 <code>O(k)</code>。</p>
 <h2> 參考程式碼</h2>
-<pre><code>#include &lt;iostream&gt;
+<pre><code>#include &lt;algorithm&gt;
+#include &lt;deque&gt;
+#include &lt;iostream&gt;
 #include &lt;unordered_set&gt;
-#include &lt;vector&gt;
 
 using namespace std;
 
 int main()
 {
-	ios_base::sync_with_stdio(false);
-	cin.tie(nullptr);
-	cout.tie(nullptr);
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
 
-	int n, k, temp;
-	size_t total;
-	unordered_set&lt;int&gt; snowflake;
-	vector&lt;int&gt; cpy;
-
-	cin &gt;&gt; n;
-	while (n--) {
-		total = 0;
-		cin &gt;&gt; k;
-
-		while (k--) {
-			cin &gt;&gt; temp;
-			if (snowflake.count(temp)) total = max(total, snowflake.size());
-			while (snowflake.count(temp)) snowflake.erase(*cpy.begin()), cpy.erase(cpy.begin());
-			cpy.emplace_back(temp);
-			snowflake.emplace(temp);
-		}
-		total = max(total, snowflake.size());
-
-		cout &lt;&lt; total &lt;&lt; "\n";
-		snowflake.clear();
-		cpy.clear();
-	}
-
-	return 0;
+    int tests;
+    cin &gt;&gt; tests;
+    while (tests--)
+    {
+        int n, id;
+        cin &gt;&gt; n;
+        unordered_set&lt;int&gt; seen;
+        deque&lt;int&gt; window;
+        size_t best = 0;
+        while (n--)
+        {
+            cin &gt;&gt; id;
+            while (seen.count(id))
+            {
+                seen.erase(window.front());
+                window.pop_front();
+            }
+            seen.insert(id);
+            window.push_back(id);
+            best = max(best, window.size());
+        }
+        cout &lt;&lt; best &lt;&lt; "\n";
+    }
 }</code></pre>
 <h2> 參考資料</h2>
 <p><a href="https://larrylai.dev/UVa-11572/">https://www.larrysprognotes.com/UVa%20-%2011572/</a></p>]]>
@@ -1473,9 +1471,9 @@ int main()
     <id>https://www.pinghenotes.com/UVa-11572-Unique-Snowflakes/</id>
     <link href="https://www.pinghenotes.com/UVa-11572-Unique-Snowflakes/" rel="alternate"/>
     <published>2020-12-04T19:03:10.000Z</published>
-    <summary>UVa 11572 Unique Snowflakes｜Emily有一個很酷的想法:包裝雪花並販售，她設計了一個自動包裝雪花的機器，但是，她想讓每一個雪花包裝都不同，寫一個程式找出最大雪花包裝的大小。提供 C++ 參考程式碼。</summary>
+    <summary>UVa 11572 Unique Snowflakes｜Emily有一個很酷的想法:包裝雪花並販售，她設計了一個自動包裝雪花的機器，但是，她想讓每一個雪花包裝都不同。提供 C++ 參考程式碼。</summary>
     <title>UVa 11572 - Unique Snowflakes</title>
-    <updated>2025-02-26T14:15:15.000Z</updated>
+    <updated>2027-01-01T11:53:58.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>

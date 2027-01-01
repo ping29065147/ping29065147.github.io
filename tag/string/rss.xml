@@ -818,9 +818,9 @@ for line in sys.stdin:
       <category>Python 3</category>
       <category>UVa</category>
       <category>CPE</category>
-      <category>string</category>
       <category>graph</category>
       <category>BFS</category>
+      <category>string</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11336-DRM/</guid>
       <pubDate>Thu, 24 Dec 2026 01:38:07 GMT</pubDate>
       <content:encoded>
@@ -1184,8 +1184,8 @@ for a in data:
       <category>UVa</category>
       <category>CPE</category>
       <category>string</category>
-      <category>greedy</category>
       <category>sort</category>
+      <category>greedy</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10905-Childrens-Game/</guid>
       <pubDate>Thu, 24 Dec 2026 01:38:02 GMT</pubDate>
       <content:encoded>
@@ -1894,10 +1894,10 @@ for r in data:
       <category>Python 3</category>
       <category>UVa</category>
       <category>CPE</category>
-      <category>string</category>
-      <category>DFS</category>
       <category>graph</category>
       <category>BFS</category>
+      <category>string</category>
+      <category>DFS</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-753-A-Plug-for-UNIX/</guid>
       <pubDate>Wed, 23 Dec 2026 16:27:01 GMT</pubDate>
       <content:encoded>
@@ -2254,8 +2254,8 @@ for case in range(int(next(data))):
       <category>Python 3</category>
       <category>UVa</category>
       <category>CPE</category>
-      <category>string</category>
       <category>BFS</category>
+      <category>string</category>
       <category>array</category>
       <category>tree</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-122-Trees-on-the-level/</guid>
@@ -2523,8 +2523,8 @@ for line in sys.stdin:
       <category>Python 3</category>
       <category>UVa</category>
       <category>CPE</category>
-      <category>string</category>
       <category>graph</category>
+      <category>string</category>
       <category>array</category>
       <category>dijkstra</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-544-Heavy-Cargo/</guid>
@@ -3830,9 +3830,9 @@ for case in range(int(input())):
       <category>Python 3</category>
       <category>UVa</category>
       <category>CPE</category>
-      <category>string</category>
       <category>graph</category>
       <category>BFS</category>
+      <category>string</category>
       <category>greedy</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-1714-Keyboarding/</guid>
       <pubDate>Wed, 23 Dec 2026 15:33:02 GMT</pubDate>

@@ -18,7 +18,7 @@
 <code>論文出處</code>: ACM CHI 2022<br>
 <code>論文連結</code>: <a href="https://dl.acm.org/doi/10.1145/3491102.3501971">ImpactVest: Rendering Spatio-Temporal Multilevel Impact Force Feedback on Body in VR</a><br>
 <code>論文作者</code>: Hsin-Ruey Tsai, Yu-So Liao, Chieh Tsai</p>
-<p><img src="https://www.pinghenotes.com/assets/post-images/YSaUcL5.png" alt="ImpactVest picture 1"></p>
+<p><img src="https://www.pinghenotes.com/assets/post-images/YSaUcL5.png" alt="玩家揮動控制器時，背心上的紅點標出虛擬攻擊落在身體的位置"></p>
 <div>
 <p>ImpactVest擁有 3x3 個撞擊裝置，提供時空多層次的撞擊力反饋。<br>
 上圖中，三個撞擊裝置會按照強度由高到低依次模擬切割的感覺。<br>
@@ -63,14 +63,14 @@
 <li><code>舒適與安全</code>: 雖然更強的衝擊反饋可以實現更刺激與真實的 VR 體驗，但舒適和安全仍然是第一優先的考量</li>
 <li><code>移動性</code>: 穿戴式裝置能讓使用者在 VR 中自由移動和探索</li>
 </ul>
-<p><img src="https://www.pinghenotes.com/assets/post-images/ZoRdBlz.png" alt="ImpactVest picture 2"></p>
+<p><img src="https://www.pinghenotes.com/assets/post-images/ZoRdBlz.png" alt="ImpactVest 撞擊模組的馬達、彈力帶、煞車與橡膠球結構"></p>
 <div>
 <p>ImpactVest裝置結構圖。</p>
 </div>
 <h3> 3.2 Implementation 實行</h3>
 <p>ImpactVest 由九個衝擊裝置組成，排列在一個3×3的背心上。<br>
 每個衝擊裝置都由鬆緊帶、馬達、機械式制動器(mechanical brake)、砲身和撞擊頭(impact proxy)組成。</p>
-<p><img src="https://www.pinghenotes.com/assets/post-images/DqKloB1.png" alt="ImpactVest picture 3"></p>
+<p><img src="https://www.pinghenotes.com/assets/post-images/DqKloB1.png" alt="胸腹部九個撞擊點的水平間距為 10.5 公分，垂直間距為 14 公分"></p>
 <div>
 <p>衝擊裝置的位置。</p>
 </div>
@@ -79,7 +79,7 @@
 <li>不應該傷害使用者，符合舒適和安全的設計考量。</li>
 <li>不應該使使用者難以感受到衝擊，所以衝擊裝置需要緊密附著於平整的身體部位。</li>
 </ol>
-<p><img src="https://www.pinghenotes.com/assets/post-images/EnXIMiF.png" alt="ImpactVest picture 4"></p>
+<p><img src="https://www.pinghenotes.com/assets/post-images/EnXIMiF.png" alt="穿戴背心正面照及撞擊模組正反面特寫"></p>
 <div>
 <p>實際穿戴 ImpactVest 示意圖。</p>
 </div>
@@ -98,7 +98,7 @@
 <h3> 4.2 Force Stimuli 力的刺激</h3>
 <p>進行 JND 研究時，需要量化刺激強度。<br>
 所以本文建造了一個裝置以測量馬達轉速與衝擊力之間的關係。</p>
-<p><img src="https://www.pinghenotes.com/assets/post-images/Z7zbksp.png" alt="ImpactVest picture 5"></p>
+<p><img src="https://www.pinghenotes.com/assets/post-images/Z7zbksp.png" alt="力感測器量測撞擊力，折線圖比較馬達轉數與力道"></p>
 <div>
 <p>a. 測量衝擊裝置的設置。<br>
 b. 力量感測器測量到的衝擊力。<br>
@@ -125,7 +125,7 @@ c. 馬達轉速與衝擊力之間的關係。</p>
 <h3> 4.4 Results and Discussion 結果與討論</h3>
 <p>在<code>最佳情況下的平均閾值為0.935N(JND=46.75%)</code>和<code>最差情況下的0.942N(JND=47.1%)</code>，兩者之間沒有顯著差異。<br>
 這邊的<code>47.1%</code>是怎麼來的呢？拿第二組的0.942N除以參考刺激2N，剛好就是0.471。這是這組受測者在該位置的平均結果，每個人能分辨的差距還是會有點不同。</p>
-<p><img src="https://www.pinghenotes.com/assets/post-images/SykQp8l.png" alt="ImpactVest picture 6"></p>
+<p><img src="https://www.pinghenotes.com/assets/post-images/SykQp8l.png" alt="左右兩側與中央的力道辨別閾值相近，都略低於 1 牛頓"></p>
 <div>
 <p>左/右（最佳情況）和中間（最差情況）撞擊裝置位置的 JND 研究結果。</p>
 </div>
@@ -146,7 +146,7 @@ c. 馬達轉速與衝擊力之間的關係。</p>
 <li>對於時間間隔上限，兩個衝擊刺激之間的初始時間間隔為 <code>160ms</code>，參與者被問及是否感受到<code>離散</code>的衝擊刺激，<code>是</code>則時間間隔會減少。<code>否</code>則間隔將增加。</li>
 <li>對於時間間隔下限，兩個衝擊刺激之間的初始時間間隔為 <code>0ms</code>，參與者被問及是否感受到<code>同時</code>的衝擊刺激，<code>是</code>則時間間隔會增加。<code>否</code>則間隔將減少。</li>
 </ol>
-<p><img src="https://www.pinghenotes.com/assets/post-images/axa6IgZ.png" alt="ImpactVest picture 7"></p>
+<p><img src="https://www.pinghenotes.com/assets/post-images/axa6IgZ.png" alt="紅點和箭頭標出五組不同間距的撞擊點對"></p>
 <div>
 <p>時間間隔閾值研究中的五種不同衝擊裝置距離。</p>
 </div>
@@ -155,7 +155,7 @@ c. 馬達轉速與衝擊力之間的關係。</p>
 <code>時間間隔上限閾值(t2)</code>的平均值為 <code>68.99 毫秒</code>。<br>
 基於這些結果，本文將<code>最高的下限值(25.2公分時的32.57毫秒)</code>和<code>最低的上限值(10.5公分時的61.87毫秒)</code>進行平均，得出了連續衝擊在 ImpactVest 中的刺激之間的時間間隔為<code>47.22毫秒</code>。</p>
 <p>咦？怎麼拿上面兩個平均值去算會不一樣？因為這邊想找一個各種間距都能用的數字，所以取的是<code>(32.57 + 61.87) / 2</code>。</p>
-<p><img src="https://www.pinghenotes.com/assets/post-images/UikufwS.png" alt="ImpactVest picture 8"></p>
+<p><img src="https://www.pinghenotes.com/assets/post-images/UikufwS.png" alt="五種間距下，時間閾值下限約 25 至 35 毫秒，上限約 60 至 75 毫秒"></p>
 <div>
 <p>時間間隔閾值研究的結果。<br>
 長條圖表示標準差。</p>
@@ -165,7 +165,7 @@ c. 馬達轉速與衝擊力之間的關係。</p>
 並驗證 ImpactVest 的衝擊反饋比振動觸覺驅動更加真實。</p>
 <h3> 6.1 Apparatus and Participants 裝置與參與者</h3>
 <p>與上一個研究相同。</p>
-<p><img src="https://www.pinghenotes.com/assets/post-images/nWedDAb.png" alt="ImpactVest picture 9"></p>
+<p><img src="https://www.pinghenotes.com/assets/post-images/nWedDAb.png" alt="壓力感測器的位置、振動馬達背心及九個撞擊模組的編號"></p>
 <div>
 <p>測量衝擊裝置之間延遲和衝擊水平 (左圖)。<br>
 振動馬達提供的振動力反饋 (中圖)。<br>
@@ -174,7 +174,7 @@ VR 研究中所描述的衝擊裝置座標圖 (右圖)。</p>
 <h3> 6.2 Task and Procedure 任務與程序</h3>
 <p>參與者一開始在一個房間裡，隨後出現七個敵人，包括兩名士兵、兩名劍客、兩名拳擊手和一門大砲。<br>
 分別以射擊、砍劈、拳擊和爆炸等方式逐一攻擊他們。</p>
-<p><img src="https://www.pinghenotes.com/assets/post-images/RuzrQ9B.png" alt="ImpactVest picture 10"></p>
+<p><img src="https://www.pinghenotes.com/assets/post-images/RuzrQ9B.png" alt="七個虛擬實境場景各自對應的背心撞擊位置與方向"></p>
 <div>
 <p>VR 體驗研究中，7 種場景不同的ImpactVest衝擊反饋。<br>
 a. b. 士兵使用手槍、步槍射擊。<br>
@@ -183,7 +183,7 @@ e. f. 拳擊手進行兩種打擊。<br>
 g. 一門大炮發射炮彈爆炸。</p>
 </div>
 <h3> 6.3 Results and Discussion 結果與討論</h3>
-<p><img src="https://www.pinghenotes.com/assets/post-images/Oj3Rr6V.png" alt="ImpactVest picture 11"></p>
+<p><img src="https://www.pinghenotes.com/assets/post-images/Oj3Rr6V.png" alt="射擊、揮砍、拳擊及爆炸四種場景中，振動背心與 ImpactVest 的體驗評分比較"></p>
 <div>
 <p>驗證來自 ImpactVest 的觸覺反饋增強了 VR 真實感。<br>
 ImpactVest 與振動觸覺驅動的體驗比較，包括真實性、可區分性、享受程度。</p>

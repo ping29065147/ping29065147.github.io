@@ -3463,8 +3463,8 @@ for n in data:
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="string"/>
     <category term="BFS"/>
+    <category term="string"/>
     <category term="array"/>
     <category term="tree"/>
     <content type="html">

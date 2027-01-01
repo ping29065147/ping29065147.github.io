@@ -7,7 +7,7 @@
   <link href="https://www.pinghenotes.com" rel="alternate"/>
   <link href="https://www.pinghenotes.com/tag/%E6%90%9C%E5%B0%8B/atom.xml" rel="self" type="application/atom+xml"/>
   <subtitle>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</subtitle>
-  <title>Ping's notes • All posts by &quot;搜尋&quot; tag</title>
+  <title>Ping's notes • All posts by &quot;網格單字搜尋&quot; tag</title>
   <updated>2026-12-22T16:53:16.000Z</updated>
   <entry>
     <category term="C++"/>
@@ -16,8 +16,8 @@
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="搜尋"/>
     <category term="string"/>
+    <category term="網格單字搜尋"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/100/10010.pdf">UVa 10010 - Where's Waldorf?</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problems/CPE260324/CPE260324-P2.uva10010.pdf">CPE 2026/03/24 第二題</a> · <a href="https://cpe.mcu.edu.tw/cpe/problemPdf/10010.pdf">CPE 2019/12/17 第四題</a></p>

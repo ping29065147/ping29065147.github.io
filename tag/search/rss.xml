@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>Ping's notes • All posts by &quot;search&quot; tag</title>
+    <title>Ping's notes • All posts by &quot;區間查找&quot; tag</title>
     <link>https://www.pinghenotes.com</link>
     <description>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</description>
     <language>zh-TW</language>
@@ -17,7 +17,7 @@
       <category>Python 3</category>
       <category>UVa</category>
       <category>CPE</category>
-      <category>search</category>
+      <category>區間查找</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-1237-Expert-Enough/</guid>
       <pubDate>Wed, 23 Dec 2026 08:19:05 GMT</pubDate>
       <content:encoded>

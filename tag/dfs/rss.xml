@@ -5,7 +5,7 @@
     <link>https://www.pinghenotes.com</link>
     <description>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</description>
     <language>zh-TW</language>
-    <lastBuildDate>Fri, 01 Jan 2027 06:33:07 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 11:53:58 GMT</lastBuildDate>
     <atom:link href="https://www.pinghenotes.com/tag/dfs/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>UVa 798 - Tile Puzzle</title>
@@ -315,10 +315,10 @@ for W in data:
       <category>Python 3</category>
       <category>UVa</category>
       <category>CPE</category>
-      <category>string</category>
-      <category>DFS</category>
       <category>graph</category>
       <category>BFS</category>
+      <category>string</category>
+      <category>DFS</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-753-A-Plug-for-UNIX/</guid>
       <pubDate>Wed, 23 Dec 2026 16:27:01 GMT</pubDate>
       <content:encoded>
@@ -675,8 +675,8 @@ for case in range(int(next(data))):
       <category>Python 3</category>
       <category>UVa</category>
       <category>CPE</category>
-      <category>DFS</category>
       <category>sort</category>
+      <category>DFS</category>
       <category>bitwise</category>
       <category>recursion</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10364-Square/</guid>
@@ -1679,8 +1679,8 @@ for rows in data:
       <category>Python 3</category>
       <category>UVa</category>
       <category>CPE</category>
-      <category>DFS</category>
       <category>sort</category>
+      <category>DFS</category>
       <category>array</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-657-The-Die-is-Cast/</guid>
       <pubDate>Wed, 23 Dec 2026 14:41:05 GMT</pubDate>
@@ -2881,7 +2881,7 @@ for line in sys.stdin:
 <div>
 <p>同樣以假設<code>k = 3</code>、<code>a = 3</code>、<code>b = 7</code>為例<br>
 上面步驟做到<code>dfs(3, 6) - dfs(3, 1)</code></p>
-<p>首先先處理<code>dfs(3, 6)</code><br>
+<p>先處理<code>dfs(3, 6)</code><br>
 由於<code>i = 6 &gt;= 2^(k - 1) = 4</code>，所以<code>dfs(3, 6) = dfs(3 - 1, 6 - 2^(3 - 1)) * 2 + 3^(3 - 1) = dfs(2, 2) * 2 + 3^2</code><br>
 這時候<code>recursive</code>呼叫<code>dfs(2, 2)</code>，由於<code>i = 2 &gt;= 2^(k - 1) = 2</code>，所以<code>dfs(2, 2) = dfs(2 - 1, 2 - 2^(2 - 1)) * 2 + 3^(2 - 1) = dfs(1, 0) * 2 + 3</code><br>
 這時候<code>recursive</code>呼叫<code>dfs(1, 0)</code>，<code>dfs(1, 0)</code>回傳<code>0</code>，所以<code>dfs(2, 2)</code>回傳<code>0 * 2 + 3 = 3</code><br>
@@ -3862,7 +3862,7 @@ for line in sys.stdin:
     <item>
       <title>UVa 10765 - Doves and Bombs</title>
       <link>https://www.pinghenotes.com/UVa-10765-Doves-and-Bombs/</link>
-      <description>UVa 10765 Doves and Bombs｜給一個無向圖，當拿掉一個割點時，此圖會分成數個連通圖，所有頂點都要參與排名。依序考慮單獨刪除每個頂點後剩下的連通分量數，求排名前m的頂點和各自的分量數。提供 C++ 參考程式碼。</description>
+      <description>UVa 10765 Doves and Bombs｜原本每個車站都能搭火車到達其他車站，所以這是一張連通的無向圖。拿掉一個割點，圖就會分成幾個連通分量。提供 C++ 參考程式碼。</description>
       <category>C++</category>
       <category>UVa</category>
       <category>DFS</category>
@@ -3874,7 +3874,7 @@ for line in sys.stdin:
       <content:encoded>
         <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/107/10765.pdf">UVa 10765 - Doves and Bombs</a></h2>
 <h2> 題目說明</h2>
-<p>給一個無向圖，當拿掉一個割點時，此圖會分成數個連通圖<br>
+<p>原本每個車站都能搭火車到達其他車站，所以這是一張連通的無向圖。拿掉一個割點，圖就會分成幾個連通分量。<br>
 所有頂點都要參與排名。依序考慮單獨刪除每個頂點後剩下的連通分量數，求排名前<code>m</code>的頂點和各自的分量數。</p>
 <hr>
 <p><strong>INPUT:</strong><br>
@@ -3891,81 +3891,71 @@ for line in sys.stdin:
 <h2> 解題方法</h2>
 <p>先建圖，建雙向邊<br>
 之後跑<code>dfs</code>，紀錄每個點的<code>dfn值</code>及<code>low值</code><br>
-每個 DFS 子樹若無法繞過父節點連到更上層，刪掉父節點後就會獨立成一個分量。根節點沒有上層，要另外處理。<br>
+車站如果串成一條長鏈，遞迴可能耗盡呼叫堆疊。這裡用 <code>path</code> 記錄走訪路徑，另存各點下一條要看的邊。走完子樹 <code>u</code>，退回父節點 <code>p</code> 時，若 <code>low[u] ≥ dfn[p]</code>，這棵子樹就無法繞過父節點連到更上層。刪掉父節點後，這棵子樹自成一個分量。非根節點還要算上父親那一側，所以分量數從 1 算起，根節點則從 0 算起。<br>
 最後排序後輸出</p>
 <h2> 參考程式碼</h2>
-<pre><code>#include &lt;iostream&gt;
+<pre><code>#include &lt;algorithm&gt;
+#include &lt;iostream&gt;
+#include &lt;numeric&gt;
 #include &lt;vector&gt;
-#include &lt;algorithm&gt;
 
 using namespace std;
 
-vector&lt; vector&lt;int&gt; &gt; graph;
-vector&lt;int&gt; dfn, low;
-vector&lt; pair&lt;int, int&gt; &gt; result;
-int dep;
-
-void dfs(int cur, int par)
-{
-	int child = 0;
-	dfn[cur] = low[cur] = ++dep;
-
-	for (auto&amp; i : graph[cur]) {
-
-		if (!dfn[i]) {
-			++child;
-			dfs(i, cur);
-			low[cur] = min(low[cur], low[i]);
-		}
-		else {
-			if (i != par) low[cur] = min(low[cur], dfn[i]);
-			continue;
-		}
-
-		if (low[i] &gt;= dfn[cur] &amp;&amp; (par != -1 || child &gt;= 2)) ++result[cur].second;
-	}
-}
-
-int cmp(pair&lt;int, int&gt;&amp; a, pair&lt;int, int&gt;&amp; b)
-{
-	return a.second == b.second ? a.first &lt; b.first : a.second &gt; b.second;
-}
-
 int main()
 {
-	ios::sync_with_stdio(false);
-	cin.tie(nullptr);
-	cout.tie(nullptr);
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+    int n, m;
+    while (cin &gt;&gt; n &gt;&gt; m &amp;&amp; (n || m))
+    {
+        vector&lt;vector&lt;int&gt;&gt; graph(n);
+        int a, b;
+        while (cin &gt;&gt; a &gt;&gt; b &amp;&amp; a != -1)
+        {
+            graph[a].push_back(b);
+            graph[b].push_back(a);
+        }
 
-	int n, m;
-	while (cin &gt;&gt; n &gt;&gt; m, n &amp;&amp; m) {
+        vector&lt;int&gt; dfn(n), low(n), parent(n, -1), edge(n), parts(n, 1);
+        // The root has no component above it.
+        parts[0] = 0;
+        int timer = 1;
+        dfn[0] = low[0] = timer;
+        vector&lt;int&gt; path = {0};
+        while (!path.empty())
+        {
+            int u = path.back();
+            if (edge[u] &lt; (int)graph[u].size())
+            {
+                int v = graph[u][edge[u]++];
+                if (!dfn[v])
+                {
+                    parent[v] = u;
+                    dfn[v] = low[v] = ++timer;
+                    path.push_back(v);
+                }
+                else if (v != parent[u])
+                    low[u] = min(low[u], dfn[v]);
+            }
+            else
+            {
+                path.pop_back();
+                int p = parent[u];
+                if (p == -1) continue;
+                if (low[u] &gt;= dfn[p]) ++parts[p];
+                low[p] = min(low[p], low[u]);
+            }
+        }
 
-		// init
-		graph.assign(n, vector&lt;int&gt;());
-		dfn.assign(n, 0);
-		low.assign(n, 0);
-		result.clear();
-		for (int i = 0; i &lt; n; ++i) result.push_back(pair&lt;int, int&gt;(i, 1));
-		dep = 0;
-
-		// build graph
-		int a, b;
-		while (cin &gt;&gt; a &gt;&gt; b, a != -1 &amp;&amp; b != -1) {
-			graph[a].emplace_back(b);
-			graph[b].emplace_back(a);
-		}
-
-		// find articulation point
-		for (int i = 0; i &lt; n; ++i) if (!dfn[i]) dfs(i, -1);
-
-		// sort
-		sort(result.begin(), result.end(), cmp);
-
-		for (int i = 0; i &lt; m; ++i) cout &lt;&lt; result[i].first &lt;&lt; " " &lt;&lt; result[i].second &lt;&lt; "\n";
-		cout &lt;&lt; "\n";
-	}
-
-	return 0;
+        vector&lt;int&gt; order(n);
+        iota(order.begin(), order.end(), 0);
+        sort(order.begin(), order.end(), [&amp;](int u, int v) {
+            return parts[u] == parts[v] ? u &lt; v : parts[u] &gt; parts[v];
+        });
+        for (int i = 0; i &lt; m; ++i)
+            cout &lt;&lt; order[i] &lt;&lt; " " &lt;&lt; parts[order[i]] &lt;&lt; "\n";
+        cout &lt;&lt; "\n";
+    }
 }</code></pre>
 <h2> 參考資料</h2>
 <p><a href="https://larrylai.dev/UVa-10765/">https://www.larrysprognotes.com/UVa%20-%2010765/</a></p>]]>

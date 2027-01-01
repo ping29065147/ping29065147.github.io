@@ -8,7 +8,7 @@
   <link href="https://www.pinghenotes.com/tag/union%20find/atom.xml" rel="self" type="application/atom+xml"/>
   <subtitle>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</subtitle>
   <title>Ping's notes • All posts by &quot;union find&quot; tag</title>
-  <updated>2027-01-01T11:36:25.000Z</updated>
+  <updated>2027-01-01T11:53:58.000Z</updated>
   <entry>
     <category term="C++"/>
     <category term="C"/>
@@ -988,8 +988,8 @@ for _ in range(next(data)):
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="geometry"/>
     <category term="sort"/>
+    <category term="geometry"/>
     <category term="union find"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/128/12882.pdf">UVa 12882 - City Park</a></h2>
@@ -1322,7 +1322,7 @@ for n in data:
     <category term="UVa"/>
     <category term="vector"/>
     <category term="union find"/>
-    <category term="kruskcal"/>
+    <category term="Kruskal"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/117/11747.pdf">UVa 11747 - Heavy Cycle Edges</a></h2>
 <h2> 題目說明</h2>
@@ -1344,7 +1344,7 @@ for n in data:
 如果沒有則輸出<code>forest</code></p>
 <h2> 解題方法</h2>
 <p>先將所有點的編號及weight存入<code>edge</code><br>
-用 Kruskal 演算法（程式中的<code>kruskcal</code>）建立最小生成森林。先用<code>sort</code>將邊依權重由小到大排序，再用<code>union_find</code>判斷兩端點是否已經連通。<br>
+用 Kruskal 演算法（程式中的<code>kruskal</code>）建立最小生成森林。先用<code>sort</code>將邊依權重由小到大排序，再用<code>union_find</code>判斷兩端點是否已經連通。<br>
 兩端點已連通時，加入這條邊就會形成環，所以捨棄這條邊並輸出它的權重。否則就合併兩個集合。</p>
 <h2> 參考程式碼</h2>
 <div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
@@ -1379,7 +1379,7 @@ bool union_find(int u, int v)
     return true;
 }
 
-void kruskcal()
+void kruskal()
 {
     sort(edge.begin(), edge.end(), cmp);
 
@@ -1420,8 +1420,8 @@ int main()
             edge.push_back({ u, v, w });
         }
         
-        // kruskcal algorithm
-        kruskcal();
+        // Kruskal's algorithm
+        kruskal();
     }
 
     return 0;
@@ -1577,14 +1577,14 @@ for n in data:
     <published>2020-12-13T15:13:24.000Z</published>
     <summary>UVa 11747 Heavy Cycle Edges｜給一張無向加權圖，整張圖不一定連通。在每個連通分量中選取一些邊，讓該分量的頂點仍然互通，且選取的邊權總和最小。求建立最小生成森林時，為了避免形成環而捨棄的邊權。提供 C++、C、Java、Python 3 參考程式碼。</summary>
     <title>UVa 11747 - Heavy Cycle Edges</title>
-    <updated>2027-01-01T04:22:02.000Z</updated>
+    <updated>2027-01-01T11:53:58.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>
     <category term="UVa"/>
     <category term="vector"/>
     <category term="union find"/>
-    <category term="kruskcal"/>
+    <category term="Kruskal"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/116/11631.pdf">UVa 11631 - Dark Roads</a></h2>
 <h2> 題目說明</h2>
@@ -1708,7 +1708,7 @@ int main()
     <category term="UVa"/>
     <category term="vector"/>
     <category term="union find"/>
-    <category term="kruskcal"/>
+    <category term="Kruskal"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/112/11228.pdf">UVa 11228 - Transportation System</a></h2>
 <h2> 題目說明</h2>
@@ -1772,7 +1772,7 @@ bool union_find(int c1, int c2)
 	return true;
 }
 
-void kruskcal(int r, int n)
+void kruskal(int r, int n)
 {
 	// sort: distance small to big
 	sort(edge.begin(), edge.end(), cmp);
@@ -1835,8 +1835,8 @@ int main()
 			}
 		}
 
-		// kruskcal algorithm
-		kruskcal(r, n);
+		// Kruskal's algorithm
+		kruskal(r, n);
 	}
 
 	return 0;
@@ -1849,6 +1849,6 @@ int main()
     <published>2020-12-13T07:49:17.000Z</published>
     <summary>UVa 11228 Transportation System｜長度不超過 r 的公路能直接或間接連起同一州的城市。用最小生成樹求州數，以及公路與鐵路各自的總長度。提供 C++ 參考程式碼。</summary>
     <title>UVa 11228 - Transportation System</title>
-    <updated>2026-12-30T11:15:00.000Z</updated>
+    <updated>2027-01-01T11:53:58.000Z</updated>
   </entry>
 </feed>

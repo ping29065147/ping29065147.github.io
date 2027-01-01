@@ -8,7 +8,7 @@
   <link href="https://www.pinghenotes.com/category/game/atom.xml" rel="self" type="application/atom+xml"/>
   <subtitle>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</subtitle>
   <title>Ping's notes • All posts by &quot;game&quot; category</title>
-  <updated>2027-01-01T06:33:06.000Z</updated>
+  <updated>2027-01-01T11:53:58.000Z</updated>
   <entry>
     <category term="LARP"/>
     <content type="html">
@@ -397,6 +397,7 @@ a = c </code></pre>
 <h3> <strong>4-13 Center</strong></h3>
 <p>Output the middle letter.</p>
 <p>Example <code>abcba</code> → <code>c</code></p>
+<p>This solution assumes the string has an odd number of letters, so there is a single middle letter. With an even number of letters, as in <code>abca</code>, only the temporary marker <code>-</code> remains.</p>
 <pre><code>(once) = -
 (end)-a = a
 (end)-b = b
@@ -411,6 +412,7 @@ c- = (start)-</code></pre>
 <h3> <strong>4-14 Center 2</strong></h3>
 <p>Remove the middle letter.</p>
 <p>Example <code>abcba</code> → <code>abba</code></p>
+<p>Here too, the solution assumes an odd number of letters. Try <code>abca</code> and you get <code>+aba</code>, with the temporary marker <code>+</code> still in place.</p>
 <pre><code>(once) = -
 (once) = (end).
 -a. = 
@@ -447,6 +449,7 @@ t = (end)+
 <h3> <strong>4-16 Merge</strong></h3>
 <p>The input is two strings of <code>a</code>s and <code>b</code>s separated by a comma. Merge them by taking one letter from each in turn, starting with the first string.</p>
 <p>Example <code>ab,ba</code> → <code>abba</code></p>
+<p>This solution assumes the two strings are the same length. For <code>aa,b</code>, the rules produce <code>baa</code>. If you alternate letters and append any leftover letters at the end, you would expect <code>aba</code>.</p>
 <pre><code>(once) = |
 |, = 
 - = (end)y
@@ -490,6 +493,7 @@ x = 1
 <h3> <strong>5-4 A-B</strong></h3>
 <p>Subtract the second binary number from the first.</p>
 <p>Example <code>101-10</code> → <code>11</code></p>
+<p>This solution assumes the first number is greater than the second. When the numbers are equal, as in <code>1-1</code>, the difference is <code>0</code>. The last rule strips leading zeros, so it removes the only <code>0</code> and leaves an empty string.</p>
 <pre><code>-1 = Tx-
 -0 = T-
 xT = Txx
@@ -502,6 +506,7 @@ T =
 <h3> <strong>5-5 A*B</strong></h3>
 <p>Multiply the two binary numbers.</p>
 <p>Example <code>10*11</code> → <code>110</code></p>
+<p>These rules assume the number on the right is positive. With <code>0*1</code>, the result is <code>0</code>. Reverse the order to get <code>1*0</code>, and the calculation is still running after 3,000 steps.</p>
 <div>
 <p>I used <a href="https://www.bilibili.com/video/BV1Y34y1d7dR/">this video walkthrough of all the A=B levels (in Chinese)</a> as a reference.</p>
 </div>
@@ -607,7 +612,7 @@ cccccccc = </code></pre>
     <published>2022-04-05T10:05:03.000Z</published>
     <summary>Find A=B puzzle solutions by chapter and level name. See how one rewrite rule works in Keyword, Start and End, Once Upon a Time, Math and Aftermath.</summary>
     <title>A=B on Steam | A Walkthrough for All 47 Levels</title>
-    <updated>2027-01-01T06:33:06.000Z</updated>
+    <updated>2027-01-01T11:53:58.000Z</updated>
   </entry>
   <entry>
     <category term="A=B"/>
@@ -981,6 +986,7 @@ a = c </code></pre>
 <h3> <strong>4-13 Center</strong></h3>
 <p>給一個包含<code>a</code>、<code>b</code>、<code>c</code>的字串，輸出最中間的字母</p>
 <p>例如 <code>abcba</code> → <code>c</code></p>
+<p>這個解法假設字串長度是奇數，這樣正中間才只有一個字母。試著輸入偶數長度的 <code>abca</code>，最後只會留下暫時標記 <code>-</code>。</p>
 <pre><code>(once) = -
 (end)-a = a
 (end)-b = b
@@ -995,6 +1001,7 @@ c- = (start)-</code></pre>
 <h3> <strong>4-14 Center 2</strong></h3>
 <p>給一個包含<code>a</code>、<code>b</code>、<code>c</code>的字串，刪除最中間的字母</p>
 <p>例如 <code>abcba</code> → <code>abba</code></p>
+<p>這裡也假設字串長度是奇數。若拿 <code>abca</code> 來試，結果會是 <code>+aba</code>，連暫時標記 <code>+</code> 都還在。</p>
 <pre><code>(once) = -
 (once) = (end).
 -a. = 
@@ -1031,6 +1038,7 @@ t = (end)+
 <h3> <strong>4-16 Merge</strong></h3>
 <p>給兩個包含<code>a</code>、<code>b</code>的字串 (以<code>,</code>連接)，從兩個字串輪流各拿一個字母合併</p>
 <p>例如 <code>ab,ba</code> → <code>abba</code></p>
+<p>這個解法假設兩個字串等長，先取第一串的首字母，再取第二串的首字母，依此類推。若輸入 <code>aa,b</code>，會得到 <code>baa</code>。如果想在輪流取字後接上剩餘的字母，預期的結果應該是 <code>aba</code>。</p>
 <pre><code>(once) = |
 |, = 
 - = (end)y
@@ -1074,6 +1082,7 @@ x = 1
 <h3> <strong>5-4 A-B</strong></h3>
 <p>給兩個二進位數，求兩數相減</p>
 <p>例如 <code>101-10</code> → <code>11</code></p>
+<p>這個解法假設第一個數大於第二個數。兩數相等時，例如 <code>1-1</code>，會先得到 <code>0</code>。最後一條規則會刪掉開頭的零，連唯一的 <code>0</code> 也被刪掉，結果就成了空字串。</p>
 <pre><code>-1 = Tx-
 -0 = T-
 xT = Txx
@@ -1086,6 +1095,7 @@ T =
 <h3> <strong>5-5 A*B</strong></h3>
 <p>給兩個二進位數，求兩數相乘</p>
 <p>例如 <code>10*11</code> → <code>110</code></p>
+<p>這組規則假設右邊的數大於零。用 <code>0*1</code> 驗算，結果是 <code>0</code>。把順序對調成 <code>1*0</code>，依序套用規則 3,000 步後，運算仍未結束。</p>
 <div>
 <p>參考 : <a href="https://www.bilibili.com/video/BV1Y34y1d7dR/">A=B 全關卡解析 - 攻略</a></p>
 </div>
@@ -1191,6 +1201,6 @@ cccccccc = </code></pre>
     <published>2021-10-10T12:13:24.000Z</published>
     <summary>A=B 只有一條指令，要怎麼解出每一關？按章節和關卡名稱查找解法，從第一章 A=B、Keyword、Start and End，一路看到 Math 和 Aftermath。</summary>
     <title>A=B Steam 指令編寫遊戲 攻略</title>
-    <updated>2027-01-01T06:33:06.000Z</updated>
+    <updated>2027-01-01T11:53:58.000Z</updated>
   </entry>
 </feed>

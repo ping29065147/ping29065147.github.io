@@ -5,7 +5,7 @@
     <link>https://www.pinghenotes.com</link>
     <description>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</description>
     <language>zh-TW</language>
-    <lastBuildDate>Fri, 01 Jan 2027 06:33:07 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 11:53:58 GMT</lastBuildDate>
     <atom:link href="https://www.pinghenotes.com/tag/convex%20hull/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>UVa 11096 - Nails</title>
@@ -483,12 +483,12 @@ int main()
 <hr>
 <p><strong>INPUT:</strong><br>
 第一行輸入一個整數<code>T</code>，代表測資數<br>
-每筆測資輸入一個整數<code>N</code>，接下來有<code>N</code>行，每行輸入兩個點<code>(x, y)</code>，為點的座標<br>
+每筆測資先輸入一個整數 <code>N</code>，接下來有 <code>N</code> 行，每行是同一個點的兩個座標 <code>x y</code>。輪廓上的點依逆時針順序給出，最後一點和第一點相同。<br>
 輸入一個<code>-1</code>間隔測資</p>
 <hr>
 <p><strong>OUTPUT:</strong><br>
 與輸入幾乎相同<br>
-區別在於<code>N</code>改為凸包的<code>node</code>數量，即分別輸出<code>node</code>的座標</p>
+輸出時把 <code>N</code> 換成凸包的點數，重複的起點也要算進去。從 <code>y</code> 最小的點開始，若有多個點同高就選 <code>x</code> 最小的那一個，接著依逆時針順序輸出各點座標。</p>
 <div>
 <p>起點需輸出2次 (頭尾)</p>
 </div>

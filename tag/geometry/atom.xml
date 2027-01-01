@@ -8,7 +8,7 @@
   <link href="https://www.pinghenotes.com/tag/geometry/atom.xml" rel="self" type="application/atom+xml"/>
   <subtitle>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</subtitle>
   <title>Ping's notes • All posts by &quot;geometry&quot; tag</title>
-  <updated>2026-12-24T07:54:55.000Z</updated>
+  <updated>2027-01-01T11:53:58.000Z</updated>
   <entry>
     <category term="C++"/>
     <category term="C"/>
@@ -245,8 +245,8 @@ for tc in range(1, next(data) + 1):
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="geometry"/>
     <category term="sort"/>
+    <category term="geometry"/>
     <category term="union find"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/128/12882.pdf">UVa 12882 - City Park</a></h2>
@@ -725,8 +725,8 @@ print("END OF OUTPUT")</code></pre></div></div>
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="geometry"/>
     <category term="graph"/>
+    <category term="geometry"/>
     <category term="dijkstra"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/5/534.pdf">UVa 534 - Frogger</a></h2>
@@ -910,9 +910,9 @@ while (n := next(data)):
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
+    <category term="sort"/>
     <category term="geometry"/>
     <category term="greedy"/>
-    <category term="sort"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/103/10382.pdf">UVa 10382 - Watering Grass</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/10382.pdf">CPE 2015/12/22 第四題</a></p>
@@ -937,196 +937,347 @@ while (n := next(data)):
 <p>現在從<code>0</code>開始，前兩個都可以用，當然選可以澆到<code>5</code>的那個<br>
 接著左端點小於等於<code>5</code>的都可以接上去，選可以澆到<code>10</code>的就結束了<br>
 每次選最遠的，原本接得上的下一段還是接得上，已經看過又沒選的區間也不可能比現在更遠，所以不用回頭再看一次<br>
-如果還沒到終點又沒辦法往前推就輸出<code>-1</code>，時間複雜度為<code>O(n log n)</code></p>
+如果還沒到終點又沒辦法往前推就輸出 <code>-1</code>，時間複雜度為 <code>O(n log n)</code>。為了處理奇數寬度，我把所有長度都乘以二。記下 <code>q = (2r)² − w²</code>，區間端點就是 <code>2x ± √q</code>，終點也要改成 <code>2l</code>。</p>
+<p>把兩個區間的中心距離記為 <code>D</code>。例如，左邊的區間能不能碰到右邊的區間，就看 <code>D ≤ √q₁ + √q₂</code>。排序時也可以把中心距離移到比較式另一邊，改用同一個函式比較。</p>
+<p>要比較 <code>√a</code> 和 <code>√b + √c</code>，先算 <code>t = a − b − c</code>。若 <code>t</code> 為負，左邊一定比較小。否則兩邊都非負，就比較 <code>t²</code> 和 <code>4bc</code>。這樣能分清楚剛好碰到和還差一點。</p>
+<p>以下假設輸入值都在 32 位元有號整數範圍內。最後兩個乘積可能需要 128 位元。C 和 C++ 用 <code>high</code> 算出乘積的高 64 位元，高位相同才比較低 64 位元。Java 和 Python 則直接用大整數。</p>
 <h2> 參考程式碼</h2>
-<div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
-#include &lt;algorithm&gt;
-#include &lt;cmath&gt;
-
+<div><div><strong>C++</strong><pre><code>#include &lt;algorithm&gt;
+#include &lt;stdint.h&gt;
+#include &lt;iostream&gt;
 using namespace std;
 
-struct Range
-{
-	double left, right;
-};
-bool cmp(const Range &amp;a, const Range &amp;b)
-{
-	return a.left &lt; b.left;
-}
-int main()
-{
-	ios::sync_with_stdio(false);
-	cout.tie(nullptr);
-	cin.tie(nullptr);
-
-	int n;
-	double l, w;
-	while (cin &gt;&gt; n &gt;&gt; l &gt;&gt; w)
-	{
-		Range a[10000];
-		int k = 0;
-		for (int j = 0; j &lt; n; j++)
-		{
-			double x, r;
-			cin &gt;&gt; x &gt;&gt; r;
-			if (r &lt;= w / 2)
-				continue;
-			double d = sqrt(r * r - w * w / 4);
-			a[k].left = x - d;
-			a[k].right = x + d;
-			k++;
-		}
-		sort(a, a + k, cmp);
-		int ans = 0, i = 0;
-		double now = 0;
-		while (now &lt; l)
-		{
-			double far = now;
-			while (i &lt; k &amp;&amp; a[i].left &lt;= now)
-			{
-				if (a[i].right &gt; far)
-					far = a[i].right;
-				i++;
-			}
-			if (far == now)
-			{
-				ans = -1;
-				break;
-			}
-			now = far;
-			ans++;
-		}
-		cout &lt;&lt; ans &lt;&lt; "\n";
-	}
-}</code></pre></div><div><strong>C</strong><pre><code>#include &lt;stdio.h&gt;
-#include &lt;stdlib.h&gt;
-#include &lt;math.h&gt;
-
+typedef uint64_t U;
 typedef struct
 {
-    double left, right;
+    long long x;
+    U q;  // endpoints x - sqrt(q), x + sqrt(q)
 } Range;
-int cmp(const void *p, const void *q)
+
+// High half of a 64-by-64 product, using four 32-by-32 products.
+static U high(U a, U b)
 {
-    double x = ((const Range *)p)-&gt;left, y = ((const Range *)q)-&gt;left;
-    return (x &gt; y) - (x &lt; y);
+    U mask = 0xffffffffULL;
+    U lo = (a &amp; mask) * (b &amp; mask);
+    U ab = (a &gt;&gt; 32) * (b &amp; mask);
+    U ba = (b &gt;&gt; 32) * (a &amp; mask);
+    U carry = (lo &gt;&gt; 32) + (ab &amp; mask) + (ba &amp; mask);
+    return (a &gt;&gt; 32) * (b &gt;&gt; 32) + (ab &gt;&gt; 32) + (ba &gt;&gt; 32) + (carry &gt;&gt; 32);
 }
-int main(void)
+
+// Sign of sqrt(a) - sqrt(b) - sqrt(c), with integer arithmetic.
+static int roots(U a, U b, U c)
 {
-    int n;
-    double l, w;
-    while (scanf("%d%lf%lf", &amp;n, &amp;l, &amp;w) == 3)
+    if (a &lt; b || a - b &lt; c) return -1;
+    U t = a - b - c;
+    // Compare t*t with 4*b*c. Now 4*b*c &lt;= (b+c)^2 &lt;= a^2.
+    U left = high(t, t);
+    U right = (high(b, c) &lt;&lt; 2) | ((b * c) &gt;&gt; 62);
+    if (left != right) return left &gt; right ? 1 : -1;
+    left = t * t;
+    right = (b * c) &lt;&lt; 2;
+    return (left &gt; right) - (left &lt; right);
+}
+
+static int byRight(Range a, Range b)
+{
+    if (a.x &gt; b.x) return -byRight(b, a);
+    U d = b.x - a.x;
+    return roots(a.q, d * d, b.q);
+}
+
+static int byLeft(Range a, Range b)
+{
+    if (a.x &gt; b.x) return -byLeft(b, a);
+    U d = b.x - a.x;
+    return roots(b.q, d * d, a.q);
+}
+
+// Is the left endpoint of a strictly beyond the right endpoint of b?
+static int gap(Range a, Range b)
+{
+    if (a.x &lt;= b.x) return 0;
+    U d = a.x - b.x;
+    return roots(d * d, a.q, b.q) &gt; 0;
+}
+
+int main()
+{
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+    int n, length, w;
+    while (cin &gt;&gt; n &gt;&gt; length &gt;&gt; w)
     {
         Range a[10000];
         int k = 0;
-        for (int j = 0; j &lt; n; j++)
+        for (int i = 0; i &lt; n; ++i)
         {
-            double x, r;
-            scanf("%lf%lf", &amp;x, &amp;r);
-            if (r &lt;= w / 2)
-                continue;
-            double d = sqrt(r * r - w * w / 4);
-            a[k].left = x - d;
-            a[k].right = x + d;
-            k++;
+            int x, r;
+            cin &gt;&gt; x &gt;&gt; r;
+            if (2LL * r &lt;= w) continue;
+            U radius = 2LL * r;
+            a[k].x = 2LL * x;
+            a[k].q = radius * radius - (U)w * w;
+            ++k;
         }
-        qsort(a, k, sizeof(Range), cmp);
+        sort(a, a + k, [](Range u, Range v) { return byLeft(u, v) &lt; 0; });
         int ans = 0, i = 0;
-        double now = 0;
-        while (now &lt; l)
+        Range now = {0, 0}, endPoint = {2LL * length, 0};
+        while (byRight(now, endPoint) &lt; 0)
         {
-            double far = now;
-            while (i &lt; k &amp;&amp; a[i].left &lt;= now)
+            Range far = now;
+            while (i &lt; k &amp;&amp; !gap(a[i], now))
             {
-                if (a[i].right &gt; far)
-                    far = a[i].right;
-                i++;
+                if (byRight(far, a[i]) &lt; 0) far = a[i];
+                ++i;
             }
-            if (far == now)
+            if (byRight(now, far) == 0)
             {
                 ans = -1;
                 break;
             }
             now = far;
-            ans++;
+            ++ans;
+        }
+        cout &lt;&lt; ans &lt;&lt; "\n";
+    }
+    return 0;
+}</code></pre></div><div><strong>C</strong><pre><code>#include &lt;stdio.h&gt;
+#include &lt;stdint.h&gt;
+#include &lt;stdlib.h&gt;
+
+typedef uint64_t U;
+typedef struct
+{
+    long long x;
+    U q;  // endpoints x - sqrt(q), x + sqrt(q)
+} Range;
+
+// High half of a 64-by-64 product, using four 32-by-32 products.
+static U high(U a, U b)
+{
+    U mask = 0xffffffffULL;
+    U lo = (a &amp; mask) * (b &amp; mask);
+    U ab = (a &gt;&gt; 32) * (b &amp; mask);
+    U ba = (b &gt;&gt; 32) * (a &amp; mask);
+    U carry = (lo &gt;&gt; 32) + (ab &amp; mask) + (ba &amp; mask);
+    return (a &gt;&gt; 32) * (b &gt;&gt; 32) + (ab &gt;&gt; 32) + (ba &gt;&gt; 32) + (carry &gt;&gt; 32);
+}
+
+// Sign of sqrt(a) - sqrt(b) - sqrt(c), with integer arithmetic.
+static int roots(U a, U b, U c)
+{
+    if (a &lt; b || a - b &lt; c) return -1;
+    U t = a - b - c;
+    // Compare t*t with 4*b*c. Now 4*b*c &lt;= (b+c)^2 &lt;= a^2.
+    U left = high(t, t);
+    U right = (high(b, c) &lt;&lt; 2) | ((b * c) &gt;&gt; 62);
+    if (left != right) return left &gt; right ? 1 : -1;
+    left = t * t;
+    right = (b * c) &lt;&lt; 2;
+    return (left &gt; right) - (left &lt; right);
+}
+
+static int byRight(Range a, Range b)
+{
+    if (a.x &gt; b.x) return -byRight(b, a);
+    U d = b.x - a.x;
+    return roots(a.q, d * d, b.q);
+}
+
+static int byLeft(Range a, Range b)
+{
+    if (a.x &gt; b.x) return -byLeft(b, a);
+    U d = b.x - a.x;
+    return roots(b.q, d * d, a.q);
+}
+
+// Is the left endpoint of a strictly beyond the right endpoint of b?
+static int gap(Range a, Range b)
+{
+    if (a.x &lt;= b.x) return 0;
+    U d = a.x - b.x;
+    return roots(d * d, a.q, b.q) &gt; 0;
+}
+
+static int cmp(const void *u, const void *v)
+{
+    return byLeft(*(const Range *)u, *(const Range *)v);
+}
+
+int main(void)
+{
+    int n, length, w;
+    while (scanf("%d%d%d", &amp;n, &amp;length, &amp;w) == 3)
+    {
+        Range a[10000];
+        int k = 0;
+        for (int i = 0; i &lt; n; ++i)
+        {
+            int x, r;
+            if (scanf("%d%d", &amp;x, &amp;r) != 2) return 0;
+            if (2LL * r &lt;= w) continue;
+            U radius = 2LL * r;
+            a[k].x = 2LL * x;
+            a[k].q = radius * radius - (U)w * w;
+            ++k;
+        }
+        qsort(a, k, sizeof(Range), cmp);
+        int ans = 0, i = 0;
+        Range now = {0, 0}, endPoint = {2LL * length, 0};
+        while (byRight(now, endPoint) &lt; 0)
+        {
+            Range far = now;
+            while (i &lt; k &amp;&amp; !gap(a[i], now))
+            {
+                if (byRight(far, a[i]) &lt; 0) far = a[i];
+                ++i;
+            }
+            if (byRight(now, far) == 0)
+            {
+                ans = -1;
+                break;
+            }
+            now = far;
+            ++ans;
         }
         printf("%d\n", ans);
     }
     return 0;
 }</code></pre></div><div><strong>Java</strong><pre><code>import java.io.*;
+import java.math.BigInteger;
 import java.util.*;
 
 public class Main
 {
+    static BigInteger sq(long v)
+    {
+        BigInteger a = BigInteger.valueOf(v);
+        return a.multiply(a);
+    }
+
     static class Range
     {
-        double left, right;
+        long x;
+        BigInteger q;
+
+        Range(long x, BigInteger q)
+        {
+            this.x = x;
+            this.q = q;
+        }
     }
-    public static void main(String[] args) throws IOException
+
+    // Sign of sqrt(a) - sqrt(b) - sqrt(c).
+    static int roots(BigInteger a, BigInteger b, BigInteger c)
+    {
+        BigInteger t = a.subtract(b).subtract(c);
+        if (t.signum() &lt; 0) return -1;
+        return t.multiply(t).compareTo(b.multiply(c).shiftLeft(2));
+    }
+
+    static int byRight(Range a, Range b)
+    {
+        if (a.x &gt; b.x) return -byRight(b, a);
+        return roots(a.q, sq(b.x - a.x), b.q);
+    }
+
+    static int byLeft(Range a, Range b)
+    {
+        if (a.x &gt; b.x) return -byLeft(b, a);
+        return roots(b.q, sq(b.x - a.x), a.q);
+    }
+
+    static boolean gap(Range a, Range b)
+    {
+        return a.x &gt; b.x &amp;&amp; roots(sq(a.x - b.x), a.q, b.q) &gt; 0;
+    }
+
+    public static void main(String[] args)
     {
         Scanner sc = new Scanner(new BufferedInputStream(System.in));
         while (sc.hasNextInt())
         {
-            int n = sc.nextInt();
-            double l = sc.nextInt(), w = sc.nextInt();
+            int n = sc.nextInt(), length = sc.nextInt(), w = sc.nextInt();
             Range[] a = new Range[n];
             int k = 0;
-            for (int j = 0; j &lt; n; j++)
+            for (int j = 0; j &lt; n; ++j)
             {
-                double x = sc.nextInt(), r = sc.nextInt();
-                if (r &lt;= w / 2)
-                    continue;
-                double d = Math.sqrt(r * r - w * w / 4);
-                a[k] = new Range();
-                a[k].left = x - d;
-                a[k].right = x + d;
-                k++;
+                int x = sc.nextInt(), r = sc.nextInt();
+                if (2L * r &gt; w)
+                    a[k++] = new Range(2L * x, sq(2L * r).subtract(sq(w)));
             }
-            Arrays.sort(a, 0, k, (u, v) -&gt; Double.compare(u.left, v.left));
+            Arrays.sort(a, 0, k, Main::byLeft);
+            Range now = new Range(0, BigInteger.ZERO);
+            Range end = new Range(2L * length, BigInteger.ZERO);
             int ans = 0, i = 0;
-            double now = 0;
-            while (now &lt; l)
+            while (byRight(now, end) &lt; 0)
             {
-                double far = now;
-                while (i &lt; k &amp;&amp; a[i].left &lt;= now)
+                Range far = now;
+                while (i &lt; k &amp;&amp; !gap(a[i], now))
                 {
-                    if (a[i].right &gt; far)
-                        far = a[i].right;
-                    i++;
+                    if (byRight(far, a[i]) &lt; 0) far = a[i];
+                    ++i;
                 }
-                if (far == now)
+                if (byRight(now, far) == 0)
                 {
                     ans = -1;
                     break;
                 }
                 now = far;
-                ans++;
+                ++ans;
             }
             System.out.println(ans);
         }
+        sc.close();
     }
 }</code></pre></div><div><strong>Python 3</strong><pre><code>import sys
-from math import sqrt
+from functools import cmp_to_key
 
-data = iter(map(int, sys.stdin.read().split()))
+
+def roots(a, b, c):
+    """Sign of sqrt(a) - sqrt(b) - sqrt(c)."""
+    t = a - b - c
+    if t &lt; 0:
+        return -1
+    diff = t*t - 4*b*c
+    return (diff &gt; 0) - (diff &lt; 0)
+
+
+def by_right(a, b):
+    if a[0] &gt; b[0]:
+        return -by_right(b, a)
+    return roots(a[1], (b[0] - a[0])**2, b[1])
+
+
+def by_left(a, b):
+    if a[0] &gt; b[0]:
+        return -by_left(b, a)
+    return roots(b[1], (b[0] - a[0])**2, a[1])
+
+
+def gap(a, b):
+    return a[0] &gt; b[0] and roots((a[0] - b[0])**2, a[1], b[1]) &gt; 0
+
+
+data = iter(map(int, sys.stdin.buffer.read().split()))
 for n in data:
     length, w = next(data), next(data)
-    a = []
+    intervals = []
     for _ in range(n):
         x, r = next(data), next(data)
-        if r &lt;= w / 2:
-            continue
-        d = sqrt(r * r - w * w / 4)
-        a.append((x - d, x + d))
-    a.sort()
-
-    ans = i = now = 0
-    while now &lt; length:
+        if 2*r &gt; w:
+            intervals.append((2*x, (2*r)**2 - w*w))
+    intervals.sort(key=cmp_to_key(by_left))
+    ans = i = 0
+    now, end = (0, 0), (2*length, 0)
+    while by_right(now, end) &lt; 0:
         far = now
-        while i &lt; len(a) and a[i][0] &lt;= now:
-            far = max(far, a[i][1])
+        while i &lt; len(intervals) and not gap(intervals[i], now):
+            if by_right(far, intervals[i]) &lt; 0:
+                far = intervals[i]
             i += 1
-        if far == now:
+        if by_right(far, now) == 0:
             ans = -1
             break
         now = far
@@ -1139,7 +1290,7 @@ for n in data:
     <published>2026-12-23T14:08:01.000Z</published>
     <summary>UVa 10382 Watering Grass｜有一塊長l、寬w的草皮，正中間那條線上裝了n個灑水器，每個灑水器都可以往四周噴水，給你每個灑水器的位置跟半徑，問最少要開幾個才可以把整塊草皮都澆到。提供 C++、C、Java、Python 3 參考程式碼。</summary>
     <title>UVa 10382 - Watering Grass</title>
-    <updated>2026-12-23T14:10:57.000Z</updated>
+    <updated>2027-01-01T11:53:58.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>
@@ -1148,9 +1299,9 @@ for n in data:
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
+    <category term="sort"/>
     <category term="geometry"/>
     <category term="greedy"/>
-    <category term="sort"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/11/1193.pdf">UVa 1193 - Radar Installation</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/test_data/2023-10-17">CPE 2023/10/17 第五題</a></p>
@@ -1180,167 +1331,299 @@ for n in data:
 這樣前三個都可以用同一座，最後一個再蓋在<code>9</code>，總共只要兩座</p>
 <p>所以只有下一個區間的左邊界大於目前的位置才需要再蓋，剛好等於也算有碰到<br>
 如果有一座島的<code>y</code>比<code>d</code>大就一定無解，記得剩下的座標還是要讀完<br>
-時間複雜度為<code>O(n log n)</code></p>
+時間複雜度為 <code>O(n log n)</code>。座標很大時，用浮點數算端點可能會把兩個區間之間的小空隙抹掉。所以我只記島的橫座標 <code>x</code> 和水平距離的平方 <code>q = d² − y²</code>，要比較的端點是 <code>x ± √q</code>。</p>
+<p>把兩個區間的中心距離記為 <code>D</code>。例如，左邊的區間能不能碰到右邊的區間，就看 <code>D ≤ √q₁ + √q₂</code>。排序時也可以把中心距離移到比較式另一邊，改用同一個函式比較。</p>
+<p>要比較 <code>√a</code> 和 <code>√b + √c</code>，先算 <code>t = a − b − c</code>。若 <code>t</code> 為負，左邊一定比較小。否則兩邊都非負，就比較 <code>t²</code> 和 <code>4bc</code>。這樣能分清楚剛好碰到和還差一點。</p>
+<p>以下假設輸入值都在 32 位元有號整數範圍內。最後兩個乘積可能需要 128 位元。C 和 C++ 用 <code>high</code> 算出乘積的高 64 位元，高位相同才比較低 64 位元。Java 和 Python 則直接用大整數。</p>
 <h2> 參考程式碼</h2>
-<div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
-#include &lt;algorithm&gt;
-#include &lt;cmath&gt;
-
+<div><div><strong>C++</strong><pre><code>#include &lt;algorithm&gt;
+#include &lt;stdint.h&gt;
+#include &lt;iostream&gt;
 using namespace std;
 
-struct Range
+typedef uint64_t U;
+typedef struct
 {
-	double l, r;
-};
+    long long x;
+    U q;  // endpoints x - sqrt(q), x + sqrt(q)
+} Range;
+
+// High half of a 64-by-64 product, using four 32-by-32 products.
+static U high(U a, U b)
+{
+    U mask = 0xffffffffULL;
+    U lo = (a &amp; mask) * (b &amp; mask);
+    U ab = (a &gt;&gt; 32) * (b &amp; mask);
+    U ba = (b &gt;&gt; 32) * (a &amp; mask);
+    U carry = (lo &gt;&gt; 32) + (ab &amp; mask) + (ba &amp; mask);
+    return (a &gt;&gt; 32) * (b &gt;&gt; 32) + (ab &gt;&gt; 32) + (ba &gt;&gt; 32) + (carry &gt;&gt; 32);
+}
+
+// Sign of sqrt(a) - sqrt(b) - sqrt(c), with integer arithmetic.
+static int roots(U a, U b, U c)
+{
+    if (a &lt; b || a - b &lt; c) return -1;
+    U t = a - b - c;
+    // Compare t*t with 4*b*c. Now 4*b*c &lt;= (b+c)^2 &lt;= a^2.
+    U left = high(t, t);
+    U right = (high(b, c) &lt;&lt; 2) | ((b * c) &gt;&gt; 62);
+    if (left != right) return left &gt; right ? 1 : -1;
+    left = t * t;
+    right = (b * c) &lt;&lt; 2;
+    return (left &gt; right) - (left &lt; right);
+}
+
+static int byRight(Range a, Range b)
+{
+    if (a.x &gt; b.x) return -byRight(b, a);
+    U d = b.x - a.x;
+    return roots(a.q, d * d, b.q);
+}
+
+// Is the left endpoint of a strictly beyond the right endpoint of b?
+static int gap(Range a, Range b)
+{
+    if (a.x &lt;= b.x) return 0;
+    U d = a.x - b.x;
+    return roots(d * d, a.q, b.q) &gt; 0;
+}
 
 int main()
 {
-	ios::sync_with_stdio(false);
-	cout.tie(nullptr);
-	cin.tie(nullptr);
-
-	int n, d, k = 0;
-	while (cin &gt;&gt; n &gt;&gt; d &amp;&amp; (n || d))
-	{
-		Range a[1000];
-		int ok = 1;
-		for (int i = 0; i &lt; n; i++)
-		{
-			double x, y;
-			cin &gt;&gt; x &gt;&gt; y;
-			if (abs(y) &gt; d)
-				ok = 0;
-			double w = ok ? sqrt(1.0 * d * d - y * y) : 0;
-			a[i] = {x - w, x + w};
-		}
-		sort(a, a + n, [](Range x, Range y) { return x.r &lt; y.r; });
-		int ans = 0;
-		double pos = 0;
-		for (int i = 0; i &lt; n; i++)
-		{
-			if (ans == 0 || a[i].l &gt; pos)
-			{
-				ans++;
-				pos = a[i].r;
-			}
-		}
-		if (ok == 0)
-			ans = -1;
-		cout &lt;&lt; "Case " &lt;&lt; ++k &lt;&lt; ": " &lt;&lt; ans &lt;&lt; "\n";
-	}
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+    int n, d, test = 0;
+    while (cin &gt;&gt; n &gt;&gt; d &amp;&amp; (n || d))
+    {
+        Range a[1000];
+        int k = 0;
+        for (int i = 0; i &lt; n; ++i)
+        {
+            int x, y;
+            cin &gt;&gt; x &gt;&gt; y;
+            if (y &gt; d || y &lt; -(long long)d) continue;
+            a[k].x = x;
+            a[k].q = 1LL * d * d - 1LL * y * y;
+            ++k;
+        }
+        sort(a, a + k, [](Range u, Range v) { return byRight(u, v) &lt; 0; });
+        int ans = 0;
+        Range pos = {0, 0};
+        for (int i = 0; i &lt; k; ++i)
+        {
+            if (!ans || gap(a[i], pos))
+            {
+                ++ans;
+                pos = a[i];
+            }
+        }
+        if (k != n) ans = -1;
+        cout &lt;&lt; "Case " &lt;&lt; ++test &lt;&lt; ": " &lt;&lt; ans &lt;&lt; "\n";
+    }
+    return 0;
 }</code></pre></div><div><strong>C</strong><pre><code>#include &lt;stdio.h&gt;
+#include &lt;stdint.h&gt;
 #include &lt;stdlib.h&gt;
-#include &lt;math.h&gt;
 
+typedef uint64_t U;
 typedef struct
 {
-    double l, r;
+    long long x;
+    U q;  // endpoints x - sqrt(q), x + sqrt(q)
 } Range;
-int cmp(const void *x, const void *y)
+
+// High half of a 64-by-64 product, using four 32-by-32 products.
+static U high(U a, U b)
 {
-    double a = ((const Range *)x)-&gt;r, b = ((const Range *)y)-&gt;r;
-    return (a &gt; b) - (a &lt; b);
+    U mask = 0xffffffffULL;
+    U lo = (a &amp; mask) * (b &amp; mask);
+    U ab = (a &gt;&gt; 32) * (b &amp; mask);
+    U ba = (b &gt;&gt; 32) * (a &amp; mask);
+    U carry = (lo &gt;&gt; 32) + (ab &amp; mask) + (ba &amp; mask);
+    return (a &gt;&gt; 32) * (b &gt;&gt; 32) + (ab &gt;&gt; 32) + (ba &gt;&gt; 32) + (carry &gt;&gt; 32);
+}
+
+// Sign of sqrt(a) - sqrt(b) - sqrt(c), with integer arithmetic.
+static int roots(U a, U b, U c)
+{
+    if (a &lt; b || a - b &lt; c) return -1;
+    U t = a - b - c;
+    // Compare t*t with 4*b*c. Now 4*b*c &lt;= (b+c)^2 &lt;= a^2.
+    U left = high(t, t);
+    U right = (high(b, c) &lt;&lt; 2) | ((b * c) &gt;&gt; 62);
+    if (left != right) return left &gt; right ? 1 : -1;
+    left = t * t;
+    right = (b * c) &lt;&lt; 2;
+    return (left &gt; right) - (left &lt; right);
+}
+
+static int byRight(Range a, Range b)
+{
+    if (a.x &gt; b.x) return -byRight(b, a);
+    U d = b.x - a.x;
+    return roots(a.q, d * d, b.q);
+}
+
+// Is the left endpoint of a strictly beyond the right endpoint of b?
+static int gap(Range a, Range b)
+{
+    if (a.x &lt;= b.x) return 0;
+    U d = a.x - b.x;
+    return roots(d * d, a.q, b.q) &gt; 0;
+}
+
+static int cmp(const void *u, const void *v)
+{
+    return byRight(*(const Range *)u, *(const Range *)v);
 }
 
 int main(void)
 {
-    int n, d, k = 0;
+    int n, d, test = 0;
     while (scanf("%d%d", &amp;n, &amp;d) == 2 &amp;&amp; (n || d))
     {
         Range a[1000];
-        int ok = 1;
-        for (int i = 0; i &lt; n; i++)
+        int k = 0;
+        for (int i = 0; i &lt; n; ++i)
         {
-            double x, y;
-            scanf("%lf%lf", &amp;x, &amp;y);
-            if (fabs(y) &gt; d)
-                ok = 0;
-            double w = ok ? sqrt(1.0 * d * d - y * y) : 0;
-            a[i].l = x - w;
-            a[i].r = x + w;
+            int x, y;
+            if (scanf("%d%d", &amp;x, &amp;y) != 2) return 0;
+            if (y &gt; d || y &lt; -(long long)d) continue;
+            a[k].x = x;
+            a[k].q = 1LL * d * d - 1LL * y * y;
+            ++k;
         }
-        qsort(a, n, sizeof(Range), cmp);
+        qsort(a, k, sizeof(Range), cmp);
         int ans = 0;
-        double pos = 0;
-        for (int i = 0; i &lt; n; i++)
+        Range pos = {0, 0};
+        for (int i = 0; i &lt; k; ++i)
         {
-            if (ans == 0 || a[i].l &gt; pos)
+            if (!ans || gap(a[i], pos))
             {
-                ans++;
-                pos = a[i].r;
+                ++ans;
+                pos = a[i];
             }
         }
-        if (ok == 0)
-            ans = -1;
-        printf("Case %d: %d\n", ++k, ans);
+        if (k != n) ans = -1;
+        printf("Case %d: %d\n", ++test, ans);
     }
     return 0;
 }</code></pre></div><div><strong>Java</strong><pre><code>import java.io.*;
+import java.math.BigInteger;
 import java.util.*;
 
 public class Main
 {
-    public static void main(String[] args) throws IOException
+    static BigInteger sq(long v)
+    {
+        BigInteger a = BigInteger.valueOf(v);
+        return a.multiply(a);
+    }
+
+    static class Range
+    {
+        long x;
+        BigInteger q;
+
+        Range(long x, BigInteger q)
+        {
+            this.x = x;
+            this.q = q;
+        }
+    }
+
+    // Sign of sqrt(a) - sqrt(b) - sqrt(c).
+    static int roots(BigInteger a, BigInteger b, BigInteger c)
+    {
+        BigInteger t = a.subtract(b).subtract(c);
+        if (t.signum() &lt; 0) return -1;
+        return t.multiply(t).compareTo(b.multiply(c).shiftLeft(2));
+    }
+
+    static int byRight(Range a, Range b)
+    {
+        if (a.x &gt; b.x) return -byRight(b, a);
+        return roots(a.q, sq(b.x - a.x), b.q);
+    }
+
+    static boolean gap(Range a, Range b)
+    {
+        return a.x &gt; b.x &amp;&amp; roots(sq(a.x - b.x), a.q, b.q) &gt; 0;
+    }
+
+    public static void main(String[] args)
     {
         Scanner sc = new Scanner(new BufferedInputStream(System.in));
-        int k = 0;
+        int test = 0;
         while (sc.hasNextInt())
         {
             int n = sc.nextInt(), d = sc.nextInt();
-            if (n == 0 &amp;&amp; d == 0)
-                break;
-            double[][] a = new double[n][2];
-            int ok = 1;
-            for (int i = 0; i &lt; n; i++)
+            if (n == 0 &amp;&amp; d == 0) break;
+            Range[] a = new Range[n];
+            int k = 0;
+            for (int i = 0; i &lt; n; ++i)
             {
-                double x = sc.nextInt(), y = sc.nextInt();
-                if (Math.abs(y) &gt; d)
-                    ok = 0;
-                double w = ok == 1 ? Math.sqrt(1.0 * d * d - y * y) : 0;
-                a[i][0] = x - w;
-                a[i][1] = x + w;
+                int x = sc.nextInt(), y = sc.nextInt();
+                if (Math.abs((long)y) &lt;= d)
+                    a[k++] = new Range(x, sq(d).subtract(sq(y)));
             }
-            Arrays.sort(a, Comparator.comparingDouble(x -&gt; x[1]));
+            Arrays.sort(a, 0, k, Main::byRight);
             int ans = 0;
-            double pos = 0;
-            for (int i = 0; i &lt; n; i++)
+            Range pos = null;
+            for (int i = 0; i &lt; k; ++i)
             {
-                if (ans == 0 || a[i][0] &gt; pos)
+                if (pos == null || gap(a[i], pos))
                 {
-                    ans++;
-                    pos = a[i][1];
+                    ++ans;
+                    pos = a[i];
                 }
             }
-            if (ok == 0)
-                ans = -1;
-            System.out.println("Case " + (++k) + ": " + ans);
+            if (k != n) ans = -1;
+            System.out.println("Case " + (++test) + ": " + ans);
         }
+        sc.close();
     }
 }</code></pre></div><div><strong>Python 3</strong><pre><code>import sys
-from math import sqrt
+from functools import cmp_to_key
+
+
+def roots(a, b, c):
+    """Sign of sqrt(a) - sqrt(b) - sqrt(c)."""
+    t = a - b - c
+    if t &lt; 0:
+        return -1
+    diff = t*t - 4*b*c
+    return (diff &gt; 0) - (diff &lt; 0)
+
+
+def by_right(a, b):
+    if a[0] &gt; b[0]:
+        return -by_right(b, a)
+    return roots(a[1], (b[0] - a[0])**2, b[1])
+
+
+def gap(a, b):
+    return a[0] &gt; b[0] and roots((a[0] - b[0])**2, a[1], b[1]) &gt; 0
+
 
 data = iter(map(int, sys.stdin.buffer.read().split()))
 for k, n in enumerate(data, 1):
     d = next(data)
     if n == d == 0:
         break
-    a = []
-    ok = True
+    intervals = []
     for _ in range(n):
         x, y = next(data), next(data)
-        if abs(y) &gt; d:
-            ok = False
-            continue
-        w = sqrt(d * d - y * y)
-        a.append((x - w, x + w))
-    a.sort(key=lambda p: p[1])
+        if abs(y) &lt;= d:
+            intervals.append((x, d*d - y*y))
+    intervals.sort(key=cmp_to_key(by_right))
     ans = 0
     pos = None
-    for l, r in a:
-        if pos is None or l &gt; pos:
+    for item in intervals:
+        if pos is None or gap(item, pos):
             ans += 1
-            pos = r
-    print(f"Case {k}: {ans if ok else -1}")</code></pre></div></div>
+            pos = item
+    print(f"Case {k}: {ans if len(intervals) == n else -1}")</code></pre></div></div>
 <p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/">回到 CPE 歷屆考題資料庫</a></p>]]>
     </content>
     <id>https://www.pinghenotes.com/UVa-1193-Radar-Installation/</id>
@@ -1348,7 +1631,7 @@ for k, n in enumerate(data, 1):
     <published>2026-12-23T13:06:06.000Z</published>
     <summary>UVa 1193 Radar Installation｜海岸線為x軸，每一座島都有一個座標，雷達只能蓋在海岸線上，最遠可以偵測到距離d的地方，問最少要蓋幾座雷達才可以涵蓋所有的島。提供 C++、C、Java、Python 3 參考程式碼。</summary>
     <title>UVa 1193 - Radar Installation</title>
-    <updated>2026-12-23T13:07:35.000Z</updated>
+    <updated>2027-01-01T11:53:58.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>
@@ -2125,8 +2408,8 @@ public class Main
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="geometry"/>
     <category term="sort"/>
+    <category term="geometry"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/15/1587.pdf">UVa 1587 - Box</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/1587.pdf">CPE 2016/10/04 第二題</a></p>

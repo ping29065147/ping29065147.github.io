@@ -906,8 +906,8 @@ for _ in range(next(data)):
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="string"/>
     <category term="graph"/>
+    <category term="string"/>
     <category term="Floyd-Warshall"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/104/10436.pdf">UVa 10436 - Cheapest way</a></h2>

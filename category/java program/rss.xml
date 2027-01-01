@@ -18,9 +18,9 @@
       <content:encoded>
         <![CDATA[<h2> 遊戲說明</h2>
 <p>這是一個五子棋遊戲，規則就如同大家熟悉的那樣，先使5顆棋子連成一條線就獲勝</p>
-<p><img src="https://www.pinghenotes.com/assets/post-images/uAlqRVx.png" alt="gobang"><br>
-<img src="https://www.pinghenotes.com/assets/post-images/htI7E3K.jpg" alt="gobang rock theme"><br>
-<img src="https://www.pinghenotes.com/assets/post-images/4sy9VAn.png" alt="gobang ocean theme"></p>
+<p><img src="https://www.pinghenotes.com/assets/post-images/uAlqRVx.png" alt="五子棋主畫面，木紋棋盤下方有對戰模式按鈕"><br>
+<img src="https://www.pinghenotes.com/assets/post-images/htI7E3K.jpg" alt="岩石主題的五子棋盤，格線覆蓋在碎石紋理上"><br>
+<img src="https://www.pinghenotes.com/assets/post-images/4sy9VAn.png" alt="海洋主題的五子棋盤，水面上有氣泡狀棋子"></p>
 <h3> 介面介紹</h3>
 <p>畫面中間為<code>13 * 13</code>大小的棋盤<br>
 左下角有一個<code>text area</code>，會顯示各種訊息<br>

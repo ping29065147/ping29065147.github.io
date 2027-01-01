@@ -464,8 +464,8 @@ for line in sys.stdin:
       <category>UVa</category>
       <category>math</category>
       <category>CPE</category>
-      <category>recursion</category>
       <category>gcd</category>
+      <category>recursion</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10090-Marbles/</guid>
       <pubDate>Thu, 24 Dec 2026 01:38:05 GMT</pubDate>
       <content:encoded>
@@ -970,8 +970,8 @@ for W in data:
       <category>Python 3</category>
       <category>UVa</category>
       <category>CPE</category>
-      <category>DFS</category>
       <category>sort</category>
+      <category>DFS</category>
       <category>bitwise</category>
       <category>recursion</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10364-Square/</guid>

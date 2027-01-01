@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>Ping's notes • All posts by &quot;搜尋&quot; tag</title>
+    <title>Ping's notes • All posts by &quot;網格單字搜尋&quot; tag</title>
     <link>https://www.pinghenotes.com</link>
     <description>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</description>
     <language>zh-TW</language>
@@ -17,8 +17,8 @@
       <category>Python 3</category>
       <category>UVa</category>
       <category>CPE</category>
-      <category>搜尋</category>
       <category>string</category>
+      <category>網格單字搜尋</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10010-Where-s-Waldorf/</guid>
       <pubDate>Tue, 22 Dec 2026 16:50:04 GMT</pubDate>
       <content:encoded>
