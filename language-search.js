@@ -9,7 +9,7 @@
     zh:{
       title:'搜尋文章',close:'關閉搜尋',language:'文章語言',all:'全部 · 繁中優先',
       placeholder:'輸入主題、文章標題或題號',loading:'搜尋中…',
-      count:n=>'找到 '+n+' 篇文章',none:'找不到符合的文章，請試試其他關鍵字或調整語言篩選。',
+      count:n=>'找到 '+n+' 筆結果',none:'找不到符合的文章，請試試其他關鍵字或調整語言篩選。',
       more:'顯示更多結果',failed:'目前無法載入搜尋結果，請稍後再試。'
     },
     en:{
@@ -21,13 +21,13 @@
     'zh-cn':{
       title:'搜索文章',close:'关闭搜索',language:'文章语言',all:'全部 · 简中优先',
       placeholder:'输入主题、文章标题或题号',loading:'搜索中…',
-      count:n=>'找到 '+n+' 篇文章',none:'未找到相关文章，请尝试其他关键词或切换语言。',
+      count:n=>'找到 '+n+' 条结果',none:'未找到相关文章，请尝试其他关键词或切换语言。',
       more:'显示更多结果',failed:'暂时无法加载搜索结果，请稍后重试。'
     },
     ja:{
       title:'記事を検索',close:'検索を閉じる',language:'記事の言語',all:'すべて · 日本語優先',
       placeholder:'キーワード、記事名、問題番号で検索',loading:'検索中…',
-      count:n=>n+' 件の記事が見つかりました',none:'記事が見つかりません。キーワードや言語を変えてお試しください。',
+      count:n=>'検索結果 '+n+' 件',none:'記事が見つかりません。キーワードや言語を変えてお試しください。',
       more:'さらに表示',failed:'検索結果を読み込めませんでした。もう一度お試しください。'
     },
     ko:{
@@ -72,16 +72,8 @@
     // Leave other bare strings (e.g. 0101) available for ordinary text lookup.
     return bare&&{id:bare[1]||/^0\d{4}$/.test(bare[2])?String(Number(bare[2])):bare[2]}
   }
-  // A language may precede the platform or follow the problem's name.
-  // Keep ordinary prose, decimals and partial numbers in full-text search.
-  function languagePart(term){
-    const lang=term.match(/(?:^|[\s(./:–—-])(c\+\+(?:11|14|17|20|23)?|cpp|c(?:語言|语言|言語)?|java|python(?:\s*3)?|py3?|파이썬)(?=$|[\s)]|[解題题程范範풀이版の])/i)
-    if(!lang)return null
-    const text=term.replace(lang[0],' ').replace(/[()]/g,' ').trim()
-    const key=lang[1].toLowerCase()
-    const panel=key.startsWith('py')||key==='파이썬'?'python':key.startsWith('c++')||key==='cpp'?'cpp':key==='java'?'java':'c'
-    return {text,panel}
-  }
+  const {name:archiveName,datePattern,monthPattern,position:examPosition,
+    languagePart,intent,parse:archiveQuery,format}=window.PH_ARCHIVE_QUERY
   function codeQuery(term){
     const lang=languagePart(term)
     if(!lang)return null
@@ -94,7 +86,19 @@
     const named=term.match(/(?:^|[^\p{L}\d]|[\p{Script=Han}])(uva|leet\s*code|lc|力扣)\s*(?:第|problem\s+)?[-–—]?\s*#?\s*(\d{1,6})(?![\da-z]|[./-]\d)/iu)
     return named&&{platform:named[1].toLowerCase()==='uva'?'UVa':'LeetCode',id:String(Number(named[2]))}
   }
+  const guideLanguages=[
+    ['en',/(?:英文版?|英語版?|英语版?|영어판?|(?:\b(?:in |en )?(?:English|ingl[eé]s)\b)(?: version)?)/i],
+    ['zh-cn',/(?:[簡简][體体](?:中文)?版?|[簡简]中版?|\bsimplified chinese\b)/i],
+    ['zh',/(?:繁[體体](?:中文)?版?|繁中版?|中文版?|\b(?:traditional )?chinese\b)/i],
+    ['ja',/(?:日文版?|日本語版?|\bjapanese\b)/i],
+    ['ko',/(?:[韓韩]文版?|한국어판?|\bkorean\b)/i],
+    ['es',/(?:西班牙[文語语]版?|西文版?|\b(?:spanish|español)\b)/i]
+  ]
   function guideQuery(term){
+    if(!/a\s*=\s*b/i.test(term))return null
+    const choice=guideLanguages.find(([,pattern])=>pattern.test(term))
+    if(choice)term=term.replace(choice[1],' ').trim()
+      .replace(/^(?:攻略|guide|walkthrough|gu[ií]a de)\s*/i,'').trim()
     const name=term.match(/^(?:steam\s+)?a\s*=\s*b(.*)$/i)
     if(!name)return null
     const rest=name[1].trim().replace(/^(?:攻略法?|解答|解法|題解|题解|解説|線上攻略|线上攻略|공략|풀이|gu[ií]a|soluci[oó]n|guide|walkthrough|solutions?|game|steam)\s*/i,'')
@@ -102,18 +106,18 @@
         const units=n.replace('十','')
         return (n.startsWith('十')?10:0)+(units?'〇一二三四五六七八九'.indexOf(units):0)
       })
-    if(!rest)return {level:null}
+    if(!rest)return {level:null,language:choice?.[0]}
     const level=rest.match(/^(?:(?:level|stage|chapter|nivel|puzzle|關卡|关卡|第|ステージ|レベル|레벨|스테이지)\s*)?#?(\d{1,2})\s*(?:[-–—−./_]|[章關关]\s*第?|level)\s*(\d{1,2})(?!\d|[.\/-]\d)/i)
-    return level&&{level:Number(level[1])+'-'+Number(level[2])}
+    return level&&{level:Number(level[1])+'-'+Number(level[2]),language:choice?.[0]}
   }
-  const examDate=/\b(\d{4})[.年/\s–—-]+(\d{1,2})[.月/\s–—-]+(\d{1,2})(?!\d)(?:\s*日)?/
-  const examPosition=/第\s*[1-7一二三四五六七]\s*[題题問]|\b(?:Q(?:uestion)?|P(?:roblem(?:a)?|regunta)?)\s*[1-7]\b|\b[1-7]\s*번/i
-  const archiveName=/(?:^|\s)cpe(?![a-z])/i
   const cppIntro=/^(?:c\+\+\s*(?:教學|教学|入門|入门|輸入與?輸出|输入与?输出|(?:の)?入出力|入門編|입출력|입문|tutorials?|for beginners|input and output|cin cout)|(?:tutorial de|introducción a|entrada y salida en)\s+c\+\+)$/i
-  const intent=/(?:題解|题解|解題|解题|解答|解法|解説|풀이|\bsolutions?|\bsoluci[oó]n)$/i
   const twoSum=/^(?:(?:lc|leetcode|力扣)\s*)?[兩两][數数]之和$/i
-  const spoilerWords=/(?:無雷|无雷|無劇透|无剧透|spoiler[- ]free|no spoilers|ネタバレなし|스포 없이|sin spoilers)/
-  const spoilerFree=new RegExp('^'+spoilerWords.source+'|'+spoilerWords.source+'$','i')
+  const {gameQuery,spoilerFree}=window.PH_I18N
+  const resultLabels={
+    zh:['遊玩紀錄','遊玩心得','分類'],'zh-cn':['游玩记录','游玩心得','分类'],
+    en:['Play log','Review','Category'],ja:['プレイ記録','感想','カテゴリー'],
+    ko:['플레이 기록','후기','카테고리'],es:['Partida registrada','Reseña','Categoría']
+  }
   // Exact labels only. A query mentioning a topic and a level, technique
   // or problem number must still go through the more specific resolver.
   const topicLabels={
@@ -128,7 +132,8 @@
     [[intro.toLowerCase(),'cpp'],[games.toLowerCase(),'games']]))
   const topicFor=term=>topics.get(term.toLowerCase().replace(/\s+/g,' '))
   function archiveRequest(term){
-    return examDate.test(term)||(archiveName.test(term)&&!embeddedProblem(term))
+    return datePattern.test(term)||monthPattern.test(term)||
+      (archiveName.test(term)&&(!embeddedProblem(term)||examPosition.test(term)||!!archiveQuery(term).date))
   }
   function searchTerm(raw){
     const normalized=raw.normalize('NFKC').trim()
@@ -137,6 +142,7 @@
     if(/^guía de a=b$/i.test(normalized))return 'A = B Steam'
     // Bare A=B otherwise matches hundreds of unrelated code snippets.
     const guide=guideQuery(normalized)
+    if(guide?.language)return normalized
     if(guide)return guide.level?'A=B '+guide.level:'A = B Steam'
     const request=normalized.replace(intent,'').trimEnd()
       .replace(/^第\s*(\d{3,5})\s*[題题問]/,'#$1 ')
@@ -260,36 +266,73 @@
     return [{lang,id:ids?.[hit.id]?.[0]??hit.id,result:{...hit,data:async()=>data}}]
   }
   async function archiveFilter(term){
-    const input=term.replace(archiveName,' ').trim().replace(intent,'').trimEnd()
-    const date=input.match(examDate)
-    if(date){
-      const value=date.slice(1).map(n=>n.padStart(2,'0')).join('/')
+    const {input,date,number,text,panel,exact}=archiveQuery(term)
+    if(date.length===10){
       const {$exams}=await dictionary()
-      if($exams?.length&&!$exams.includes(value))return null
-      // Only the archive receives the date and position, never the generic
-      // words that introduced them (e.g. "CPE past papers 2026/12/8").
-      const before=input.slice(0,date.index).trim()
-      return examPosition.test(before)||/^#[1-7]$/.test(before)||languagePart(before)||
-        (before&&(await lookup(before)).methods?.length)?input:input.slice(date.index)
+      if($exams?.length&&!$exams.includes(date))return null
     }
-    if(/^20\d{2}$/.test(input)||examPosition.test(input))return input
-    // The archive understands the position in either order and accepts
-    // exact UVa IDs. Preserve that intent for filenames and leading languages.
-    const lang=languagePart(input)
-    if(lang&&/^20\d{2}$/.test(lang.text))return input
-    const id=(lang?.text||input).match(/^#?(\d{3,5})$/)?.[1]
-    if(id)return 'UVa '+id+(lang?' '+({python:'Python',cpp:'C++',java:'Java',c:'C'})[lang.panel]:'')
-    // Look up just the topic, then forward all recognized conditions to the
-    // archive in their original order. Unknown languages must not silently
-    // drop an otherwise recognized topic or number.
+    // Preserve conditions on both sides of the date. In particular, an
+    // explicit UVa ID and an exam position must BOTH match the same row.
+    if(date||number)return input
+    if(exact)return 'UVa '+exact+(panel?' '+format[panel]:'')
+    if(!input)return ''
+    if(!text&&panel)return 'CPE '+format[panel]
+    // A complete title may start with digits or contain parentheses. Match
+    // before stripping a year or treating the query as a method.
+    if((await lookup(text)).titles?.length)return input
     const other=/(?:^|\s)(?:javascript|typescript|js|rust|kotlin|c#|golang|ruby)(?=\s|$)/i
-    const method=(lang?lang.text:input.replace(other,' ')).replace(/\b20\d{2}\b/,'').trim()
+    const method=text.replace(other,' ').trim()
     if(other.test(input)&&/^#?\d{3,5}$/.test(method))return input
-    return method&&(await lookup(method)).methods?.length?input:''
+    const known=await lookup(method)
+    return known.methods?.length||known.titles?.length||/\b\d{3,5}\b/.test(input)?input:null
+  }
+  async function publicResult(index,term,language){
+    const lang=language||current.key
+    const {$games,$categories}=await dictionary()
+    const fold=s=>s.normalize('NFKC').toLowerCase().replace(/\s+/g,'')
+    const name=fold(term)
+    // A category title promotes a navigation result, without suppressing
+    // ordinary article hits. Keep the C++ introduction as the first shortcut.
+    for(const [id,labels] of Object.entries($categories||{})){
+      if(!Object.values(labels).some(label=>fold(label)===name))continue
+      const title=labels[lang]
+      const url=window.PH_I18N.localize(id,lang)
+      const fragment={url,meta:{title},filters:{Language:[lang]},excerpt:resultLabels[lang][2],sub_results:[]}
+      const rows=await articleResults(index,term,language)
+      const first=id==='/categories/cpp-tutorial/'&&cppIntro.test(term)&&rows.length?1:0
+      rows.splice(first,0,{lang,id,result:{id,data:async()=>fragment}})
+      return rows
+    }
+    if(!$games)return null
+    const title=gameQuery(term,Object.keys($games))
+    if(!title)return spoilerFree.test(term)&&term.replace(spoilerFree,'').trim()?[]:null
+    const [playId,review]=$games[title]
+    // A homonym may rank a programming article above the journal.
+    // Verify the actual destination and show only known public metadata.
+    const rows=await shortcut(index,lang,'LARP','/game/LARP/')
+    if(!rows)return []
+    const hit=rows[0].result
+    const fragment=await hit.data()
+    const label=resultLabels[lang][review?1:0]
+    const data={...fragment,playId,meta:{...fragment.meta,title:title+' · '+label}}
+    hit.data=async()=>data
+    return rows
   }
   async function rankedResults(index,term,language){
     const topic=topicFor(term)
-    if(!topic)return articleResults(index,term,language)
+    if(!topic){
+      const guide=guideQuery(term)
+      if(guide?.language){
+        const chosen=language||guide.language
+        if(guide.level)return findLevel(index,guide.level,chosen)
+        return await shortcut(index,chosen,'A = B Steam',window.PH_I18N.zhGuide)||[]
+      }
+      if(!guide&&term!=='LARP'&&!problemQuery(term)&&!archiveRequest(term)&&!embeddedProblem(term)){
+        const found=await publicResult(index,term,language)
+        if(found)return found
+      }
+      return articleResults(index,term,language)
+    }
     const lang=language||current.key
     const rows=await articleResults(index,term,language)
     if(topic==='cpp'){
@@ -459,6 +502,7 @@
     const locale=byKey.get(lang)
     card.lang=locale.lang
     const title=make('a',fragment.meta.title,'ps-title')
+    if(fragment.playId)title.dataset.play=fragment.playId
     title.href=resultPath(fragment.url)
     const badge=make('span',locale.label,'ps-language')
     card.append(badge,title,excerpt(fragment.excerpt))
@@ -594,6 +638,18 @@
     list.addEventListener('click',e=>{
       const link=e.target.closest('a')
       if(!link)return
+      // Pass only a public record ID for same-tab navigation. The destination
+      // validates and consumes it once; neither the URL nor metrics contain it.
+      if(link.dataset.play&&!e.defaultPrevented&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.altKey&&link.origin===location.origin){
+        try {
+          const key='larp-open-record'
+          const data=JSON.stringify({when:Date.now(),to:link.pathname,id:link.dataset.play})
+          sessionStorage.setItem(key,data)
+          setTimeout(()=>{
+            try { if(sessionStorage.getItem(key)===data)sessionStorage.removeItem(key) } catch {}
+          },30000)
+        } catch {}
+      }
       if(!e.defaultPrevented&&window.PH_SEARCH_METRICS){
         const rank=Array.prototype.indexOf.call(list.children,link.closest('li'))+1
         if(rank)window.PH_SEARCH_METRICS.select(resultType,rank)

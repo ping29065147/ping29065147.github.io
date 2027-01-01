@@ -1440,7 +1440,7 @@
   const heading = document.getElementById('cpe歷屆考題-參考解答')
   if (!root || !heading || !root.hidden) return
   const site=window.PH_I18N
-  if (!window.PH_UI) return // Raw links remain readable if translations cannot load.
+  if (!window.PH_UI||!window.PH_ARCHIVE_QUERY) return // Raw links remain readable if translations cannot load.
   const {t,variants,key}=window.PH_UI
   const techniqueColumn=['zh-cn','ja','ko','es'].indexOf(key)
   // Controls which only appear in the compact archive.
@@ -1455,6 +1455,9 @@
     ['不重複','Unique problems','不重复','重複なし','중복 제외','Sin duplicados'],
     ['沒有符合條件的程式碼，請換個語言或減少篩選條件。','No code matches these filters. Try another language or fewer filters.','没有符合条件的代码，请更换语言或减少筛选条件。','条件に合うコードがありません。言語を変えるか、条件を減らしてください。','조건에 맞는 코드가 없습니다. 언어를 바꾸거나 필터를 줄여 보세요.','No hay código que coincida. Prueba con otro lenguaje o con menos filtros.'],
     ['支援 C++、C、Java 和 Python。','Available languages are C++, C, Java and Python.','支持 C++、C、Java 和 Python。','対応言語は C++、C、Java、Python です。','C++, C, Java, Python을 지원합니다.','Los lenguajes disponibles son C++, C, Java y Python.'],
+    ['搜尋範例','Search example','搜索示例','例','예','Ejemplo'],
+    ['這場考試的指定題序與題號不符。','The problem ID does not match this position in this exam.','本场考试的指定题序与题号不符。','この試験の出題順と問題 ID が一致しません。','이 시험의 문제 순서와 문제 번호가 일치하지 않습니다.','El número del problema no corresponde a esa posición en el examen.'],
+    ['移除題號','Remove problem ID','移除题号','問題 ID を外す','문제 번호 지우기','Quitar el número del problema'],
     ['已選 ','Selected ','已选 ','選択中　','선택한 조건　','Filtros activos · ']
   ]
   const column=['zh','en','zh-cn','ja','ko','es'].indexOf(key)
@@ -1469,47 +1472,7 @@
   const positionAliases=n=>variants('第 {n} 題').map(label=>label.replace('{n}',n))
   const examLabel=r=>r.date+' · '+position(r.number)
   const repeatLabels=variants('歷年考過 {n} 次').map(t=>t.split('{n}'))
-  // Parse dates and position labels before splitting words, including labels
-  // copied from another language's archive. Leave bare years and IDs alone.
-  function archiveQuery(value){
-    let text=value.normalize('NFKC').trim().replace(/^CPE(?=\s|\d)\s*/i,'')
-    let date='',number=0,panel=''
-    text=text.replace(/\b(\d{4})\s*(?:[年./–—-]|\s)\s*(\d{1,2})\s*(?:[月./–—-]|\s)\s*(\d{1,2})(?!\d)(?:\s*日)?/,(_,y,m,d)=>{
-      date=y+'/'+m.padStart(2,'0')+'/'+d.padStart(2,'0')
-      return ' '
-    })
-    // A copied exam label includes the middle dot. Its repeat badge is
-    // descriptive, not another search condition, even after changing locale.
-    if(date){
-      text=text.replace(/[·・]/g,' ').trim()
-      for(const [before,after] of repeatLabels){
-        const start=text.lastIndexOf(before)
-        if(start>=0&&text.endsWith(after)&&/^\d+$/.test(text.slice(start+before.length,text.length-after.length))){
-          text=text.slice(0,start).trim()
-          break
-        }
-      }
-    }
-    text=text.replace(/第\s*([1-7一二三四五六七])\s*[題题問]|\b(?:Q(?:uestion)?|P(?:roblem(?:a)?|regunta)?)\s*([1-7])\b|\b([1-7])\s*번(?:\s*문제)?/i,(_,cn,other,ko)=>{
-      number=Number(cn||other||ko)||'一二三四五六七'.indexOf(cn)+1
-      return ' '
-    }).trim()
-    if(date&&!number){
-      text=text.replace(/^#?([1-7])(?=\s|$)/,(_,n)=>{number=Number(n);return ''}).trim()
-    }
-    // A language selects a solution tab, not a word in the problem title.
-    // Remove it only as a separate token alongside a search condition.
-    const words=text.replace(/(\d)\.(py|cpp|java|c)$/i,'$1 $2')
-      .replace(/(?:解法|題解|题解|解答|解説|풀이|\bsoluci[oó]n|\bsolutions?)\s*$/i,'').trim()
-    const code=words.match(/(?:^|\s)(c\+\+(?:11|14|17|20|23)?|c(?:語言|语言|言語)?|cpp|java|python(?:\s*3)?|py3?|파이썬)(?=\s|$)/i)
-    const rest=code?words.replace(code[0],' ').trim():words
-    if(code&&(date||number||rest)){
-      const lang=code[1].toLowerCase()
-      panel=lang.startsWith('py')||lang==='파이썬'?'python':lang.startsWith('c++')||lang==='cpp'?'cpp':lang==='java'?'java':'c'
-      text=rest
-    }else if(date||number||words)text=words
-    return {date,number,panel,text}
-  }
+  const archiveQuery=value=>window.PH_ARCHIVE_QUERY.parse(value,repeatLabels)
   const records = []
   const exactPositions = new Map()
   const original = []
@@ -1731,7 +1694,7 @@
     const selected=boxes.filter(box=>box.checked).map(box=>Number(box.value))
     const single=once.checked
     for(const b of pills.children)b.setAttribute('aria-pressed',String(year===b.dataset.filter))
-    const {text,date,number,panel}=archiveQuery(query.value)
+    const {text,date,number,panel,exact}=archiveQuery(query.value)
     // Compact title matching would find DSU inside "Odd Sum" and LIS in
     // "List". Match algorithm abbreviations as words. Lowercase "bit" still
     // searches for bit operations, while uppercase BIT names a Fenwick tree.
@@ -1739,7 +1702,6 @@
       value:word==='BIT'?'fenwick':norm(word),
       abbreviation:word==='BIT'||/^(DP|BFS|DFS|LIS|LCS|MST|DSU|PQ|APSP|MITM|GCD|LCM|EGCD|KMP|RLE)$/i.test(word)
     }))
-    const exact=text.match(/^(?:uva(?:\s*[-–—])?(?:\s*#)?|#)\s*(\d+)$/i)?.[1].replace(/^0+(?=\d)/,'')
     const title=text.match(/^uva\s*[-–—]?\s*#?\s*(\d{1,6})(?:\s*[-–—:.]\s*|\s+)(.+)$/i)
     const titleKey=norm(title?title[2]:text)
     const titleId=title&&String(Number(title[1]))
@@ -1748,7 +1710,7 @@
     const isTitle=r=>r.titleKey===titleKey&&(!titleId||r.id===titleId)
     let matches=records.filter(r=>r.date.startsWith(year) && (!session.value||session.value===r.date)
       && (!panel||!r.panels||r.panels.includes(panel))
-      && (!date||date===r.date) && (!number||number===r.number)
+      && (!date||r.date.startsWith(date)) && (!number||number===r.number)
       && (!selected.length||selected.includes(r.number))
       && (!kind.value||r.category===kind.value)
       && (exact?r.id===exact:exactPosition?r.number===exactPosition:
@@ -1771,6 +1733,10 @@
       matches=matches.filter(r=>!seen.has(r.id)&&seen.add(r.id))
     }
     const count=Math.ceil(matches.length/limit)
+    const parsed=[date,number&&position(number),exact&&'UVa '+exact,
+      window.PH_ARCHIVE_QUERY.format[panel]].filter(Boolean).join(' · ')
+    $('#cp-search-help').textContent=parsed?ui('已選 ')+parsed:
+      ui('輸入 #100 可只看 UVa 100。')+' '+ui('搜尋範例')+' '+dates[0]+' Q1 Python'
     const active=[session.value||year,selected.map(position).join(', '),categoryName(kind.value),
       single&&ui('不重複')].filter(Boolean)
     summary.hidden=!active.length
@@ -1784,7 +1750,17 @@
       const unsupported=/(?:^|\s)(?:javascript|typescript|js|rust|kotlin|c#|golang|ruby)(?=\s|$)/i.test(text)
       const empty=make('div',ui(unsupported?'支援 C++、C、Java 和 Python。':panel?
         '沒有符合條件的程式碼，請換個語言或減少篩選條件。':'找不到符合的題目，試試其他關鍵字或清除篩選。'),'cp-empty')
-      if(query.value.trim()){
+      if(exact&&date.length===10&&number&&records.some(r=>r.date===date&&r.number===number&&r.id!==exact)){
+        empty.textContent=date+' · '+position(number)+' · UVa '+exact+' — '+ui('這場考試的指定題序與題號不符。')
+        const remove=make('button',ui('移除題號'),'cp-site-search')
+        remove.type='button'
+        remove.onclick=()=>{
+          query.value=[date,'Q'+number,window.PH_ARCHIVE_QUERY.format[panel]].filter(Boolean).join(' ')
+          refresh()
+          query.focus()
+        }
+        empty.append(remove)
+      }else if(query.value.trim()){
         const search=make('button',ui('改搜全站文章'),'cp-site-search')
         search.type='button'
         // The archive can initialize from a shared URL before the deferred

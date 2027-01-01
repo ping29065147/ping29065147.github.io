@@ -81,6 +81,7 @@
     return groups
   }
   const games = byTitle(records)
+  const publicTitles = [...games.keys()]
   const total = records.length
   const reviewCount = new Set(reviews.values()).size
   const size = 8
@@ -443,6 +444,7 @@
   function draw() {
     for (const chip of $('.lr-types').children)
       chip.setAttribute('aria-pressed',String(chip.dataset.genre===genre))
+    const title = site.gameQuery(query.value,publicTitles)
     const words = query.value.trim().split(/\s+/).map(normalize)
     const rows = records.filter(r =>
       (!reviewFilter || r.review===reviewFilter) &&
@@ -450,7 +452,8 @@
       (score.value===high ? topRatings.has(r.score) : !score.value || score.value===r.score) &&
       (!role.value || role.value===r.feeling) && (!venue.value || venue.value===r.place) &&
       (!note.value || [true,r.review,r.extra,games.get(r.title).length>1][note.selectedIndex]) &&
-      words.every(w=>w.startsWith('#') ? r.id===w.slice(1) : r.search.includes(w) || r.id===w))
+      (title ? r.title===title :
+        words.every(w=>w.startsWith('#') ? r.id===w.slice(1) : r.search.includes(w) || r.id===w)))
     rows.reverse()
     if(order.selectedIndex===1) rows.reverse()
     if(order.selectedIndex===2) rows.sort((a,b)=>ratings.indexOf(a.score)-ratings.indexOf(b.score))
@@ -544,6 +547,24 @@
           if (Number.isInteger(index) && index>=0 && index<field.length) field.selectedIndex=index
         })
         if (Number.isInteger(state.page) && state.page>=0) page=state.page
+      }
+    }
+  } catch {}
+  // A global search passes a single public table number, never query text.
+  try {
+    const key='larp-open-record'
+    const data=sessionStorage.getItem(key)
+    if(data){
+      sessionStorage.removeItem(key)
+      const {id,to,when}=JSON.parse(data)
+      const age=Date.now()-when
+      const record=records.find(r=>r.id===id)
+      if(record&&age>=0&&age<30000&&to===location.pathname&&new URL(document.referrer).origin===location.origin){
+        query.value=record.title
+        window.addEventListener('load',()=>{
+          query.focus({preventScroll:true})
+          root.scrollIntoView({block:'start'})
+        },{once:true})
       }
     }
   } catch {}
