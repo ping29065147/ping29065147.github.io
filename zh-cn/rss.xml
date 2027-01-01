@@ -10,7 +10,7 @@
     <item>
       <title>UVa 10579 - Fibonacci Numbers</title>
       <link>https://www.pinghenotes.com/zh-cn/UVa-10579-Fibonacci-Numbers/</link>
-      <description>UVa 10579 Fibonacci Numbers｜给你一个整数n，请你输出第n个斐波那契数，第一项跟第二项都是1，从第三项开始每一项都是前面两项相加。提供 C++、C、Java、Python 3 参考代码。</description>
+      <description>UVa 10579 Fibonacci Numbers｜给你一个整数 n，请你输出第 n 个斐波那契数，第一项跟第二项都是 1，从第三项开始每一项都是前面两项相加。提供 C++、C、Java、Python 3 参考代码。</description>
       <guid isPermaLink="true">https://www.pinghenotes.com/zh-cn/UVa-10579-Fibonacci-Numbers/</guid>
       <pubDate>Thu, 24 Dec 2026 03:30:00 GMT</pubDate>
       <content:encoded>
@@ -353,7 +353,7 @@ for line in sys.stdin:
 <p><strong>输出：</strong><br>
 按 <code>The maximum and minimum are 81 and 30.</code> 的格式输出，别漏掉末尾的英文句点。</p>
 <h2> 解题方法</h2>
-<p>第一组是 <code>1+2*3*4+5</code><br>
+<p>第一组是 <code>1+2*3*4+5</code>。<br>
 照平常的先乘除后加减去算就是 <code>1 + 24 + 5 = 30</code>。<br>
 如果先算加法呢？结果就变成了 <code>(1 + 2) × 3 × (4 + 5) = 81</code>。</p>
 <p>为什么先算加法会更大？以 <code>a + b × c</code> 为例。<br>
@@ -501,7 +501,7 @@ for _ in range(t):
     <item>
       <title>UVa 10404 - Bachet's Game</title>
       <link>https://www.pinghenotes.com/zh-cn/UVa-10404-Bachets-Game/</link>
-      <description>UVa 10404 Bachet's Game｜桌上有n颗石头，Stan跟Ollie轮流拿，Stan先拿，每次只能拿题目指定的数量，拿走最后一颗的人赢，问两个人都很聪明的话谁会赢。提供 C++、C、Java、Python 3 参考代码。</description>
+      <description>UVa 10404 Bachet's Game｜桌上有 n 颗石头，Stan 跟 Ollie 轮流拿，Stan 先拿，每次只能拿题目指定的数量，拿走最后一颗的人赢，问两个人都很聪明的话谁会赢。提供 C++、C、Java、Python 3 参考代码。</description>
       <guid isPermaLink="true">https://www.pinghenotes.com/zh-cn/UVa-10404-Bachets-Game/</guid>
       <pubDate>Thu, 24 Dec 2026 02:21:07 GMT</pubDate>
       <content:encoded>
@@ -623,7 +623,7 @@ for line in sys.stdin:
     <item>
       <title>UVa 10042 - Smith Numbers</title>
       <link>https://www.pinghenotes.com/zh-cn/UVa-10042-Smith-Numbers/</link>
-      <description>UVa 10042 Smith Numbers｜一个合数的各位数字和如果刚好等于它所有质因数的各位数字和，就叫做Smith Number，给你一个正整数，找出比它大的第一个Smith Number。提供 C++、C、Java、Python 3 参考代码。</description>
+      <description>UVa 10042 Smith Numbers｜如果一个合数的各位数字之和，等于它的所有质因数的各位数字之和（包括重复的质因数），就称它为史密斯数。求大于给定整数的最小史密斯数。提供 C++、C、Java、Python 3 参考代码。</description>
       <guid isPermaLink="true">https://www.pinghenotes.com/zh-cn/UVa-10042-Smith-Numbers/</guid>
       <pubDate>Thu, 24 Dec 2026 02:21:06 GMT</pubDate>
       <content:encoded>
@@ -1363,7 +1363,7 @@ for line in sys.stdin:
     <item>
       <title>UVa 10177 - (2/3/4)-D Sqr/Rects/Cubes/Boxes?</title>
       <link>https://www.pinghenotes.com/zh-cn/UVa-10177-2-3-4-D-Sqr-Rects-Cubes-Boxes/</link>
-      <description>UVa 10177 (2/3/4)-D Sqr/Rects/Cubes/Boxes?｜给你一个每边有n格的方格，问二维有几个正方形跟长方形，三维有几个正方体跟长方体，四维也一样，各边一样长的要另外算，不能重复算进去。提供 C++、C、Java、Python 3 参考代码。</description>
+      <description>UVa 10177 (2/3/4)-D Sqr/Rects/Cubes/Boxes?｜给你一个每边有 n 格的方格，问二维有几个正方形跟长方形，三维有几个正方体跟长方体，四维也一样，各边一样长的要另外算，不能重复算进去。提供 C++、C、Java、Python 3 参考代码。</description>
       <guid isPermaLink="true">https://www.pinghenotes.com/zh-cn/UVa-10177-2-3-4-D-Sqr-Rects-Cubes-Boxes/</guid>
       <pubDate>Thu, 24 Dec 2026 02:21:02 GMT</pubDate>
       <content:encoded>
@@ -1468,7 +1468,7 @@ for line in sys.stdin:
     <item>
       <title>UVa 147 - Dollars</title>
       <link>https://www.pinghenotes.com/zh-cn/UVa-147-Dollars/</link>
-      <description>UVa 147 Dollars｜纽西兰有5、10、20、50分的硬币，还有1、2、5、10、20、50、100元的硬币或钞票，每种都可以一直拿，问凑出指定金额有几种方法，顺序不同算同一种。提供 C++、C、Java、Python 3 参考代码。</description>
+      <description>UVa 147 Dollars｜纽西兰有 5、10、20、50 分的硬币，还有 1、2、5、10、20、50、100 元的硬币或钞票，每种都可以一直拿，问凑出指定金额有几种方法，顺序不同算同一种。提供 C++、C、Java、Python 3 参考代码。</description>
       <guid isPermaLink="true">https://www.pinghenotes.com/zh-cn/UVa-147-Dollars/</guid>
       <pubDate>Thu, 24 Dec 2026 02:21:01 GMT</pubDate>
       <content:encoded>
@@ -1574,7 +1574,7 @@ for line in sys.stdin:
     <item>
       <title>UVa 10856 - Recover Factorial</title>
       <link>https://www.pinghenotes.com/zh-cn/UVa-10856-Recover-Factorial/</link>
-      <description>UVa 10856 Recover Factorial｜把x!做质因数分解，重复出现的也要算，现在告诉你总共有n个质因数，问最小的x是多少。提供 C++、C、Java、Python 3 参考代码。</description>
+      <description>UVa 10856 Recover Factorial｜把 x!做质因数分解，重复出现的也要算，现在告诉你总共有 n 个质因数，问最小的 x 是多少。提供 C++、C、Java、Python 3 参考代码。</description>
       <guid isPermaLink="true">https://www.pinghenotes.com/zh-cn/UVa-10856-Recover-Factorial/</guid>
       <pubDate>Thu, 24 Dec 2026 02:21:00 GMT</pubDate>
       <content:encoded>
@@ -1589,7 +1589,7 @@ for line in sys.stdin:
 <hr>
 <p><strong>输出：</strong><br>
 每组输出测试用例编号和答案，例如 <code>Case 1: 4!</code>，找不到就输出“<code>Case 1: Not possible.</code>”。</p>
-<p>题目样例的最后一行少了一个英文句点。这里按输出说明和 <a href="https://zerojudge.tw/ShowProblem?problemid=d423">ZeroJudge 的样例</a> 保留了句点</p>
+<p>题目样例的最后一行少了一个英文句点。这里按输出说明和 <a href="https://zerojudge.tw/ShowProblem?problemid=d423">ZeroJudge 的样例</a>保留了句点</p>
 <h2> 解题方法</h2>
 <p><code>4! = 1 × 2 × 3 × 4 = 2 × 3 × 2 × 2</code>，所以第一组给定 <code>4</code>，答案就是 <code>4!</code>。<br>
 那 <code>3</code> 呢？<code>3!</code> 只有两个质因数，下一个 <code>4!</code> 就跳到四个了，所以有些数没有对应的阶乘。</p>
@@ -2737,7 +2737,7 @@ for a in data:
     <item>
       <title>UVa 10309 - Turn the Lights Off</title>
       <link>https://www.pinghenotes.com/zh-cn/UVa-10309-Turn-the-Lights-Off/</link>
-      <description>UVa 10309 Turn the Lights Off｜有10 × 10盏灯，按一个开关会让自己跟上下左右的灯都改变状态，亮的变暗，暗的变亮，问最少要按几次才可以把全部的灯关掉。提供 C++、C、Java、Python 3 参考代码。</description>
+      <description>UVa 10309 Turn the Lights Off｜有 10 × 10 盏灯，按一个开关会让自己跟上下左右的灯都改变状态，亮的变暗，暗的变亮，问最少要按几次才可以把全部的灯关掉。提供 C++、C、Java、Python 3 参考代码。</description>
       <guid isPermaLink="true">https://www.pinghenotes.com/zh-cn/UVa-10309-Turn-the-Lights-Off/</guid>
       <pubDate>Thu, 24 Dec 2026 01:38:06 GMT</pubDate>
       <content:encoded>
@@ -2923,7 +2923,7 @@ public class Main
     <item>
       <title>UVa 10090 - Marbles</title>
       <link>https://www.pinghenotes.com/zh-cn/UVa-10090-Marbles/</link>
-      <description>UVa 10090 Marbles｜有n颗弹珠跟两种盒子，每种盒子都有自己的价钱跟容量，买来的每一个盒子都要刚好装满，问两种盒子各买几个最便宜。提供 C++、C、Java、Python 3 参考代码。</description>
+      <description>UVa 10090 Marbles｜有 n 颗弹珠跟两种盒子，每种盒子都有自己的价钱跟容量，买来的每一个盒子都要刚好装满，问两种盒子各买几个最便宜。提供 C++、C、Java、Python 3 参考代码。</description>
       <guid isPermaLink="true">https://www.pinghenotes.com/zh-cn/UVa-10090-Marbles/</guid>
       <pubDate>Thu, 24 Dec 2026 01:38:05 GMT</pubDate>
       <content:encoded>
@@ -3123,7 +3123,7 @@ for n in data:
     <item>
       <title>UVa 10308 - Roads in the North</title>
       <link>https://www.pinghenotes.com/zh-cn/UVa-10308-Roads-in-the-North/</link>
-      <description>UVa 10308 Roads in the North｜北方有很多村庄，任两个村庄之间都只有一条不会重复经过村庄的路，问距离最远的两个村庄相隔几千米。提供 C++、C、Java、Python 3 参考代码。</description>
+      <description>UVa 10308 Roads in the North｜村庄之间的道路构成一棵带权树。求相距最远的两个村庄之间的距离，也就是树的直径。提供 C++、C、Java、Python 3 参考代码。</description>
       <guid isPermaLink="true">https://www.pinghenotes.com/zh-cn/UVa-10308-Roads-in-the-North/</guid>
       <pubDate>Thu, 24 Dec 2026 01:38:04 GMT</pubDate>
       <content:encoded>
@@ -3136,7 +3136,7 @@ for n in data:
 每行有三个正整数 <code>a、b、c</code>，代表村庄 <code>a</code> 和 <code>b</code> 之间有一条长度 <code>c</code> 的双向道路，编号从 <code>1</code> 开始，最多有 <code>10000</code> 个村庄，每个测试用例用一个空行隔开，读到 <code>EOF</code>。</p>
 <hr>
 <p><strong>输出：</strong><br>
-每组输出最远的距离</p>
+每组输出最远的距离。</p>
 <h2> 解题方法</h2>
 <p>样例从 <code>4</code> 走到 <code>1</code>，再走到 <code>6</code> 和 <code>3</code>，总共走了 <code>5 + 7 + 9 = 21</code> 千米。<br>
 咦，答案为什么是 <code>22</code>？因为从 <code>5</code> 出发，到 <code>1</code> 要多走一千米 XD</p>
@@ -3768,7 +3768,7 @@ for token in data:
     <item>
       <title>UVa 10162 - Last Digit</title>
       <link>https://www.pinghenotes.com/zh-cn/UVa-10162-Last-Digit/</link>
-      <description>UVa 10162 Last Digit｜给你一个整数n，求1^1 + 2^2 + 3^3 + ... + n^n的个位数。提供 C++、C、Java、Python 3 参考代码。</description>
+      <description>UVa 10162 Last Digit｜给你一个整数 n，求 1^1 + 2^2 + 3^3 + ... + n^n 的个位数。提供 C++、C、Java、Python 3 参考代码。</description>
       <guid isPermaLink="true">https://www.pinghenotes.com/zh-cn/UVa-10162-Last-Digit/</guid>
       <pubDate>Thu, 24 Dec 2026 01:38:01 GMT</pubDate>
       <content:encoded>

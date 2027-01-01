@@ -16,8 +16,8 @@
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="graph"/>
     <category term="DP"/>
+    <category term="graph"/>
     <category term="bitwise"/>
     <category term="Floyd-Warshall"/>
     <content type="html">
@@ -449,8 +449,8 @@ for n in data:
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="graph"/>
     <category term="DP"/>
+    <category term="graph"/>
     <category term="bitwise"/>
     <category term="Floyd-Warshall"/>
     <content type="html">

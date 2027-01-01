@@ -212,8 +212,8 @@ public class Main
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="graph"/>
     <category term="DP"/>
+    <category term="graph"/>
     <category term="bitwise"/>
     <category term="Floyd-Warshall"/>
     <content type="html">
@@ -976,8 +976,8 @@ while True:
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="DFS"/>
     <category term="sort"/>
+    <category term="DFS"/>
     <category term="bitwise"/>
     <category term="recursion"/>
     <content type="html">
@@ -1203,8 +1203,8 @@ for _ in range(next(data)):
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="graph"/>
     <category term="DP"/>
+    <category term="graph"/>
     <category term="bitwise"/>
     <category term="Floyd-Warshall"/>
     <content type="html">
@@ -2675,8 +2675,8 @@ for i in range(next(data)):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="vector"/>
     <category term="bitwise"/>
+    <category term="vector"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/116/11659.pdf">UVa 11659 - Informants</a></h2>
 <h2> 題目說明</h2>

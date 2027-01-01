@@ -2586,8 +2586,8 @@ for case in range(next(data)):
     <category term="UVa"/>
     <category term="math"/>
     <category term="CPE"/>
-    <category term="greedy"/>
     <category term="sort"/>
+    <category term="greedy"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/100/10026.pdf">UVa 10026 - Shoemaker's Problem</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/10026.pdf">CPE 2016/03/22 第六題</a></p>

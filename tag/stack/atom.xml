@@ -1509,8 +1509,8 @@ int main()
     <category term="C++"/>
     <category term="UVa"/>
     <category term="vector"/>
-    <category term="queue"/>
     <category term="stack"/>
+    <category term="queue"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/101/10172.pdf">UVa 10172 - The Lonesome Cargo Distributor</a></h2>
 <h2> 題目說明</h2>

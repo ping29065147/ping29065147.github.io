@@ -995,7 +995,7 @@ public class Main
 La primera línea indica el número de casos de prueba (<code>T &lt;= 20</code>). Cada caso empieza con el número de recintos (<code>n &lt;= 20</code>). Para cada uno se indica el número de lados (<code>s &lt;= 10</code>) y luego los <code>s</code> pares de coordenadas de sus vértices en orden. Siguen <code>q</code> consultas con las coordenadas de origen y destino. Todas las coordenadas están entre <code>0</code> y <code>10000</code>. Ningún extremo está sobre una pared.</p>
 <hr>
 <p><strong>Salida</strong><br>
-Imprime primero <code>Case</code>, el número de caso a partir de <code>1</code> y dos puntos. Luego imprime en una línea por consulta el mínimo número de saltos.</p>
+Encabeza cada caso con una línea de la forma «<code>Case</code> x:», numerando los casos a partir de <code>1</code>. Luego imprime en una línea por consulta el número mínimo de saltos.</p>
 <h2> Solución</h2>
 <p>En el primer ejemplo, el punto <code>(3, 3)</code> está dentro de los dos cuadrados y <code>(8, 9)</code> está dentro del triángulo de la esquina superior derecha.<br>
 Saltamos para salir del cuadrado pequeño, luego para salir del grande y por último para entrar en el triángulo. En total son tres saltos.</p>
@@ -2412,7 +2412,7 @@ Si se puede llegar a todos esos lugares, ¿por qué la respuesta es <code>NO</co
 Ahora, para llegar a <code>Barranquilla</code> hay que pasar por <code>Cali</code>. Como <code>Cali</code> ya figuraba en el mapa original, esa ruta no sirve.</p>
 <p>Con esta restricción en mente, basta con ejecutar una búsqueda <code>BFS</code> en el mapa nuevo desde cada punto del antiguo.<br>
 Si el punto de partida no figura en el mapa nuevo, la comprobación falla de inmediato. Si está, marcamos todos los puntos alcanzables.<br>
-Al llegar a un lugar del mapa original, lo marcamos sin añadirlo a la <code>queue</code>. Puede ser el destino, pero no un punto intermedio.</p>
+Cuando llegamos a un lugar del mapa original, lo marcamos como visitado sin añadirlo a la cola (<code>queue</code>). Puede ser el destino, pero no un punto intermedio.</p>
 <p>Al terminar la búsqueda, revisamos los vecinos del punto de partida en el mapa original. Si alguno quedó sin marcar, el nuevo mapa no cumple las condiciones.<br>
 En <code>C</code> asigno un número a cada lugar a partir de cero. Si el primer mapa tiene <code>m</code> lugares, todos los que reciban un número mayor o igual que <code>m</code> serán nuevos.</p>
 <h2> Código de ejemplo</h2>

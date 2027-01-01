@@ -16,8 +16,8 @@
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="greedy"/>
     <category term="sort"/>
+    <category term="greedy"/>
     <category term="vector"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/100/10020.pdf">UVa 10020 - Minimal Coverage</a></h2>
@@ -1266,8 +1266,8 @@ for _ in range(next(data)):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="vector"/>
     <category term="bitwise"/>
+    <category term="vector"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/116/11659.pdf">UVa 11659 - Informants</a></h2>
 <h2> 題目說明</h2>

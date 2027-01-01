@@ -1112,8 +1112,8 @@ for n in data:
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="string"/>
     <category term="DP"/>
+    <category term="string"/>
     <category term="knapsack"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/106/10664.pdf">UVa 10664 - Luggage</a></h2>

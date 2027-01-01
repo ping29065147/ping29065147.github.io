@@ -17,8 +17,8 @@
       <category>Python 3</category>
       <category>UVa</category>
       <category>CPE</category>
-      <category>greedy</category>
       <category>sort</category>
+      <category>greedy</category>
       <category>vector</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10020-Minimal-Coverage/</guid>
       <pubDate>Wed, 23 Dec 2026 14:50:05 GMT</pubDate>
@@ -1261,8 +1261,8 @@ for _ in range(next(data)):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>vector</category>
       <category>bitwise</category>
+      <category>vector</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11659-Informants/</guid>
       <pubDate>Fri, 01 Apr 2022 09:23:59 GMT</pubDate>
       <content:encoded>

@@ -3595,8 +3595,8 @@ if graph:
     <category term="Python 3" scheme="https://www.pinghenotes.com/tags/Python-3/"/>
     <category term="UVa" scheme="https://www.pinghenotes.com/tags/UVa/"/>
     <category term="CPE" scheme="https://www.pinghenotes.com/tags/CPE/"/>
-    <category term="graph" scheme="https://www.pinghenotes.com/tags/graph/"/>
     <category term="DP" scheme="https://www.pinghenotes.com/tags/DP/"/>
+    <category term="graph" scheme="https://www.pinghenotes.com/tags/graph/"/>
     <category term="bitwise" scheme="https://www.pinghenotes.com/tags/bitwise/"/>
     <category term="Floyd-Warshall" scheme="https://www.pinghenotes.com/tags/Floyd-Warshall/"/>
     <content type="html"><![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/102/10296.pdf">UVa 10296 - Jogging Trails</a></h2>
@@ -3858,8 +3858,8 @@ for n in data:
     <category term="UVa" scheme="https://www.pinghenotes.com/tags/UVa/"/>
     <category term="CPE" scheme="https://www.pinghenotes.com/tags/CPE/"/>
     <category term="string" scheme="https://www.pinghenotes.com/tags/string/"/>
-    <category term="greedy" scheme="https://www.pinghenotes.com/tags/greedy/"/>
     <category term="sort" scheme="https://www.pinghenotes.com/tags/sort/"/>
+    <category term="greedy" scheme="https://www.pinghenotes.com/tags/greedy/"/>
     <content type="html"><![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/109/10905.pdf">UVa 10905 - Children's Game</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/10905.pdf">CPE 2012/12/18 第六題</a></p>
 <h2> 題目說明</h2>

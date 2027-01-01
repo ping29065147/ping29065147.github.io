@@ -3650,9 +3650,9 @@ for size in data:
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
+    <category term="sort"/>
     <category term="graph"/>
     <category term="BFS"/>
-    <category term="sort"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/103/10336.pdf">UVa 10336 - Rank the Languages</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/10336.pdf">CPE 2022/12/13 第四題</a></p>
