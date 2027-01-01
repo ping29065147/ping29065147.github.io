@@ -155,8 +155,8 @@ for _ in range(n):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="date"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/124/12439.pdf">UVa 12439 - February 29</a></h2>

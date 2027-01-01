@@ -314,11 +314,11 @@ for W in data:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="string"/>
-    <category term="DFS"/>
+    <category term="CPE"/>
     <category term="graph"/>
     <category term="BFS"/>
+    <category term="DFS"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/7/753.pdf">UVa 753 - A Plug for UNIX</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/753.pdf">CPE 2014/09/23 第七題</a></p>
@@ -675,8 +675,8 @@ for case in range(int(next(data))):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="sort"/>
+    <category term="CPE"/>
     <category term="DFS"/>
     <category term="bitwise"/>
     <category term="recursion"/>
@@ -1116,8 +1116,8 @@ for tc, line in enumerate(sys.stdin, 1):
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="DP"/>
     <category term="DFS"/>
+    <category term="DP"/>
     <category term="array"/>
     <category term="recursion"/>
     <content type="html">
@@ -1684,8 +1684,8 @@ for rows in data:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="sort"/>
+    <category term="CPE"/>
     <category term="DFS"/>
     <category term="array"/>
     <content type="html">
@@ -1960,8 +1960,8 @@ while True:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="string"/>
+    <category term="CPE"/>
     <category term="DFS"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/5/536.pdf">UVa 536 - Tree Recovery</a></h2>
@@ -2094,8 +2094,8 @@ for line in sys.stdin:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="DFS"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/108/10858.pdf">UVa 10858 - Unique Factorization</a></h2>

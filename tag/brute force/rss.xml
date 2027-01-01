@@ -16,8 +16,8 @@
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>brute force</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11005-Cheapest-Base/</guid>
       <pubDate>Wed, 23 Dec 2026 12:00:03 GMT</pubDate>
@@ -212,8 +212,8 @@ for k in range(1, next(data) + 1):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>brute force</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-1583-Digit-Generator/</guid>
       <pubDate>Wed, 23 Dec 2026 08:33:05 GMT</pubDate>

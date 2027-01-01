@@ -16,8 +16,8 @@
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>string</category>
+      <category>CPE</category>
       <category>graph</category>
       <category>BFS</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11336-DRM/</guid>
@@ -644,11 +644,11 @@ if graph:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>string</category>
-      <category>DFS</category>
+      <category>CPE</category>
       <category>graph</category>
       <category>BFS</category>
+      <category>DFS</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-753-A-Plug-for-UNIX/</guid>
       <pubDate>Wed, 23 Dec 2026 16:27:01 GMT</pubDate>
       <content:encoded>
@@ -1004,8 +1004,8 @@ for case in range(int(next(data))):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>string</category>
+      <category>CPE</category>
       <category>BFS</category>
       <category>array</category>
       <category>tree</category>
@@ -1703,9 +1703,9 @@ for token in data:
       <category>Python 3</category>
       <category>UVa</category>
       <category>CPE</category>
-      <category>prime</category>
       <category>graph</category>
       <category>BFS</category>
+      <category>prime</category>
       <category>array</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11730-Number-Transformation/</guid>
       <pubDate>Wed, 23 Dec 2026 15:55:09 GMT</pubDate>
@@ -1897,8 +1897,8 @@ while True:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>string</category>
+      <category>CPE</category>
       <category>graph</category>
       <category>BFS</category>
       <category>greedy</category>
@@ -3637,8 +3637,8 @@ for size in data:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>sort</category>
+      <category>CPE</category>
       <category>graph</category>
       <category>BFS</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10336-Rank-the-Languages/</guid>
@@ -3883,8 +3883,8 @@ for tc in range(1, int(input()) + 1):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>string</category>
+      <category>CPE</category>
       <category>BFS</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10150-Doublets/</guid>
       <pubDate>Wed, 23 Dec 2026 12:54:06 GMT</pubDate>

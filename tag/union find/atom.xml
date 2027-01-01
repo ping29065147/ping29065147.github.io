@@ -15,8 +15,8 @@
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="sort"/>
+    <category term="CPE"/>
     <category term="graph"/>
     <category term="MST"/>
     <category term="union find"/>
@@ -734,8 +734,8 @@ for n in data:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="sort"/>
+    <category term="CPE"/>
     <category term="graph"/>
     <category term="union find"/>
     <content type="html">
@@ -987,8 +987,8 @@ for _ in range(next(data)):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="sort"/>
+    <category term="CPE"/>
     <category term="geometry"/>
     <category term="union find"/>
     <content type="html">

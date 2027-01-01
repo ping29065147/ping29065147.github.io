@@ -16,9 +16,9 @@
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>math</category>
-      <category>CPE</category>
       <category>string</category>
+      <category>CPE</category>
+      <category>math</category>
       <category>recursion</category>
       <category>Fibonacci</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-12041-BFS-Binary-Fibonacci-String/</guid>
@@ -192,8 +192,8 @@ for _ in range(int(input())):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>bitwise</category>
       <category>Fibonacci</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10229-Modular-Fibonacci/</guid>

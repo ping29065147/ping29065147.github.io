@@ -16,8 +16,8 @@
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>combination</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-13204-Count-these-Permutations/</guid>
       <pubDate>Wed, 23 Dec 2026 15:18:05 GMT</pubDate>
@@ -136,8 +136,8 @@ for word in sys.stdin.read().split():
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>DP</category>
       <category>combination</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11481-Arrange-the-Numbers/</guid>
@@ -308,8 +308,8 @@ for tc in range(1, int(input()) + 1):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>bitwise</category>
       <category>combination</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11806-Cheerleaders/</guid>
@@ -472,8 +472,8 @@ for tc in range(1, int(input()) + 1):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>combination</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11538-Chess-Queen/</guid>
       <pubDate>Wed, 23 Dec 2026 14:35:05 GMT</pubDate>
@@ -588,8 +588,8 @@ for line in sys.stdin:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>bitwise</category>
       <category>combination</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-1118-Binary-Stirling-Numbers/</guid>
@@ -729,9 +729,9 @@ for i in range(next(data)):
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>math</category>
-      <category>CPE</category>
       <category>string</category>
+      <category>CPE</category>
+      <category>math</category>
       <category>combination</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-417-Word-Index/</guid>
       <pubDate>Wed, 23 Dec 2026 12:41:01 GMT</pubDate>

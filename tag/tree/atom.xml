@@ -279,8 +279,8 @@ if graph:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="string"/>
+    <category term="CPE"/>
     <category term="greedy"/>
     <category term="tree"/>
     <content type="html">
@@ -556,8 +556,8 @@ for r in data:
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="CPE"/>
     <category term="string"/>
+    <category term="CPE"/>
     <category term="BFS"/>
     <category term="array"/>
     <category term="tree"/>
@@ -827,8 +827,8 @@ for line in sys.stdin:
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="DP"/>
     <category term="graph"/>
+    <category term="DP"/>
     <category term="array"/>
     <category term="tree"/>
     <content type="html">
@@ -1180,8 +1180,8 @@ for _ in range(next(data)):
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="DP"/>
     <category term="graph"/>
+    <category term="DP"/>
     <category term="tree"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/12/1292.pdf">UVa 1292 - Strategic game</a></h2>

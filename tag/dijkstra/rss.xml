@@ -16,8 +16,8 @@
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
-      <category>CPE</category>
       <category>string</category>
+      <category>CPE</category>
       <category>graph</category>
       <category>array</category>
       <category>dijkstra</category>
@@ -805,8 +805,8 @@ for n in data:
       <category>Python 3</category>
       <category>UVa</category>
       <category>CPE</category>
-      <category>geometry</category>
       <category>graph</category>
+      <category>geometry</category>
       <category>dijkstra</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-534-Frogger/</guid>
       <pubDate>Wed, 23 Dec 2026 14:35:04 GMT</pubDate>

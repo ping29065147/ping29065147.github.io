@@ -247,13 +247,20 @@ scheduleComments()
   if(window.PH_I18N)archiveMetrics()
   const searchTypes=new Set(['problem','code','archive','cpp','guide','larp','text'])
   window.PH_SEARCH_METRICS={
-    results(type,count,ms){
+    results(type,count,ms,exact=0,miss){
       if(!searchTypes.has(type))return
       const failed=count===null
       if(!failed&&(!Number.isSafeInteger(count)||count<0||!Number.isFinite(ms)))return
+      if(!Number.isSafeInteger(exact)||exact<0||exact>count)return
+      const bucket=n=>!n?'zero':n===1?'one':n<=5?'2_5':n<=20?'6_20':'21_plus'
+      // Keep the historical candidate total. Exact numbers and unavailable
+      // archive filters are independent of the number of suggested links.
+      const archive=['empty','unlisted','conflict'].includes(miss)?miss:'none'
       aggregate('site_search_results',{
         search_type:type,
-        result_count:failed?'error':!count?'zero':count===1?'one':count<=5?'2_5':count<=20?'6_20':'21_plus',
+        result_count:failed?'error':bucket(count),
+        exact_count:failed?'error':bucket(exact),
+        archive_miss:failed?'error':archive,
         first_wait:failed?'unavailable':ms<500?'under_500ms':ms<1000?'500_999ms':ms<2000?'1000_1999ms':'2s_plus'
       })
     },

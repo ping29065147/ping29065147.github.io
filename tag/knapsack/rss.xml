@@ -18,8 +18,8 @@
       <category>UVa</category>
       <category>CPE</category>
       <category>DP</category>
-      <category>array</category>
       <category>knapsack</category>
+      <category>array</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-166-Making-Change/</guid>
       <pubDate>Thu, 24 Dec 2026 02:21:09 GMT</pubDate>
       <content:encoded>
@@ -219,8 +219,8 @@ for line in sys.stdin:
       <category>UVa</category>
       <category>CPE</category>
       <category>DP</category>
-      <category>array</category>
       <category>knapsack</category>
+      <category>array</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-147-Dollars/</guid>
       <pubDate>Thu, 24 Dec 2026 02:21:01 GMT</pubDate>
       <content:encoded>
@@ -334,8 +334,8 @@ for line in sys.stdin:
       <category>UVa</category>
       <category>CPE</category>
       <category>DP</category>
-      <category>array</category>
       <category>knapsack</category>
+      <category>array</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-242-Stamps-and-Envelope-Size/</guid>
       <pubDate>Wed, 23 Dec 2026 16:27:05 GMT</pubDate>
       <content:encoded>
@@ -587,9 +587,9 @@ for s in data:
       <category>UVa</category>
       <category>CPE</category>
       <category>DP</category>
-      <category>array</category>
       <category>knapsack</category>
       <category>bitwise</category>
+      <category>array</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10032-Tug-of-War/</guid>
       <pubDate>Wed, 23 Dec 2026 16:15:02 GMT</pubDate>
       <content:encoded>
@@ -745,8 +745,8 @@ for case in range(next(data)):
       <category>UVa</category>
       <category>CPE</category>
       <category>DP</category>
-      <category>array</category>
       <category>knapsack</category>
+      <category>array</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11003-Boxes/</guid>
       <pubDate>Wed, 23 Dec 2026 16:15:00 GMT</pubDate>
       <content:encoded>
@@ -1106,9 +1106,9 @@ for n in data:
       <category>Java</category>
       <category>Python 3</category>
       <category>UVa</category>
+      <category>string</category>
       <category>CPE</category>
       <category>DP</category>
-      <category>string</category>
       <category>knapsack</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10664-Luggage/</guid>
       <pubDate>Wed, 23 Dec 2026 15:00:01 GMT</pubDate>

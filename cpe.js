@@ -1432,8 +1432,24 @@
   }
   const localizedTechniques=detail=>(detail||'').split(' · ').map(s=>techniqueNames[s.toLowerCase()]||[s,s,s,s])
   const categoryKey=value=>value==='排序'?'排序演算法':value
+  // Reuse the widget's public search fields when building the site search
+  // index. No article bodies, private notes or inferred exam positions.
+  function searchable({date,number,id,title},variants){
+    const topic=topics[id]||'未分類'
+    const category=topic.split(' ')[0]
+    const labels=variants('第 {n} 題').map(label=>label.replace('{n}',number))
+    const categories=variants(categoryKey(category))
+    const detail=methods[id]
+    const names=localizedTechniques(detail)
+    const fields={
+      titleKey:norm(title),methods:methodTerms(detail,categories[1]),
+      search:norm([date,'UVa',id,title,topic,...labels,...categories,...names.flat(),
+        id==='798'?'Title Puzzle':''].join(' '))
+    }
+    return {fields,labels,topic,category,detail,names}
+  }
   if(typeof module==='object'&&module.exports&&typeof document==='undefined'){
-    module.exports={norm,topics,methods,methodAliases,localizedTechniques,categoryKey}
+    module.exports={norm,topics,methods,methodAliases,localizedTechniques,categoryKey,searchable}
     return
   }
   const root = document.getElementById('cpe-db')
@@ -1472,7 +1488,6 @@
   const categoryName=value=>key==='zh'?value:ui(categoryKey(value))
   const position=n=>ui('第 {n} 題',n)
   // Include all labels so a shared query still matches after switching languages.
-  const positionAliases=n=>variants('第 {n} 題').map(label=>label.replace('{n}',n))
   const examLabel=r=>r.date+' · '+position(r.number)
   const repeatLabels=variants('歷年考過 {n} 次').map(t=>t.split('{n}'))
   // A pasted title or technique can itself end with a number (e.g. UVa 11472).
@@ -1500,19 +1515,12 @@
       if (!id) continue
       const title = a.textContent.trim().replace(/^UVa\s*\d+\s*[-–—]\s*/i,'')
       literalKeys.add(literalKey(title))
-      const topic = topics[id] || '未分類'
-      const category = topic.split(' ')[0]
-      const labels=positionAliases(number)
+      const {fields,labels,topic,category,detail,names}=searchable({date,number,id,title},variants)
       for(const label of labels) exactPositions.set(norm(label),number)
-      const detail=methods[id]
-      const names=localizedTechniques(detail)
       const localized=techniqueColumn<0?detail:names.map(row=>row[techniqueColumn]).join(' · ')
       const display=key==='zh'?topic:[categoryName(category),localized].filter(Boolean).join(' · ')
       for(const term of [display,...names.flat()])literalKeys.add(literalKey(term))
-      records.push({date,number,id,title,titleKey:norm(title),path,topic:display,category,panels:a.dataset?.panels?.split(' '),
-        methods:methodTerms(detail,variants(categoryKey(category))[1]),
-        search:norm([date,'UVa',id,title,topic,...labels,...variants(categoryKey(category)),...names.flat(),
-          id==='798'?'Title Puzzle':''].join(' '))})
+      records.push({date,number,id,title,...fields,path,topic:display,category,panels:a.dataset?.panels?.split(' ')})
     }
   }
   if (!records.length) return
@@ -1703,30 +1711,12 @@
     const selected=boxes.filter(box=>box.checked).map(box=>Number(box.value))
     const single=once.checked
     for(const b of pills.children)b.setAttribute('aria-pressed',String(year===b.dataset.filter))
-    const {text,date,number,panel,exact,qualifier}=archiveQuery(query.value)
-    // Compact title matching would find DSU inside "Odd Sum" and LIS in
-    // "List". Match algorithm abbreviations as words. Lowercase "bit" still
-    // searches for bit operations, while uppercase BIT names a Fenwick tree.
-    const terms=window.PH_ARCHIVE_QUERY.terms(text).map(word=>({
-      value:word==='BIT'?'fenwick':norm(word),
-      abbreviation:word==='BIT'||/^(DP|BFS|DFS|LIS|LCS|MST|DSU|PQ|APSP|MITM|GCD|LCM|EGCD|KMP|RLE)$/i.test(word)
-    }))
-    const title=text.match(/^uva\s*[-–—]?\s*#?\s*(\d{1,6})(?:\s*[-–—:.]\s*|\s+)(.+)$/i)
-    const titleKey=norm(title?title[2]:text)
-    const titleId=title&&String(Number(title[1]))
-    const exactPosition=exactPositions.get(norm(text))
-    const preferred=/^\d+$/.test(text)?text.replace(/^0+(?=\d)/,''):null
-    const isTitle=r=>r.titleKey===titleKey&&(!titleId||r.id===titleId)
+    const request=archiveQuery(query.value)
+    const {text,date,number,panel,exact,qualifier}=request
+    const {matches:accept,preferred,isTitle}=window.PH_ARCHIVE_QUERY.matcher(request,exactPositions)
     let matches=records.filter(r=>r.date.startsWith(year) && (!session.value||session.value===r.date)
-      && (!panel||!r.panels||r.panels.includes(panel))
-      && (!date||r.date.startsWith(date)) && (!number||number===r.number)
       && (!selected.length||selected.includes(r.number))
-      && (!kind.value||r.category===kind.value)
-      && (!exact||r.id===exact)
-      && (exact&&!qualifier?true:exactPosition?r.number===exactPosition:
-        r.id===preferred||isTitle(r)||terms.every(({value,abbreviation})=>abbreviation&&r.methods
-        ? r.methods.includes(' '+value+' ')
-        : r.search.includes(value)||r.methods?.includes(' '+value))))
+      && (!kind.value||r.category===kind.value) && accept(r))
     matches.sort((a,b)=>{
       // Bare numbers may also be years or parts of titles. Keep those hits.
       if(preferred && a.id!==b.id){

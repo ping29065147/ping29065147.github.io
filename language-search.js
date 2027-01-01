@@ -79,8 +79,8 @@
     // Leave other bare strings (e.g. 0101) available for ordinary text lookup.
     return bare&&{id:bare[1]||/^0\d{4}$/.test(bare[2])?String(Number(bare[2])):bare[2]}
   }
-  const {name:archiveName,datePattern,monthPattern,position:examPosition,
-    separateCode,languagePart,intent,parse:archiveQuery,terms:archiveTerms,format}=window.PH_ARCHIVE_QUERY
+  const {name:archiveName,datePattern,monthPattern,compactDate,
+    separateCode,languagePart,intent,parse:archiveQuery,matcher,format}=window.PH_ARCHIVE_QUERY
   function codeQuery(term){
     const lang=languagePart(term)
     if(!lang)return null
@@ -101,8 +101,13 @@
     ['ko',/(?:[韓韩]文版?|한국어판?|\bkorean\b)/i],
     ['es',/(?:西班牙[文語语]版?|西文版?|\b(?:spanish|español)\b)/i]
   ]
+  function unquoteTitle(value){
+    const pairs={'「':'」','『':'』','《':'》','【':'】','“':'”','‘':'’','"':'"',"'":"'"}
+    return value.length>1&&pairs[value[0]]===value.at(-1)?value.slice(1,-1).trim():value
+  }
   function guideQuery(term){
     if(!/a\s*=\s*b/i.test(term))return null
+    term=term.replace(/[?!]+$/,'').trimEnd()
     const choice=guideLanguages.find(([,pattern])=>pattern.test(term))
     if(choice){
       const match=term.match(choice[1])
@@ -113,6 +118,7 @@
     const name=term.match(/^(?:steam\s+)?a\s*=\s*b(.*)$/i)
     if(!name)return null
     const rest=name[1].trim().replace(/^:\s*/,'')
+      .replace(/(?:怎[麼么][過过解]|如何過關|如何过关|どうやってクリア|어떻게 깨나요|\bhow to solve|\bc[oó]mo resolver)$/i,'').trimEnd()
       .replace(/^(?:攻略法?|解答|解法|題解|题解|解説|線上攻略|线上攻略|공략|풀이|gu[ií]a|soluci[oó]n|guide|walkthrough|solutions?|game|steam)\s*:?\s*/i,'')
       .replace(/(?:攻略法?|解答|解法|題解|题解|解説|線上攻略|线上攻略|공략|풀이|\b(?:gu[ií]a|soluci[oó]n|guide|walkthrough|solutions?))$/i,'').trim()
       .replace(/^\((.+)\)$/,'$1').trim()
@@ -121,9 +127,17 @@
         return (n.startsWith('十')?10:0)+(units?'〇一二三四五六七八九'.indexOf(units):0)
       })
     if(!rest)return {level:null,language:choice?.[0]}
-    const level=rest.match(/^(?:(?:level|stage|chapter|nivel|puzzle|關卡|关卡|第|ステージ|レベル|레벨|스테이지)\s*)?#?(\d{1,2})\s*(?:[-–—−./_]|[章關关]\s*第?|level)\s*(\d{1,2})(?!\d|[.\/-]\d)/i)
+    const label=unquoteTitle(rest)
+    // When both the name and the number were pasted, verify both against
+    // the same heading. Do not guess which of two conflicting hints is right.
+    const named=label.match(/^(.+?)\s*\(\s*(\d{1,2})\s*[-–—−./_:,]\s*(\d{1,2})\s*\)$/)
+    if(named){
+      const id=Number(named[2])+'-'+Number(named[3])
+      return {level:id,heading:id+' '+unquoteTitle(named[1].trim()),language:choice?.[0]}
+    }
+    const level=label.match(/^(?:(?:level|stage|chapter|nivel|puzzle|關卡|关卡|第|ステージ|レベル|레벨|스테이지)\s*)?#?(\d{1,2})(?:\s+|\s*(?:[-–—−./_:,]|[章關关]\s*第?|level)\s*)(\d{1,2})(?!\d|\s*[-–—−./_:,]\s*\d|\s+\d)/i)
     if(level)return {level:Number(level[1])+'-'+Number(level[2]),language:choice?.[0]}
-    return {heading:rest,language:choice?.[0]}
+    return {heading:label,language:choice?.[0]}
   }
   const cppIntro=/^(?:c\+\+\s*(?:教學|教学|入門|入门|輸入與?輸出|输入与?输出|(?:の)?入出力|入門編|입출력|입문|tutorials?|for beginners|input and output|cin cout)|(?:tutorial de|introducción a|entrada y salida en)\s+c\+\+)$/i
   const twoSum=/^(?:(?:lc|leetcode|力扣)\s*)?[兩两][數数]之和$/i
@@ -148,10 +162,10 @@
   const topicFor=term=>topics.get(term.toLowerCase().replace(/\s+/g,' '))
   function archiveRequest(term){
     if(datePattern.test(term)||monthPattern.test(term))return true
-    if(!archiveName.test(term))return false
-    if(!embeddedProblem(term)||examPosition.test(term))return true
-    const {date,qualifier}=archiveQuery(term)
-    return !!(date||qualifier)
+    if(archiveName.test(term))return embeddedProblem(term)?.platform!=='LeetCode'
+    if(!compactDate.test(term))return false
+    const {text,exact}=archiveQuery(term)
+    return !text||!!exact
   }
   function searchTerm(raw){
     const normalized=raw.normalize('NFKC').trim()
@@ -202,7 +216,7 @@
     if(problemQuery(term)||embeddedProblem(term))return 'problem'
     return 'text'
   }
-  let editions,methods
+  let editions,methods,exams
   async function dictionary(){
     // These keys come from the CPE archive. Don't make every visitor load
     // the archive itself, and keep ordinary full-text search working offline.
@@ -282,45 +296,59 @@
     if(filter)data.meta={...fragment.meta,title:fragment.meta.title+' · '+filter}
     return [{lang,id:ids?.[hit.id]?.[0]??hit.id,result:{...hit,data:async()=>data}}]
   }
-  async function archiveFilter(term){
-    const {input,date,number,text,panel,exact,qualifier}=archiveQuery(term)
-    if(date.length===10){
-      const {$exams}=await dictionary()
-      if($exams?.length&&!$exams.includes(date))return null
+  const archiveMessages={
+    zh:{unlisted:'目前收錄的 CPE 場次沒有這一題。以下是本站的 UVa 題解。',conflict:'沒有同時符合條件的 CPE 紀錄。可到題庫調整篩選。',empty:'目前的 CPE 題庫沒有符合的紀錄，請確認場次或題號。'},
+    'zh-cn':{unlisted:'目前收录的 CPE 场次没有这道题。以下是本站的 UVa 题解。',conflict:'没有同时符合条件的 CPE 记录。可前往题库调整筛选。',empty:'目前的 CPE 题库没有匹配记录，请检查场次或题号。'},
+    en:{unlisted:'This problem is absent from the CPE exams listed here. See the UVa solution below.',conflict:'No CPE record matches all filters. Open the archive to adjust them.',empty:'No matching CPE records. Check the exam date or problem number.'},
+    ja:{unlisted:'収録済みの CPE 試験にこの問題はありません。以下は UVa の解説です。',conflict:'すべての条件を満たす CPE の問題はありません。過去問一覧で条件を変更できます。',empty:'該当する CPE の過去問がありません。試験日や問題番号をご確認ください。'},
+    ko:{unlisted:'수록된 CPE 기출문제에는 이 문제가 없습니다. 아래에서 UVa 풀이를 확인하세요.',conflict:'모든 조건에 맞는 CPE 기출문제가 없습니다. 문제 목록에서 필터를 조정하세요.',empty:'일치하는 CPE 기출문제가 없습니다. 시험 날짜나 문제 번호를 확인하세요.'},
+    es:{unlisted:'Este problema no figura en los exámenes CPE recopilados. Aquí tienes la solución de UVa.',conflict:'Ningún problema de CPE cumple todos los criterios. Puedes ajustar los filtros en el archivo.',empty:'No hay coincidencias en el archivo de CPE. Revisa la fecha o el número del problema.'}
+  }[current.key]
+  async function examIndex(){
+    // Only load the public exam fields for a filtered archive request.
+    // A network failure is retryable and never means the archive is empty.
+    if(!exams)exams=fetch('/pagefind/exams.json',{cache:'no-cache'}).then(async response=>{
+      if(!response.ok)throw Error('Unable to load the CPE index')
+      const {records,positions,literals,repeat}=await response.json()
+      if(!records.length)throw Error('Incomplete CPE index')
+      return {records,positions:new Map(positions),literals:new Set(literals),repeat}
+    }).catch(error=>{exams=null;throw error})
+    return exams
+  }
+  async function archiveResults(index,term,language){
+    const open=filter=>shortcut(index,language,'CPE','/cpp-tutorial/CPE-Collections/',filter)
+    const empty=()=>Object.assign([],{archiveMiss:'empty'})
+    if(!archiveQuery(term).input)return await open('')||[]
+    const {records,positions,literals,repeat}=await examIndex()
+    const request=archiveQuery(term,repeat,s=>literals.has(methodKey(s).replace(/[·・,、]/g,'')))
+    const {input,date,number,text,panel,exact,qualifier}=request
+    if(date.length===10&&!records.some(r=>r.date===date))return empty()
+    // Keep all date/slot/technique constraints, even on a contradictory
+    // query. The widget offers explicit controls for removing each one.
+    const simple=!date&&!number&&!qualifier
+    const code=panel?' '+format[panel]:''
+    const filter=simple&&exact?'UVa '+exact+code:!text&&panel&&!date&&!number?'CPE'+code:input
+    if(records.some(matcher(request,positions).matches))return await open(filter)||[]
+    if(simple){
+      let id=exact
+      if(!id){
+        const titles=(await lookup(text)).titles?.filter(k=>k.startsWith('uva-'))
+        if(titles?.length===1)id=titles[0].slice(4)
+      }
+      if(id&&!records.some(r=>r.id===id)){
+        const rows=await articleResults(index,'UVa '+id+code,language)
+        const solutions=rows.filter(row=>row.exact)
+        if(!solutions.length)return empty()
+        solutions.archiveMiss='unlisted'
+        return solutions
+      }
     }
-    // Preserve conditions on both sides of the date. In particular, an
-    // explicit UVa ID and an exam position must BOTH match the same row.
-    if(date||number||qualifier)return input
-    if(exact)return 'UVa '+exact+(panel?' '+format[panel]:'')
-    if(!input)return ''
-    if(!text&&panel)return 'CPE '+format[panel]
-    // A complete title may start with digits or contain parentheses. Match
-    // before stripping a year or treating the query as a method.
-    if((await lookup(text)).titles?.length)return input
-    const other=/(?:^|\s)(?:javascript|typescript|js|rust|kotlin|c#|golang|ruby)(?=\s|$)/i
-    const method=text.replace(other,' ').trim()
-    if(other.test(input)&&/^#?\d{3,5}$/.test(method))return input
-    const known=await lookup(method)
-    if(known.methods?.length||known.titles?.length||/\b\d{3,5}\b/.test(input))return input
-    // A copied label starts with a translated category, sometimes several
-    // words long. A combination of techniques need not be a dictionary key.
-    // Send the entire filter through so the widget can intersect all terms.
-    const parts=archiveTerms(method)
-    if(parts.length>1){
-      const keys=await dictionary()
-      const knownMethod=word=>Array.isArray(keys[methodKey(word)])
-      if(parts.some(knownMethod)||knownMethod(method.split('·')[0].trim()))return input
-    }
-    // A partial title must occur in a CPE problem. The existing method lists
-    // contain the archive IDs, while $titles also includes non-CPE articles.
-    const words=text.toLowerCase().split(/\s+/).filter(Boolean)
-    if(!words.length||!words.some(word=>word.length>=3))return null
-    const dict=await dictionary()
-    const archived=new Set(Object.values(dict).filter(Array.isArray).flat())
-    for(const [name,ids] of Object.entries(dict.$titles||{})){
-      if(words.every(word=>name.includes(word))&&ids.some(id=>id.startsWith('uva-')&&archived.has(Number(id.slice(4)))))return input
-    }
-    return null
+    // Keep a way to edit conflicting filters, without calling it a hit.
+    if(!date&&!number&&!exact&&!/\s/.test(text))return empty()
+    const recovery=await open(filter)
+    if(!recovery)return empty()
+    recovery.archiveMiss='conflict'
+    return recovery
   }
   async function publicResult(index,term,language){
     const lang=language||current.key
@@ -362,11 +390,13 @@
       if(guide?.heading){
         // A third numeric component cannot name a level. A full-text fallback
         // would match arbitrary numbers in unrelated programming articles.
-        if(/^#?\d+\s*[-–—−./_]\s*\d+\s*[-–—−./_]\s*\d/.test(guide.heading))return []
+        if(/^#?\d+\s*[-–—−./_:,\s]\s*\d+\s*[-–—−./_:,\s]\s*\d/.test(guide.heading))return []
         const chosen=language||guide.language
-        const hit=await findLevel(index,null,chosen,guide.heading)
-        if(hit.length)return hit
-        if(guide.language)return []
+        const hit=await findLevel(index,guide.level,chosen,guide.heading)
+        if(hit.length||guide.level)return hit
+        // A clear game query with an unknown name should still lead to
+        // the localized walkthrough, not unrelated snippets of source code.
+        return await shortcut(index,chosen,'A = B Steam',window.PH_I18N.zhGuide)||[]
       }else if(guide?.language){
         const chosen=language||guide.language
         if(guide.level)return findLevel(index,guide.level,chosen)
@@ -391,6 +421,11 @@
     const url=window.PH_I18N.localize(id,lang)
     const fragment={url,meta:{title},filters:{Language:[lang]},excerpt,sub_results:[]}
     return [{lang,id,result:{id,data:async()=>fragment}},...rows]
+  }
+  const conflictLabels={
+    zh:['僅題號相符','僅題名相符'],'zh-cn':['仅题号相符','仅题名相符'],
+    en:['Number only','Title only'],ja:['問題番号のみ一致','問題名のみ一致'],
+    ko:['문제 번호만 일치','문제 제목만 일치'],es:['Solo coincide el número','Solo coincide el título']
   }
   async function articleResults(index,term,language){
     const level=guideQuery(term)?.level
@@ -420,13 +455,7 @@
         return content?.normalize('NFKC').includes(term)?full:[]
       }
     }
-    if(archiveRequest(term)){
-      const filter=await archiveFilter(term)
-      if(filter===null)return []
-      const archive=await shortcut(index,language,'CPE','/cpp-tutorial/CPE-Collections/',filter)
-      if(archive)return archive
-      term='CPE'
-    }
+    if(archiveRequest(term))return archiveResults(index,term,language)
     const code=codeQuery(term)
     const problem=code||problemQuery(term)||embeddedProblem(term)
     const exact=problem?(problem.platform?[problem.platform.toLowerCase()]:['uva','leetcode']):[]
@@ -449,18 +478,21 @@
       }
     }
     const facets=exact.map(platform=>platform+'-'+problem.id)
-    // A translated label after punctuation is a hint, not part of the ID.
-    // Keep the full-text check for a conflicting known title such as
-    // "UVa 100 - Maximum Sum" (Maximum Sum is UVa 108).
+    // A known title can contradict the number, with or without a separator.
+    // Look up entire names only. Preserve punctuation belonging to the title.
     const named=problem?.title
-    const titleIds=named?(await lookup(problem.title)).titles||[]:[]
+    const candidate=problem?.platform&&(named||(code?languagePart(request)?.text:request)
+      ?.match(/^(?:uva|leet\s*code|lc|力扣)\s*(?:第|problem\s+)?[-–—]?\s*#?\s*\d{1,6}\s+(.+)$/i)?.[1])
+    const titleIds=candidate?(await lookup(unquoteTitle(candidate))).titles||[]:[]
+    const conflict=titleIds.length>0&&!titleIds.includes(facets[0])
     const translated=named&&!titleIds.length&&/[\p{Script=Han}\p{Script=Hangul}\p{Script=Hiragana}\p{Script=Katakana}]/u.test(problem.title)
-    const requireTitle=named&&!translated&&(!code||titleIds.length)&&!titleIds.includes(facets[0])
+    const requireTitle=named&&!translated&&!code&&!titleIds.length
+    if(conflict)titles=titleIds
     if(titles.length)facets.push({any:titles})
     if(idsByMethod.length)facets.push({any:idsByMethod.map(id=>'uva-'+id)})
     // For a specific solution, matching the language alone would bring in
     // hundreds of unrelated articles. Keep broad results for ordinary queries.
-    if(!panel||!facets.length||requireTitle)facets.push(null)
+    if(!conflict&&(!panel||!facets.length||requireTitle))facets.push(null)
     const query=async lang=>Promise.all(facets.map(key=>{
       const filters={}
       if(lang)filters.Language=lang
@@ -470,7 +502,7 @@
     function collect(groups,language,ids){
       const rows=new Map()
       // A different problem number is not a substitute for a missing one.
-      if(problem?.platform&&!problem.title&&!groups[0].results.length)return []
+      if(problem?.platform&&!conflict&&!groups[0].results.length)return []
       if(/^#\d+$/.test(term)&&!groups.slice(0,exact.length).some(group=>group.results.length))return []
       for(const [i,{results}] of groups.entries()){
         const preferred=[],other=[]
@@ -496,7 +528,8 @@
               return anchored(fragment,anchor)
             }}
           }
-          bucket.push({id,lang,result:hit,exact:i<exact.length})
+          bucket.push({id,lang,result:hit,exact:!conflict&&i<exact.length,
+            matchLabel:conflict?conflictLabels[current.key][i]:''})
         }
         // Preserve Pagefind's relevance ranking inside each group.
         for(const row of preferred.concat(other))if(!rows.has(row.id))rows.set(row.id,row)
@@ -657,13 +690,13 @@
         // Fetch snippets for exact numbers first. Related articles retain
         // their original order, but load only when the reader asks for them.
         const matches=!shown&&results[0]?.exact?results.filter(row=>row.exact).length:0
-        const batch=await Promise.all(results.slice(shown,shown+(matches||5)).map(async ({lang,result,exact},i)=>{
-          const group=results[0]?.exact&&i===0&&(matches||results[shown-1]?.exact)?matchText[matches?0:1]:''
+        const batch=await Promise.all(results.slice(shown,shown+(matches||5)).map(async ({lang,result,exact,matchLabel},i)=>{
+          const group=matchLabel||(results[0]?.exact&&i===0&&(matches||results[shown-1]?.exact)?matchText[matches?0:1]:'')
           return {lang,exact,group,fragment:await result.data()}
         }))
         if(id!==version)return
         const term=searchTerm(input.value.trim())
-        status.textContent=results.length?text.count(matches||results.length):
+        status.textContent=results.archiveMiss?archiveMessages[results.archiveMiss]:results.length?text.count(matches||results.length):
           (!problemQuery(term)?.title&&(embeddedProblem(term)||/^#\d+$/.test(term))?missing[current.key]:text.none)
         const cards=batch.map(render)
         list.append(...cards)
@@ -671,14 +704,14 @@
         more.hidden=shown>=results.length
         more.textContent=matches&&!more.hidden?matchText[2]+' ('+(results.length-shown)+')':text.more
         if(append)cards[0]?.querySelector('a')?.focus()
-        else if(dialog.open)window.PH_SEARCH_METRICS?.results(resultType,results.length,Date.now()-started)
+        else if(dialog.open)window.PH_SEARCH_METRICS?.results(resultType,results.length,Date.now()-started,matches,results.archiveMiss)
       }catch(error){
         if(id!==version)return
         // An open tab can outlive a deployment. Only a missing hashed file
         // needs a fresh manifest on retry. Temporary failures reuse the rest.
         if(/^(404|410) fetching .*\.pf_(index|filter|fragment)$/.test(error?.message)){
           resetIndex=true
-          pagefind=editions=methods=null
+          pagefind=editions=methods=exams=null
           more.hidden=true
         }
         status.textContent=text.failed
