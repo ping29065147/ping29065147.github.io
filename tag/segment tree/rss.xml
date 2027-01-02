@@ -12,12 +12,12 @@
       <link>https://www.pinghenotes.com/UVa-12532-Interval-Product/</link>
       <description>UVa 12532 Interval Product｜有n個整數，接著會一直修改其中一個數字，或是問你某一段全部乘起來是正的、負的還是零。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>CPE</category>
+      <category>UVa</category>
       <category>math</category>
+      <category>CPE</category>
       <category>array</category>
       <category>segment tree</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-12532-Interval-Product/</guid>

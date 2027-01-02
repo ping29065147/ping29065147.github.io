@@ -12,10 +12,10 @@
       <link>https://www.pinghenotes.com/UVa-10344-23-Out-of-5/</link>
       <description>UVa 10344 23 Out of 5｜給你五個數字，可以任意調整順序，中間只能放加、減、乘，問有沒有辦法算出23，五個數字都要用到，而且要從左邊一路算到右邊。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>CPE</category>
       <category>DFS</category>
       <category>permutation</category>

@@ -170,15 +170,53 @@
       if(changes.some(c=>c.target===inner||c.target.matches('.tab .item')))syncTabs()
     }).observe(inner,{childList:true,subtree:true,attributeFilter:['class']})
     syncTabs()
+    // The theme creates the floating tools after it loads. Keep its click
+    // handlers on the parents, including the live scroll percentage.
+    const header=document.getElementById('header')
+    const quick=document.getElementById('quick')
+    let drawerButton,opener
+    function toolButtons(){
+      const tool=header.querySelector('#tool')
+      if(!tool)return false
+      const labels={contents:quick.dataset.contents,chat:quick.dataset.chat,
+        'back-to-top':quick.querySelector('.up button').title}
+      for(const [name,label] of Object.entries(labels)){
+        const item=tool.querySelector('.item.'+name)
+        if(!item||item.querySelector('button'))continue
+        if(name==='chat'&&!document.getElementById('comments')){
+          item.hidden=true
+          continue
+        }
+        const button=document.createElement('button')
+        button.type='button'
+        button.title=label
+        button.setAttribute('aria-label',label)
+        if(name==='contents'){
+          drawerButton=button
+          button.setAttribute('aria-controls','sidebar')
+          button.setAttribute('aria-expanded',String(sidebar.classList.contains('on')))
+        }
+        button.append(...item.childNodes)
+        item.append(button)
+      }
+      return true
+    }
+    if(header&&quick&&!toolButtons()){
+      const observer=new MutationObserver(()=>{if(toolButtons())observer.disconnect()})
+      observer.observe(header,{childList:true})
+    }
     const syncDrawer=()=>{
       const open=sidebar.classList.contains('on')
+      drawerButton?.setAttribute('aria-expanded',String(open))
       if(toggle.getAttribute('aria-expanded')===String(open))return
       toggle.setAttribute('aria-expanded',String(open))
       if(open){
+        opener=drawerButton&&document.activeElement===drawerButton?drawerButton:toggle
         const first=[...sidebar.querySelectorAll('.panel.active a[href],.panel.active button')].find(el=>el.getClientRects().length)
         if(first)first.focus({preventScroll:true})
       }else if(sidebar.contains(document.activeElement)||document.activeElement===document.body){
-        toggle.focus({preventScroll:true})
+        const target=opener?.getClientRects().length?opener:toggle
+        target.focus({preventScroll:true})
       }
     }
     new MutationObserver(syncDrawer).observe(sidebar,{attributeFilter:['class']})
@@ -187,8 +225,8 @@
       if(event.defaultPrevented||!sidebar.classList.contains('on')||document.querySelector('dialog[open],.ph-language details[open]'))return
       if(event.key==='Escape'){
         event.preventDefault()
+        // syncDrawer restores the originating button after the drawer closes.
         toggle.click()
-        toggle.focus({preventScroll:true})
       }else if(event.key==='Tab'&&!event.ctrlKey&&!event.altKey&&!event.metaKey){
         const items=[...sidebar.querySelectorAll('a[href],button,summary,input,select,textarea,[tabindex]')]
           .filter(el=>el.tabIndex>=0&&!el.disabled&&el.getClientRects().length&&getComputedStyle(el).visibility==='visible')

@@ -12,12 +12,12 @@
       <link>https://www.pinghenotes.com/UVa-10020-Minimal-Coverage/</link>
       <description>UVa 10020 Minimal Coverage｜給你一些線段，問最少要選幾條才可以把[0, M]整段蓋住，還要把選到的線段印出來。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>sort</category>
+      <category>UVa</category>
       <category>CPE</category>
+      <category>sort</category>
       <category>greedy</category>
       <category>vector</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10020-Minimal-Coverage/</guid>
@@ -276,10 +276,10 @@ for case in range(next(data)):
       <link>https://www.pinghenotes.com/UVa-11792-Krochanska-is-Here/</link>
       <description>UVa 11792 Krochanska is Here｜給m條路線，其中有重複的車站稱為重點車站，求哪一個重點車站到其他所有重點車站的距離最短。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>vector</category>
       <category>queue</category>
       <category>dijkstra</category>
@@ -593,10 +593,10 @@ for _ in range(next(data)):
       <link>https://www.pinghenotes.com/UVa-10800-Not-That-Kind-of-Graph/</link>
       <description>UVa 10800 Not That Kind of Graph｜給一個由R、F、C組成的字串，使用/、\、_畫出圖表。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>string</category>
       <category>vector</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10800-Not-That-Kind-of-Graph/</guid>
@@ -811,10 +811,10 @@ public class Main
       <link>https://www.pinghenotes.com/UVa-11078-Open-Credit-System/</link>
       <description>UVa 11078 Open Credit System｜給N個學生的分數，學生的排序為較年長至較年輕，求較年長的學生最多比較年輕的學生多幾分。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>vector</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11078-Open-Credit-System/</guid>
       <pubDate>Sat, 02 Apr 2022 12:24:11 GMT</pubDate>
@@ -936,10 +936,10 @@ for _ in range(next(data)):
       <link>https://www.pinghenotes.com/UVa-118-Mutant-Flatworld-Explorers/</link>
       <description>UVa 118 Mutant Flatworld Explorers｜座標從 (0, 0) 到 (x, y)，包含邊界。模擬機器人移動，記下最後的位置、朝向與掉出棋盤前留下的記號。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>string</category>
       <category>vector</category>
       <category>unordered_map</category>
@@ -1140,10 +1140,10 @@ for start in data:
       <link>https://www.pinghenotes.com/UVa-1260-Sales/</link>
       <description>UVa 1260 Sales｜給一連串每日的銷售額，求銷售額大於等於以往銷售額的總數。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>vector</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-1260-Sales/</guid>
       <pubDate>Sat, 02 Apr 2022 06:37:22 GMT</pubDate>
@@ -1257,10 +1257,10 @@ for _ in range(next(data)):
       <link>https://www.pinghenotes.com/UVa-11659-Informants/</link>
       <description>UVa 11659 Informants｜題目給n個線人，並給a條規則，求最大可信賴的線人數。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>vector</category>
       <category>bitwise</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11659-Informants/</guid>
@@ -1499,10 +1499,10 @@ for n in data:
       <link>https://www.pinghenotes.com/UVa-11360-Have-Fun-with-Matrices/</link>
       <description>UVa 11360 Have Fun with Matrices｜給一個n * n的矩陣，有以下5種指令可以控制矩陣變換，輸出執行完指令的矩陣。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>vector</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11360-Have-Fun-with-Matrices/</guid>
       <pubDate>Tue, 29 Mar 2022 16:00:13 GMT</pubDate>
@@ -1763,10 +1763,10 @@ public class Main
       <link>https://www.pinghenotes.com/UVa-10326-The-Polynomial-Equation/</link>
       <description>UVa 10326 The Polynomial Equation｜給你一個方程式的n組解，求此方程式展開的樣子。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>vector</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10326-The-Polynomial-Equation/</guid>
       <pubDate>Tue, 29 Mar 2022 15:45:44 GMT</pubDate>
@@ -2141,10 +2141,10 @@ int main()
       <link>https://www.pinghenotes.com/UVa-821-Page-Hopping/</link>
       <description>UVa 821 Page Hopping｜用 Floyd–Warshall 或 BFS 求網頁間的最短距離，按照有序對分開計算兩個方向，算出平均需要點幾次連結。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>vector</category>
       <category>Floyd-Warshall</category>
       <category>unordered set</category>
@@ -2352,10 +2352,10 @@ while True:
       <link>https://www.pinghenotes.com/UVa-11495-Bubbles-and-Buckets/</link>
       <description>UVa 11495 Bubbles and Buckets｜你需要將一串有N個數字的陣列做排序，每次只能將相鄰且左邊比右邊大的兩個數字互換，由Marcelo先手，跟Carlos輪流交換，輪到自己時沒辦法再交換就輸了，問誰會贏？提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>vector</category>
       <category>merge sort</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11495-Bubbles-and-Buckets/</guid>
@@ -2567,10 +2567,10 @@ for n in data:
       <link>https://www.pinghenotes.com/UVa-12218-An-Industrial-Spy/</link>
       <description>UVa 12218 An Industrial Spy｜給一個至多7位的數，求每個數字排列後，為質數的數量。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>DFS</category>
       <category>vector</category>
       <category>unordered set</category>
@@ -2773,10 +2773,10 @@ for digits in cases:
       <link>https://www.pinghenotes.com/UVa-11489-Integer-Game/</link>
       <description>UVa 11489 Integer Game｜兩人輪流移除一位數字，讓剩下的數字總和能被 3 整除，如何判斷誰會獲勝？提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>vector</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11489-Integer-Game/</guid>
       <pubDate>Thu, 25 Mar 2021 14:16:19 GMT</pubDate>
@@ -3025,10 +3025,10 @@ int main()
       <link>https://www.pinghenotes.com/UVa-165-Stamps/</link>
       <description>UVa 165 Stamps｜有k種面額郵票，每張明信片上最多能貼h張郵票，n(h, k)代表從k種面額中選擇至多h張郵票，使得可以組成面額為1 2 3 4 ... n的連續整數明信片。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>vector</category>
       <category>map</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-165-Stamps/</guid>
@@ -3300,10 +3300,10 @@ for h in data:
       <link>https://www.pinghenotes.com/UVa-1746-String-Theory/</link>
       <description>UVa 1746 String Theory｜給定各段連續引號的個數，判斷能否構成巢狀引文，並找出最多能有幾層。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>vector</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-1746-String-Theory/</guid>
       <pubDate>Tue, 02 Feb 2021 08:24:22 GMT</pubDate>
@@ -3517,10 +3517,10 @@ for n in data:
       <link>https://www.pinghenotes.com/UVa-615-Is-It-A-Tree/</link>
       <description>UVa 615 Is It A Tree｜給你一串node的連結關係，求是否為一個tree。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>DFS</category>
       <category>vector</category>
       <category>map</category>
@@ -3742,10 +3742,10 @@ while True:
       <link>https://www.pinghenotes.com/UVa-11633-Food-portion-sizes/</link>
       <description>UVa 11633 Food portion sizes｜大學學生餐廳不希望任何學生離開餐廳時沒吃飽，所以只要學生的肚子還餓，他就能免費拿到另一份餐點。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>vector</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11633-Food-portion-sizes/</guid>
       <pubDate>Mon, 25 Jan 2021 09:53:06 GMT</pubDate>

@@ -8,15 +8,15 @@
   <link href="https://www.pinghenotes.com/tag/combination/atom.xml" rel="self" type="application/atom+xml"/>
   <subtitle>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</subtitle>
   <title>Ping's notes • All posts by &quot;combination&quot; tag</title>
-  <updated>2026-12-24T07:54:55.000Z</updated>
+  <updated>2027-01-02T07:07:01.000Z</updated>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="CPE"/>
+    <category term="UVa"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="combination"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/132/13204.pdf">UVa 13204 - Count these Permutations</a></h2>
@@ -132,13 +132,13 @@ for word in sys.stdin.read().split():
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
-    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="CPE"/>
+    <category term="UVa"/>
     <category term="math"/>
+    <category term="CPE"/>
+    <category term="DP"/>
     <category term="combination"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/114/11481.pdf">UVa 11481 - Arrange the Numbers</a></h2>
@@ -305,12 +305,12 @@ for tc in range(1, int(input()) + 1):
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="CPE"/>
+    <category term="UVa"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="bitwise"/>
     <category term="combination"/>
     <content type="html">
@@ -334,7 +334,7 @@ for tc in range(1, int(input()) + 1):
 像<code>mask = 5</code>就是上面跟左邊都不能站，剩下<code>(M - 1) * (N - 1)</code>格，直接拿剩下的列數乘欄數，才不會把左上角扣兩次</p>
 <p>總共只有<code>16</code>種情況，拿掉偶數條邊就加，奇數條就減<br>
 如果剩下的格子比人還少，這一種就直接跳過，也不用去查組合數了<br>
-C++、C 跟 Java 先用巴斯卡三角形把組合數算到<sub>400</sub>，Python 則直接用<sub>math.comb</sub><br>
+C++、C 跟 Java 先用巴斯卡三角形把組合數算到<code>400</code>，Python 則直接用<code>math.comb</code><br>
 另外這題的模數是<code>1000007</code>，跟上一題差了三個零，複製程式的時候記得改 XD</p>
 <h2> 參考程式碼</h2>
 <div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
@@ -466,16 +466,16 @@ for tc in range(1, int(input()) + 1):
     <published>2026-12-23T15:08:02.000Z</published>
     <summary>UVa 11806 Cheerleaders｜要把K個啦啦隊員放在M × N的場地上，每一格最多放一個人，上下左右四條邊都至少要有一個人，問有幾種放法。提供 C++、C、Java、Python 3 參考程式碼。</summary>
     <title>UVa 11806 - Cheerleaders</title>
-    <updated>2026-12-24T07:54:55.000Z</updated>
+    <updated>2027-01-02T07:07:01.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="CPE"/>
+    <category term="UVa"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="combination"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/115/11538.pdf">UVa 11538 - Chess Queen</a></h2>
@@ -587,12 +587,12 @@ for line in sys.stdin:
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="CPE"/>
+    <category term="UVa"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="bitwise"/>
     <category term="combination"/>
     <content type="html">
@@ -729,13 +729,13 @@ for i in range(next(data)):
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="string"/>
-    <category term="CPE"/>
+    <category term="UVa"/>
     <category term="math"/>
+    <category term="CPE"/>
+    <category term="string"/>
     <category term="combination"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/4/417.pdf">UVa 417 - Word Index</a></h2>

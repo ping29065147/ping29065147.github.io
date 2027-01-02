@@ -12,12 +12,12 @@
       <link>https://www.pinghenotes.com/UVa-10810-Ultra-QuickSort/</link>
       <description>UVa 10810 Ultra-QuickSort｜給你一串互不相同的整數，每次只能交換相鄰的兩個數字，問最少交換幾次可以把它從小排到大。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>sort</category>
+      <category>UVa</category>
       <category>CPE</category>
+      <category>sort</category>
       <category>array</category>
       <category>recursion</category>
       <category>merge sort</category>
@@ -219,10 +219,10 @@ for n in data:
       <link>https://www.pinghenotes.com/UVa-11495-Bubbles-and-Buckets/</link>
       <description>UVa 11495 Bubbles and Buckets｜你需要將一串有N個數字的陣列做排序，每次只能將相鄰且左邊比右邊大的兩個數字互換，由Marcelo先手，跟Carlos輪流交換，輪到自己時沒辦法再交換就輸了，問誰會贏？提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>vector</category>
       <category>merge sort</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11495-Bubbles-and-Buckets/</guid>

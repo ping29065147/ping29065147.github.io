@@ -11,10 +11,10 @@
   <updated>2027-01-01T11:53:58.000Z</updated>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
     <category term="simulation"/>
     <category term="stack"/>
@@ -252,10 +252,10 @@ public class Main
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
     <category term="graph"/>
     <category term="array"/>
@@ -456,10 +456,10 @@ for tc in range(1, next(data) + 1):
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
     <category term="simulation"/>
     <category term="set"/>
@@ -689,12 +689,12 @@ for size in data:
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="string"/>
+    <category term="UVa"/>
     <category term="CPE"/>
+    <category term="string"/>
     <category term="set"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/4/409.pdf">UVa 409 - Excuses, Excuses!</a></h2>
@@ -895,12 +895,12 @@ for line in data:
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="string"/>
+    <category term="UVa"/>
     <category term="CPE"/>
+    <category term="string"/>
     <category term="set"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/4/496.pdf">UVa 496 - Simply Subsets</a></h2>
@@ -1126,10 +1126,10 @@ for s, t in zip(sys.stdin, sys.stdin):
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
     <category term="set"/>
     <content type="html">
@@ -1264,12 +1264,12 @@ for n in data:
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="string"/>
+    <category term="UVa"/>
     <category term="CPE"/>
+    <category term="string"/>
     <category term="set"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/108/10815.pdf">UVa 10815 - Andy's First Dictionary</a></h2>

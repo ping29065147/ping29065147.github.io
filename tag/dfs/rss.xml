@@ -12,10 +12,10 @@
       <link>https://www.pinghenotes.com/UVa-798-Tile-Puzzle/</link>
       <description>UVa 798 Tile Puzzle｜有一個長方形的板子跟好幾組長方形的磚塊，每組裡面的磚塊都一樣大，可以旋轉，問把磚塊全部用完剛好拼滿板子有幾種方法。同一組的磚塊互換位置算同一種。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>CPE</category>
       <category>DFS</category>
       <category>array</category>
@@ -310,12 +310,12 @@ for W in data:
       <link>https://www.pinghenotes.com/UVa-753-A-Plug-for-UNIX/</link>
       <description>UVa 753 A Plug for UNIX｜房間裡有一些插座跟好幾台電器，每台電器都要用一個插座，如果插頭不合可以用轉接頭，也可以串接好幾個轉接頭，每種轉接頭都有無限多個，問最少有幾台電器沒辦法插。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>string</category>
+      <category>UVa</category>
       <category>CPE</category>
+      <category>string</category>
       <category>graph</category>
       <category>BFS</category>
       <category>DFS</category>
@@ -670,12 +670,12 @@ for case in range(int(next(data))):
       <link>https://www.pinghenotes.com/UVa-10364-Square/</link>
       <description>UVa 10364 Square｜給你幾根木棒，每根都要用到而且不能折斷，可以把好幾根接成一條邊，問能不能排成一個正方形。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>sort</category>
+      <category>UVa</category>
       <category>CPE</category>
+      <category>sort</category>
       <category>DFS</category>
       <category>bitwise</category>
       <category>recursion</category>
@@ -896,10 +896,10 @@ for _ in range(next(data)):
       <link>https://www.pinghenotes.com/UVa-11085-Back-to-the-8-Queens/</link>
       <description>UVa 11085 Back to the 8-Queens｜在8 × 8的棋盤上每一直行都放了一個皇后，一次可以把一個皇后在原本那一直行裡面往上或往下移任意格，問最少移動幾次可以讓八個皇后都不會互相攻擊。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>CPE</category>
       <category>DFS</category>
       <category>array</category>
@@ -1108,12 +1108,12 @@ for tc, line in enumerate(sys.stdin, 1):
       <link>https://www.pinghenotes.com/UVa-437-The-Tower-of-Babylon/</link>
       <description>UVa 437 The Tower of Babylon｜有n種長方體積木，每種都有無限多個，可以任意旋轉。上面那塊積木底面的兩條邊都要比下面對應的邊短，問最高可以疊多高。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
-      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>CPE</category>
+      <category>DP</category>
       <category>DFS</category>
       <category>array</category>
       <category>recursion</category>
@@ -1324,10 +1324,10 @@ while True:
       <link>https://www.pinghenotes.com/UVa-572-Oil-Deposits/</link>
       <description>UVa 572 Oil Deposits｜給你一張地圖，@代表有石油，*代表沒有石油，連在一起的石油算同一個油田，問總共有幾個油田。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>CPE</category>
       <category>DFS</category>
       <category>array</category>
@@ -1507,10 +1507,10 @@ for rows in data:
       <link>https://www.pinghenotes.com/UVa-11094-Continents/</link>
       <description>UVa 11094 Continents｜國王已經把自己住的那塊大陸都走遍了，現在想找另外一塊最大的大陸，問面積是多少。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>CPE</category>
       <category>DFS</category>
       <category>array</category>
@@ -1674,12 +1674,12 @@ for rows in data:
       <link>https://www.pinghenotes.com/UVa-657-The-Die-is-Cast/</link>
       <description>UVa 657 The Die is Cast｜給你一張骰子的照片，.是背景，*是骰子，X是骰子上面的點，問每一顆骰子各有幾點。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>sort</category>
+      <category>UVa</category>
       <category>CPE</category>
+      <category>sort</category>
       <category>DFS</category>
       <category>array</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-657-The-Die-is-Cast/</guid>
@@ -1949,12 +1949,12 @@ while True:
       <link>https://www.pinghenotes.com/UVa-536-Tree-Recovery/</link>
       <description>UVa 536 Tree Recovery｜給你一棵二元樹的前序跟中序，求後序。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>string</category>
+      <category>UVa</category>
       <category>CPE</category>
+      <category>string</category>
       <category>DFS</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-536-Tree-Recovery/</guid>
       <pubDate>Wed, 23 Dec 2026 14:35:06 GMT</pubDate>
@@ -2082,12 +2082,12 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-10858-Unique-Factorization/</link>
       <description>UVa 10858 Unique Factorization｜給你一個正整數n，將它拆成至少兩個大於1的整數相乘，只要使用的數字一樣就算同一種，問總共有幾種拆法並且將它們印出來。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>CPE</category>
+      <category>UVa</category>
       <category>math</category>
+      <category>CPE</category>
       <category>DFS</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10858-Unique-Factorization/</guid>
       <pubDate>Wed, 23 Dec 2026 12:54:03 GMT</pubDate>
@@ -2264,10 +2264,10 @@ for n in map(int, sys.stdin):
       <link>https://www.pinghenotes.com/UVa-10344-23-Out-of-5/</link>
       <description>UVa 10344 23 Out of 5｜給你五個數字，可以任意調整順序，中間只能放加、減、乘，問有沒有辦法算出23，五個數字都要用到，而且要從左邊一路算到右邊。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>CPE</category>
       <category>DFS</category>
       <category>permutation</category>
@@ -2420,10 +2420,10 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-10012-How-Big-Is-It/</link>
       <description>UVa 10012 How Big Is It?｜給你幾個大小不一定相同的圓，現在要把這些圓放進一個長方形的盒子裡面，每個圓都要碰到底部，圓跟圓之間可以相切但是不能重疊，問盒子的寬度最小是多少。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>CPE</category>
       <category>DFS</category>
       <category>geometry</category>
@@ -2671,10 +2671,10 @@ for _ in range(int(input())):
       <link>https://www.pinghenotes.com/UVa-441-Lotto/</link>
       <description>UVa 441 Lotto｜德國樂透要從1到49中選出6個號碼，現在已經先挑好k個號碼了，請你從這k個號碼裡面選出6個，並列出所有的組合。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>CPE</category>
       <category>DFS</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-441-Lotto/</guid>
@@ -2844,10 +2844,10 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-12627-Erratic-Expansion/</link>
       <description>UVa 12627 Erratic Expansion｜每小時一顆紅氣球變成三紅一藍，一顆藍氣球變成四藍。求經過 k 小時後，第 a 行到第 b 行的紅氣球總數。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>DFS</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-12627-Erratic-Expansion/</guid>
       <pubDate>Fri, 01 Apr 2022 09:58:33 GMT</pubDate>
@@ -3018,10 +3018,10 @@ for case in range(1, next(data)+1):
       <link>https://www.pinghenotes.com/UVa-12218-An-Industrial-Spy/</link>
       <description>UVa 12218 An Industrial Spy｜給一個至多7位的數，求每個數字排列後，為質數的數量。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>DFS</category>
       <category>vector</category>
       <category>unordered set</category>
@@ -3224,10 +3224,10 @@ for digits in cases:
       <link>https://www.pinghenotes.com/UVa-615-Is-It-A-Tree/</link>
       <description>UVa 615 Is It A Tree｜給你一串node的連結關係，求是否為一個tree。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>DFS</category>
       <category>vector</category>
       <category>map</category>
@@ -3449,10 +3449,10 @@ while True:
       <link>https://www.pinghenotes.com/UVa-10267-Graphical-Editor/</link>
       <description>UVa 10267 Graphical Editor｜你需要實作一個編輯圖像的程式，左上角是(1, 1)，X往右增加，Y往下增加。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>string</category>
       <category>DFS</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10267-Graphical-Editor/</guid>
@@ -4076,10 +4076,10 @@ int main()
       <link>https://www.pinghenotes.com/UVa-315-Network/</link>
       <description>UVa 315 Network｜給一個點皆連通的無向圖，求圖中割點（Articulation Points）的數量。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>string</category>
       <category>DFS</category>
       <category>vector</category>

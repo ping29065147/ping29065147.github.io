@@ -12,12 +12,12 @@
       <link>https://www.pinghenotes.com/UVa-10010-Where-s-Waldorf/</link>
       <description>UVa 10010 Where's Waldorf?｜給你一個m * n的英文字母表，接下來給你幾個單字，找出每個單字第一個字母的位置，可以往上、下、左、右及斜的四個方向找，不分大小寫，但同一個單字中途不能轉彎。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>string</category>
+      <category>UVa</category>
       <category>CPE</category>
+      <category>string</category>
       <category>網格單字搜尋</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10010-Where-s-Waldorf/</guid>
       <pubDate>Tue, 22 Dec 2026 16:50:04 GMT</pubDate>

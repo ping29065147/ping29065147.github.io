@@ -5,17 +5,17 @@
     <link>https://www.pinghenotes.com/tags/Maximum-flow/</link>
     <description>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</description>
     <language>zh-TW</language>
-    <lastBuildDate>Fri, 01 Jan 2027 17:32:19 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:07:01 GMT</lastBuildDate>
     <atom:link href="https://www.pinghenotes.com/tag/maximum%20flow/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>UVa 1660 - Cable TV Network</title>
       <link>https://www.pinghenotes.com/UVa-1660-Cable-TV-Network/</link>
       <description>UVa 1660 Cable TV Network｜有n個中繼站跟m條雙向的線路，問最少要移掉幾個站才會讓整個網路不連通。如果怎麼移都還是連通的就印n，只剩一個站或是整個移光也算連通。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>CPE</category>
       <category>graph</category>
       <category>Maximum flow</category>
@@ -1296,11 +1296,11 @@ int main()
 再根據<code>上 下 左 右</code>中可以走的點做連接<br>
 最後跑<code>Ford Fulkerson</code>演算法，得出<code>maximum flow</code></p>
 <div>
-<p>例如第一個側資<br>
-3 4 2<br>
-<em>~~#<br>
-...@<br>
-.~.</em></p>
+<p>以第一筆測資為例。</p>
+<pre><code>3 4 2
+*~~#
+...@
+.~.*</code></pre>
 <p><code>S</code>為<code>0</code>、<code>T</code>為<code>25</code><br>
 <code>1 ~ 12</code>分別為圖上的點<br>
 <code>13 ~ 24</code>為分離出來的點<br>
@@ -2099,10 +2099,10 @@ int main()
       <link>https://www.pinghenotes.com/Uva-820-Internet-Bandwidth/</link>
       <description>UVa 820 Internet Bandwidth｜給你一個雙向的網路，求從S到T的最大流量，同一對點之間可能有好幾條線，例如1到2有一條頻寬為10的線，2到1又有一條頻寬為4的線，這兩條加起來就能傳14。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>Maximum flow</category>
       <category>Ford Fulkerson</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/Uva-820-Internet-Bandwidth/</guid>

@@ -8,15 +8,15 @@
   <link href="https://www.pinghenotes.com/tag/floyd-warshall/atom.xml" rel="self" type="application/atom+xml"/>
   <subtitle>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</subtitle>
   <title>Ping's notes • All posts by &quot;floyd-warshall&quot; tag</title>
-  <updated>2027-01-01T04:22:02.000Z</updated>
+  <updated>2027-01-02T07:07:01.000Z</updated>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
-    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
+    <category term="DP"/>
     <category term="graph"/>
     <category term="bitwise"/>
     <category term="Floyd-Warshall"/>
@@ -271,10 +271,10 @@ for n in data:
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
     <category term="graph"/>
     <category term="array"/>
@@ -444,12 +444,12 @@ for n in data:
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
-    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
+    <category term="DP"/>
     <category term="graph"/>
     <category term="bitwise"/>
     <category term="Floyd-Warshall"/>
@@ -720,10 +720,10 @@ for _ in range(int(next(data))):
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
     <category term="graph"/>
     <category term="array"/>
@@ -752,7 +752,7 @@ for _ in range(int(next(data))):
 像範例加回<code>1</code>的時候，雖然<code>0</code>還沒蓋好，還是要先把<code>0</code>到<code>2</code>的距離改成<code>40</code><br>
 不然等<code>0</code>蓋好才去看，這時候已經跑過<code>1</code>了</p>
 <p>最後把每一輪的距離總和累加起來就好了，時間複雜度是<code>O(n^3)</code>，答案記得用<code>long long</code><br>
-Python 先把列跟欄照蓋回去的順序排好，這樣每次就可以直接拿前面幾列跟前面幾欄來加。更新完一列就可以先算這一列的和，因為這一輪的中繼站到自己距離是<sub>0</sub>，它那一列不會再變了</p>
+Python 先把列跟欄照蓋回去的順序排好，這樣每次就可以直接拿前面幾列跟前面幾欄來加。更新完一列就可以先算這一列的和，因為這一輪的中繼站到自己距離是<code>0</code>，它那一列不會再變了</p>
 <h2> 參考程式碼</h2>
 <div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
 
@@ -897,16 +897,16 @@ for _ in range(next(data)):
     <published>2026-12-23T15:18:09.000Z</published>
     <summary>UVa 13211 Geonosis｜有n座通訊塔，要照指定的順序一座一座拆掉。每次拆之前要先算出目前所有塔兩兩之間的最短距離，加起來就是拆這座塔需要的能量，問全部拆完總共需要多少能量。提供 C++、C、Java、Python 3 參考程式碼。</summary>
     <title>UVa 13211 - Geonosis</title>
-    <updated>2026-12-24T07:54:55.000Z</updated>
+    <updated>2027-01-02T07:07:01.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="string"/>
+    <category term="UVa"/>
     <category term="CPE"/>
+    <category term="string"/>
     <category term="graph"/>
     <category term="Floyd-Warshall"/>
     <content type="html">
@@ -1201,10 +1201,10 @@ for tc in range(1, int(next(data)) + 1):
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
     <category term="graph"/>
     <category term="Floyd-Warshall"/>
@@ -1635,10 +1635,10 @@ int main()
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="vector"/>
     <category term="Floyd-Warshall"/>
     <category term="unordered set"/>
@@ -1847,10 +1847,10 @@ while True:
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="string"/>
     <category term="vector"/>
     <category term="Floyd-Warshall"/>

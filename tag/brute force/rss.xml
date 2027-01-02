@@ -12,12 +12,12 @@
       <link>https://www.pinghenotes.com/UVa-11005-Cheapest-Base/</link>
       <description>UVa 11005 Cheapest Base｜將同一個數字用不同的進位制印出來，所需要的墨水量也會不一樣，給你每個字元的成本，請你找出用幾進位印出來最便宜，範圍從二進位到三十六進位。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>CPE</category>
+      <category>UVa</category>
       <category>math</category>
+      <category>CPE</category>
       <category>brute force</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11005-Cheapest-Base/</guid>
       <pubDate>Wed, 23 Dec 2026 12:00:03 GMT</pubDate>
@@ -208,12 +208,12 @@ for k in range(1, next(data) + 1):
       <link>https://www.pinghenotes.com/UVa-1583-Digit-Generator/</link>
       <description>UVa 1583 Digit Generator｜將一個正整數加上自己的每一位數字，如果結果為N，就稱這個正整數為N的Generator，給你N，請你找出最小的Generator。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>CPE</category>
+      <category>UVa</category>
       <category>math</category>
+      <category>CPE</category>
       <category>brute force</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-1583-Digit-Generator/</guid>
       <pubDate>Wed, 23 Dec 2026 08:33:05 GMT</pubDate>

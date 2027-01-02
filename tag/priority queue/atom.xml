@@ -8,13 +8,13 @@
   <link href="https://www.pinghenotes.com/tag/priority%20queue/atom.xml" rel="self" type="application/atom+xml"/>
   <subtitle>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</subtitle>
   <title>Ping's notes • All posts by &quot;priority queue&quot; tag</title>
-  <updated>2027-01-01T15:49:54.000Z</updated>
+  <updated>2027-01-02T07:07:01.000Z</updated>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
     <category term="graph"/>
     <category term="array"/>
@@ -312,10 +312,10 @@ for _ in range(int(input())):
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
     <category term="graph"/>
     <category term="dijkstra"/>
@@ -577,10 +577,10 @@ for n in data:
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
     <category term="greedy"/>
     <category term="priority queue"/>
@@ -787,10 +787,10 @@ for n in data:
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
     <category term="simulation"/>
     <category term="priority queue"/>
@@ -973,11 +973,11 @@ for _ in range(int(next(data))):
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
-    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
+    <category term="DP"/>
     <category term="priority queue"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/7/725.pdf">UVa 725 - Division</a></h2>
@@ -1387,10 +1387,10 @@ int main()
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="BFS"/>
     <category term="dijkstra"/>
     <category term="priority queue"/>
@@ -1659,10 +1659,10 @@ for _ in range(next(data)):
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="priority queue"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/119/11995.pdf">UVa 11995 - I Can Guess the Data Structure!</a></h2>
@@ -1889,10 +1889,10 @@ for n in data:
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="priority queue"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/109/10954.pdf">UVa 10954 - Add All</a></h2>
@@ -2049,31 +2049,27 @@ for n in data:
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="priority queue"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/12/1203.pdf">UVa 1203 - Argus</a></h2>
 <h2> 題目說明</h2>
-<p>我們在Argus註冊了很多Register<br>
-你的目標是找到錢<code>K</code>個Register</p>
+<p>每筆查詢都按固定週期回傳結果。<br>
+請依序列出前 <code>K</code> 次回傳的查詢編號。若多筆查詢同時回傳，編號小的優先。</p>
 <hr>
 <p><strong>INPUT:</strong><br>
-每行輸入3個字串</p>
-<ol>
-<li><code>Register</code>或<code>#</code>，當輸入為<code>#</code>結束</li>
-<li>Register的編號</li>
-<li>Register的頻率<br>
-最後有一個整數<code>K</code>，代表要輸出幾個Register</li>
-</ol>
+每行用 <code>Register Q P</code> 註冊一筆查詢，其中 <code>Q</code> 是查詢編號，<code>P</code> 是週期（秒）。<br>
+讀到單獨一行的 <code>#</code> 就結束註冊。最後一行的整數 <code>K</code> 表示要輸出的次數。</p>
 <hr>
 <p><strong>OUTPUT:</strong><br>
-輸出<code>K</code>個Register的編號，如果頻率相同，則編號小的優先輸出</p>
+依照回傳順序，每行輸出一個查詢編號，共 <code>K</code> 行。回傳時間相同時，先輸出較小的編號。</p>
 <h2> 解題方法</h2>
-<p>用<code>priority queue</code>儲存編號及頻率(升冪排序)<br>
-每次找到一個Register，將它的現在時間加上原本頻率再度<code>push</code>回<code>priority queue</code></p>
+<p>用優先佇列記錄每筆查詢的下次回傳時間、編號和週期。第一次回傳時間就是該筆查詢的週期。</p>
+<p>每次取出最早回傳的查詢，若時間相同就取編號最小的。輸出編號後，把這次的回傳時間加上週期，再將查詢放回佇列。</p>
+<p>例如編號 8 每 2 秒回傳一次，編號 3 每 3 秒回傳一次。兩筆查詢的週期不同，但都會在第 6 秒回傳，所以先輸出 3，再輸出 8。</p>
 <h2> 參考程式碼</h2>
 <div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
 #include &lt;queue&gt;
@@ -2176,8 +2172,8 @@ for _ in range(int(input())):
     <id>https://www.pinghenotes.com/UVa-1203-Argus/</id>
     <link href="https://www.pinghenotes.com/UVa-1203-Argus/" rel="alternate"/>
     <published>2020-12-05T13:20:33.000Z</published>
-    <summary>UVa 1203 Argus｜我們在Argus註冊了很多Register，你的目標是找到錢K個Register。提供 C++、C、Java、Python 3 參考程式碼。</summary>
+    <summary>UVa 1203 Argus｜每筆查詢都按固定週期回傳結果。請依序列出前 K 次回傳的查詢編號。若多筆查詢同時回傳，編號小的優先。提供 C++、C、Java、Python 3 參考程式碼。</summary>
     <title>UVa 1203 - Argus</title>
-    <updated>2026-12-22T16:40:15.000Z</updated>
+    <updated>2027-01-02T07:07:01.000Z</updated>
   </entry>
 </feed>

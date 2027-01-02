@@ -11,10 +11,10 @@
   <updated>2027-01-01T15:49:54.000Z</updated>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
     <category term="simulation"/>
     <category term="stack"/>
@@ -252,12 +252,12 @@ public class Main
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="string"/>
+    <category term="UVa"/>
     <category term="CPE"/>
+    <category term="string"/>
     <category term="map"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/119/11917.pdf">UVa 11917 - Do Your Own Homework!</a></h2>
@@ -409,12 +409,12 @@ for k in range(1, int(next(data)) + 1):
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="string"/>
+    <category term="UVa"/>
     <category term="CPE"/>
+    <category term="string"/>
     <category term="map"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/104/10420.pdf">UVa 10420 - List of Conquests</a></h2>
@@ -533,12 +533,12 @@ for country in sorted(cnt):
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="string"/>
+    <category term="UVa"/>
     <category term="CPE"/>
+    <category term="string"/>
     <category term="map"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/125/12592.pdf">UVa 12592 - Slogan Learning of Princess</a></h2>
@@ -671,12 +671,12 @@ for _ in range(int(input())):
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="string"/>
+    <category term="UVa"/>
     <category term="CPE"/>
+    <category term="string"/>
     <category term="map"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/112/11233.pdf">UVa 11233 - Deli Deli</a></h2>
@@ -829,10 +829,10 @@ for _ in range(n):
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="vector"/>
     <category term="map"/>
     <content type="html">
@@ -1105,10 +1105,10 @@ for h in data:
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="DFS"/>
     <category term="vector"/>
     <category term="map"/>
@@ -1331,10 +1331,10 @@ while True:
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="string"/>
     <category term="vector"/>
     <category term="map"/>
@@ -1519,10 +1519,10 @@ for _ in range(int(input())):
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="map"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/112/11286.pdf">UVa 11286 – Conformity</a></h2>
@@ -1761,10 +1761,10 @@ int main()
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="map"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/102/10226.pdf">UVa 10226 - Hardwood Species</a></h2>

@@ -11,12 +11,12 @@
   <updated>2027-01-01T15:49:54.000Z</updated>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="string"/>
+    <category term="UVa"/>
     <category term="CPE"/>
+    <category term="string"/>
     <category term="greedy"/>
     <category term="two pointers"/>
     <content type="html">
@@ -195,12 +195,12 @@ public class Main
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
-    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
+    <category term="DP"/>
     <category term="array"/>
     <category term="two pointers"/>
     <content type="html">
@@ -408,12 +408,12 @@ for n in data:
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="sort"/>
+    <category term="UVa"/>
     <category term="CPE"/>
+    <category term="sort"/>
     <category term="array"/>
     <category term="enumeration"/>
     <category term="two pointers"/>
@@ -663,12 +663,12 @@ for n in data:
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="sort"/>
+    <category term="UVa"/>
     <category term="CPE"/>
+    <category term="sort"/>
     <category term="two pointers"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/104/10487.pdf">UVa 10487 - Closest Sums</a></h2>

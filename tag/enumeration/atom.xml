@@ -8,15 +8,15 @@
   <link href="https://www.pinghenotes.com/tag/enumeration/atom.xml" rel="self" type="application/atom+xml"/>
   <subtitle>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</subtitle>
   <title>Ping's notes • All posts by &quot;enumeration&quot; tag</title>
-  <updated>2026-12-24T07:54:55.000Z</updated>
+  <updated>2027-01-02T07:07:01.000Z</updated>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="CPE"/>
+    <category term="UVa"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="prime"/>
     <category term="enumeration"/>
     <content type="html">
@@ -203,13 +203,13 @@ for _ in range(int(input())):
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
-    <category term="bitwise"/>
     <category term="array"/>
+    <category term="bitwise"/>
     <category term="enumeration"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/103/10309.pdf">UVa 10309 - Turn the Lights Off</a></h2>
@@ -399,10 +399,10 @@ public class Main
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
     <category term="DFS"/>
     <category term="array"/>
@@ -698,10 +698,10 @@ for W in data:
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
     <category term="DFS"/>
     <category term="array"/>
@@ -911,12 +911,12 @@ for tc, line in enumerate(sys.stdin, 1):
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="CPE"/>
+    <category term="UVa"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="greedy"/>
     <category term="array"/>
     <category term="enumeration"/>
@@ -1296,12 +1296,12 @@ while True:
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="sort"/>
+    <category term="UVa"/>
     <category term="CPE"/>
+    <category term="sort"/>
     <category term="array"/>
     <category term="enumeration"/>
     <category term="two pointers"/>
@@ -1551,10 +1551,10 @@ for n in data:
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
     <category term="simulation"/>
     <category term="array"/>
@@ -1581,7 +1581,7 @@ for n in data:
 前面<code>M</code>輪要留下出現超過一次的，最後第<code>M</code>輪反過來，只留下剛好出現一次的，這樣<code>M = 0</code>也不用特別處理</p>
 <p>一定要先把這一輪的次數全部算完再刪，不然後面的人看到的就不是同一份清單了<br>
 如果兩個人輪流講完都沒刪掉任何一組，那再問下去也不會有人知道答案，可以直接印<code>0</code><br>
-另外 <a href="https://cpe.mcu.edu.tw/cpe/test_data/2024-12-10">這場的公開測資</a> 有幾筆的<sub>M</sub>超過題本寫的<sub>100</sub>，這邊直接照讀進來的回合數做，不用另外開陣列存每一輪的資料</p>
+另外 <a href="https://cpe.mcu.edu.tw/cpe/test_data/2024-12-10">這場的公開測資</a> 有幾筆的<code>M</code>超過題本寫的<code>100</code>，這邊直接照讀進來的回合數做，不用另外開陣列存每一輪的資料</p>
 <h2> 參考程式碼</h2>
 <div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
 #include &lt;cstring&gt;
@@ -1775,16 +1775,16 @@ for line in sys.stdin:
     <published>2026-12-23T15:18:03.000Z</published>
     <summary>UVa 1657 Game｜主持人從1到N選兩個不同的數字，把和告訴第一個人，把乘積告訴第二個人。兩個人從知道和的那位開始輪流回答，總共說了M次不知道，下一個人就知道答案了，問原本選的數字可能是哪幾組。提供 C++、C、Java、Python 3 參考程式碼。</summary>
     <title>UVa 1657 - Game</title>
-    <updated>2026-12-24T07:54:55.000Z</updated>
+    <updated>2027-01-02T07:07:01.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="CPE"/>
+    <category term="UVa"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="prime"/>
     <category term="enumeration"/>
     <content type="html">
@@ -1945,12 +1945,12 @@ for line in sys.stdin:
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="string"/>
+    <category term="UVa"/>
     <category term="CPE"/>
+    <category term="string"/>
     <category term="enumeration"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/132/13257.pdf">UVa 13257 - License Plates</a></h2>
@@ -2112,12 +2112,12 @@ public class Main
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="CPE"/>
+    <category term="UVa"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="enumeration"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/132/13242.pdf">UVa 13242 - Pool Filling</a></h2>
@@ -2338,10 +2338,10 @@ for _ in range(next(data)):
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
     <category term="CPE"/>
     <category term="simulation"/>
     <category term="enumeration"/>
@@ -2564,12 +2564,12 @@ for case in range(int(next(data))):
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="CPE"/>
+    <category term="UVa"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="enumeration"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/103/10365.pdf">UVa 10365 - Blocks</a></h2>
@@ -2711,12 +2711,12 @@ for _ in range(int(input())):
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="CPE"/>
+    <category term="UVa"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="enumeration"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/110/11001.pdf">UVa 11001 - Necklace</a></h2>
@@ -2851,12 +2851,12 @@ for line in sys.stdin:
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="CPE"/>
+    <category term="UVa"/>
     <category term="math"/>
+    <category term="CPE"/>
     <category term="enumeration"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/2/256.pdf">UVa 256 - Quirksome Squares</a></h2>

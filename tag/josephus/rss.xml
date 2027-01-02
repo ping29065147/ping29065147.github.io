@@ -12,12 +12,12 @@
       <link>https://www.pinghenotes.com/UVa-151-Power-Crisis/</link>
       <description>UVa 151 Power Crisis｜有N個地區圍成一圈，先讓第1區停電，接著從下一個還有電的地區開始數，數到第m個就讓它停電，已經停電的要跳過，問最小的m是多少才可以讓第13區最後停電。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>CPE</category>
+      <category>UVa</category>
       <category>math</category>
+      <category>CPE</category>
       <category>Josephus</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-151-Power-Crisis/</guid>
       <pubDate>Wed, 23 Dec 2026 14:41:03 GMT</pubDate>
@@ -155,12 +155,12 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-10015-Joseph-s-Cousin/</link>
       <description>UVa 10015 Joseph's Cousin｜有n個人圍成一圈，從第一個人開始數，第一次數到2的人出局，接下來從出局的下一個人重新從1開始數，第二次數到3，第三次數到5，依照質數的順序一直數下去，問最後剩下的人原本是幾號。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>CPE</category>
+      <category>UVa</category>
       <category>math</category>
+      <category>CPE</category>
       <category>prime</category>
       <category>Josephus</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10015-Joseph-s-Cousin/</guid>

@@ -114,10 +114,10 @@ int main()
       <link>https://www.pinghenotes.com/UVa-315-Network/</link>
       <description>UVa 315 Network｜給一個點皆連通的無向圖，求圖中割點（Articulation Points）的數量。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>string</category>
       <category>DFS</category>
       <category>vector</category>

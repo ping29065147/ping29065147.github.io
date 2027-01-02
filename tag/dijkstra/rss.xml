@@ -12,12 +12,12 @@
       <link>https://www.pinghenotes.com/UVa-544-Heavy-Cargo/</link>
       <description>UVa 544 Heavy Cargo｜城市之間有一些雙向道路，每條路都有載重限制，現在要從指定的城市運貨到另一個城市，問一趟最多可以載幾噸。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>string</category>
+      <category>UVa</category>
       <category>CPE</category>
+      <category>string</category>
       <category>graph</category>
       <category>array</category>
       <category>dijkstra</category>
@@ -236,10 +236,10 @@ while True:
       <link>https://www.pinghenotes.com/UVa-10603-Fill/</link>
       <description>UVa 10603 Fill｜在三個水壺之間倒水，求湊出指定水量所需的最小總倒水量。若無法剛好湊出，就改找最接近且較小的水量。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>CPE</category>
       <category>graph</category>
       <category>array</category>
@@ -536,10 +536,10 @@ for _ in range(int(input())):
       <link>https://www.pinghenotes.com/UVa-10740-Not-the-Best/</link>
       <description>UVa 10740 Not the Best｜給你一張有向圖，問從x到y第k短的走法長度是多少。可以重複經過同一個點，走法不同但是長度一樣也要分開算。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>CPE</category>
       <category>graph</category>
       <category>dijkstra</category>
@@ -800,10 +800,10 @@ for n in data:
       <link>https://www.pinghenotes.com/UVa-534-Frogger/</link>
       <description>UVa 534 Frogger｜有一隻青蛙想從第一顆石頭跳到第二顆，可以經過其他石頭，問牠的跳躍能力最少要多好才跳得到。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>CPE</category>
       <category>graph</category>
       <category>geometry</category>
@@ -984,10 +984,10 @@ while (n := next(data)):
       <link>https://www.pinghenotes.com/UVa-11792-Krochanska-is-Here/</link>
       <description>UVa 11792 Krochanska is Here｜給m條路線，其中有重複的車站稱為重點車站，求哪一個重點車站到其他所有重點車站的距離最短。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>vector</category>
       <category>queue</category>
       <category>dijkstra</category>
@@ -1538,10 +1538,10 @@ int main()
       <link>https://www.pinghenotes.com/UVa-929-Number-Maze/</link>
       <description>UVa 929 Number Maze｜給你一張N * M的map，每格都會有值，求起點到終點(左上到右下)的最小數字和。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
+      <category>UVa</category>
       <category>BFS</category>
       <category>dijkstra</category>
       <category>priority queue</category>

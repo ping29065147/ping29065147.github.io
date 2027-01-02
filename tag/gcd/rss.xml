@@ -12,12 +12,12 @@
       <link>https://www.pinghenotes.com/UVa-10090-Marbles/</link>
       <description>UVa 10090 Marbles｜有n顆彈珠跟兩種盒子，每種盒子都有自己的價錢跟容量，買來的每一個盒子都要剛好裝滿，問兩種盒子各買幾個最便宜。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>CPE</category>
+      <category>UVa</category>
       <category>math</category>
+      <category>CPE</category>
       <category>gcd</category>
       <category>recursion</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10090-Marbles/</guid>

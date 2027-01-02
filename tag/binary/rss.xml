@@ -12,12 +12,12 @@
       <link>https://www.pinghenotes.com/UVa-11121-Base-Negative-2/</link>
       <description>UVa 11121 Base -2｜給你一個十進位整數，將它轉成以-2為底的數字，一樣只能使用0跟1，就算輸入是負數也不用印負號。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>CPE</category>
+      <category>UVa</category>
       <category>math</category>
+      <category>CPE</category>
       <category>binary</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11121-Base-Negative-2/</guid>
       <pubDate>Wed, 23 Dec 2026 13:06:08 GMT</pubDate>
@@ -149,12 +149,12 @@ public class Main
       <link>https://www.pinghenotes.com/UVa-10176-Ocean-Deep-Make-it-shallow/</link>
       <description>UVa 10176 Ocean Deep! - Make it shallow!!｜給你一個很長的二進位數字，問這個數字能不能被131071整除。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
-      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>CPE</category>
+      <category>UVa</category>
       <category>math</category>
+      <category>CPE</category>
       <category>binary</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10176-Ocean-Deep-Make-it-shallow/</guid>
       <pubDate>Wed, 23 Dec 2026 12:30:02 GMT</pubDate>

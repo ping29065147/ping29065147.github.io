@@ -168,11 +168,11 @@ int main()
   </entry>
   <entry>
     <category term="C++"/>
-    <category term="UVa"/>
-    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
+    <category term="UVa"/>
+    <category term="DP"/>
     <category term="Coin Change"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/3/357.pdf">UVa 357 - Let Me Count The Ways</a></h2>

@@ -109,3 +109,17 @@ html:not([lang="zh-TW"]) .ph-jump a{overflow-wrap:anywhere}
   #neko{display:none!important}
   .segments>.item:hover .cover img{transform:none!important}
 }
+
+/* Native keyboard targets for ShokaX's existing scroll and drawer handlers. */
+#quick button,#tool .item button{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  font:inherit;color:inherit;cursor:pointer;background:transparent;border:0;
+  padding:0;width:100%;min-height:2rem
+}
+#tool .item[hidden]{display:none!important}
+#tool .item:has(button){width:2.5rem;min-height:2.5rem;opacity:.9}
+#tool .item button{min-height:2.5rem}
+#quick li a{min-height:2rem}
+#quick :is(a,button):focus-visible,#tool button:focus-visible{
+  outline:2px solid currentColor;outline-offset:-2px;border-radius:.3rem
+}
