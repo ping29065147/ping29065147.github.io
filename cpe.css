@@ -34,6 +34,7 @@
 #cpe-db .cp-bar {padding:1rem 3.5% 0}
 #cpe-db .cp-search {display:block;position:relative}
 #cpe-db .cp-search svg {position:absolute;left:.85rem;top:50%;transform:translateY(-50%)}
+#cpe-db .cp-python-slot {min-height:44px;margin-top:.45rem;font-size:.84rem;color:var(--rose);border-color:var(--rose);white-space:normal;overflow-wrap:anywhere}
 #cpe-db input[type=search] {width:100%;padding:.72rem .6rem .72rem 2.6rem;font-size:1rem;cursor:text}
 #cpe-db .cp-pills {margin:.95rem 0;gap:.42rem}
 #cpe-db .cp-pills button {border-radius:2rem;border-color:transparent;padding:.38rem .7rem;font-size:.83rem;background:var(--grey-2)}

@@ -264,9 +264,11 @@ scheduleComments()
         first_wait:failed?'unavailable':ms<500?'under_500ms':ms<1000?'500_999ms':ms<2000?'1000_1999ms':'2s_plus'
       })
     },
-    select(type,rank){
+    select(type,rank,kind){
       if(!searchTypes.has(type)||!Number.isSafeInteger(rank)||rank<1)return
+      const known=['article','practice','solution','archive','level','section','play','collection']
       aggregate('site_search_select',{
+        target_kind:known.includes(kind)?kind:'other',
         search_type:type,
         result_position:rank===1?'first':rank<=3?'2_3':rank<=5?'4_5':rank<=10?'6_10':'11_plus'
       })

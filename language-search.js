@@ -136,10 +136,14 @@
       return {level:id,heading:id+' '+unquoteTitle(named[1].trim()),language:choice?.[0]}
     }
     const level=label.match(/^(?:(?:level|stage|chapter|nivel|puzzle|關卡|关卡|第|ステージ|レベル|레벨|스테이지)\s*)?#?(\d{1,2})(?:\s+|\s*(?:[-–—−./_:,]|[章關关]\s*第?|level)\s*)(\d{1,2})(?!\d|\s*[-–—−./_:,]\s*\d|\s+\d)/i)
-    if(level)return {level:Number(level[1])+'-'+Number(level[2]),language:choice?.[0]}
+    if(level){
+      const id=Number(level[1])+'-'+Number(level[2])
+      const name=unquoteTitle(label.slice(level[0].length).replace(/^\s*[:–—-]?\s*/,''))
+      return {level:id,heading:name?id+' '+name:undefined,freeText:true,language:choice?.[0]}
+    }
     return {heading:label,language:choice?.[0]}
   }
-  const cppIntro=/^(?:c\+\+\s*(?:教學|教学|入門|入门|輸入與?輸出|输入与?输出|(?:の)?入出力|入門編|입출력|입문|tutorials?|for beginners|input and output|cin cout)|(?:tutorial de|introducción a|entrada y salida en)\s+c\+\+)$/i
+  const cppIntro=/^(?:c\+\+\s*(?:教學|教学|語法|语法|入門|入门|文法|構文|문법|syntax|sintaxis|輸入與?輸出|输入与?输出|(?:の)?入出力|入門編|입출력|입문|tutorials?|for beginners|input and output|cin cout)|(?:tutorial de|introducción a|sintaxis de|entrada y salida en)\s+c\+\+)$/i
   const twoSum=/^(?:(?:lc|leetcode|力扣)\s*)?[兩两][數数]之和$/i
   const {gameQuery,spoilerFree,gameCategory,gameIntent}=window.PH_I18N
   const resultLabels={
@@ -167,6 +171,19 @@
     const {text,exact}=archiveQuery(term)
     return !text||!!exact
   }
+  // The number can stand on its own or be paired with an edition,
+  // solution word or programming language. Never trim a pasted title.
+  function numberIntent(value){
+    const term=value.replace(/[?!]+$/,'').trimEnd()
+    const choice=guideLanguages.find(([,pattern])=>pattern.test(term))
+    const rest=(choice?term.replace(choice[1],' '):term).trim().replace(/\s+/g,' ')
+    const request=separateCode(rest.replace(intent,'').trimEnd()
+      .replace(/^第\s*(\d{1,6})\s*[題题問]/,'#$1 ').trimEnd())
+    const lang=languagePart(request)
+    const number=problemQuery(lang?lang.text:request)
+    if(!number||number.title)return null
+    return {request,edition:choice?.[0]}
+  }
   function searchTerm(raw){
     const normalized=raw.normalize('NFKC').trim()
     if(topicFor(normalized))return normalized
@@ -176,6 +193,11 @@
     const guide=guideQuery(normalized)
     if(guide?.language||guide?.heading)return normalized
     if(guide)return guide.level?'A=B '+guide.level:'A = B Steam'
+    if(!archiveRequest(normalized)){
+      const number=numberIntent(normalized)
+      if(number?.edition)return normalized
+      if(number&&/[?!]$/.test(normalized))return searchTerm(number.request)
+    }
     const request=separateCode(normalized.replace(intent,'').trimEnd()
       .replace(/^第\s*(\d{3,5})\s*[題题問]/,'#$1 ').trimEnd())
     if(twoSum.test(request))return 'LeetCode 1'
@@ -248,7 +270,7 @@
     return {...fragment,url:fragment.url+'#'+encodeURIComponent(anchor.id),
       meta:{...fragment.meta,title},excerpt:chapter?fragment.meta.title:fragment.excerpt,sub_results:[]}
   }
-  async function findLevel(index,level,language,heading){
+  async function findLevel(index,level,language,heading,checkBoth=false,freeText=false){
     // Consult actual translated headings. Never guess a slug or manufacture a
     // link for a missing level. The original English URL is kept by Pagefind.
     const lang=language||current.key
@@ -260,9 +282,19 @@
     const anchor=fragment.anchors.find(a=>a.element==='h3'&&(level?a.id.startsWith(level+'-'):
       a.text.replace(/^#?\s*\d+-\d+\s+/,'').toLowerCase()===heading.toLowerCase()))
     if(!anchor)return []
-    if(level&&heading&&anchor.text.replace(/^#\s*/,'').toLowerCase()!==heading.toLowerCase())return []
     const ids=await editionMap()
-    return [{lang,id:ids?.[hit.id]?.[0]??hit.id,result:{...hit,data:async()=>anchored(fragment,anchor)}}]
+    const row=target=>({lang,id:ids?.[hit.id]?.[0]??hit.id,result:{...hit,data:async()=>anchored(fragment,target)}})
+    if(level&&heading&&anchor.text.replace(/^#\s*/,'').toLowerCase()!==heading.toLowerCase()){
+      if(!checkBoth)return []
+      const title=heading.slice(level.length).trim().toLowerCase()
+      const named=fragment.anchors.find(a=>a.element==='h3'&&a.text.replace(/^#?\s*\d+-\d+\s+/,'').toLowerCase()===title)
+      if(!named)return freeText?[row(anchor)]:[]
+      if(named.id!==anchor.id){
+        const [byNumber,byTitle]=conflictLabels[current.key]
+        return [{...row(anchor),matchLabel:byNumber},{...row(named),matchLabel:byTitle}]
+      }
+    }
+    return [row(anchor)]
   }
   function editionMap(){
     // Only the compact fragment ID map is fetched up front. Result snippets
@@ -384,6 +416,13 @@
     return rows
   }
   async function rankedResults(index,term,language){
+    if(!archiveRequest(term)){
+      const number=numberIntent(term)
+      if(number?.edition){
+        language=language||number.edition
+        term=searchTerm(number.request)
+      }
+    }
     const topic=topicFor(term)
     if(!topic){
       const guide=guideQuery(term)
@@ -392,7 +431,7 @@
         // would match arbitrary numbers in unrelated programming articles.
         if(/^#?\d+\s*[-–—−./_:,\s]\s*\d+\s*[-–—−./_:,\s]\s*\d/.test(guide.heading))return []
         const chosen=language||guide.language
-        const hit=await findLevel(index,guide.level,chosen,guide.heading)
+        const hit=await findLevel(index,guide.level,chosen,guide.heading,true,guide.freeText)
         if(hit.length||guide.level)return hit
         // A clear game query with an unknown name should still lead to
         // the localized walkthrough, not unrelated snippets of source code.
@@ -570,7 +609,8 @@
     }
     if(language){
       const [groups,metadata]=await Promise.all([query(language),problem?editionMap():null])
-      return collect(groups,language,null,metadata)
+      const mapped=metadata&&groups.every(group=>group.results.every(hit=>metadata[hit.id]?.[1]===language))
+      return collect(groups,language,mapped?metadata:null,metadata)
     }
     const pending=editionMap()
     const [groups,ids]=await Promise.all([query(),pending])
@@ -650,6 +690,16 @@
       card.append(heading)
     }
     return card
+  }
+  function resultKind(link){
+    if(link.classList.contains('ps-practice'))return 'practice'
+    if(link.dataset.play)return 'play'
+    if(/^#solution-/.test(link.hash))return 'solution'
+    const path=window.PH_I18N.original(link.pathname)
+    if(path==='/cpp-tutorial/CPE-Collections/')return 'archive'
+    if(path===window.PH_I18N.zhGuide&&link.hash)return 'level'
+    if(path.startsWith('/categories/')||path.startsWith('/tags/'))return 'collection'
+    return link.hash?'section':'article'
   }
   function install(){
     const dialog=make('dialog',null,'ph-search')
@@ -815,7 +865,7 @@
       }
       if(!e.defaultPrevented&&window.PH_SEARCH_METRICS){
         const rank=Array.prototype.indexOf.call(list.children,link.closest('li'))+1
-        if(rank)window.PH_SEARCH_METRICS.select(resultType,rank)
+        if(rank)window.PH_SEARCH_METRICS.select(resultType,rank,resultKind(link))
       }
       dialog.close()
     })

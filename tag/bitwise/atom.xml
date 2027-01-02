@@ -16,8 +16,8 @@
     <category term="Python 3"/>
     <category term="UVa"/>
     <category term="CPE"/>
-    <category term="array"/>
     <category term="bitwise"/>
+    <category term="array"/>
     <category term="enumeration"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/103/10309.pdf">UVa 10309 - Turn the Lights Off</a></h2>
@@ -473,8 +473,8 @@ for n in data:
     <category term="UVa"/>
     <category term="CPE"/>
     <category term="DP"/>
-    <category term="array"/>
     <category term="bitwise"/>
+    <category term="array"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/114/11472.pdf">UVa 11472 - Beautiful Numbers</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/11472.pdf">CPE 2016/05/24 第七題</a></p>
@@ -679,9 +679,9 @@ for _ in range(int(input())):
     <category term="UVa"/>
     <category term="CPE"/>
     <category term="DP"/>
-    <category term="array"/>
     <category term="knapsack"/>
     <category term="bitwise"/>
+    <category term="array"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/100/10032.pdf">UVa 10032 - Tug of War</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/10032.pdf">CPE 2016/03/22 第七題</a></p>
@@ -2675,8 +2675,8 @@ for i in range(next(data)):
     <category term="Java"/>
     <category term="Python 3"/>
     <category term="UVa"/>
-    <category term="vector"/>
     <category term="bitwise"/>
+    <category term="vector"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/116/11659.pdf">UVa 11659 - Informants</a></h2>
 <h2> 題目說明</h2>

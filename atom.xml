@@ -172,8 +172,8 @@ for line in sys.stdin:
     <category term="UVa" scheme="https://www.pinghenotes.com/tags/UVa/"/>
     <category term="CPE" scheme="https://www.pinghenotes.com/tags/CPE/"/>
     <category term="DP" scheme="https://www.pinghenotes.com/tags/DP/"/>
-    <category term="array" scheme="https://www.pinghenotes.com/tags/array/"/>
     <category term="knapsack" scheme="https://www.pinghenotes.com/tags/knapsack/"/>
+    <category term="array" scheme="https://www.pinghenotes.com/tags/array/"/>
     <content type="html"><![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/1/166.pdf">UVa 166 - Making Change</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/166.pdf">CPE 2012/09/25 第七題</a></p>
 <h2> 題目說明</h2>
@@ -1589,8 +1589,8 @@ for line in sys.stdin:
     <category term="UVa" scheme="https://www.pinghenotes.com/tags/UVa/"/>
     <category term="CPE" scheme="https://www.pinghenotes.com/tags/CPE/"/>
     <category term="DP" scheme="https://www.pinghenotes.com/tags/DP/"/>
-    <category term="array" scheme="https://www.pinghenotes.com/tags/array/"/>
     <category term="knapsack" scheme="https://www.pinghenotes.com/tags/knapsack/"/>
+    <category term="array" scheme="https://www.pinghenotes.com/tags/array/"/>
     <content type="html"><![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/1/147.pdf">UVa 147 - Dollars</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/147.pdf">CPE 2011/05/25 第七題</a></p>
 <h2> 題目說明</h2>
@@ -2919,8 +2919,8 @@ for a in data:
     <category term="Python 3" scheme="https://www.pinghenotes.com/tags/Python-3/"/>
     <category term="UVa" scheme="https://www.pinghenotes.com/tags/UVa/"/>
     <category term="CPE" scheme="https://www.pinghenotes.com/tags/CPE/"/>
-    <category term="array" scheme="https://www.pinghenotes.com/tags/array/"/>
     <category term="bitwise" scheme="https://www.pinghenotes.com/tags/bitwise/"/>
+    <category term="array" scheme="https://www.pinghenotes.com/tags/array/"/>
     <category term="enumeration" scheme="https://www.pinghenotes.com/tags/enumeration/"/>
     <content type="html"><![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/103/10309.pdf">UVa 10309 - Turn the Lights Off</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/10309.pdf">CPE 2013/10/01 第七題</a></p>

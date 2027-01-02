@@ -167,8 +167,8 @@ for line in sys.stdin:
       <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
       <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
       <category domain="https://www.pinghenotes.com/tags/DP/">DP</category>
-      <category domain="https://www.pinghenotes.com/tags/array/">array</category>
       <category domain="https://www.pinghenotes.com/tags/knapsack/">knapsack</category>
+      <category domain="https://www.pinghenotes.com/tags/array/">array</category>
       <pubDate>Thu, 24 Dec 2026 02:21:09 GMT</pubDate>
       <content:encoded><![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/1/166.pdf">UVa 166 - Making Change</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/166.pdf">CPE 2012/09/25 第七題</a></p>
@@ -1552,8 +1552,8 @@ for line in sys.stdin:
       <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
       <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
       <category domain="https://www.pinghenotes.com/tags/DP/">DP</category>
-      <category domain="https://www.pinghenotes.com/tags/array/">array</category>
       <category domain="https://www.pinghenotes.com/tags/knapsack/">knapsack</category>
+      <category domain="https://www.pinghenotes.com/tags/array/">array</category>
       <pubDate>Thu, 24 Dec 2026 02:21:01 GMT</pubDate>
       <content:encoded><![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/1/147.pdf">UVa 147 - Dollars</a></h2>
 <p><a href="https://cpe.mcu.edu.tw/cpe/problemPdf/147.pdf">CPE 2011/05/25 第七題</a></p>
@@ -2862,8 +2862,8 @@ for a in data:
       <category domain="https://www.pinghenotes.com/tags/Python-3/">Python 3</category>
       <category domain="https://www.pinghenotes.com/tags/UVa/">UVa</category>
       <category domain="https://www.pinghenotes.com/tags/CPE/">CPE</category>
-      <category domain="https://www.pinghenotes.com/tags/array/">array</category>
       <category domain="https://www.pinghenotes.com/tags/bitwise/">bitwise</category>
+      <category domain="https://www.pinghenotes.com/tags/array/">array</category>
       <category domain="https://www.pinghenotes.com/tags/enumeration/">enumeration</category>
       <pubDate>Thu, 24 Dec 2026 01:38:06 GMT</pubDate>
       <content:encoded><![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/103/10309.pdf">UVa 10309 - Turn the Lights Off</a></h2>

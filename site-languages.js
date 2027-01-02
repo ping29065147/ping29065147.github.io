@@ -18,6 +18,10 @@
   const spoilerFree=new RegExp('^'+spoilerWords.source+'|'+spoilerWords.source+'$','i')
   const categoryWords=/(?:劇本殺|剧本杀|谋杀之谜|謀殺之謎|\blarp\b|murder mystery games?|マーダーミステリー|머더\s*미스터리|(?:juegos de )?rol en vivo)/i
   const gameCategory=new RegExp('^'+categoryWords.source+'|'+categoryWords.source+'$','i')
+  // Strip a separator only at an explicit spoiler qualifier, after trying
+  // the literal title. A dash or vertical bar can be part of a game's name.
+  const safePrefix=new RegExp('^'+spoilerWords.source+'\\s*[|–—-]\\s*','i')
+  const safeSuffix=new RegExp('\\s*[|–—-]\\s*'+spoilerWords.source+'$','i')
   const reviewWords=/(?:遊玩心得|游玩心得|心得|評價|评价|評分|评分|推薦|推荐|\b(?:reviews?|ratings?|recommendations?)\b|感想|評価|レビュー|おすすめ|후기|평가|추천|reseñas?|valoraci[oó]n(?:es)?|recomendaci[oó]n(?:es)?)/
   const qualifier='(?:'+[categoryWords,spoilerWords,reviewWords].map(r=>r.source).join('|')+')'
   const wrapped='\\(\\s*'+qualifier+'(?:\\s*'+qualifier+')?\\s*\\)'
@@ -40,6 +44,7 @@
         variants.add(unquote(value))
         variants.add(value.replace(front,'').trim())
         variants.add(value.replace(back,'').trim())
+        variants.add(value.replace(safePrefix,'').replace(safeSuffix,'').trim())
       }
       if(variants.size===size)break
     }
@@ -65,7 +70,9 @@
   const datePattern=/\b(\d{4})(?:\s*[年./–—-]\s*|\s+)(\d{1,2})(?:\s*[月./–—-]\s*|\s+)(\d{1,2})(?!\d)(?:\s*日)?/
   // An eight-digit exam date has no overlap with a UVa number. Keep the
   // components separate from title digits, decimals and longer identifiers.
-  const compactDate=/(?<![\dA-Za-z.#])(20\d\d)(0[1-9]|1[0-2])(0[1-9]|[12]\d|3[01])(?![\dA-Za-z]|\.\d)/
+  // Accept a directly attached Q1 or P1, but not a ninth digit or an
+  // arbitrary alphanumeric suffix. Keep the same 1–7 range as position.
+  const compactDate=/(?<![\dA-Za-z.#])(20\d\d)(0[1-9]|1[0-2])(0[1-9]|[12]\d|3[01])(?=(?![\dA-Za-z]|\.\d)|[qp][1-7]\b)/i
   const monthPattern=/\b(20\d{2})\s*[年./–—-]\s*(\d{1,2})(?!\d)(?:\s*月)?/
   const position=/第\s*([1-7一二三四五六七])\s*[題题問]|\b(?:Q(?:uestion)?|P(?:roblem(?:a)?|regunta)?)\s*([1-7])\b|\b([1-7])\s*번(?:\s*문제)?/i
   const intent=/(?:題解|题解|解題|解题|解答|解法|解説|풀이|\bsolutions?|\bsoluci[oó]n|\bsoluciones)$/i
@@ -77,29 +84,40 @@
   // Keep the accepted language/version combinations identical for direct
   // problem links, CPE shortcuts and the archive's own search box.
   // A Python 3 minor/patch version selects the existing Python solution.
+  // Recognize Java LTS labels without claiming Java 1–7 exam positions.
   // Keep tokens bounded so names such as "Pythonic" are still ordinary text.
-  const language=/(?:c\+\+(?:11|14|17|20|23)?|cpp|c(?:語言|语言|言語)?|java|(?:python|py)(?:\s*3(?:\.\d{1,2}){0,2})?|파이썬)/
+  const language=/(?:c\+\+(?:\s*(?:11|14|17|20|23))?|cpp|c(?:語言|语言|言語)?|java(?:\s*(?:8|11|17|21|25))?|(?:python|py)(?:\s*3(?:\.\d{1,2}){0,2})?|파이썬)/
   const boundary=/(?=$|[\s)?!]|[解題题程范範풀이版の])/
   const joined=new RegExp(/(^|\s)((?:(?:uva|leetcode|lc|力扣)\s*[-–—]?\s*)?#?\d{1,6})/.source+'(?='+language.source+boundary.source+')','i')
   const tokenPattern=new RegExp(/(?:^|[\s./:–—-]|\(\s*)/.source+'('+language.source+')'+boundary.source,'i')
   const separateCode=value=>value.replace(joined,'$1$2 ')
-  function languagePart(term,expectPosition=false){
+  function languagePart(term,archive=false){
     const lang=term.match(tokenPattern)
     if(!lang)return null
     const key=lang[1].toLowerCase()
     let end=lang.index+lang[0].length
     const tail=term.slice(end)
-    // In "date Python 3" the 3 is an exam position. Python3, (Python 3)
-    // and "date Q1 Python 3" are explicit language/version expressions.
     if(lang[0].startsWith('(')&&/^\s*\)/.test(tail))end+=tail.indexOf(')')+1
-    else if(expectPosition&&/^py(?:thon)?\s+3$/.test(key)&&!tail.trim()&&!term.slice(0,lang.index).trim())end--
     if(/^[?!]+$/.test(term.slice(end)))end=term.length
-    const text=(term.slice(0,lang.index)+' '+term.slice(end)).trim()
-    const panel=key.startsWith('py')||key==='파이썬'?'python':key.startsWith('c++')||key==='cpp'?'cpp':key==='java'?'java':'c'
+    // Keep "Java 21" and "LC C++ 14" as problem shortcuts when there is
+    // no other context. A date or an explicit ID makes the version clear.
+    const standalone=!archive&&/^(?:(?:uva|leetcode|lc|力扣)\s+)?(?:java|c\+\+)\s+\d+$/i.test(term)
+    const text=standalone?term.replace(/(?:java|c\+\+)\s+/i,''):(term.slice(0,lang.index)+' '+term.slice(end)).trim()
+    const panel=key.startsWith('py')||key==='파이썬'?'python':key.startsWith('c++')||key==='cpp'?'cpp':key.startsWith('java')?'java':'c'
     return {text,panel}
   }
   function parse(value,repeatLabels=[],isLiteral=()=>false){
     const raw=value.normalize('NFKC').trim()
+    // Strip a question ending only if the rest is structured input or has
+    // an explicit solution suffix. Keep punctuation in titles and keywords.
+    const plain=raw.replace(/[?!]+$/,'').trimEnd()
+    if(plain&&plain!==raw){
+      const parsed=read(plain,repeatLabels,isLiteral)
+      if(intent.test(plain)||!parsed.text||parsed.exact&&!parsed.qualifier||/^\d{3,5}$/.test(parsed.text))return parsed
+    }
+    return read(raw,repeatLabels,isLiteral)
+  }
+  function read(raw,repeatLabels,isLiteral){
     const input=separateCode(raw.replace(name,' ').trim().replace(intro,'').trim().replace(intent,'').trimEnd()
       .replace(compactDate,'$1/$2/$3'))
     let text=input,date='',number=0,panel=''
@@ -126,8 +144,13 @@
       number=Number(cn||other||ko)||'一二三四五六七'.indexOf(cn)+1
       return ' '
     }).trim()
-    const code=languagePart(text,date.length===10&&!number)
-    if(code&&(date||number||code.text||name.test(raw))){
+    // Match the Python 3 badge even with a date. Offer a Q3 shortcut for
+    // the previously ambiguous form. "Python Q3" and "3 Python" stay exact.
+    const python3Choice=date.length===10&&!number&&/^py(?:thon)?\s+3$/i.test(text)
+    const code=languagePart(text,true)
+    // A version label on its own is also useful when the date is selected
+    // from the archive dropdown instead of being typed into the search box.
+    if(code&&(date||number||code.text||name.test(raw)||/\d/.test(text))){
       panel=code.panel
       text=code.text
     }
@@ -153,7 +176,7 @@
       }
     }
     const exact=id?id.replace(/^0+(?=\d)/,''):numeric&&(date||number||name.test(raw))?String(Number(text)):''
-    return {input,date,number,panel,text,exact}
+    return {input,date,number,panel,text,exact,python3Choice}
   }
   // Both entry points must match every constraint against ONE record.
   // The widget applies its own dropdown filters and sorting afterwards.

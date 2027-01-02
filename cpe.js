@@ -1477,6 +1477,7 @@
     ['移除題號','Remove problem ID','移除题号','問題 ID を外す','문제 번호 지우기','Quitar el número del problema'],
     ['此題未符合其餘搜尋條件。','This problem does not match the other search terms.','此题未满足其他搜索条件。','この問題は他の検索条件に一致しません。','이 문제가 다른 검색 조건과 일치하지 않습니다.','Este problema no coincide con los demás criterios de búsqueda.'],
     ['只看這一題','Show this problem only','只看这道题','この問題だけを表示','이 문제만 보기','Ver solo este problema'],
+    ['只看第 3 題','Show question 3 only','只看第 3 题','第3問だけを表示','3번 문제만 보기','Ver solo la pregunta 3'],
     ['已選 ','Selected ','已选 ','選択中　','선택한 조건　','Filtros activos · ']
   ]
   const column=['zh','en','zh-cn','ja','ko','es'].indexOf(key)
@@ -1537,6 +1538,7 @@
       <label class="cp-search"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
         <input type="search" aria-label="${searchLabel}" aria-describedby="cp-search-help" placeholder="${ui('題號、題名、日期或解法')}" autocomplete="off"></label>
       <div class="cp-sub" id="cp-search-help">${ui('輸入 #100 可只看 UVa 100。')}</div>
+      <button type="button" class="cp-python-slot" aria-controls="cp-results" hidden>${ui('只看第 3 題')}</button>
       <div class="cp-quick">
         <button type="button" class="cp-toggle" aria-expanded="false" aria-controls="cp-advanced">${ui('進階篩選')}</button>
         <button type="button" class="cp-jump" aria-controls="cp-results">${ui('跳到結果')} ↓</button>
@@ -1734,9 +1736,18 @@
     }
     const count=Math.ceil(matches.length/limit)
     const parsed=[date,number&&position(number),exact&&'UVa '+exact,exact?qualifier:(date||number)&&text,
-      window.PH_ARCHIVE_QUERY.format[panel]].filter(Boolean).join(' · ')
+      request.python3Choice?'Python 3':window.PH_ARCHIVE_QUERY.format[panel]].filter(Boolean).join(' · ')
     $('#cp-search-help').textContent=parsed?ui('已選 ')+parsed:
       ui('輸入 #100 可只看 UVa 100。')+' '+ui('搜尋範例')+' '+dates[0]+' Q1 Python'
+    // Keep the former shorthand accessible without silently dropping other
+    // questions. Never offer a position excluded by this exam or the filters.
+    const third=$('.cp-python-slot')
+    third.hidden=!(request.python3Choice&&matches.length>1&&matches.some(r=>r.number===3))
+    third.onclick=third.hidden?null:()=>{
+      query.value=date+' Q3 Python'
+      refresh()
+      focusResults()
+    }
     const active=[session.value||year,selected.map(position).join(', '),categoryName(kind.value),
       single&&ui('不重複')].filter(Boolean)
     summary.hidden=!active.length
