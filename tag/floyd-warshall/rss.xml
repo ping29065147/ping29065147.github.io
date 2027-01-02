@@ -5,19 +5,19 @@
     <link>https://www.pinghenotes.com/tags/Floyd-Warshall/</link>
     <description>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</description>
     <language>zh-TW</language>
-    <lastBuildDate>Sat, 02 Jan 2027 07:07:01 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:30:55 GMT</lastBuildDate>
     <atom:link href="https://www.pinghenotes.com/tag/floyd-warshall/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>UVa 10296 - Jogging Trails</title>
       <link>https://www.pinghenotes.com/UVa-10296-Jogging-Trails/</link>
       <description>UVa 10296 Jogging Trails｜公園裡有很多條慢跑的路線連接各個供水站，從任一個供水站出發，每條路至少要跑過一次，最後還要回到原本出發的地方，問最短要跑多遠。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
+      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
-      <category>DP</category>
       <category>graph</category>
       <category>bitwise</category>
       <category>Floyd-Warshall</category>
@@ -271,10 +271,10 @@ for n in data:
       <link>https://www.pinghenotes.com/UVa-10099-The-Tourist-Guide/</link>
       <description>UVa 10099 The Tourist Guide｜導遊要帶一群遊客從一個城市到另一個城市，每條路的巴士都有可以搭乘的人數上限，中途可以換車，導遊每趟都要跟著遊客一起走，問最少要分幾趟才能把全部遊客帶過去。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>graph</category>
       <category>array</category>
@@ -443,12 +443,12 @@ for n in data:
       <link>https://www.pinghenotes.com/UVa-11284-Shopping-Trip/</link>
       <description>UVa 11284 Shopping Trip｜Daniel 想買幾片DVD，每一片都有一家店賣得比網路上便宜，不過開車去也要花油錢。從家裡出發，想買的可以到店裡買，其他的就直接網購，最後還要開回家，問最多可以省多少錢。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
+      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
-      <category>DP</category>
       <category>graph</category>
       <category>bitwise</category>
       <category>Floyd-Warshall</category>
@@ -718,10 +718,10 @@ for _ in range(int(next(data))):
       <link>https://www.pinghenotes.com/UVa-13211-Geonosis/</link>
       <description>UVa 13211 Geonosis｜有n座通訊塔，要照指定的順序一座一座拆掉。每次拆之前要先算出目前所有塔兩兩之間的最短距離，加起來就是拆這座塔需要的能量，問全部拆完總共需要多少能量。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>graph</category>
       <category>array</category>
@@ -898,12 +898,12 @@ for _ in range(next(data)):
       <link>https://www.pinghenotes.com/UVa-10436-Cheapest-way/</link>
       <description>UVa 10436 Cheapest way｜公車每經過一個站都要付錢，每公里還要花2元的油錢。給你起點、終點跟乘客人數，問走哪條路成本最低，再加上一成利潤以後每個人要付多少錢。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>CPE</category>
       <category>string</category>
+      <category>CPE</category>
       <category>graph</category>
       <category>Floyd-Warshall</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10436-Cheapest-way/</guid>
@@ -1197,10 +1197,10 @@ for tc in range(1, int(next(data)) + 1):
       <link>https://www.pinghenotes.com/UVa-1056-Degrees-of-Separation/</link>
       <description>UVa 1056 Degrees of Separation｜給你P個人跟R組互相認識的關係，直接認識的兩個人距離為1，透過一個人認識距離就是2，問任兩個人之間最短的距離，最遠會是多少？提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>graph</category>
       <category>Floyd-Warshall</category>
@@ -1458,6 +1458,7 @@ for size in data:
 <p>最後找出所有從起點<code>s</code>走到任意點<code>i</code>，再從任意點<code>i</code>走到終點<code>d</code>的<code>max</code></p>
 <h2> 參考程式碼</h2>
 <pre><code>#include &lt;iostream&gt;
+#include &lt;algorithm&gt;
 #include &lt;vector&gt;
 
 using namespace std;
@@ -1628,10 +1629,11 @@ int main()
       <link>https://www.pinghenotes.com/UVa-821-Page-Hopping/</link>
       <description>UVa 821 Page Hopping｜用 Floyd–Warshall 或 BFS 求網頁間的最短距離，按照有序對分開計算兩個方向，算出平均需要點幾次連結。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
+      <category>CPE</category>
       <category>vector</category>
       <category>Floyd-Warshall</category>
       <category>unordered set</category>
@@ -1639,6 +1641,7 @@ int main()
       <pubDate>Fri, 02 Apr 2021 07:12:47 GMT</pubDate>
       <content:encoded>
         <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/8/821.pdf">UVa 821 - Page Hopping</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2012%2F12%2F18&amp;cp_pos=4#cpe-db"><span>CPE 2012/12/18 第四題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>從一個網頁到另一個網頁，最少要點幾次連結？題目保證從任一頁都能到達其他頁，要求所有相異起終點的平均最短距離。</p>
 <hr>
@@ -1657,6 +1660,7 @@ int main()
 <p>最後只計算實際出現且起終點不同的網頁對，將最短距離總和除以 <code>n * (n - 1)</code>。</p>
 <h2> 參考程式碼</h2>
 <div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
+#include &lt;algorithm&gt;
 #include &lt;vector&gt;
 #include &lt;unordered_set&gt;
 #include &lt;iomanip&gt;
@@ -1839,17 +1843,19 @@ while True:
       <link>https://www.pinghenotes.com/UVa-12319-Edgetown-s-Traffic-Jams/</link>
       <description>UVa 12319 Edgetown's Traffic Jams｜把部分雙向道路改成單行道後，從每個路口出發，還能到達其他所有路口嗎？每趟路的最短距離都不能超過原本的 A 倍再加上 B。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>string</category>
+      <category>CPE</category>
       <category>vector</category>
       <category>Floyd-Warshall</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-12319-Edgetown-s-Traffic-Jams/</guid>
       <pubDate>Sun, 24 Jan 2021 13:23:27 GMT</pubDate>
       <content:encoded>
         <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/123/12319.pdf">UVa 12319 - Edgetown's Traffic Jams</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2020%2F12%2F22&amp;cp_pos=6#cpe-db"><span>CPE 2020/12/22 第六題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>把部分雙向道路改成單行道後，從每個路口出發，還能到達其他所有路口嗎？每趟路的最短距離都不能超過原本的 <code>A</code> 倍再加上 <code>B</code>。</p>
 <hr>
@@ -1869,6 +1875,7 @@ while True:
 <p>例如，原本只要走一段路，<code>A = 1</code>、<code>B = 2</code> 時，改道後走三段路剛好符合條件。只要有一個方向需要走四段路或根本到不了，整個方案就得輸出 <code>No</code>。</p>
 <h2> 參考程式碼</h2>
 <div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
+#include &lt;algorithm&gt;
 #include &lt;string&gt;
 #include &lt;sstream&gt;
 #include &lt;vector&gt;

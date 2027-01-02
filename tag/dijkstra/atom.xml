@@ -11,12 +11,12 @@
   <updated>2027-01-01T15:49:54.000Z</updated>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="CPE"/>
     <category term="string"/>
+    <category term="CPE"/>
     <category term="graph"/>
     <category term="array"/>
     <category term="dijkstra"/>
@@ -236,10 +236,10 @@ while True:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="graph"/>
     <category term="array"/>
@@ -537,10 +537,10 @@ for _ in range(int(input())):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="graph"/>
     <category term="dijkstra"/>
@@ -802,10 +802,10 @@ for n in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="graph"/>
     <category term="geometry"/>
@@ -987,15 +987,17 @@ while (n := next(data)):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
+    <category term="CPE"/>
     <category term="vector"/>
     <category term="queue"/>
     <category term="dijkstra"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/117/11792.pdf">UVa 11792 - Krochanska is Here</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2021%2F12%2F21&amp;cp_pos=6#cpe-db"><span>CPE 2021/12/21 第六題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>給<code>m</code>條路線，其中有重複的車站稱為<code>重點車站</code>，求哪一個<code>重點車站</code>到其他所有<code>重點車站</code>的距離最短<br>
 (題目中文翻譯可參考: <a href="https://m80126colin.github.io/blog/articles/%E7%BF%BB%E8%AD%AF/uva/uva11792/">天然呆 翻譯 UVa 11792 Krochanska is Here!</a>)</p>
@@ -1544,15 +1546,17 @@ int main()
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
+    <category term="CPE"/>
     <category term="BFS"/>
     <category term="dijkstra"/>
     <category term="priority queue"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/9/929.pdf">UVa 929 - Number Maze</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2014%2F03%2F25&amp;cp_pos=6#cpe-db"><span>CPE 2014/03/25 第六題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>給你一張<code>N * M</code>的map，每格都會有值<br>
 求起點到終點(左上到右下)的最小數字和</p>

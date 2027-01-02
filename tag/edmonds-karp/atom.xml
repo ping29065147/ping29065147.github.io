@@ -8,13 +8,13 @@
   <link href="https://www.pinghenotes.com/tag/edmonds-karp/atom.xml" rel="self" type="application/atom+xml"/>
   <subtitle>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</subtitle>
   <title>Ping's notes • All posts by &quot;edmonds-karp&quot; tag</title>
-  <updated>2027-01-02T07:07:01.000Z</updated>
+  <updated>2027-01-02T07:30:55.000Z</updated>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="graph"/>
     <category term="Maximum flow"/>
@@ -982,6 +982,7 @@ int main()
 <p>一樣利用<code>Edmonds-Karp</code>演算法解<code>maxflow</code>即可</p>
 <h2> 參考程式碼</h2>
 <pre><code>#include &lt;iostream&gt;
+#include &lt;algorithm&gt;
 #include &lt;memory.h&gt;
 #include &lt;climits&gt;
 #include &lt;queue&gt;
@@ -1121,7 +1122,7 @@ int main()
     <published>2021-05-10T10:19:10.000Z</published>
     <summary>UVa 12125 March of the Penguins｜每塊浮冰能承受的起跳次數有限，每次最多跳 D 公尺。用最大流找出所有企鵝都能抵達的集合地點。提供 C++ 參考程式碼。</summary>
     <title>UVa 12125 - March of the Penguins</title>
-    <updated>2026-12-30T11:15:00.000Z</updated>
+    <updated>2027-01-02T07:30:55.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>
@@ -1311,6 +1312,7 @@ int main()
 </div>
 <h2> 參考程式碼</h2>
 <pre><code>#include &lt;iostream&gt;
+#include &lt;algorithm&gt;
 #include &lt;memory.h&gt;
 #include &lt;climits&gt;
 #include &lt;queue&gt;
@@ -1435,7 +1437,7 @@ int main()
     <published>2021-05-06T14:06:06.000Z</published>
     <summary>UVa 11380 Down Went The Titanic｜給一個X * Y的圖，求*(人)能走到#(終點)的最大數量。提供 C++ 參考程式碼。</summary>
     <title>UVa 11380 - Down Went The Titanic</title>
-    <updated>2027-01-02T07:07:01.000Z</updated>
+    <updated>2027-01-02T07:30:55.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>
@@ -1690,6 +1692,7 @@ int main()
 }</code></pre>
 <h2> 參考程式碼 (bfs)</h2>
 <pre><code>#include &lt;iostream&gt;
+#include &lt;algorithm&gt;
 #include &lt;queue&gt;
 #include &lt;memory.h&gt;
 #include &lt;climits&gt;
@@ -1791,7 +1794,7 @@ int main()
     <published>2021-04-30T11:33:50.000Z</published>
     <summary>UVa 12873 The Programmers｜有P隊隊伍，S個組別，每個組別最多能有C個隊伍，求參加隊伍的最大數量。提供 C++ 參考程式碼。</summary>
     <title>UVa 12873 - The Programmers</title>
-    <updated>2025-02-26T14:15:15.000Z</updated>
+    <updated>2027-01-02T07:30:55.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>
@@ -1836,6 +1839,7 @@ int main()
 最後，檢查從組別連到名字的邊。流量為 1 的邊所指向的名字就是答案，將這些名字按字母順序輸出。</p>
 <h2> 參考程式碼 (dfs)</h2>
 <pre><code>#include &lt;iostream&gt;
+#include &lt;cctype&gt;
 #include &lt;memory.h&gt;
 #include &lt;vector&gt;
 #include &lt;algorithm&gt;
@@ -2104,6 +2108,6 @@ int main()
     <published>2021-04-29T15:53:31.000Z</published>
     <summary>UVa 11418 Clever Naming Patterns｜有 N 組候選名字，每組各選一個，讓英文字母表的前 N 個字母恰好各當一次首字母。提供 C++ 參考程式碼。</summary>
     <title>UVa 11418 - Clever Naming Patterns</title>
-    <updated>2027-01-01T16:12:35.000Z</updated>
+    <updated>2027-01-02T07:30:55.000Z</updated>
   </entry>
 </feed>

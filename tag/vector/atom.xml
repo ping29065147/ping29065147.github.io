@@ -8,15 +8,15 @@
   <link href="https://www.pinghenotes.com/tag/vector/atom.xml" rel="self" type="application/atom+xml"/>
   <subtitle>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</subtitle>
   <title>Ping's notes • All posts by &quot;vector&quot; tag</title>
-  <updated>2027-01-01T15:49:54.000Z</updated>
+  <updated>2027-01-02T07:30:55.000Z</updated>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="CPE"/>
     <category term="sort"/>
+    <category term="CPE"/>
     <category term="greedy"/>
     <category term="vector"/>
     <content type="html">
@@ -276,15 +276,17 @@ for case in range(next(data)):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
+    <category term="CPE"/>
     <category term="vector"/>
     <category term="queue"/>
     <category term="dijkstra"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/117/11792.pdf">UVa 11792 - Krochanska is Here</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2021%2F12%2F21&amp;cp_pos=6#cpe-db"><span>CPE 2021/12/21 第六題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>給<code>m</code>條路線，其中有重複的車站稱為<code>重點車站</code>，求哪一個<code>重點車站</code>到其他所有<code>重點車站</code>的距離最短<br>
 (題目中文翻譯可參考: <a href="https://m80126colin.github.io/blog/articles/%E7%BF%BB%E8%AD%AF/uva/uva11792/">天然呆 翻譯 UVa 11792 Krochanska is Here!</a>)</p>
@@ -594,14 +596,16 @@ for _ in range(next(data)):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="string"/>
+    <category term="CPE"/>
     <category term="vector"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/108/10800.pdf">UVa 10800 - Not That Kind of Graph</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2021%2F12%2F21&amp;cp_pos=5#cpe-db"><span>CPE 2021/12/21 第五題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>給一個由<code>R</code>、<code>F</code>、<code>C</code>組成的字串，使用<code>/</code>、<code>\</code>、<code>_</code>畫出圖表</p>
 <ol>
@@ -623,6 +627,7 @@ for _ in range(next(data)):
 最後再按照格式輸出</p>
 <h2> 參考程式碼</h2>
 <div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
+#include &lt;algorithm&gt;
 #include &lt;string&gt;
 #include &lt;vector&gt;
 
@@ -809,17 +814,19 @@ public class Main
     <published>2022-04-02T13:39:35.000Z</published>
     <summary>UVa 10800 Not That Kind of Graph｜給一個由R、F、C組成的字串，使用/、\、_畫出圖表。提供 C++、C、Java、Python 3 參考程式碼。</summary>
     <title>UVa 10800 - Not That Kind of Graph</title>
-    <updated>2026-12-31T14:41:21.000Z</updated>
+    <updated>2027-01-02T07:30:55.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
+    <category term="CPE"/>
     <category term="vector"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/110/11078.pdf">UVa 11078 - Open Credit System</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2021%2F12%2F21&amp;cp_pos=4#cpe-db"><span>CPE 2021/12/21 第四題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>給<code>N</code>個學生的分數，學生的排序為較年長至較年輕，求較年長的學生最多比較年輕的學生多幾分</p>
 <hr>
@@ -834,6 +841,7 @@ public class Main
 <p>由較年長至較年輕遍歷學生的成績，使用一個變數<code>Max</code>紀錄目前最高分，再依序比出差最多的值</p>
 <h2> 參考程式碼</h2>
 <div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
+#include &lt;algorithm&gt;
 #include &lt;vector&gt;
 #include &lt;climits&gt;
 
@@ -935,19 +943,23 @@ for _ in range(next(data)):
     <published>2022-04-02T12:24:11.000Z</published>
     <summary>UVa 11078 Open Credit System｜給N個學生的分數，學生的排序為較年長至較年輕，求較年長的學生最多比較年輕的學生多幾分。提供 C++、C、Java、Python 3 參考程式碼。</summary>
     <title>UVa 11078 - Open Credit System</title>
-    <updated>2026-12-22T16:40:15.000Z</updated>
+    <updated>2027-01-02T07:30:55.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="string"/>
+    <category term="CPE"/>
     <category term="vector"/>
     <category term="unordered_map"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/1/118.pdf">UVa 118 - Mutant Flatworld Explorers</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2021%2F12%2F21&amp;cp_pos=3#cpe-db"><span>CPE 2021/12/21 第三題</span> · 歷屆題庫</a><br>
+<a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2018%2F03%2F27&amp;cp_pos=3#cpe-db"><span>CPE 2018/03/27 第三題</span> · 歷屆題庫</a><br>
+<a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2012%2F05%2F29&amp;cp_pos=3#cpe-db"><span>CPE 2012/05/29 第三題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>棋盤的左下角是 <code>(0, 0)</code>，右上角是 <code>(x, y)</code>，邊界上的位置也能走。題目也會給定機器人的起始位置與朝向。<br>
 執行一連串指令後，機器人會在哪裡？面向哪個方向？<br>
@@ -1144,13 +1156,15 @@ for start in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
+    <category term="CPE"/>
     <category term="vector"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/12/1260.pdf">UVa 1260 - Sales</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2021%2F12%2F21&amp;cp_pos=1#cpe-db"><span>CPE 2021/12/21 第一題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>給一連串每日的銷售額，求銷售額大於等於以往銷售額的總數</p>
 <hr>
@@ -1262,14 +1276,16 @@ for _ in range(next(data)):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
+    <category term="CPE"/>
     <category term="bitwise"/>
     <category term="vector"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/116/11659.pdf">UVa 11659 - Informants</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2022%2F03%2F22&amp;cp_pos=7#cpe-db"><span>CPE 2022/03/22 第七題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>題目給<code>n</code>個線人，並給<code>a</code>條規則，求最大可信賴的線人數</p>
 <div>
@@ -1311,6 +1327,7 @@ for _ in range(next(data)):
 <p>當此組合中的線人全部判斷完，且規則都沒有矛盾，則可計算這次可信賴的線人數</p>
 <h2> 參考程式碼</h2>
 <div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
+#include &lt;algorithm&gt;
 #include &lt;vector&gt;
 
 using namespace std;
@@ -1501,17 +1518,19 @@ for n in data:
     <published>2022-04-01T09:23:59.000Z</published>
     <summary>UVa 11659 Informants｜題目給n個線人，並給a條規則，求最大可信賴的線人數。提供 C++、C、Java、Python 3 參考程式碼。</summary>
     <title>UVa 11659 - Informants</title>
-    <updated>2026-12-22T16:40:15.000Z</updated>
+    <updated>2027-01-02T07:30:55.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
+    <category term="CPE"/>
     <category term="vector"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/113/11360.pdf">UVa 11360 - Have Fun with Matrices</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2022%2F03%2F22&amp;cp_pos=4#cpe-db"><span>CPE 2022/03/22 第四題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>給一個<code>n * n</code>的矩陣，有以下<code>5</code>種指令可以控制矩陣變換，輸出執行完指令的矩陣</p>
 <ol>
@@ -1537,6 +1556,7 @@ for n in data:
 最後再將結果輸出即可</p>
 <h2> 參考程式碼</h2>
 <div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
+#include &lt;string&gt;
 #include &lt;vector&gt;
 
 using namespace std;
@@ -1766,17 +1786,19 @@ public class Main
     <published>2022-03-29T16:00:13.000Z</published>
     <summary>UVa 11360 Have Fun with Matrices｜給一個n * n的矩陣，有以下5種指令可以控制矩陣變換，輸出執行完指令的矩陣。提供 C++、C、Java、Python 3 參考程式碼。</summary>
     <title>UVa 11360 - Have Fun with Matrices</title>
-    <updated>2026-12-31T14:41:21.000Z</updated>
+    <updated>2027-01-02T07:30:55.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
+    <category term="CPE"/>
     <category term="vector"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/103/10326.pdf">UVa 10326 - The Polynomial Equation</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2022%2F03%2F22&amp;cp_pos=5#cpe-db"><span>CPE 2022/03/22 第五題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>給你一個方程式的<code>n</code>組解，求此方程式展開的樣子</p>
 <hr>
@@ -1977,6 +1999,7 @@ for n in data:
 <p>最後找出所有從起點<code>s</code>走到任意點<code>i</code>，再從任意點<code>i</code>走到終點<code>d</code>的<code>max</code></p>
 <h2> 參考程式碼</h2>
 <pre><code>#include &lt;iostream&gt;
+#include &lt;algorithm&gt;
 #include &lt;vector&gt;
 
 using namespace std;
@@ -2024,7 +2047,7 @@ int main()
     <published>2021-04-02T14:54:15.000Z</published>
     <summary>UVa 11463 Commandos｜在無向圖中，每條邊通行時間都是 1。隊員可以同時從 s 出發，分頭走訪所有建築，再到 d 集合。最少需要多少時間？提供 C++ 參考程式碼。</summary>
     <title>UVa 11463 - Commandos</title>
-    <updated>2026-12-31T14:41:21.000Z</updated>
+    <updated>2027-01-02T07:30:55.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>
@@ -2151,15 +2174,17 @@ int main()
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
+    <category term="CPE"/>
     <category term="vector"/>
     <category term="Floyd-Warshall"/>
     <category term="unordered set"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/8/821.pdf">UVa 821 - Page Hopping</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2012%2F12%2F18&amp;cp_pos=4#cpe-db"><span>CPE 2012/12/18 第四題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>從一個網頁到另一個網頁，最少要點幾次連結？題目保證從任一頁都能到達其他頁，要求所有相異起終點的平均最短距離。</p>
 <hr>
@@ -2178,6 +2203,7 @@ int main()
 <p>最後只計算實際出現且起終點不同的網頁對，將最短距離總和除以 <code>n * (n - 1)</code>。</p>
 <h2> 參考程式碼</h2>
 <div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
+#include &lt;algorithm&gt;
 #include &lt;vector&gt;
 #include &lt;unordered_set&gt;
 #include &lt;iomanip&gt;
@@ -2359,18 +2385,20 @@ while True:
     <published>2021-04-02T07:12:47.000Z</published>
     <summary>UVa 821 Page Hopping｜用 Floyd–Warshall 或 BFS 求網頁間的最短距離，按照有序對分開計算兩個方向，算出平均需要點幾次連結。提供 C++、C、Java、Python 3 參考程式碼。</summary>
     <title>UVa 821 - Page Hopping</title>
-    <updated>2026-12-31T14:41:21.000Z</updated>
+    <updated>2027-01-02T07:30:55.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
+    <category term="CPE"/>
     <category term="vector"/>
     <category term="merge sort"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/114/11495.pdf">UVa 11495 - Bubbles and Buckets</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2021%2F03%2F23&amp;cp_pos=6#cpe-db"><span>CPE 2021/03/23 第六題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>你需要將一串有<code>N</code>個數字的陣列做排序，每次只能將相鄰且左邊比右邊大的兩個數字互換<br>
 由<code>Marcelo</code>先手，跟<code>Carlos</code>輪流交換，輪到自己時沒辦法再交換就輸了，問誰會贏?</p>
@@ -2579,15 +2607,17 @@ for n in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
+    <category term="CPE"/>
     <category term="DFS"/>
     <category term="vector"/>
     <category term="unordered set"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/122/12218.pdf">UVa 12218 - An Industrial Spy</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2021%2F03%2F23&amp;cp_pos=5#cpe-db"><span>CPE 2021/03/23 第五題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>給一個至多7位的數，求每個數字排列後，為質數的數量</p>
 <div>
@@ -2608,6 +2638,7 @@ for n in data:
 最後計算質數的數量</p>
 <h2> 參考程式碼</h2>
 <div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
+#include &lt;string&gt;
 #include &lt;vector&gt;
 #include &lt;sstream&gt;
 #include &lt;unordered_set&gt;
@@ -2782,17 +2813,19 @@ for digits in cases:
     <published>2021-03-26T12:19:53.000Z</published>
     <summary>UVa 12218 An Industrial Spy｜給一個至多7位的數，求每個數字排列後，為質數的數量。提供 C++、C、Java、Python 3 參考程式碼。</summary>
     <title>UVa 12218 - An Industrial Spy</title>
-    <updated>2027-01-01T06:33:07.000Z</updated>
+    <updated>2027-01-02T07:30:55.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
+    <category term="CPE"/>
     <category term="vector"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/114/11489.pdf">UVa 11489 - Integer Game</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2021%2F03%2F23&amp;cp_pos=4#cpe-db"><span>CPE 2021/03/23 第四題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>有兩位玩家<code>S</code>與<code>T</code>要玩一個回合制遊戲，由<code>S</code>先行動<br>
 從<code>N</code>開始，每位玩家要輪流移除一個字元的數字<br>
@@ -2821,6 +2854,7 @@ for digits in cases:
 重複做至當<code>num</code>剩餘一個數字或<code>sum - num[i]</code>沒有找到<code>3</code>的倍數</p>
 <h2> 參考程式碼</h2>
 <div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
+#include &lt;string&gt;
 #include &lt;vector&gt;
 
 using namespace std;
@@ -2941,7 +2975,7 @@ public class Main
     <published>2021-03-25T14:16:19.000Z</published>
     <summary>UVa 11489 Integer Game｜兩人輪流移除一位數字，讓剩下的數字總和能被 3 整除，如何判斷誰會獲勝？提供 C++、C、Java、Python 3 參考程式碼。</summary>
     <title>UVa 11489 - Integer Game</title>
-    <updated>2026-12-31T14:41:21.000Z</updated>
+    <updated>2027-01-02T07:30:55.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>
@@ -2979,6 +3013,7 @@ public class Main
 </div>
 <h2> 參考程式碼</h2>
 <pre><code>#include &lt;iostream&gt;
+#include &lt;algorithm&gt;
 #include &lt;vector&gt;
 
 using namespace std;
@@ -3036,18 +3071,20 @@ int main()
     <published>2021-02-24T09:52:04.000Z</published>
     <summary>UVa 10337 Flight Planner｜你需要為一架飛機規劃最省油的路線 (從起點(0, 0)到終點(0, X))，飛機有3種飛行方式。提供 C++ 參考程式碼。</summary>
     <title>UVa 10337 - Flight Planner</title>
-    <updated>2026-12-23T16:21:18.000Z</updated>
+    <updated>2027-01-02T07:30:55.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
+    <category term="CPE"/>
     <category term="vector"/>
     <category term="map"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/1/165.pdf">UVa 165 - Stamps</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2020%2F10%2F20&amp;cp_pos=7#cpe-db"><span>CPE 2020/10/20 第七題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>有<code>k</code>種面額郵票，每張明信片上最多能貼<code>h</code>張郵票<br>
 <code>n(h, k)</code>代表從<code>k</code>種面額中選擇至多<code>h</code>張郵票，使得可以組成面額為<code>1 2 3 4 ... n</code>的連續整數明信片<br>
@@ -3316,13 +3353,15 @@ for h in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
+    <category term="CPE"/>
     <category term="vector"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/17/1746.pdf">UVa 1746 - String Theory</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2020%2F10%2F20&amp;cp_pos=6#cpe-db"><span>CPE 2020/10/20 第六題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>巢狀引文不只適合寫文章，也適合寫程式，以下是說明:</p>
 <p>1層的引文 (1-quotation) 定義為一個字串的頭尾都有一個<code>'</code><br>
@@ -3347,6 +3386,7 @@ for h in data:
 </div>
 <h2> 參考程式碼</h2>
 <div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
+#include &lt;algorithm&gt;
 #include &lt;vector&gt;
 
 using namespace std;
@@ -3530,19 +3570,21 @@ for n in data:
     <published>2021-02-02T08:24:22.000Z</published>
     <summary>UVa 1746 String Theory｜給定各段連續引號的個數，判斷能否構成巢狀引文，並找出最多能有幾層。提供 C++、C、Java、Python 3 參考程式碼。</summary>
     <title>UVa 1746 - String Theory</title>
-    <updated>2026-12-22T16:40:15.000Z</updated>
+    <updated>2027-01-02T07:30:55.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
+    <category term="CPE"/>
     <category term="DFS"/>
     <category term="vector"/>
     <category term="map"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/6/615.pdf">UVa 615 - Is It A Tree</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2020%2F10%2F20&amp;cp_pos=5#cpe-db"><span>CPE 2020/10/20 第五題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>給你一串<code>node</code>的連結關係，求是否為一個tree</p>
 <hr>
@@ -3760,13 +3802,15 @@ while True:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
+    <category term="CPE"/>
     <category term="vector"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/116/11633.pdf">UVa 11633 - Food portion sizes</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2020%2F12%2F22&amp;cp_pos=7#cpe-db"><span>CPE 2020/12/22 第七題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>大學學生餐廳不希望任何學生離開餐廳時沒吃飽<br>
 所以只要學生的肚子還餓，他就能免費拿到另一份餐點</p>
@@ -3795,6 +3839,7 @@ while True:
 </ol>
 <h2> 參考程式碼</h2>
 <div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
+#include &lt;algorithm&gt;
 #include &lt;vector&gt;
 #include &lt;climits&gt;
 
@@ -3964,8 +4009,8 @@ for n in data:
     <id>https://www.pinghenotes.com/UVa-11633-Food-portion-sizes/</id>
     <link href="https://www.pinghenotes.com/UVa-11633-Food-portion-sizes/" rel="alternate"/>
     <published>2021-01-25T09:53:06.000Z</published>
-    <summary>UVa 11633 Food portion sizes｜大學學生餐廳不希望任何學生離開餐廳時沒吃飽，所以只要學生的肚子還餓，他就能免費拿到另一份餐點。提供 C++、C、Java、Python 3 參考程式碼。</summary>
+    <summary>UVa 11633 Food portion sizes｜餐廳供應固定份量的餐點，每位學生最多取餐三次。每份該有多少，才能讓每個人都吃飽，並使剩食與取餐的總成本最低？提供 C++、C、Java、Python 3 參考程式碼。</summary>
     <title>UVa 11633 - Food portion sizes</title>
-    <updated>2026-12-22T16:40:15.000Z</updated>
+    <updated>2027-01-02T07:30:55.000Z</updated>
   </entry>
 </feed>

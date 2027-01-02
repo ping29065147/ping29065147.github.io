@@ -5,18 +5,19 @@
     <link>https://www.pinghenotes.com/tags/LDS/</link>
     <description>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</description>
     <language>zh-TW</language>
-    <lastBuildDate>Fri, 01 Jan 2027 17:32:19 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:30:55 GMT</lastBuildDate>
     <atom:link href="https://www.pinghenotes.com/tag/lds/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>UVa 10534 - Wavio Sequence</title>
       <link>https://www.pinghenotes.com/UVa-10534-Wavio-Sequence/</link>
       <description>UVa 10534 Wavio Sequence｜從整數序列中選出最長的 Wavio 子序列。兩段分別嚴格遞增、嚴格遞減，長度相等且共用同一個峰值。求這個子序列的長度。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
+      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>DP</category>
+      <category>CPE</category>
       <category>greedy</category>
       <category>LIS</category>
       <category>LDS</category>
@@ -24,6 +25,7 @@
       <pubDate>Sun, 11 Apr 2021 13:45:23 GMT</pubDate>
       <content:encoded>
         <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/105/10534.pdf">UVa 10534 - Wavio Sequence</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2011%2F09%2F27&amp;cp_pos=7#cpe-db"><span>CPE 2011/09/27 第七題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>從整數序列中選出最長的 Wavio 子序列。兩段分別嚴格遞增、嚴格遞減，長度相等且共用同一個峰值。求這個子序列的長度。</p>
 <hr>
@@ -260,6 +262,7 @@ for n in data:
 其餘與上一題(11456)大致相同</p>
 <h2> 參考程式碼</h2>
 <pre><code>#include &lt;iostream&gt;
+#include &lt;algorithm&gt;
 #include &lt;vector&gt;
 
 using namespace std;

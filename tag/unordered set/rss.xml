@@ -5,17 +5,18 @@
     <link>https://www.pinghenotes.com/tags/unordered-set/</link>
     <description>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</description>
     <language>zh-TW</language>
-    <lastBuildDate>Fri, 01 Jan 2027 06:33:07 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:30:55 GMT</lastBuildDate>
     <atom:link href="https://www.pinghenotes.com/tag/unordered%20set/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>UVa 821 - Page Hopping</title>
       <link>https://www.pinghenotes.com/UVa-821-Page-Hopping/</link>
       <description>UVa 821 Page Hopping｜用 Floyd–Warshall 或 BFS 求網頁間的最短距離，按照有序對分開計算兩個方向，算出平均需要點幾次連結。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
+      <category>CPE</category>
       <category>vector</category>
       <category>Floyd-Warshall</category>
       <category>unordered set</category>
@@ -23,6 +24,7 @@
       <pubDate>Fri, 02 Apr 2021 07:12:47 GMT</pubDate>
       <content:encoded>
         <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/8/821.pdf">UVa 821 - Page Hopping</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2012%2F12%2F18&amp;cp_pos=4#cpe-db"><span>CPE 2012/12/18 第四題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>從一個網頁到另一個網頁，最少要點幾次連結？題目保證從任一頁都能到達其他頁，要求所有相異起終點的平均最短距離。</p>
 <hr>
@@ -41,6 +43,7 @@
 <p>最後只計算實際出現且起終點不同的網頁對，將最短距離總和除以 <code>n * (n - 1)</code>。</p>
 <h2> 參考程式碼</h2>
 <div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
+#include &lt;algorithm&gt;
 #include &lt;vector&gt;
 #include &lt;unordered_set&gt;
 #include &lt;iomanip&gt;
@@ -223,10 +226,11 @@ while True:
       <link>https://www.pinghenotes.com/UVa-12218-An-Industrial-Spy/</link>
       <description>UVa 12218 An Industrial Spy｜給一個至多7位的數，求每個數字排列後，為質數的數量。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
+      <category>CPE</category>
       <category>DFS</category>
       <category>vector</category>
       <category>unordered set</category>
@@ -234,6 +238,7 @@ while True:
       <pubDate>Fri, 26 Mar 2021 12:19:53 GMT</pubDate>
       <content:encoded>
         <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/122/12218.pdf">UVa 12218 - An Industrial Spy</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2021%2F03%2F23&amp;cp_pos=5#cpe-db"><span>CPE 2021/03/23 第五題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>給一個至多7位的數，求每個數字排列後，為質數的數量</p>
 <div>
@@ -254,6 +259,7 @@ while True:
 最後計算質數的數量</p>
 <h2> 參考程式碼</h2>
 <div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
+#include &lt;string&gt;
 #include &lt;vector&gt;
 #include &lt;sstream&gt;
 #include &lt;unordered_set&gt;
@@ -461,6 +467,7 @@ for digits in cases:
 有則執行上述，無則判斷終點的能量是否大於0即可</p>
 <h2> 參考程式碼</h2>
 <pre><code>#include &lt;iostream&gt;
+#include &lt;algorithm&gt;
 #include &lt;vector&gt;
 #include &lt;unordered_set&gt;
 
@@ -570,6 +577,7 @@ int main()
 因為可以一直繞負環讓距離越來越小，從這些點走得到的地方也會受到影響，這邊用<code>dfs</code>一起記錄到<code>store</code>裡</p>
 <h2> 參考程式碼</h2>
 <pre><code>#include &lt;iostream&gt;
+#include &lt;algorithm&gt;
 #include &lt;memory.h&gt;
 #include &lt;vector&gt;
 #include &lt;math.h&gt;
@@ -685,6 +693,7 @@ int main()
 </ol>
 <h2> 參考程式碼</h2>
 <pre><code>#include &lt;iostream&gt;
+#include &lt;string&gt;
 #include &lt;vector&gt;
 #include &lt;unordered_set&gt;
 #include &lt;stack&gt;

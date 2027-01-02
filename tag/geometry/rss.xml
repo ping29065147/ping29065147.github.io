@@ -12,12 +12,12 @@
       <link>https://www.pinghenotes.com/UVa-11030-Predator-II/</link>
       <description>UVa 11030 Predator II｜房間裡有好幾個多邊形的隔間，牆壁彼此不相交，不過一個隔間可以包住另一個隔間，每次只能跳過一道牆，問從起點走到終點最少要跳幾次。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>geometry</category>
       <category>array</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11030-Predator-II/</guid>
@@ -240,12 +240,12 @@ for tc in range(1, next(data) + 1):
       <link>https://www.pinghenotes.com/UVa-12882-City-Park/</link>
       <description>UVa 12882 City Park｜公園裡面鋪了很多塊長方形的石板，石板不會重疊，碰在一起就算同一塊區域，問最大的區域面積是多少。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>CPE</category>
       <category>sort</category>
+      <category>CPE</category>
       <category>geometry</category>
       <category>union find</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-12882-City-Park/</guid>
@@ -572,12 +572,12 @@ for n in data:
       <link>https://www.pinghenotes.com/UVa-378-Intersecting-Lines/</link>
       <description>UVa 378 Intersecting Lines｜給你四個點，前兩個點連成一條直線，後兩個點連成另一條，問這兩條直線的交集。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>geometry</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-378-Intersecting-Lines/</guid>
       <pubDate>Wed, 23 Dec 2026 14:35:08 GMT</pubDate>
@@ -718,10 +718,10 @@ print("END OF OUTPUT")</code></pre></div></div>
       <link>https://www.pinghenotes.com/UVa-534-Frogger/</link>
       <description>UVa 534 Frogger｜有一隻青蛙想從第一顆石頭跳到第二顆，可以經過其他石頭，問牠的跳躍能力最少要多好才跳得到。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>graph</category>
       <category>geometry</category>
@@ -902,12 +902,12 @@ while (n := next(data)):
       <link>https://www.pinghenotes.com/UVa-10382-Watering-Grass/</link>
       <description>UVa 10382 Watering Grass｜有一塊長l、寬w的草皮，正中間那條線上裝了n個灑水器，每個灑水器都可以往四周噴水，給你每個灑水器的位置跟半徑，問最少要開幾個才可以把整塊草皮都澆到。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>CPE</category>
       <category>sort</category>
+      <category>CPE</category>
       <category>geometry</category>
       <category>greedy</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10382-Watering-Grass/</guid>
@@ -1290,12 +1290,12 @@ for n in data:
       <link>https://www.pinghenotes.com/UVa-1193-Radar-Installation/</link>
       <description>UVa 1193 Radar Installation｜海岸線為x軸，每一座島都有一個座標，雷達只能蓋在海岸線上，最遠可以偵測到距離d的地方，問最少要蓋幾座雷達才可以涵蓋所有的島。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>CPE</category>
       <category>sort</category>
+      <category>CPE</category>
       <category>geometry</category>
       <category>greedy</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-1193-Radar-Installation/</guid>
@@ -1630,12 +1630,12 @@ for k, n in enumerate(data, 1):
       <link>https://www.pinghenotes.com/UVa-10355-Superman/</link>
       <description>UVa 10355 Superman｜超人從一個地方直線飛到另一個地方，中間可能會經過好幾個球形的空氣污染區域，問整段路程裡面有百分之多少是在污染區裡面。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>geometry</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10355-Superman/</guid>
       <pubDate>Wed, 23 Dec 2026 12:54:04 GMT</pubDate>
@@ -1818,12 +1818,12 @@ for city in data:
       <link>https://www.pinghenotes.com/UVa-476-Points-in-Figures-Rectangles/</link>
       <description>UVa 476 Points in Figures: Rectangles｜給你幾個長方形，接下來會給你一些點，問每個點在哪些長方形裡面，剛好落在邊上的話不算。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>geometry</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-476-Points-in-Figures-Rectangles/</guid>
       <pubDate>Wed, 23 Dec 2026 12:30:05 GMT</pubDate>
@@ -1994,10 +1994,10 @@ for i, line in enumerate(sys.stdin, 1):
       <link>https://www.pinghenotes.com/UVa-10012-How-Big-Is-It/</link>
       <description>UVa 10012 How Big Is It?｜給你幾個大小不一定相同的圓，現在要把這些圓放進一個長方形的盒子裡面，每個圓都要碰到底部，圓跟圓之間可以相切但是不能重疊，問盒子的寬度最小是多少。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>DFS</category>
       <category>geometry</category>
@@ -2245,12 +2245,12 @@ for _ in range(int(input())):
       <link>https://www.pinghenotes.com/UVa-737-Gleaming-the-Cubes/</link>
       <description>UVa 737 Gleaming the Cubes｜給你n個立方體，求出這些立方體全部重疊的部分有多大。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>geometry</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-737-Gleaming-the-Cubes/</guid>
       <pubDate>Wed, 23 Dec 2026 12:21:08 GMT</pubDate>
@@ -2394,12 +2394,12 @@ public class Main
       <link>https://www.pinghenotes.com/UVa-1587-Box/</link>
       <description>UVa 1587 Box｜給你六片長方形木板的長跟寬，木板可以旋轉，請問能不能剛好拿來組成一個長方體？提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>CPE</category>
       <category>sort</category>
+      <category>CPE</category>
       <category>geometry</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-1587-Box/</guid>
       <pubDate>Wed, 23 Dec 2026 10:21:00 GMT</pubDate>
@@ -2551,12 +2551,12 @@ for w in data:
       <link>https://www.pinghenotes.com/UVa-10221-Satellites/</link>
       <description>UVa 10221 Satellites｜有兩顆衛星在同一個圓形軌道上，給你衛星離地表的高度及兩顆衛星跟地心所形成的夾角，請你算出沿著軌道走的距離及兩顆衛星間的直線距離。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>geometry</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10221-Satellites/</guid>
       <pubDate>Wed, 23 Dec 2026 08:33:07 GMT</pubDate>
@@ -2670,10 +2670,10 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-11639-Guard-the-Land/</link>
       <description>UVa 11639 Guard the Land｜有一塊100 * 100的農地，請了兩個警衛來顧，每個人負責一塊長方形的區域，問你有多少面積是兩個人都顧到、只有一個人顧到、還有沒有人顧到的？提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>geometry</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11639-Guard-the-Land/</guid>

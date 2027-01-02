@@ -11,13 +11,13 @@
   <updated>2026-12-24T07:54:55.000Z</updated>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
+    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
-    <category term="DP"/>
+    <category term="math"/>
     <category term="array"/>
     <category term="big number"/>
     <content type="html">
@@ -158,13 +158,13 @@ for line in sys.stdin:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="math"/>
-    <category term="CPE"/>
     <category term="string"/>
+    <category term="CPE"/>
+    <category term="math"/>
     <category term="greedy"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/107/10700.pdf">UVa 10700 - Camel trading</a></h2>
@@ -331,12 +331,12 @@ for _ in range(t):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="prime"/>
     <category term="enumeration"/>
     <content type="html">
@@ -523,12 +523,12 @@ for _ in range(int(input())):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="geometry"/>
     <category term="array"/>
     <content type="html">
@@ -752,13 +752,13 @@ for tc in range(1, next(data) + 1):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
+    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
-    <category term="DP"/>
+    <category term="math"/>
     <category term="big number"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/102/10254.pdf">UVa 10254 - The Priest Mathematician</a></h2>
@@ -927,12 +927,12 @@ for line in sys.stdin:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="combinatorics"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/101/10177.pdf">UVa 10177 - (2/3/4)-D Sqr/Rects/Cubes/Boxes?</a></h2>
@@ -1041,12 +1041,12 @@ for line in sys.stdin:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="prime"/>
     <category term="array"/>
     <category term="binary search"/>
@@ -1220,13 +1220,13 @@ for tc, n in enumerate(map(int, sys.stdin.read().split()), 1):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="math"/>
-    <category term="CPE"/>
     <category term="string"/>
+    <category term="CPE"/>
+    <category term="math"/>
     <category term="simulation"/>
     <category term="recursion"/>
     <content type="html">
@@ -1667,12 +1667,12 @@ for line in sys.stdin:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="gcd"/>
     <category term="recursion"/>
     <content type="html">
@@ -1877,13 +1877,13 @@ for n in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="math"/>
-    <category term="CPE"/>
     <category term="string"/>
+    <category term="CPE"/>
+    <category term="math"/>
     <category term="array"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/101/10162.pdf">UVa 10162 - Last Digit</a></h2>
@@ -2005,13 +2005,13 @@ for line in sys.stdin:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="math"/>
-    <category term="CPE"/>
     <category term="string"/>
+    <category term="CPE"/>
+    <category term="math"/>
     <category term="array"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/123/12335.pdf">UVa 12335 - Lexicographic Order</a></h2>
@@ -2163,13 +2163,13 @@ for tc in range(1, int(next(data)) + 1):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
+    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
-    <category term="DP"/>
+    <category term="math"/>
     <category term="array"/>
     <category term="prefix sum"/>
     <content type="html">
@@ -2335,12 +2335,12 @@ for line in sys.stdin:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="array"/>
     <category term="prefix sum"/>
     <content type="html">
@@ -2447,12 +2447,12 @@ for line in sys.stdin:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="greedy"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/100/10025.pdf">UVa 10025 - The ? 1 ? 2 ? ... ? n = k problem</a></h2>
@@ -2580,13 +2580,13 @@ for case in range(next(data)):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="math"/>
-    <category term="CPE"/>
     <category term="sort"/>
+    <category term="CPE"/>
+    <category term="math"/>
     <category term="greedy"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/100/10026.pdf">UVa 10026 - Shoemaker's Problem</a></h2>
@@ -2770,12 +2770,12 @@ for case in range(next(data)):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="prime"/>
     <category term="array"/>
     <category term="prefix sum"/>
@@ -2950,12 +2950,12 @@ for _ in range(next(data)):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="bitwise"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/122/12208.pdf">UVa 12208 - How Many Ones Needed?</a></h2>
@@ -3089,12 +3089,12 @@ while True:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="array"/>
     <category term="segment tree"/>
     <content type="html">
@@ -3376,13 +3376,13 @@ for token in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
+    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
-    <category term="DP"/>
+    <category term="math"/>
     <category term="array"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/100/10036.pdf">UVa 10036 - Divisibility</a></h2>
@@ -3538,13 +3538,13 @@ for _ in range(next(data)):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="math"/>
-    <category term="CPE"/>
     <category term="string"/>
+    <category term="CPE"/>
+    <category term="math"/>
     <category term="recursion"/>
     <category term="Fibonacci"/>
     <content type="html">

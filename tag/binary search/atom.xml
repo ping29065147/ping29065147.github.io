@@ -11,12 +11,12 @@
   <updated>2026-12-24T07:54:55.000Z</updated>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="prime"/>
     <category term="array"/>
     <category term="binary search"/>
@@ -190,10 +190,10 @@ for tc, n in enumerate(map(int, sys.stdin.read().split()), 1):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="greedy"/>
     <category term="array"/>
@@ -446,12 +446,12 @@ for _ in range(next(data)):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="CPE"/>
     <category term="sort"/>
+    <category term="CPE"/>
     <category term="array"/>
     <category term="binary search"/>
     <category term="BIT"/>
@@ -723,12 +723,12 @@ for case in range(next(data)):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
+    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
-    <category term="DP"/>
     <category term="array"/>
     <category term="binary search"/>
     <category term="LIS"/>
@@ -912,13 +912,13 @@ for tc in range(1, next(data) + 1):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
+    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="CPE"/>
-    <category term="DP"/>
     <category term="string"/>
+    <category term="CPE"/>
     <category term="binary search"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/13/1371.pdf">UVa 1371 - Period</a></h2>
@@ -1158,12 +1158,12 @@ for _ in range(int(input())):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="prime"/>
     <category term="binary search"/>
     <content type="html">
@@ -1360,12 +1360,12 @@ for _ in range(int(input())):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="CPE"/>
     <category term="sort"/>
+    <category term="CPE"/>
     <category term="binary search"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/101/10125.pdf">UVa 10125 - Sumsets</a></h2>
@@ -1603,10 +1603,10 @@ for n in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="greedy"/>
     <category term="binary search"/>
@@ -1807,12 +1807,12 @@ for n in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="binary search"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/101/10170.pdf">UVa 10170 - The Hotel with Infinite Rooms</a></h2>
@@ -1935,12 +1935,12 @@ for line in sys.stdin:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="CPE"/>
     <category term="sort"/>
+    <category term="CPE"/>
     <category term="binary search"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/104/10474.pdf">UVa 10474 - Where is the Marble?</a></h2>

@@ -5,7 +5,7 @@
     <link>https://www.pinghenotes.com/tags/topological-sort/</link>
     <description>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</description>
     <language>zh-TW</language>
-    <lastBuildDate>Wed, 23 Dec 2026 16:21:18 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:30:55 GMT</lastBuildDate>
     <atom:link href="https://www.pinghenotes.com/tag/topological%20sort/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>UVa 10305 - Ordering Tasks</title>
@@ -225,6 +225,7 @@ int main()
 </ol>
 <h2> 參考程式碼</h2>
 <pre><code>#include &lt;iostream&gt;
+#include &lt;string&gt;
 #include &lt;vector&gt;
 #include &lt;unordered_set&gt;
 #include &lt;stack&gt;

@@ -12,13 +12,13 @@
       <link>https://www.pinghenotes.com/UVa-12041-BFS-Binary-Fibonacci-String/</link>
       <description>UVa 12041 BFS (Binary Fibonacci String)｜不必建立完整字串，如何取出第 n 個二進位費氏字串中第 i 到第 j 個位置的內容？位置從 0 開始計算。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
-      <category>CPE</category>
       <category>string</category>
+      <category>CPE</category>
+      <category>math</category>
       <category>recursion</category>
       <category>Fibonacci</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-12041-BFS-Binary-Fibonacci-String/</guid>
@@ -188,12 +188,12 @@ for _ in range(int(input())):
       <link>https://www.pinghenotes.com/UVa-10229-Modular-Fibonacci/</link>
       <description>UVa 10229 Modular Fibonacci｜費氏數列從F(0) = 0、F(1) = 1開始，後面每一項都是前面兩項的和，給你n跟m，問F(n)除以2^m的餘數。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>bitwise</category>
       <category>Fibonacci</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10229-Modular-Fibonacci/</guid>

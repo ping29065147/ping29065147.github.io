@@ -11,12 +11,12 @@
   <updated>2026-12-24T07:54:55.000Z</updated>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="CPE"/>
     <category term="sort"/>
+    <category term="CPE"/>
     <category term="array"/>
     <category term="recursion"/>
     <category term="merge sort"/>
@@ -219,14 +219,16 @@ for n in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
+    <category term="CPE"/>
     <category term="vector"/>
     <category term="merge sort"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/114/11495.pdf">UVa 11495 - Bubbles and Buckets</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2021%2F03%2F23&amp;cp_pos=6#cpe-db"><span>CPE 2021/03/23 第六題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>你需要將一串有<code>N</code>個數字的陣列做排序，每次只能將相鄰且左邊比右邊大的兩個數字互換<br>
 由<code>Marcelo</code>先手，跟<code>Carlos</code>輪流交換，輪到自己時沒辦法再交換就輸了，問誰會贏?</p>

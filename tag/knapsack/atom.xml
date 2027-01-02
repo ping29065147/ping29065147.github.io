@@ -8,15 +8,15 @@
   <link href="https://www.pinghenotes.com/tag/knapsack/atom.xml" rel="self" type="application/atom+xml"/>
   <subtitle>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</subtitle>
   <title>Ping's notes • All posts by &quot;knapsack&quot; tag</title>
-  <updated>2026-12-31T14:41:21.000Z</updated>
+  <updated>2027-01-02T07:30:55.000Z</updated>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
+    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
-    <category term="DP"/>
     <category term="knapsack"/>
     <category term="array"/>
     <content type="html">
@@ -213,12 +213,12 @@ for line in sys.stdin:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
+    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
-    <category term="DP"/>
     <category term="knapsack"/>
     <category term="array"/>
     <content type="html">
@@ -329,12 +329,12 @@ for line in sys.stdin:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
+    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
-    <category term="DP"/>
     <category term="knapsack"/>
     <category term="array"/>
     <content type="html">
@@ -583,12 +583,12 @@ for s in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
+    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
-    <category term="DP"/>
     <category term="knapsack"/>
     <category term="bitwise"/>
     <category term="array"/>
@@ -742,12 +742,12 @@ for case in range(next(data)):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
+    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
-    <category term="DP"/>
     <category term="knapsack"/>
     <category term="array"/>
     <content type="html">
@@ -909,12 +909,12 @@ for n in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
+    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
-    <category term="DP"/>
     <category term="knapsack"/>
     <category term="bitwise"/>
     <content type="html">
@@ -1107,13 +1107,13 @@ for n in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
+    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="CPE"/>
-    <category term="DP"/>
     <category term="string"/>
+    <category term="CPE"/>
     <category term="knapsack"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/106/10664.pdf">UVa 10664 - Luggage</a></h2>
@@ -1282,12 +1282,12 @@ public class Main
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
+    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
-    <category term="DP"/>
     <category term="knapsack"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/124/12455.pdf">UVa 12455 - Bars</a></h2>
@@ -1411,12 +1411,12 @@ for _ in range(next(data)):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
+    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
-    <category term="DP"/>
     <category term="knapsack"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/101/10130.pdf">UVa 10130 - SuperSale</a></h2>
@@ -1555,12 +1555,12 @@ for _ in range(next(data)):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
+    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
-    <category term="DP"/>
     <category term="knapsack"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/104/10465.pdf">UVa 10465 - Homer Simpson</a></h2>
@@ -1741,6 +1741,7 @@ for line in sys.stdin:
 <p>最後將預算固定，遍歷所有選擇數量，找到最大的滿意度總和，再除以總人數</p>
 <h2> 參考程式碼</h2>
 <pre><code>#include &lt;iostream&gt;
+#include &lt;algorithm&gt;
 #include &lt;vector&gt;
 #include &lt;memory.h&gt;
 #include &lt;iomanip&gt;
@@ -1804,7 +1805,7 @@ int main()
     <published>2021-03-18T08:22:50.000Z</published>
     <summary>UVa 11566 Let's Yum Cha｜在每人預算、茶資、服務費和點心份數的限制下，如何點餐才能讓平均滿意度最高？提供 C++ 參考程式碼。</summary>
     <title>UVa 11566 - Let's Yum Cha</title>
-    <updated>2026-12-23T16:21:18.000Z</updated>
+    <updated>2027-01-02T07:30:55.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>

@@ -5,17 +5,17 @@
     <link>https://www.pinghenotes.com/tags/Edmonds-Karp/</link>
     <description>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</description>
     <language>zh-TW</language>
-    <lastBuildDate>Sat, 02 Jan 2027 07:07:01 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:30:55 GMT</lastBuildDate>
     <atom:link href="https://www.pinghenotes.com/tag/edmonds-karp/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>UVa 1660 - Cable TV Network</title>
       <link>https://www.pinghenotes.com/UVa-1660-Cable-TV-Network/</link>
       <description>UVa 1660 Cable TV Network｜有n個中繼站跟m條雙向的線路，問最少要移掉幾個站才會讓整個網路不連通。如果怎麼移都還是連通的就印n，只剩一個站或是整個移光也算連通。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>graph</category>
       <category>Maximum flow</category>
@@ -981,6 +981,7 @@ int main()
 <p>一樣利用<code>Edmonds-Karp</code>演算法解<code>maxflow</code>即可</p>
 <h2> 參考程式碼</h2>
 <pre><code>#include &lt;iostream&gt;
+#include &lt;algorithm&gt;
 #include &lt;memory.h&gt;
 #include &lt;climits&gt;
 #include &lt;queue&gt;
@@ -1308,6 +1309,7 @@ int main()
 </div>
 <h2> 參考程式碼</h2>
 <pre><code>#include &lt;iostream&gt;
+#include &lt;algorithm&gt;
 #include &lt;memory.h&gt;
 #include &lt;climits&gt;
 #include &lt;queue&gt;
@@ -1685,6 +1687,7 @@ int main()
 }</code></pre>
 <h2> 參考程式碼 (bfs)</h2>
 <pre><code>#include &lt;iostream&gt;
+#include &lt;algorithm&gt;
 #include &lt;queue&gt;
 #include &lt;memory.h&gt;
 #include &lt;climits&gt;
@@ -1830,6 +1833,7 @@ int main()
 最後，檢查從組別連到名字的邊。流量為 1 的邊所指向的名字就是答案，將這些名字按字母順序輸出。</p>
 <h2> 參考程式碼 (dfs)</h2>
 <pre><code>#include &lt;iostream&gt;
+#include &lt;cctype&gt;
 #include &lt;memory.h&gt;
 #include &lt;vector&gt;
 #include &lt;algorithm&gt;

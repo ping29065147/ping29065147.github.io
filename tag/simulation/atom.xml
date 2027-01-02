@@ -11,13 +11,13 @@
   <updated>2027-01-02T07:07:01.000Z</updated>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="math"/>
-    <category term="CPE"/>
     <category term="string"/>
+    <category term="CPE"/>
+    <category term="math"/>
     <category term="simulation"/>
     <category term="recursion"/>
     <content type="html">
@@ -458,10 +458,10 @@ for line in sys.stdin:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="simulation"/>
     <category term="array"/>
@@ -709,10 +709,10 @@ for _ in range(next(data)):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="simulation"/>
     <category term="stack"/>
@@ -950,12 +950,12 @@ public class Main
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="CPE"/>
     <category term="string"/>
+    <category term="CPE"/>
     <category term="simulation"/>
     <category term="array"/>
     <content type="html">
@@ -1224,10 +1224,10 @@ for case in range(int(input())):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="simulation"/>
     <category term="array"/>
@@ -1452,12 +1452,12 @@ for line in sys.stdin:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="CPE"/>
     <category term="string"/>
+    <category term="CPE"/>
     <category term="simulation"/>
     <category term="list"/>
     <content type="html">
@@ -1677,10 +1677,10 @@ for line in sys.stdin:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="simulation"/>
     <category term="queue"/>
@@ -1894,12 +1894,12 @@ while (t := int(next(tokens))):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="CPE"/>
     <category term="string"/>
+    <category term="CPE"/>
     <category term="simulation"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/3/337.pdf">UVa 337 - Interpreting Control Sequences</a></h2>
@@ -2252,12 +2252,12 @@ while (n := int(input())):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="CPE"/>
     <category term="string"/>
+    <category term="CPE"/>
     <category term="simulation"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/3/397.pdf">UVa 397 - Equation Elation</a></h2>
@@ -2516,12 +2516,12 @@ for k, line in enumerate(line for line in sys.stdin if line.strip()):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="CPE"/>
     <category term="string"/>
+    <category term="CPE"/>
     <category term="simulation"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/101/10142.pdf">UVa 10142 - Australian Voting</a></h2>
@@ -2796,16 +2796,16 @@ for tc in range(int(next(lines))):
     <id>https://www.pinghenotes.com/UVa-10142-Australian-Voting/</id>
     <link href="https://www.pinghenotes.com/UVa-10142-Australian-Voting/" rel="alternate"/>
     <published>2026-12-23T13:58:05.000Z</published>
-    <summary>UVa 10142 Australian Voting｜有n個候選人，每個人投票的時候會把所有候選人依照喜歡的順序排好。提供 C++、C、Java、Python 3 參考程式碼。</summary>
+    <summary>UVa 10142 Australian Voting｜依選民的偏好順序計票。每輪淘汰所有得票最少者，把選票轉給尚未淘汰的下一順位，直到有人過半或剩下的人全部平手。列出當選人或所有平手者。提供 C++、C、Java、Python 3 參考程式碼。</summary>
     <title>UVa 10142 - Australian Voting</title>
     <updated>2026-12-23T13:59:30.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="simulation"/>
     <content type="html">
@@ -2971,16 +2971,16 @@ for row in sys.stdin:
     <id>https://www.pinghenotes.com/UVa-255-Correct-Move/</id>
     <link href="https://www.pinghenotes.com/UVa-255-Correct-Move/" rel="alternate"/>
     <published>2026-12-23T13:46:08.000Z</published>
-    <summary>UVa 255 Correct Move｜有一個8 * 8的棋盤，由左到右、由上往下編號0到63，上面有一個國王跟一個皇后，兩個都只能上下左右移動，國王一次只能走一格，皇后可以走很多格，不過不能越過國王。提供 C++、C、Java、Python 3 參考程式碼。</summary>
+    <summary>UVa 255 Correct Move｜在 8 × 8 棋盤上，國王和皇后都只能上下左右移動。先檢查兩者的初始位置和皇后的走法是否合法，再判斷國王還能不能走。提供 C++、C、Java、Python 3 參考程式碼。</summary>
     <title>UVa 255 - Correct Move</title>
     <updated>2026-12-23T13:48:52.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="simulation"/>
     <category term="tree"/>
@@ -3110,16 +3110,16 @@ public class Main
     <id>https://www.pinghenotes.com/UVa-679-Dropping-Balls/</id>
     <link href="https://www.pinghenotes.com/UVa-679-Dropping-Balls/" rel="alternate"/>
     <published>2026-12-23T13:46:07.000Z</published>
-    <summary>UVa 679 Dropping Balls｜有一棵深度為D的完全二元樹，從最上面的1開始由上往下、由左到右編號。提供 C++、C、Java、Python 3 參考程式碼。</summary>
+    <summary>UVa 679 Dropping Balls｜從二元樹的根節點依序投下小球。每個開關先把球導向左邊，之後每經過一顆球就切換方向。求第 I 顆球停下的葉節點編號。提供 C++、C、Java、Python 3 參考程式碼。</summary>
     <title>UVa 679 - Dropping Balls</title>
     <updated>2026-12-23T13:48:52.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="simulation"/>
     <content type="html">
@@ -3243,12 +3243,12 @@ while True:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="CPE"/>
     <category term="sort"/>
+    <category term="CPE"/>
     <category term="simulation"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/8/815.pdf">UVa 815 - Flooded!</a></h2>
@@ -3419,10 +3419,10 @@ for tc, r in enumerate(data, 1):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="simulation"/>
     <content type="html">
@@ -3641,10 +3641,10 @@ print("END OF OUTPUT")</code></pre></div></div>
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="simulation"/>
     <category term="array"/>
@@ -3848,10 +3848,10 @@ for line in sys.stdin:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="simulation"/>
     <category term="array"/>
@@ -4193,10 +4193,10 @@ for r in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="simulation"/>
     <category term="date"/>
@@ -4333,12 +4333,12 @@ for _ in range(n):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="simulation"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/102/10273.pdf">UVa 10273 - Eat or Not to Eat?</a></h2>
@@ -4587,10 +4587,10 @@ for _ in range(next(data)):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="simulation"/>
     <category term="array"/>

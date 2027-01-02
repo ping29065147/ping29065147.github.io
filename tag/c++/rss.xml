@@ -12,13 +12,13 @@
       <link>https://www.pinghenotes.com/UVa-10579-Fibonacci-Numbers/</link>
       <description>UVa 10579 Fibonacci Numbers｜給你一個整數n，請你印出第n個費氏數，第一項跟第二項都是1，從第三項開始每一項都是前面兩項相加。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
+      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
-      <category>DP</category>
+      <category>math</category>
       <category>array</category>
       <category>big number</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10579-Fibonacci-Numbers/</guid>
@@ -158,12 +158,12 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-166-Making-Change/</link>
       <description>UVa 166 Making Change｜買東西的時候你身上的零錢有限，老闆的零錢有無限多，問付出去的硬幣跟找回來的硬幣加起來最少有幾個。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
+      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
-      <category>DP</category>
       <category>knapsack</category>
       <category>array</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-166-Making-Change/</guid>
@@ -359,13 +359,13 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-10700-Camel-trading/</link>
       <description>UVa 10700 Camel trading｜給你一個只有加法跟乘法的算式，可以自己加括號決定運算順序，問算出來最大跟最小分別是多少。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
-      <category>CPE</category>
       <category>string</category>
+      <category>CPE</category>
+      <category>math</category>
       <category>greedy</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10700-Camel-trading/</guid>
       <pubDate>Thu, 24 Dec 2026 02:21:08 GMT</pubDate>
@@ -531,12 +531,12 @@ for _ in range(t):
       <link>https://www.pinghenotes.com/UVa-10404-Bachets-Game/</link>
       <description>UVa 10404 Bachet's Game｜桌上有n顆石頭，Stan跟Ollie輪流拿，Stan先拿，每次只能拿題目指定的數量，拿走最後一顆的人贏，問兩個人都很聰明的話誰會贏。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
+      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
-      <category>DP</category>
       <category>array</category>
       <category>game theory</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10404-Bachets-Game/</guid>
@@ -662,12 +662,12 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-10042-Smith-Numbers/</link>
       <description>UVa 10042 Smith Numbers｜一個合數的各位數字和如果剛好等於它所有質因數的各位數字和，就叫做Smith Number，給你一個正整數，找出比它大的第一個Smith Number。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>prime</category>
       <category>enumeration</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10042-Smith-Numbers/</guid>
@@ -853,12 +853,12 @@ for _ in range(int(input())):
       <link>https://www.pinghenotes.com/UVa-719-Glass-Beads/</link>
       <description>UVa 719 Glass Beads｜一條項鍊上的每顆珠子都用一個小寫英文字母表示，選一顆當開頭，照原本的方向繞一圈，問從第幾顆開始得到的字串字典序最小。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>CPE</category>
       <category>string</category>
+      <category>CPE</category>
       <category>greedy</category>
       <category>two pointers</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-719-Glass-Beads/</guid>
@@ -1036,12 +1036,12 @@ public class Main
       <link>https://www.pinghenotes.com/UVa-11030-Predator-II/</link>
       <description>UVa 11030 Predator II｜房間裡有好幾個多邊形的隔間，牆壁彼此不相交，不過一個隔間可以包住另一個隔間，每次只能跳過一道牆，問從起點走到終點最少要跳幾次。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>geometry</category>
       <category>array</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11030-Predator-II/</guid>
@@ -1264,13 +1264,13 @@ for tc in range(1, next(data) + 1):
       <link>https://www.pinghenotes.com/UVa-10254-The-Priest-Mathematician/</link>
       <description>UVa 10254 The Priest Mathematician｜平常河內塔只有三根柱子，現在多給你一根，先用四根柱子把上面幾個盤子移到旁邊，接著用三根柱子把剩下的移到目的地，最後再用四根柱子把剛剛那幾個移過去，問照這個方法最少要搬幾次。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
+      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
-      <category>DP</category>
+      <category>math</category>
       <category>big number</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10254-The-Priest-Mathematician/</guid>
       <pubDate>Thu, 24 Dec 2026 02:21:03 GMT</pubDate>
@@ -1438,12 +1438,12 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-10177-2-3-4-D-Sqr-Rects-Cubes-Boxes/</link>
       <description>UVa 10177 (2/3/4)-D Sqr/Rects/Cubes/Boxes?｜給你一個每邊有n格的方格，問二維有幾個正方形跟長方形，三維有幾個正方體跟長方體，四維也一樣，各邊一樣長的要另外算，不能重複算進去。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>combinatorics</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10177-2-3-4-D-Sqr-Rects-Cubes-Boxes/</guid>
       <pubDate>Thu, 24 Dec 2026 02:21:02 GMT</pubDate>
@@ -1551,12 +1551,12 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-147-Dollars/</link>
       <description>UVa 147 Dollars｜紐西蘭有5、10、20、50分的硬幣，還有1、2、5、10、20、50、100元的硬幣或鈔票，每種都可以一直拿，問湊出指定金額有幾種方法，順序不同算同一種。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
+      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
-      <category>DP</category>
       <category>knapsack</category>
       <category>array</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-147-Dollars/</guid>
@@ -1666,12 +1666,12 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-10856-Recover-Factorial/</link>
       <description>UVa 10856 Recover Factorial｜把x!做質因數分解，重複出現的也要算，現在告訴你總共有n個質因數，問最小的x是多少。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>prime</category>
       <category>array</category>
       <category>binary search</category>
@@ -1844,12 +1844,12 @@ for tc, n in enumerate(map(int, sys.stdin.read().split()), 1):
       <link>https://www.pinghenotes.com/UVa-12654-Patches/</link>
       <description>UVa 12654 Patches｜腳踏車的輪胎被釘子刺了好幾個洞，有兩種長度的補胎片可以用，每種都有無限多片，不過不能剪開，問補完全部的洞最少需要多長的補胎片。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
+      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
-      <category>DP</category>
       <category>array</category>
       <category>two pointers</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-12654-Patches/</guid>
@@ -2056,13 +2056,13 @@ for n in data:
       <link>https://www.pinghenotes.com/UVa-288-Arithmetic-Operations-With-Large-Integers/</link>
       <description>UVa 288 Arithmetic Operations With Large Integers｜給你一串算式，裡面有加、減、乘跟次方，沒有括號，請你算出正確的答案。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
-      <category>CPE</category>
       <category>string</category>
+      <category>CPE</category>
+      <category>math</category>
       <category>simulation</category>
       <category>recursion</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-288-Arithmetic-Operations-With-Large-Integers/</guid>
@@ -2502,12 +2502,12 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-11336-DRM/</link>
       <description>UVa 11336 DRM｜一間公司要更新地圖，舊地圖裡的地點都要保留，每一條街在新地圖上可以拆成好幾段，不過中間經過的地點都要是新加進去的，問第二張地圖有沒有符合規定。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>CPE</category>
       <category>string</category>
+      <category>CPE</category>
       <category>graph</category>
       <category>BFS</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11336-DRM/</guid>
@@ -2867,10 +2867,10 @@ for a in data:
       <link>https://www.pinghenotes.com/UVa-10309-Turn-the-Lights-Off/</link>
       <description>UVa 10309 Turn the Lights Off｜有10 × 10盞燈，按一個開關會讓自己跟上下左右的燈都改變狀態，亮的變暗，暗的變亮，問最少要按幾次才可以把全部的燈關掉。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>bitwise</category>
       <category>array</category>
@@ -3062,12 +3062,12 @@ public class Main
       <link>https://www.pinghenotes.com/UVa-10090-Marbles/</link>
       <description>UVa 10090 Marbles｜有n顆彈珠跟兩種盒子，每種盒子都有自己的價錢跟容量，買來的每一個盒子都要剛好裝滿，問兩種盒子各買幾個最便宜。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>gcd</category>
       <category>recursion</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10090-Marbles/</guid>
@@ -3271,10 +3271,10 @@ for n in data:
       <link>https://www.pinghenotes.com/UVa-10308-Roads-in-the-North/</link>
       <description>UVa 10308 Roads in the North｜北方有很多村莊，任兩個村莊之間都只有一條不會重複經過村莊的路，問距離最遠的兩個村莊相隔幾公里。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>graph</category>
       <category>BFS</category>
@@ -3534,12 +3534,12 @@ if graph:
       <link>https://www.pinghenotes.com/UVa-10296-Jogging-Trails/</link>
       <description>UVa 10296 Jogging Trails｜公園裡有很多條慢跑的路線連接各個供水站，從任一個供水站出發，每條路至少要跑過一次，最後還要回到原本出發的地方，問最短要跑多遠。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
+      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
-      <category>DP</category>
       <category>graph</category>
       <category>bitwise</category>
       <category>Floyd-Warshall</category>
@@ -3793,13 +3793,13 @@ for n in data:
       <link>https://www.pinghenotes.com/UVa-10905-Childrens-Game/</link>
       <description>UVa 10905 Children's Game｜給你幾個正整數，可以自己決定這些數字的順序，把它們全部接在一起，問最大的數字是多少。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>CPE</category>
       <category>string</category>
       <category>sort</category>
+      <category>CPE</category>
       <category>greedy</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10905-Childrens-Game/</guid>
       <pubDate>Thu, 24 Dec 2026 01:38:02 GMT</pubDate>
@@ -3944,13 +3944,13 @@ for token in data:
       <link>https://www.pinghenotes.com/UVa-10162-Last-Digit/</link>
       <description>UVa 10162 Last Digit｜給你一個整數n，求1^1 + 2^2 + 3^3 + ... + n^n的個位數。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
-      <category>CPE</category>
       <category>string</category>
+      <category>CPE</category>
+      <category>math</category>
       <category>array</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10162-Last-Digit/</guid>
       <pubDate>Thu, 24 Dec 2026 01:38:01 GMT</pubDate>

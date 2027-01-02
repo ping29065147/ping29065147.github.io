@@ -8,18 +8,20 @@
   <link href="https://www.pinghenotes.com/tag/unordered%20set/atom.xml" rel="self" type="application/atom+xml"/>
   <subtitle>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</subtitle>
   <title>Ping's notes • All posts by &quot;unordered set&quot; tag</title>
-  <updated>2027-01-01T06:33:07.000Z</updated>
+  <updated>2027-01-02T07:30:55.000Z</updated>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
+    <category term="CPE"/>
     <category term="vector"/>
     <category term="Floyd-Warshall"/>
     <category term="unordered set"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/8/821.pdf">UVa 821 - Page Hopping</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2012%2F12%2F18&amp;cp_pos=4#cpe-db"><span>CPE 2012/12/18 第四題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>從一個網頁到另一個網頁，最少要點幾次連結？題目保證從任一頁都能到達其他頁，要求所有相異起終點的平均最短距離。</p>
 <hr>
@@ -38,6 +40,7 @@
 <p>最後只計算實際出現且起終點不同的網頁對，將最短距離總和除以 <code>n * (n - 1)</code>。</p>
 <h2> 參考程式碼</h2>
 <div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
+#include &lt;algorithm&gt;
 #include &lt;vector&gt;
 #include &lt;unordered_set&gt;
 #include &lt;iomanip&gt;
@@ -219,19 +222,21 @@ while True:
     <published>2021-04-02T07:12:47.000Z</published>
     <summary>UVa 821 Page Hopping｜用 Floyd–Warshall 或 BFS 求網頁間的最短距離，按照有序對分開計算兩個方向，算出平均需要點幾次連結。提供 C++、C、Java、Python 3 參考程式碼。</summary>
     <title>UVa 821 - Page Hopping</title>
-    <updated>2026-12-31T14:41:21.000Z</updated>
+    <updated>2027-01-02T07:30:55.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
+    <category term="CPE"/>
     <category term="DFS"/>
     <category term="vector"/>
     <category term="unordered set"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/122/12218.pdf">UVa 12218 - An Industrial Spy</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2021%2F03%2F23&amp;cp_pos=5#cpe-db"><span>CPE 2021/03/23 第五題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>給一個至多7位的數，求每個數字排列後，為質數的數量</p>
 <div>
@@ -252,6 +257,7 @@ while True:
 最後計算質數的數量</p>
 <h2> 參考程式碼</h2>
 <div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
+#include &lt;string&gt;
 #include &lt;vector&gt;
 #include &lt;sstream&gt;
 #include &lt;unordered_set&gt;
@@ -426,7 +432,7 @@ for digits in cases:
     <published>2021-03-26T12:19:53.000Z</published>
     <summary>UVa 12218 An Industrial Spy｜給一個至多7位的數，求每個數字排列後，為質數的數量。提供 C++、C、Java、Python 3 參考程式碼。</summary>
     <title>UVa 12218 - An Industrial Spy</title>
-    <updated>2027-01-01T06:33:07.000Z</updated>
+    <updated>2027-01-02T07:30:55.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>
@@ -460,6 +466,7 @@ for digits in cases:
 有則執行上述，無則判斷終點的能量是否大於0即可</p>
 <h2> 參考程式碼</h2>
 <pre><code>#include &lt;iostream&gt;
+#include &lt;algorithm&gt;
 #include &lt;vector&gt;
 #include &lt;unordered_set&gt;
 
@@ -539,7 +546,7 @@ int main()
     <published>2020-12-17T18:23:09.000Z</published>
     <summary>UVa 10557 XYZZY｜從第 1 間房帶著 100 點能量出發，每次進入房間都要加上該房間的能量值。能否全程保持正能量走到終點？提供 C++ 參考程式碼。</summary>
     <title>UVa 10557 - XYZZY</title>
-    <updated>2026-12-30T11:15:00.000Z</updated>
+    <updated>2027-01-02T07:30:55.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>
@@ -570,6 +577,7 @@ int main()
 因為可以一直繞負環讓距離越來越小，從這些點走得到的地方也會受到影響，這邊用<code>dfs</code>一起記錄到<code>store</code>裡</p>
 <h2> 參考程式碼</h2>
 <pre><code>#include &lt;iostream&gt;
+#include &lt;algorithm&gt;
 #include &lt;memory.h&gt;
 #include &lt;vector&gt;
 #include &lt;math.h&gt;
@@ -655,7 +663,7 @@ int main()
     <published>2020-12-17T16:25:03.000Z</published>
     <summary>UVa 10449 Traffic｜給一個有向圖，圖中每個點皆有值，而從一個點移動到下一個點的cost為兩點數值差的三次方，也就是(目的點的值 - 當前點的值)³，求1到終點的最短路徑。提供 C++ 參考程式碼。</summary>
     <title>UVa 10449 - Traffic</title>
-    <updated>2026-12-23T16:21:18.000Z</updated>
+    <updated>2027-01-02T07:30:55.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>
@@ -686,6 +694,7 @@ int main()
 </ol>
 <h2> 參考程式碼</h2>
 <pre><code>#include &lt;iostream&gt;
+#include &lt;string&gt;
 #include &lt;vector&gt;
 #include &lt;unordered_set&gt;
 #include &lt;stack&gt;
@@ -747,6 +756,6 @@ int main()
     <published>2020-12-16T10:08:06.000Z</published>
     <summary>UVa 200 Rare Order｜有一本書，裡面的文字是英文字母，但排列字典序與英文字典序不同，求該書的字典序為何。提供 C++ 參考程式碼。</summary>
     <title>UVa 200 - Rare Order</title>
-    <updated>2026-12-23T16:21:18.000Z</updated>
+    <updated>2027-01-02T07:30:55.000Z</updated>
   </entry>
 </feed>

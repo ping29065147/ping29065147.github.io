@@ -11,13 +11,13 @@
   <updated>2026-12-24T07:54:55.000Z</updated>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="math"/>
-    <category term="CPE"/>
     <category term="string"/>
+    <category term="CPE"/>
+    <category term="math"/>
     <category term="recursion"/>
     <category term="Fibonacci"/>
     <content type="html">
@@ -188,12 +188,12 @@ for _ in range(int(input())):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="bitwise"/>
     <category term="Fibonacci"/>
     <content type="html">

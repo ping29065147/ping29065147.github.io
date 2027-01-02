@@ -324,7 +324,7 @@ int main()
     <item>
       <title>UVa 247 - Calling Circles</title>
       <link>https://www.pinghenotes.com/UVa-247-Calling-Circles/</link>
-      <description>UVa 247 Calling Circles｜電信公司有一種名為朋友圈的服務，由你提供一組名單，當你打電話給名單上的朋友時，你會獲得折扣。提供 C++ 參考程式碼。</description>
+      <description>UVa 247 Calling Circles｜把每通電話畫成從撥話者指向接聽者的箭頭。哪些人能直接或透過其他人互相聯絡？找出所有強連通分量，逐組列出成員姓名。提供 C++ 參考程式碼。</description>
       <category>C++</category>
       <category>UVa</category>
       <category>DFS</category>

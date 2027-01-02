@@ -8,7 +8,7 @@
   <link href="https://www.pinghenotes.com/tag/coin%20change/atom.xml" rel="self" type="application/atom+xml"/>
   <subtitle>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</subtitle>
   <title>Ping's notes • All posts by &quot;coin change&quot; tag</title>
-  <updated>2026-12-31T14:41:21.000Z</updated>
+  <updated>2027-01-02T07:30:55.000Z</updated>
   <entry>
     <category term="C++"/>
     <category term="UVa"/>
@@ -36,6 +36,7 @@
 金額要從大到小更新，才不會在同一輪重複使用手上那一張紙鈔或那一枚硬幣。</p>
 <h2> 參考程式碼</h2>
 <pre><code>#include &lt;iostream&gt;
+#include &lt;algorithm&gt;
 #include &lt;vector&gt;
 #include &lt;climits&gt;
 
@@ -81,7 +82,7 @@ int main()
     <published>2021-04-05T11:53:12.000Z</published>
     <summary>UVa 11517 Exact Change｜每張紙鈔和每枚硬幣最多使用一次。先找出不低於售價的最小付款金額，再求付出該金額所需的最少錢幣數。提供 C++ 參考程式碼。</summary>
     <title>UVa 11517 - Exact Change</title>
-    <updated>2026-12-30T11:15:00.000Z</updated>
+    <updated>2027-01-02T07:30:55.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>
@@ -112,6 +113,7 @@ int main()
 <p>最後遍歷所有<code>i</code>與<code>j</code>，找到符合<code>S = sqrt(i*i + j*j)</code>的最小值</p>
 <h2> 參考程式碼</h2>
 <pre><code>#include &lt;iostream&gt;
+#include &lt;algorithm&gt;
 #include &lt;vector&gt;
 #include &lt;climits&gt;
 
@@ -164,18 +166,20 @@ int main()
     <published>2021-04-05T09:10:18.000Z</published>
     <summary>UVa 10306 e-Coins｜每枚電子硬幣有兩種面額，如何用最少的硬幣讓面額向量的長度剛好等於指定值？提供 C++ 參考程式碼。</summary>
     <title>UVa 10306 - e-Coins</title>
-    <updated>2026-12-23T16:21:18.000Z</updated>
+    <updated>2027-01-02T07:30:55.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
+    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="DP"/>
+    <category term="CPE"/>
     <category term="Coin Change"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/3/357.pdf">UVa 357 - Let Me Count The Ways</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2025%2F05%2F20&amp;cp_pos=5#cpe-db"><span>CPE 2025/05/20 第五題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>有5種不同面額的幣值，<code>1、5、10、25、50</code><br>
 給一個<code>N</code>，求由以上幣值組合成<code>N</code>共有幾種方法數</p>

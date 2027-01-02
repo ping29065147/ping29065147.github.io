@@ -5,7 +5,7 @@
     <link>https://www.pinghenotes.com/tags/bellman/</link>
     <description>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</description>
     <language>zh-TW</language>
-    <lastBuildDate>Thu, 31 Dec 2026 14:41:21 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:30:55 GMT</lastBuildDate>
     <atom:link href="https://www.pinghenotes.com/tag/bellman/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>UVa 10888 - Warehouse</title>
@@ -596,6 +596,7 @@ int main()
 有則執行上述，無則判斷終點的能量是否大於0即可</p>
 <h2> 參考程式碼</h2>
 <pre><code>#include &lt;iostream&gt;
+#include &lt;algorithm&gt;
 #include &lt;vector&gt;
 #include &lt;unordered_set&gt;
 
@@ -699,6 +700,7 @@ int main()
 這題的時間可以是負數，所以<code>dis[u] = -1</code>也是有可能的，還沒走到的點我用<code>INT_MAX</code>來判斷</p>
 <h2> 參考程式碼</h2>
 <pre><code>#include &lt;iostream&gt;
+#include &lt;algorithm&gt;
 #include &lt;vector&gt;
 #include &lt;tuple&gt;
 #include &lt;climits&gt;
@@ -790,6 +792,7 @@ int main()
 因為可以一直繞負環讓距離越來越小，從這些點走得到的地方也會受到影響，這邊用<code>dfs</code>一起記錄到<code>store</code>裡</p>
 <h2> 參考程式碼</h2>
 <pre><code>#include &lt;iostream&gt;
+#include &lt;algorithm&gt;
 #include &lt;memory.h&gt;
 #include &lt;vector&gt;
 #include &lt;math.h&gt;

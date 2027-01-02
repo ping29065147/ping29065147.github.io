@@ -8,13 +8,13 @@
   <link href="https://www.pinghenotes.com/tag/dfs/atom.xml" rel="self" type="application/atom+xml"/>
   <subtitle>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</subtitle>
   <title>Ping's notes • All posts by &quot;dfs&quot; tag</title>
-  <updated>2027-01-01T15:49:54.000Z</updated>
+  <updated>2027-01-02T07:30:55.000Z</updated>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="DFS"/>
     <category term="array"/>
@@ -310,12 +310,12 @@ for W in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="CPE"/>
     <category term="string"/>
+    <category term="CPE"/>
     <category term="graph"/>
     <category term="BFS"/>
     <category term="DFS"/>
@@ -671,12 +671,12 @@ for case in range(int(next(data))):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="CPE"/>
     <category term="sort"/>
+    <category term="CPE"/>
     <category term="DFS"/>
     <category term="bitwise"/>
     <category term="recursion"/>
@@ -898,10 +898,10 @@ for _ in range(next(data)):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="DFS"/>
     <category term="array"/>
@@ -1111,12 +1111,12 @@ for tc, line in enumerate(sys.stdin, 1):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
+    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
-    <category term="DP"/>
     <category term="DFS"/>
     <category term="array"/>
     <category term="recursion"/>
@@ -1328,10 +1328,10 @@ while True:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="DFS"/>
     <category term="array"/>
@@ -1512,10 +1512,10 @@ for rows in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="DFS"/>
     <category term="array"/>
@@ -1680,12 +1680,12 @@ for rows in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="CPE"/>
     <category term="sort"/>
+    <category term="CPE"/>
     <category term="DFS"/>
     <category term="array"/>
     <content type="html">
@@ -1956,12 +1956,12 @@ while True:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="CPE"/>
     <category term="string"/>
+    <category term="CPE"/>
     <category term="DFS"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/5/536.pdf">UVa 536 - Tree Recovery</a></h2>
@@ -2090,12 +2090,12 @@ for line in sys.stdin:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="DFS"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/108/10858.pdf">UVa 10858 - Unique Factorization</a></h2>
@@ -2273,10 +2273,10 @@ for n in map(int, sys.stdin):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="DFS"/>
     <category term="permutation"/>
@@ -2430,10 +2430,10 @@ for line in sys.stdin:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="DFS"/>
     <category term="geometry"/>
@@ -2682,10 +2682,10 @@ for _ in range(int(input())):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="DFS"/>
     <content type="html">
@@ -2856,13 +2856,15 @@ for line in sys.stdin:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
+    <category term="CPE"/>
     <category term="DFS"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/126/12627.pdf">UVa 12627 - Erratic Expansion</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2022%2F03%2F22&amp;cp_pos=6#cpe-db"><span>CPE 2022/03/22 第六題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>一開始只有一顆紅氣球。每過一小時，每顆氣球都會展開成兩行兩列。紅氣球的上排是兩顆紅球，下排左紅右藍。藍氣球則展開成四顆藍球。<br>
 經過 <code>k</code> 小時後，第 <code>a</code> 行到第 <code>b</code> 行共有幾顆紅氣球？</p>
@@ -3031,15 +3033,17 @@ for case in range(1, next(data)+1):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
+    <category term="CPE"/>
     <category term="DFS"/>
     <category term="vector"/>
     <category term="unordered set"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/122/12218.pdf">UVa 12218 - An Industrial Spy</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2021%2F03%2F23&amp;cp_pos=5#cpe-db"><span>CPE 2021/03/23 第五題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>給一個至多7位的數，求每個數字排列後，為質數的數量</p>
 <div>
@@ -3060,6 +3064,7 @@ for case in range(1, next(data)+1):
 最後計算質數的數量</p>
 <h2> 參考程式碼</h2>
 <div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
+#include &lt;string&gt;
 #include &lt;vector&gt;
 #include &lt;sstream&gt;
 #include &lt;unordered_set&gt;
@@ -3234,19 +3239,21 @@ for digits in cases:
     <published>2021-03-26T12:19:53.000Z</published>
     <summary>UVa 12218 An Industrial Spy｜給一個至多7位的數，求每個數字排列後，為質數的數量。提供 C++、C、Java、Python 3 參考程式碼。</summary>
     <title>UVa 12218 - An Industrial Spy</title>
-    <updated>2027-01-01T06:33:07.000Z</updated>
+    <updated>2027-01-02T07:30:55.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
+    <category term="CPE"/>
     <category term="DFS"/>
     <category term="vector"/>
     <category term="map"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/6/615.pdf">UVa 615 - Is It A Tree</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2020%2F10%2F20&amp;cp_pos=5#cpe-db"><span>CPE 2020/10/20 第五題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>給你一串<code>node</code>的連結關係，求是否為一個tree</p>
 <hr>
@@ -3464,14 +3471,16 @@ while True:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="string"/>
+    <category term="CPE"/>
     <category term="DFS"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/102/10267.pdf">UVa 10267 - Graphical Editor</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2020%2F10%2F20&amp;cp_pos=4#cpe-db"><span>CPE 2020/10/20 第四題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>你需要實作一個編輯圖像的程式，左上角是<code>(1, 1)</code>，<code>X</code>往右增加，<code>Y</code>往下增加</p>
 <hr>
@@ -4094,16 +4103,18 @@ int main()
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="string"/>
+    <category term="CPE"/>
     <category term="DFS"/>
     <category term="vector"/>
     <category term="articulation point"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/3/315.pdf">UVa 315 - Network</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2014%2F03%2F25&amp;cp_pos=7#cpe-db"><span>CPE 2014/03/25 第七題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>給一個點皆連通的無向圖<br>
 求圖中割點（Articulation Points）的數量。</p>
@@ -4133,6 +4144,7 @@ int main()
 </ol>
 <h2> 參考程式碼</h2>
 <div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
+#include &lt;algorithm&gt;
 #include &lt;vector&gt;
 #include &lt;string&gt;
 #include &lt;sstream&gt;
@@ -4375,6 +4387,6 @@ while True:
     <published>2020-12-18T14:11:02.000Z</published>
     <summary>UVa 315 Network｜給一個點皆連通的無向圖，求圖中割點（Articulation Points）的數量。提供 C++、C、Java、Python 3 參考程式碼。</summary>
     <title>UVa 315 - Network</title>
-    <updated>2027-01-01T04:22:02.000Z</updated>
+    <updated>2027-01-02T07:30:55.000Z</updated>
   </entry>
 </feed>

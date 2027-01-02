@@ -8,15 +8,15 @@
   <link href="https://www.pinghenotes.com/tag/floyd-warshall/atom.xml" rel="self" type="application/atom+xml"/>
   <subtitle>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</subtitle>
   <title>Ping's notes • All posts by &quot;floyd-warshall&quot; tag</title>
-  <updated>2027-01-02T07:07:01.000Z</updated>
+  <updated>2027-01-02T07:30:55.000Z</updated>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
+    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
-    <category term="DP"/>
     <category term="graph"/>
     <category term="bitwise"/>
     <category term="Floyd-Warshall"/>
@@ -271,10 +271,10 @@ for n in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="graph"/>
     <category term="array"/>
@@ -444,12 +444,12 @@ for n in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
+    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
-    <category term="DP"/>
     <category term="graph"/>
     <category term="bitwise"/>
     <category term="Floyd-Warshall"/>
@@ -720,10 +720,10 @@ for _ in range(int(next(data))):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="graph"/>
     <category term="array"/>
@@ -901,12 +901,12 @@ for _ in range(next(data)):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="CPE"/>
     <category term="string"/>
+    <category term="CPE"/>
     <category term="graph"/>
     <category term="Floyd-Warshall"/>
     <content type="html">
@@ -1201,10 +1201,10 @@ for tc in range(1, int(next(data)) + 1):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="graph"/>
     <category term="Floyd-Warshall"/>
@@ -1461,6 +1461,7 @@ for size in data:
 <p>最後找出所有從起點<code>s</code>走到任意點<code>i</code>，再從任意點<code>i</code>走到終點<code>d</code>的<code>max</code></p>
 <h2> 參考程式碼</h2>
 <pre><code>#include &lt;iostream&gt;
+#include &lt;algorithm&gt;
 #include &lt;vector&gt;
 
 using namespace std;
@@ -1508,7 +1509,7 @@ int main()
     <published>2021-04-02T14:54:15.000Z</published>
     <summary>UVa 11463 Commandos｜在無向圖中，每條邊通行時間都是 1。隊員可以同時從 s 出發，分頭走訪所有建築，再到 d 集合。最少需要多少時間？提供 C++ 參考程式碼。</summary>
     <title>UVa 11463 - Commandos</title>
-    <updated>2026-12-31T14:41:21.000Z</updated>
+    <updated>2027-01-02T07:30:55.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>
@@ -1635,15 +1636,17 @@ int main()
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
+    <category term="CPE"/>
     <category term="vector"/>
     <category term="Floyd-Warshall"/>
     <category term="unordered set"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/8/821.pdf">UVa 821 - Page Hopping</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2012%2F12%2F18&amp;cp_pos=4#cpe-db"><span>CPE 2012/12/18 第四題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>從一個網頁到另一個網頁，最少要點幾次連結？題目保證從任一頁都能到達其他頁，要求所有相異起終點的平均最短距離。</p>
 <hr>
@@ -1662,6 +1665,7 @@ int main()
 <p>最後只計算實際出現且起終點不同的網頁對，將最短距離總和除以 <code>n * (n - 1)</code>。</p>
 <h2> 參考程式碼</h2>
 <div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
+#include &lt;algorithm&gt;
 #include &lt;vector&gt;
 #include &lt;unordered_set&gt;
 #include &lt;iomanip&gt;
@@ -1843,19 +1847,21 @@ while True:
     <published>2021-04-02T07:12:47.000Z</published>
     <summary>UVa 821 Page Hopping｜用 Floyd–Warshall 或 BFS 求網頁間的最短距離，按照有序對分開計算兩個方向，算出平均需要點幾次連結。提供 C++、C、Java、Python 3 參考程式碼。</summary>
     <title>UVa 821 - Page Hopping</title>
-    <updated>2026-12-31T14:41:21.000Z</updated>
+    <updated>2027-01-02T07:30:55.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="string"/>
+    <category term="CPE"/>
     <category term="vector"/>
     <category term="Floyd-Warshall"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/123/12319.pdf">UVa 12319 - Edgetown's Traffic Jams</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2020%2F12%2F22&amp;cp_pos=6#cpe-db"><span>CPE 2020/12/22 第六題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>把部分雙向道路改成單行道後，從每個路口出發，還能到達其他所有路口嗎？每趟路的最短距離都不能超過原本的 <code>A</code> 倍再加上 <code>B</code>。</p>
 <hr>
@@ -1875,6 +1881,7 @@ while True:
 <p>例如，原本只要走一段路，<code>A = 1</code>、<code>B = 2</code> 時，改道後走三段路剛好符合條件。只要有一個方向需要走四段路或根本到不了，整個方案就得輸出 <code>No</code>。</p>
 <h2> 參考程式碼</h2>
 <div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
+#include &lt;algorithm&gt;
 #include &lt;string&gt;
 #include &lt;sstream&gt;
 #include &lt;vector&gt;
@@ -2074,6 +2081,6 @@ while True:
     <published>2021-01-24T13:23:27.000Z</published>
     <summary>UVa 12319 Edgetown's Traffic Jams｜把部分雙向道路改成單行道後，從每個路口出發，還能到達其他所有路口嗎？每趟路的最短距離都不能超過原本的 A 倍再加上 B。提供 C++、C、Java、Python 3 參考程式碼。</summary>
     <title>UVa 12319 - Edgetown's Traffic Jams</title>
-    <updated>2026-12-30T05:46:13.000Z</updated>
+    <updated>2027-01-02T07:30:55.000Z</updated>
   </entry>
 </feed>

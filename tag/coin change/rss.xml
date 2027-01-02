@@ -5,7 +5,7 @@
     <link>https://www.pinghenotes.com/tags/Coin-Change/</link>
     <description>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</description>
     <language>zh-TW</language>
-    <lastBuildDate>Thu, 31 Dec 2026 14:41:21 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:30:55 GMT</lastBuildDate>
     <atom:link href="https://www.pinghenotes.com/tag/coin%20change/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>UVa 11517 - Exact Change</title>
@@ -39,6 +39,7 @@
 金額要從大到小更新，才不會在同一輪重複使用手上那一張紙鈔或那一枚硬幣。</p>
 <h2> 參考程式碼</h2>
 <pre><code>#include &lt;iostream&gt;
+#include &lt;algorithm&gt;
 #include &lt;vector&gt;
 #include &lt;climits&gt;
 
@@ -114,6 +115,7 @@ int main()
 <p>最後遍歷所有<code>i</code>與<code>j</code>，找到符合<code>S = sqrt(i*i + j*j)</code>的最小值</p>
 <h2> 參考程式碼</h2>
 <pre><code>#include &lt;iostream&gt;
+#include &lt;algorithm&gt;
 #include &lt;vector&gt;
 #include &lt;climits&gt;
 
@@ -167,16 +169,18 @@ int main()
       <link>https://www.pinghenotes.com/UVa-357-Let-Me-Count-The-Ways/</link>
       <description>UVa 357 Let Me Count The Ways｜用 1、5、10、25、50 美分的硬幣湊出指定金額，若每種都能重複使用，且不區分順序，共有幾種組合？提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
+      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>DP</category>
+      <category>CPE</category>
       <category>Coin Change</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-357-Let-Me-Count-The-Ways/</guid>
       <pubDate>Mon, 05 Apr 2021 08:24:47 GMT</pubDate>
       <content:encoded>
         <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/3/357.pdf">UVa 357 - Let Me Count The Ways</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2025%2F05%2F20&amp;cp_pos=5#cpe-db"><span>CPE 2025/05/20 第五題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>有5種不同面額的幣值，<code>1、5、10、25、50</code><br>
 給一個<code>N</code>，求由以上幣值組合成<code>N</code>共有幾種方法數</p>

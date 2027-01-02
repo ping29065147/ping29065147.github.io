@@ -399,17 +399,21 @@ class Solution {
       <link>https://www.pinghenotes.com/UVa-118-Mutant-Flatworld-Explorers/</link>
       <description>UVa 118 Mutant Flatworld Explorers｜座標從 (0, 0) 到 (x, y)，包含邊界。模擬機器人移動，記下最後的位置、朝向與掉出棋盤前留下的記號。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>string</category>
+      <category>CPE</category>
       <category>vector</category>
       <category>unordered_map</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-118-Mutant-Flatworld-Explorers/</guid>
       <pubDate>Sat, 02 Apr 2022 07:33:44 GMT</pubDate>
       <content:encoded>
         <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/1/118.pdf">UVa 118 - Mutant Flatworld Explorers</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2021%2F12%2F21&amp;cp_pos=3#cpe-db"><span>CPE 2021/12/21 第三題</span> · 歷屆題庫</a><br>
+<a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2018%2F03%2F27&amp;cp_pos=3#cpe-db"><span>CPE 2018/03/27 第三題</span> · 歷屆題庫</a><br>
+<a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2012%2F05%2F29&amp;cp_pos=3#cpe-db"><span>CPE 2012/05/29 第三題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>棋盤的左下角是 <code>(0, 0)</code>，右上角是 <code>(x, y)</code>，邊界上的位置也能走。題目也會給定機器人的起始位置與朝向。<br>
 執行一連串指令後，機器人會在哪裡？面向哪個方向？<br>
@@ -603,15 +607,17 @@ for start in data:
       <link>https://www.pinghenotes.com/UVa-11728-Alternate-Task/</link>
       <description>UVa 11728 Alternate Task｜給定正整數 N，求所有正因數的和等於 N 的最大正整數。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
+      <category>CPE</category>
       <category>unordered_map</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-11728-Alternate-Task/</guid>
       <pubDate>Sat, 02 Apr 2022 07:05:18 GMT</pubDate>
       <content:encoded>
         <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/117/11728.pdf">UVa 11728 - Alternate Task</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2021%2F12%2F21&amp;cp_pos=2#cpe-db"><span>CPE 2021/12/21 第二題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>給定正整數 <code>N</code>，求所有正因數的和等於 <code>N</code> 的最大正整數。</p>
 <hr>

@@ -5,17 +5,17 @@
     <link>https://www.pinghenotes.com/tags/stack/</link>
     <description>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</description>
     <language>zh-TW</language>
-    <lastBuildDate>Thu, 24 Dec 2026 07:54:55 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:30:55 GMT</lastBuildDate>
     <atom:link href="https://www.pinghenotes.com/tag/stack/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>UVa 302 - John's trip</title>
       <link>https://www.pinghenotes.com/UVa-302-Johns-trip/</link>
       <description>UVa 302 John's trip｜每條街道都有一個編號，John 想從家裡出發，每條街道都剛好走一次再回家，街道都是雙向的，如果有好幾種走法就選街道編號序列字典順序最小的。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>graph</category>
       <category>array</category>
@@ -325,12 +325,12 @@ for x in data:
       <link>https://www.pinghenotes.com/UVa-10074-Take-the-Land/</link>
       <description>UVa 10074 Take the Land｜給你一塊長方形的土地，1代表有樹，0代表空地，想在裡面找一塊完全沒有樹的長方形，問最大面積是多少。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
+      <category>DP</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
-      <category>DP</category>
       <category>array</category>
       <category>stack</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10074-Take-the-Land/</guid>
@@ -504,10 +504,10 @@ for m in data:
       <link>https://www.pinghenotes.com/UVa-12096-The-SetStack-Computer/</link>
       <description>UVa 12096 The SetStack Computer｜有一個一開始是空的堆疊，裡面放的東西都是集合，集合裡面的元素也都是集合。給你一串指令，每做完一個指令就要回答最上面的集合裡面有幾個元素。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>simulation</category>
       <category>stack</category>
@@ -744,12 +744,12 @@ public class Main
       <link>https://www.pinghenotes.com/UVa-442-Matrix-Chain-Multiplication/</link>
       <description>UVa 442 Matrix Chain Multiplication｜給你每個矩陣的大小跟已經加好括號的算式，問照著這個順序計算，總共需要做幾次純量乘法，如果矩陣的大小不符合就不用計算了。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>stack</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-442-Matrix-Chain-Multiplication/</guid>
       <pubDate>Wed, 23 Dec 2026 13:06:07 GMT</pubDate>
@@ -984,10 +984,10 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-13055-Inception/</link>
       <description>UVa 13055 Inception｜給你一連串的指令，請你幫忙記錄目前在哪一個人的夢裡。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>stack</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-13055-Inception/</guid>
@@ -1263,15 +1263,17 @@ class Solution {
       <link>https://www.pinghenotes.com/UVa-673-Parentheses-Balance/</link>
       <description>UVa 673 Parentheses Balance｜判斷字串中的圓括號和方括號是否成對、巢狀順序是否正確。空字串也算合法。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
+      <category>CPE</category>
       <category>stack</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-673-Parentheses-Balance/</guid>
       <pubDate>Mon, 21 Dec 2020 16:57:47 GMT</pubDate>
       <content:encoded>
         <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/6/673.pdf">UVa 673 - Parentheses Balance</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2025%2F09%2F30&amp;cp_pos=3#cpe-db"><span>CPE 2025/09/30 第三題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>有一個包含<code>[</code>、<code>]</code>、<code>(</code>、<code>)</code>這四種符號的字串，你需要判斷此字串是否符合以下規則</p>
 <ol>
@@ -1438,6 +1440,7 @@ public class Main
 </ol>
 <h2> 參考程式碼</h2>
 <pre><code>#include &lt;iostream&gt;
+#include &lt;string&gt;
 #include &lt;vector&gt;
 #include &lt;unordered_set&gt;
 #include &lt;stack&gt;
@@ -1498,7 +1501,7 @@ int main()
     <item>
       <title>UVa 10172 - The Lonesome Cargo Distributor</title>
       <link>https://www.pinghenotes.com/UVa-10172-The-Lonesome-Cargo-Distributor/</link>
-      <description>UVa 10172 The Lonesome Cargo Distributor｜有一輛貨車跟數個站點，貨車與站點的容量有限制。提供 C++ 參考程式碼。</description>
+      <description>UVa 10172 The Lonesome Cargo Distributor｜貨車依序繞行各站，用堆疊模擬車上的貨物，用佇列記錄各站待運的貨物。算出送完所有貨物的總分鐘數，包含行車和裝卸時間。提供 C++ 參考程式碼。</description>
       <category>C++</category>
       <category>UVa</category>
       <category>vector</category>
@@ -1626,6 +1629,7 @@ int main()
 <p>使用dfs，每次將字串<code>push</code>及<code>pop</code>，最後如果符合目標字串則輸出</p>
 <h2> 參考程式碼</h2>
 <pre><code>#include &lt;iostream&gt;
+#include &lt;string&gt;
 #include &lt;stack&gt;
 
 using namespace std;
@@ -1729,15 +1733,17 @@ int main()
       <link>https://www.pinghenotes.com/UVa-514-Rails/</link>
       <description>UVa 514 Rails｜有一個火車站，出去及進來都只有一條路，有一對列按照編號順序排列的火車，它們是否能按照特定順序出車站？提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
+      <category>CPE</category>
       <category>stack</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-514-Rails/</guid>
       <pubDate>Mon, 07 Dec 2020 16:30:48 GMT</pubDate>
       <content:encoded>
         <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/5/514.pdf">UVa 514 - Rails</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2018%2F05%2F29&amp;cp_pos=5#cpe-db"><span>CPE 2018/05/29 第五題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>有一個火車站，出去及進來都只有一條路<br>
 有一對列按照編號順序排列的火車<br>

@@ -8,7 +8,7 @@
   <link href="https://www.pinghenotes.com/tag/bellman/atom.xml" rel="self" type="application/atom+xml"/>
   <subtitle>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</subtitle>
   <title>Ping's notes • All posts by &quot;bellman&quot; tag</title>
-  <updated>2026-12-31T14:41:21.000Z</updated>
+  <updated>2027-01-02T07:30:55.000Z</updated>
   <entry>
     <category term="C++"/>
     <category term="UVa"/>
@@ -596,6 +596,7 @@ int main()
 有則執行上述，無則判斷終點的能量是否大於0即可</p>
 <h2> 參考程式碼</h2>
 <pre><code>#include &lt;iostream&gt;
+#include &lt;algorithm&gt;
 #include &lt;vector&gt;
 #include &lt;unordered_set&gt;
 
@@ -675,7 +676,7 @@ int main()
     <published>2020-12-17T18:23:09.000Z</published>
     <summary>UVa 10557 XYZZY｜從第 1 間房帶著 100 點能量出發，每次進入房間都要加上該房間的能量值。能否全程保持正能量走到終點？提供 C++ 參考程式碼。</summary>
     <title>UVa 10557 - XYZZY</title>
-    <updated>2026-12-30T11:15:00.000Z</updated>
+    <updated>2027-01-02T07:30:55.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>
@@ -700,6 +701,7 @@ int main()
 這題的時間可以是負數，所以<code>dis[u] = -1</code>也是有可能的，還沒走到的點我用<code>INT_MAX</code>來判斷</p>
 <h2> 參考程式碼</h2>
 <pre><code>#include &lt;iostream&gt;
+#include &lt;algorithm&gt;
 #include &lt;vector&gt;
 #include &lt;tuple&gt;
 #include &lt;climits&gt;
@@ -761,7 +763,7 @@ int main()
     <published>2020-12-17T16:42:11.000Z</published>
     <summary>UVa 558 Wormholes｜給定一張有 n 個頂點和 m 條邊的帶權有向圖。題目保證從頂點 0 可以到達所有頂點，請判斷圖中是否存在負權環。提供 C++ 參考程式碼。</summary>
     <title>UVa 558 - Wormholes</title>
-    <updated>2026-12-31T14:41:21.000Z</updated>
+    <updated>2027-01-02T07:30:55.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>
@@ -792,6 +794,7 @@ int main()
 因為可以一直繞負環讓距離越來越小，從這些點走得到的地方也會受到影響，這邊用<code>dfs</code>一起記錄到<code>store</code>裡</p>
 <h2> 參考程式碼</h2>
 <pre><code>#include &lt;iostream&gt;
+#include &lt;algorithm&gt;
 #include &lt;memory.h&gt;
 #include &lt;vector&gt;
 #include &lt;math.h&gt;
@@ -877,6 +880,6 @@ int main()
     <published>2020-12-17T16:25:03.000Z</published>
     <summary>UVa 10449 Traffic｜給一個有向圖，圖中每個點皆有值，而從一個點移動到下一個點的cost為兩點數值差的三次方，也就是(目的點的值 - 當前點的值)³，求1到終點的最短路徑。提供 C++ 參考程式碼。</summary>
     <title>UVa 10449 - Traffic</title>
-    <updated>2026-12-23T16:21:18.000Z</updated>
+    <updated>2027-01-02T07:30:55.000Z</updated>
   </entry>
 </feed>

@@ -11,10 +11,10 @@
   <updated>2026-12-24T07:54:55.000Z</updated>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="graph"/>
     <category term="BFS"/>
@@ -275,12 +275,12 @@ if graph:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="CPE"/>
     <category term="string"/>
+    <category term="CPE"/>
     <category term="greedy"/>
     <category term="tree"/>
     <content type="html">
@@ -552,12 +552,12 @@ for r in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="CPE"/>
     <category term="string"/>
+    <category term="CPE"/>
     <category term="BFS"/>
     <category term="array"/>
     <category term="tree"/>
@@ -822,12 +822,12 @@ for line in sys.stdin:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
+    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
-    <category term="DP"/>
     <category term="graph"/>
     <category term="array"/>
     <category term="tree"/>
@@ -1175,12 +1175,12 @@ for _ in range(next(data)):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
+    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
-    <category term="DP"/>
     <category term="graph"/>
     <category term="tree"/>
     <content type="html">
@@ -1408,10 +1408,10 @@ for line in sys.stdin:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="graph"/>
     <category term="greedy"/>
@@ -1610,10 +1610,10 @@ while True:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="simulation"/>
     <category term="tree"/>
@@ -1743,7 +1743,7 @@ public class Main
     <id>https://www.pinghenotes.com/UVa-679-Dropping-Balls/</id>
     <link href="https://www.pinghenotes.com/UVa-679-Dropping-Balls/" rel="alternate"/>
     <published>2026-12-23T13:46:07.000Z</published>
-    <summary>UVa 679 Dropping Balls｜有一棵深度為D的完全二元樹，從最上面的1開始由上往下、由左到右編號。提供 C++、C、Java、Python 3 參考程式碼。</summary>
+    <summary>UVa 679 Dropping Balls｜從二元樹的根節點依序投下小球。每個開關先把球導向左邊，之後每經過一顆球就切換方向。求第 I 顆球停下的葉節點編號。提供 C++、C、Java、Python 3 參考程式碼。</summary>
     <title>UVa 679 - Dropping Balls</title>
     <updated>2026-12-23T13:48:52.000Z</updated>
   </entry>

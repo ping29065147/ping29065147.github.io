@@ -11,10 +11,10 @@
   <updated>2027-01-01T15:49:54.000Z</updated>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="simulation"/>
     <category term="stack"/>
@@ -252,12 +252,12 @@ public class Main
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="CPE"/>
     <category term="string"/>
+    <category term="CPE"/>
     <category term="map"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/119/11917.pdf">UVa 11917 - Do Your Own Homework!</a></h2>
@@ -409,12 +409,12 @@ for k in range(1, int(next(data)) + 1):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="CPE"/>
     <category term="string"/>
+    <category term="CPE"/>
     <category term="map"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/104/10420.pdf">UVa 10420 - List of Conquests</a></h2>
@@ -533,12 +533,12 @@ for country in sorted(cnt):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="CPE"/>
     <category term="string"/>
+    <category term="CPE"/>
     <category term="map"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/125/12592.pdf">UVa 12592 - Slogan Learning of Princess</a></h2>
@@ -671,12 +671,12 @@ for _ in range(int(input())):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="CPE"/>
     <category term="string"/>
+    <category term="CPE"/>
     <category term="map"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/112/11233.pdf">UVa 11233 - Deli Deli</a></h2>
@@ -829,14 +829,16 @@ for _ in range(n):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
+    <category term="CPE"/>
     <category term="vector"/>
     <category term="map"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/1/165.pdf">UVa 165 - Stamps</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2020%2F10%2F20&amp;cp_pos=7#cpe-db"><span>CPE 2020/10/20 第七題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>有<code>k</code>種面額郵票，每張明信片上最多能貼<code>h</code>張郵票<br>
 <code>n(h, k)</code>代表從<code>k</code>種面額中選擇至多<code>h</code>張郵票，使得可以組成面額為<code>1 2 3 4 ... n</code>的連續整數明信片<br>
@@ -1105,15 +1107,17 @@ for h in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
+    <category term="CPE"/>
     <category term="DFS"/>
     <category term="vector"/>
     <category term="map"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/6/615.pdf">UVa 615 - Is It A Tree</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2020%2F10%2F20&amp;cp_pos=5#cpe-db"><span>CPE 2020/10/20 第五題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>給你一串<code>node</code>的連結關係，求是否為一個tree</p>
 <hr>
@@ -1331,15 +1335,19 @@ while True:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="string"/>
+    <category term="CPE"/>
     <category term="vector"/>
     <category term="map"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/104/10415.pdf">UVa 10415 - Eb Alto Saxophone Player</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2020%2F12%2F22&amp;cp_pos=3#cpe-db"><span>CPE 2020/12/22 第三題</span> · 歷屆題庫</a><br>
+<a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2016%2F10%2F04&amp;cp_pos=3#cpe-db"><span>CPE 2016/10/04 第三題</span> · 歷屆題庫</a><br>
+<a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2010%2F10%2F11&amp;cp_pos=5#cpe-db"><span>CPE 2010/10/11 第五題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>你喜歡薩克斯風嗎?<br>
 寫一個程式計算彈奏一段旋律，每根手指的按壓次數</p>
@@ -1519,13 +1527,16 @@ for _ in range(int(input())):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
+    <category term="CPE"/>
     <category term="map"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/112/11286.pdf">UVa 11286 – Conformity</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2012%2F09%2F25&amp;cp_pos=5#cpe-db"><span>CPE 2012/09/25 第五題</span> · 歷屆題庫</a><br>
+<a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2010%2F10%2F11&amp;cp_pos=1#cpe-db"><span>CPE 2010/10/11 第一題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>Waterloo大學的新生因為興趣不同，而選擇不同的課<br>
 但學校希望他們選的課能盡量一樣，所以設置了一個獎項</p>
@@ -1704,7 +1715,7 @@ for n in data:
     <id>https://www.pinghenotes.com/UVa-11286-Conformity/</id>
     <link href="https://www.pinghenotes.com/UVa-11286-Conformity/" rel="alternate"/>
     <published>2020-12-04T18:10:09.000Z</published>
-    <summary>UVa 11286 Conformity｜Waterloo大學的新生因為興趣不同，而選擇不同的課，但學校希望他們選的課能盡量一樣，所以設置了一個獎項。提供 C++、C、Java、Python 3 參考程式碼。</summary>
+    <summary>UVa 11286 Conformity｜每位學生選五門課，順序不同也算同一組合。求選擇最熱門組合的學生人數，若有多組並列第一，就把這些組合的人數加總。提供 C++、C、Java、Python 3 參考程式碼。</summary>
     <title>UVa 11286 - Conformity</title>
     <updated>2026-12-22T16:40:15.000Z</updated>
   </entry>
@@ -1761,13 +1772,15 @@ int main()
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
+    <category term="CPE"/>
     <category term="map"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/102/10226.pdf">UVa 10226 - Hardwood Species</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2026%2F03%2F24&amp;cp_pos=3#cpe-db"><span>CPE 2026/03/24 第三題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>計算每種樹占全部樹木的百分比。</p>
 <hr>

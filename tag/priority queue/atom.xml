@@ -8,13 +8,13 @@
   <link href="https://www.pinghenotes.com/tag/priority%20queue/atom.xml" rel="self" type="application/atom+xml"/>
   <subtitle>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</subtitle>
   <title>Ping's notes • All posts by &quot;priority queue&quot; tag</title>
-  <updated>2027-01-02T07:07:01.000Z</updated>
+  <updated>2027-01-02T07:30:55.000Z</updated>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="graph"/>
     <category term="array"/>
@@ -312,10 +312,10 @@ for _ in range(int(input())):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="graph"/>
     <category term="dijkstra"/>
@@ -577,10 +577,10 @@ for n in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="greedy"/>
     <category term="priority queue"/>
@@ -787,10 +787,10 @@ for n in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="simulation"/>
     <category term="priority queue"/>
@@ -973,14 +973,16 @@ for _ in range(int(next(data))):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
+    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="DP"/>
+    <category term="CPE"/>
     <category term="priority queue"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/7/725.pdf">UVa 725 - Division</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2021%2F03%2F23&amp;cp_pos=3#cpe-db"><span>CPE 2021/03/23 第三題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>輸入一個範圍<code>2 ~ 79</code>的整數<code>N</code>，找到 <code>abcde / fghij = N</code><br>
 <code>abcdefghij</code>為<code>0 ~ 9</code>不重複數字</p>
@@ -1002,6 +1004,7 @@ for _ in range(int(next(data))):
 最後再依序輸出</p>
 <h2> 參考程式碼</h2>
 <div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
+#include &lt;string&gt;
 #include &lt;sstream&gt;
 #include &lt;algorithm&gt;
 #include &lt;queue&gt;
@@ -1144,7 +1147,7 @@ for case, n in enumerate(map(int, sys.stdin.read().split())):
     <published>2021-03-24T08:47:33.000Z</published>
     <summary>UVa 725 Division｜輸入一個範圍2 ~ 79的整數N，找到 abcde / fghij = N，abcdefghij為0 ~ 9不重複數字。提供 C++、C、Java、Python 3 參考程式碼。</summary>
     <title>UVa 725 - Division</title>
-    <updated>2027-01-01T04:22:02.000Z</updated>
+    <updated>2027-01-02T07:30:55.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>
@@ -1387,15 +1390,17 @@ int main()
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
+    <category term="CPE"/>
     <category term="BFS"/>
     <category term="dijkstra"/>
     <category term="priority queue"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/9/929.pdf">UVa 929 - Number Maze</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2014%2F03%2F25&amp;cp_pos=6#cpe-db"><span>CPE 2014/03/25 第六題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>給你一張<code>N * M</code>的map，每格都會有值<br>
 求起點到終點(左上到右下)的最小數字和</p>
@@ -1659,13 +1664,15 @@ for _ in range(next(data)):
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
+    <category term="CPE"/>
     <category term="priority queue"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/119/11995.pdf">UVa 11995 - I Can Guess the Data Structure!</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2016%2F05%2F24&amp;cp_pos=5#cpe-db"><span>CPE 2016/05/24 第五題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>你能猜到資料結構嗎?<br>
 根據插入與取出的紀錄，判斷容器可能是堆疊、佇列，或是每次取出最大值的優先佇列。</p>
@@ -1889,13 +1896,15 @@ for n in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
+    <category term="CPE"/>
     <category term="priority queue"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/109/10954.pdf">UVa 10954 - Add All</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2013%2F05%2F28&amp;cp_pos=6#cpe-db"><span>CPE 2013/05/28 第六題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>題目說明了你的目標: <s>加全</s><br>
 例如<code>1 + 2 + 3</code><br>
@@ -2049,13 +2058,15 @@ for n in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
+    <category term="CPE"/>
     <category term="priority queue"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/12/1203.pdf">UVa 1203 - Argus</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2025%2F12%2F09&amp;cp_pos=4#cpe-db"><span>CPE 2025/12/09 第四題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>每筆查詢都按固定週期回傳結果。<br>
 請依序列出前 <code>K</code> 次回傳的查詢編號。若多筆查詢同時回傳，編號小的優先。</p>
@@ -2072,6 +2083,7 @@ for n in data:
 <p>例如編號 8 每 2 秒回傳一次，編號 3 每 3 秒回傳一次。兩筆查詢的週期不同，但都會在第 6 秒回傳，所以先輸出 3，再輸出 8。</p>
 <h2> 參考程式碼</h2>
 <div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
+#include &lt;string&gt;
 #include &lt;queue&gt;
 #include &lt;tuple&gt;
 
@@ -2174,6 +2186,6 @@ for _ in range(int(input())):
     <published>2020-12-05T13:20:33.000Z</published>
     <summary>UVa 1203 Argus｜每筆查詢都按固定週期回傳結果。請依序列出前 K 次回傳的查詢編號。若多筆查詢同時回傳，編號小的優先。提供 C++、C、Java、Python 3 參考程式碼。</summary>
     <title>UVa 1203 - Argus</title>
-    <updated>2027-01-02T07:07:01.000Z</updated>
+    <updated>2027-01-02T07:30:55.000Z</updated>
   </entry>
 </feed>

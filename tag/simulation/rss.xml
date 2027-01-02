@@ -12,13 +12,13 @@
       <link>https://www.pinghenotes.com/UVa-288-Arithmetic-Operations-With-Large-Integers/</link>
       <description>UVa 288 Arithmetic Operations With Large Integers｜給你一串算式，裡面有加、減、乘跟次方，沒有括號，請你算出正確的答案。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
-      <category>CPE</category>
       <category>string</category>
+      <category>CPE</category>
+      <category>math</category>
       <category>simulation</category>
       <category>recursion</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-288-Arithmetic-Operations-With-Large-Integers/</guid>
@@ -458,10 +458,10 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-1513-Movie-collection/</link>
       <description>UVa 1513 Movie collection｜有n部電影從上到下依序疊好，最上面是1號，最下面是n號，每次抽出一部看完都會放回最上面，問每次抽出來之前上面有幾部電影。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>simulation</category>
       <category>array</category>
@@ -708,10 +708,10 @@ for _ in range(next(data)):
       <link>https://www.pinghenotes.com/UVa-12096-The-SetStack-Computer/</link>
       <description>UVa 12096 The SetStack Computer｜有一個一開始是空的堆疊，裡面放的東西都是集合，集合裡面的元素也都是集合。給你一串指令，每做完一個指令就要回答最上面的集合裡面有幾個元素。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>simulation</category>
       <category>stack</category>
@@ -948,12 +948,12 @@ public class Main
       <link>https://www.pinghenotes.com/UVa-828-Deciphering-Messages/</link>
       <description>UVa 828 Deciphering Messages｜依照題目給定的字母表和規則還原每一行訊息，並判斷哪些行的格式不符。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>CPE</category>
       <category>string</category>
+      <category>CPE</category>
       <category>simulation</category>
       <category>array</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-828-Deciphering-Messages/</guid>
@@ -1221,10 +1221,10 @@ for case in range(int(input())):
       <link>https://www.pinghenotes.com/UVa-1657-Game/</link>
       <description>UVa 1657 Game｜主持人從1到N選兩個不同的數字，把和告訴第一個人，把乘積告訴第二個人。兩個人從知道和的那位開始輪流回答，總共說了M次不知道，下一個人就知道答案了，問原本選的數字可能是哪幾組。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>simulation</category>
       <category>array</category>
@@ -1448,12 +1448,12 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-245-Uncompress/</link>
       <description>UVa 245 Uncompress｜一篇文章裡面第一次出現的單字會直接寫出來，重複出現的單字就用它在清單裡面的位置代替，現在要把壓縮過的文章還原。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>CPE</category>
       <category>string</category>
+      <category>CPE</category>
       <category>simulation</category>
       <category>list</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-245-Uncompress/</guid>
@@ -1672,10 +1672,10 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-540-Team-Queue/</link>
       <description>UVa 540 Team Queue｜排隊的時候如果有認識的人已經在排了，就可以排在最後一個認識的人後面，否則就乖乖排到最後面 XD，這邊同一隊的人都互相認識。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>simulation</category>
       <category>queue</category>
@@ -1888,12 +1888,12 @@ while (t := int(next(tokens))):
       <link>https://www.pinghenotes.com/UVa-337-Interpreting-Control-Sequences/</link>
       <description>UVa 337 Interpreting Control Sequences｜有一個10 × 10的螢幕，一開始全部都是空白，游標在左上角(0, 0)，預設是覆寫模式，問執行完所有指令以後螢幕長什麼樣子。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>CPE</category>
       <category>string</category>
+      <category>CPE</category>
       <category>simulation</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-337-Interpreting-Control-Sequences/</guid>
       <pubDate>Wed, 23 Dec 2026 14:35:03 GMT</pubDate>
@@ -2245,12 +2245,12 @@ while (n := int(input())):
       <link>https://www.pinghenotes.com/UVa-397-Equation-Elation/</link>
       <description>UVa 397 Equation Elation｜給你一個只有加減乘除的算式，要把每一步的計算過程都印出來。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>CPE</category>
       <category>string</category>
+      <category>CPE</category>
       <category>simulation</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-397-Equation-Elation/</guid>
       <pubDate>Wed, 23 Dec 2026 14:35:02 GMT</pubDate>
@@ -2506,14 +2506,14 @@ for k, line in enumerate(line for line in sys.stdin if line.strip()):
     <item>
       <title>UVa 10142 - Australian Voting</title>
       <link>https://www.pinghenotes.com/UVa-10142-Australian-Voting/</link>
-      <description>UVa 10142 Australian Voting｜有n個候選人，每個人投票的時候會把所有候選人依照喜歡的順序排好。提供 C++、C、Java、Python 3 參考程式碼。</description>
+      <description>UVa 10142 Australian Voting｜依選民的偏好順序計票。每輪淘汰所有得票最少者，把選票轉給尚未淘汰的下一順位，直到有人過半或剩下的人全部平手。列出當選人或所有平手者。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>CPE</category>
       <category>string</category>
+      <category>CPE</category>
       <category>simulation</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10142-Australian-Voting/</guid>
       <pubDate>Wed, 23 Dec 2026 13:58:05 GMT</pubDate>
@@ -2791,12 +2791,12 @@ for tc in range(int(next(lines))):
     <item>
       <title>UVa 255 - Correct Move</title>
       <link>https://www.pinghenotes.com/UVa-255-Correct-Move/</link>
-      <description>UVa 255 Correct Move｜有一個8 * 8的棋盤，由左到右、由上往下編號0到63，上面有一個國王跟一個皇后，兩個都只能上下左右移動，國王一次只能走一格，皇后可以走很多格，不過不能越過國王。提供 C++、C、Java、Python 3 參考程式碼。</description>
+      <description>UVa 255 Correct Move｜在 8 × 8 棋盤上，國王和皇后都只能上下左右移動。先檢查兩者的初始位置和皇后的走法是否合法，再判斷國王還能不能走。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>simulation</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-255-Correct-Move/</guid>
@@ -2965,12 +2965,12 @@ for row in sys.stdin:
     <item>
       <title>UVa 679 - Dropping Balls</title>
       <link>https://www.pinghenotes.com/UVa-679-Dropping-Balls/</link>
-      <description>UVa 679 Dropping Balls｜有一棵深度為D的完全二元樹，從最上面的1開始由上往下、由左到右編號。提供 C++、C、Java、Python 3 參考程式碼。</description>
+      <description>UVa 679 Dropping Balls｜從二元樹的根節點依序投下小球。每個開關先把球導向左邊，之後每經過一顆球就切換方向。求第 I 顆球停下的葉節點編號。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>simulation</category>
       <category>tree</category>
@@ -3105,10 +3105,10 @@ public class Main
       <link>https://www.pinghenotes.com/UVa-10530-Guessing-Game/</link>
       <description>UVa 10530 Guessing Game｜Stan 心裡想了一個1到10的整數，每次猜完他會告訴你太大、太小或是猜對了，不過他有可能會騙人，問他最後說猜對的數字跟前面的回答有沒有矛盾。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>simulation</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10530-Guessing-Game/</guid>
@@ -3231,12 +3231,12 @@ while True:
       <link>https://www.pinghenotes.com/UVa-815-Flooded/</link>
       <description>UVa 815 Flooded!｜有一塊地被分成好幾個10 * 10公尺的正方形，每一格的海拔高度不一定相同，水會先往比較低的地方流，就算中間被比較高的地方隔開也一樣。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>CPE</category>
       <category>sort</category>
+      <category>CPE</category>
       <category>simulation</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-815-Flooded/</guid>
       <pubDate>Wed, 23 Dec 2026 13:17:08 GMT</pubDate>
@@ -3406,10 +3406,10 @@ for tc, r in enumerate(data, 1):
       <link>https://www.pinghenotes.com/UVa-380-Call-Forwarding/</link>
       <description>UVa 380 Call Forwarding｜每支分機都可以設定在某一段時間內將電話轉接到其他分機，轉過去的那一支也可能有設定轉接，給你打電話的時間跟分機號碼，問最後會是哪一支電話響，如果一直繞圈圈就轉到9999。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>simulation</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-380-Call-Forwarding/</guid>
@@ -3627,10 +3627,10 @@ print("END OF OUTPUT")</code></pre></div></div>
       <link>https://www.pinghenotes.com/UVa-10191-Longest-Nap/</link>
       <description>UVa 10191 Longest Nap｜教授每天從早上10:00忙到下午18:00，中間想找一段最長的時間睡午覺，給你當天的行程，問幾點開始睡可以睡最久，如果有好幾段一樣長就選最早的。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>simulation</category>
       <category>array</category>
@@ -3833,10 +3833,10 @@ for line in sys.stdin:
       <link>https://www.pinghenotes.com/UVa-512-Spreadsheet-Tracking/</link>
       <description>UVa 512 Spreadsheet Tracking｜給你一張試算表，經過一些插入、刪除跟交換的操作後，問原本某一格的資料跑到哪裡去了。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>simulation</category>
       <category>array</category>
@@ -4177,10 +4177,10 @@ for r in data:
       <link>https://www.pinghenotes.com/UVa-300-Maya-Calendar/</link>
       <description>UVa 300 Maya Calendar｜給你馬雅曆裡面Haab的日期，要將它轉換成Tzolkin的日期，兩種曆法的第一天分別為0. pop 0跟1 imix 0。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>simulation</category>
       <category>date</category>
@@ -4316,12 +4316,12 @@ for _ in range(n):
       <link>https://www.pinghenotes.com/UVa-10273-Eat-or-Not-to-Eat/</link>
       <description>UVa 10273 Eat or Not to Eat?｜有n頭牛，每頭牛都有自己產奶的週期，每天會把當天產奶量最少的那頭牛吃掉，如果最少的有兩頭以上，當天就一頭都不吃，問最後剩下幾頭牛，最後一次吃牛又是在第幾天。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
-      <category>math</category>
       <category>CPE</category>
+      <category>math</category>
       <category>simulation</category>
       <guid isPermaLink="true">https://www.pinghenotes.com/UVa-10273-Eat-or-Not-to-Eat/</guid>
       <pubDate>Wed, 23 Dec 2026 12:54:07 GMT</pubDate>
@@ -4569,10 +4569,10 @@ for _ in range(next(data)):
       <link>https://www.pinghenotes.com/UVa-340-Master-Mind-Hints/</link>
       <description>UVa 340 Master-Mind Hints｜這題跟以前玩的幾A幾B很像，給你答案跟每次猜的數字，數字可以重複，數字跟位置都一樣算strong，數字一樣但是位置不一樣算weak，每個位置只能配對一次。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>CPE</category>
       <category>simulation</category>
       <category>array</category>

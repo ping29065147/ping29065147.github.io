@@ -11,15 +11,17 @@
   <updated>2027-01-01T11:53:58.000Z</updated>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
+    <category term="CPE"/>
     <category term="vector"/>
     <category term="union find"/>
     <category term="Kruskal"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/117/11747.pdf">UVa 11747 - Heavy Cycle Edges</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2019%2F03%2F26&amp;cp_pos=6#cpe-db"><span>CPE 2019/03/26 第六題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>給一張無向加權圖，整張圖不一定連通。<br>
 在每個連通分量中選取一些邊，讓該分量的頂點仍然互通，且選取的邊權總和最小。<br>

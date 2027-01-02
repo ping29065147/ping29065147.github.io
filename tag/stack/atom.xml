@@ -8,13 +8,13 @@
   <link href="https://www.pinghenotes.com/tag/stack/atom.xml" rel="self" type="application/atom+xml"/>
   <subtitle>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</subtitle>
   <title>Ping's notes • All posts by &quot;stack&quot; tag</title>
-  <updated>2026-12-24T07:54:55.000Z</updated>
+  <updated>2027-01-02T07:30:55.000Z</updated>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="graph"/>
     <category term="array"/>
@@ -325,12 +325,12 @@ for x in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
+    <category term="DP"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
-    <category term="DP"/>
     <category term="array"/>
     <category term="stack"/>
     <content type="html">
@@ -505,10 +505,10 @@ for m in data:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="simulation"/>
     <category term="stack"/>
@@ -746,12 +746,12 @@ public class Main
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
-    <category term="math"/>
     <category term="CPE"/>
+    <category term="math"/>
     <category term="stack"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/4/442.pdf">UVa 442 - Matrix Chain Multiplication</a></h2>
@@ -987,10 +987,10 @@ for line in sys.stdin:
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
     <category term="CPE"/>
     <category term="stack"/>
     <content type="html">
@@ -1268,13 +1268,15 @@ class Solution {
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
+    <category term="CPE"/>
     <category term="stack"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/6/673.pdf">UVa 673 - Parentheses Balance</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2025%2F09%2F30&amp;cp_pos=3#cpe-db"><span>CPE 2025/09/30 第三題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>有一個包含<code>[</code>、<code>]</code>、<code>(</code>、<code>)</code>這四種符號的字串，你需要判斷此字串是否符合以下規則</p>
 <ol>
@@ -1442,6 +1444,7 @@ public class Main
 </ol>
 <h2> 參考程式碼</h2>
 <pre><code>#include &lt;iostream&gt;
+#include &lt;string&gt;
 #include &lt;vector&gt;
 #include &lt;unordered_set&gt;
 #include &lt;stack&gt;
@@ -1503,7 +1506,7 @@ int main()
     <published>2020-12-16T10:08:06.000Z</published>
     <summary>UVa 200 Rare Order｜有一本書，裡面的文字是英文字母，但排列字典序與英文字典序不同，求該書的字典序為何。提供 C++ 參考程式碼。</summary>
     <title>UVa 200 - Rare Order</title>
-    <updated>2026-12-23T16:21:18.000Z</updated>
+    <updated>2027-01-02T07:30:55.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>
@@ -1609,7 +1612,7 @@ int main()
     <id>https://www.pinghenotes.com/UVa-10172-The-Lonesome-Cargo-Distributor/</id>
     <link href="https://www.pinghenotes.com/UVa-10172-The-Lonesome-Cargo-Distributor/" rel="alternate"/>
     <published>2020-12-09T14:04:50.000Z</published>
-    <summary>UVa 10172 The Lonesome Cargo Distributor｜有一輛貨車跟數個站點，貨車與站點的容量有限制。提供 C++ 參考程式碼。</summary>
+    <summary>UVa 10172 The Lonesome Cargo Distributor｜貨車依序繞行各站，用堆疊模擬車上的貨物，用佇列記錄各站待運的貨物。算出送完所有貨物的總分鐘數，包含行車和裝卸時間。提供 C++ 參考程式碼。</summary>
     <title>UVa 10172 - The Lonesome Cargo Distributor</title>
     <updated>2025-02-26T14:15:15.000Z</updated>
   </entry>
@@ -1632,6 +1635,7 @@ int main()
 <p>使用dfs，每次將字串<code>push</code>及<code>pop</code>，最後如果符合目標字串則輸出</p>
 <h2> 參考程式碼</h2>
 <pre><code>#include &lt;iostream&gt;
+#include &lt;string&gt;
 #include &lt;stack&gt;
 
 using namespace std;
@@ -1734,17 +1738,19 @@ int main()
     <published>2020-12-08T13:48:47.000Z</published>
     <summary>UVa 732 Anagrams by Stack｜給你兩個字串及一個stack，找出所有能使前者變成後者的所有input、output組合。提供 C++ 參考程式碼。</summary>
     <title>UVa 732 - Anagrams by Stack</title>
-    <updated>2026-12-23T14:38:49.000Z</updated>
+    <updated>2027-01-02T07:30:55.000Z</updated>
   </entry>
   <entry>
     <category term="C++"/>
+    <category term="UVa"/>
     <category term="C"/>
     <category term="Java"/>
     <category term="Python 3"/>
-    <category term="UVa"/>
+    <category term="CPE"/>
     <category term="stack"/>
     <content type="html">
       <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/5/514.pdf">UVa 514 - Rails</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2018%2F05%2F29&amp;cp_pos=5#cpe-db"><span>CPE 2018/05/29 第五題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>有一個火車站，出去及進來都只有一條路<br>
 有一對列按照編號順序排列的火車<br>

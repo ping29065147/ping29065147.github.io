@@ -5,7 +5,7 @@
     <link>https://www.pinghenotes.com/tags/articulation-point/</link>
     <description>PingHe 的程式設計筆記、UVa 與 LeetCode 題解、論文閱讀和劇本殺紀錄。</description>
     <language>zh-TW</language>
-    <lastBuildDate>Fri, 01 Jan 2027 11:53:58 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:30:55 GMT</lastBuildDate>
     <atom:link href="https://www.pinghenotes.com/tag/articulation%20point/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>UVa 10765 - Doves and Bombs</title>
@@ -114,11 +114,12 @@ int main()
       <link>https://www.pinghenotes.com/UVa-315-Network/</link>
       <description>UVa 315 Network｜給一個點皆連通的無向圖，求圖中割點（Articulation Points）的數量。提供 C++、C、Java、Python 3 參考程式碼。</description>
       <category>C++</category>
+      <category>UVa</category>
       <category>C</category>
       <category>Java</category>
       <category>Python 3</category>
-      <category>UVa</category>
       <category>string</category>
+      <category>CPE</category>
       <category>DFS</category>
       <category>vector</category>
       <category>articulation point</category>
@@ -126,6 +127,7 @@ int main()
       <pubDate>Fri, 18 Dec 2020 14:11:02 GMT</pubDate>
       <content:encoded>
         <![CDATA[<h2> 題目: <a href="https://onlinejudge.org/external/3/315.pdf">UVa 315 - Network</a></h2>
+<p><a href="https://www.pinghenotes.com/cpp-tutorial/CPE-Collections/?cp_session=2014%2F03%2F25&amp;cp_pos=7#cpe-db"><span>CPE 2014/03/25 第七題</span> · 歷屆題庫</a></p>
 <h2> 題目說明</h2>
 <p>給一個點皆連通的無向圖<br>
 求圖中割點（Articulation Points）的數量。</p>
@@ -155,6 +157,7 @@ int main()
 </ol>
 <h2> 參考程式碼</h2>
 <div><div><strong>C++</strong><pre><code>#include &lt;iostream&gt;
+#include &lt;algorithm&gt;
 #include &lt;vector&gt;
 #include &lt;string&gt;
 #include &lt;sstream&gt;
